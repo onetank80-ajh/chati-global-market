@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "generated_at_utc": "2026-11-30T02:59:05.729565+00:00",
-  "generated_at_kst": "2026-11-30T11:59:05.729565+09:00",
+  "generated_at_utc": "2026-11-30T03:18:13.504139+00:00",
+  "generated_at_kst": "2026-11-30T12:18:13.504139+09:00",
   "analysis_kind": "rule_based_headline_only_not_ai_not_forecast",
   "method": "48시간 이내 뉴스 제목만 키워드 매칭; 신선도=100-시간*2; 지수 방향 별도 표시",
   "cautions": [
@@ -22,7 +22,7 @@
     },
     {
       "indicator": "원/달러",
-      "change_percent": -0.688,
+      "change_percent": -0.778,
       "reference_direction": "우호적"
     }
   ],
@@ -33,10 +33,23 @@
       "source": "Reuters",
       "published_at_utc": "2026-11-30T02:37:00+00:00",
       "category": "korea",
-      "age_hours": 0.4,
+      "age_hours": 0.7,
       "freshness_score": 99,
       "headline_tone": "부정 표현",
       "sectors": []
+    },
+    {
+      "title": "Trump helped bring Nvidia’s CEO back. But Washington is making its business more complicated - investingLive",
+      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPcjJBM2cxYTg0bWwzdThlX0J0RzNCVkNVQUhIaC03RHZDR2thcDRxeGs5NlAtLTlfVkliM2VtcXNoR2VLb0M1ZDh4QTZlejAxMTFfRUZPZENLbC1qMVBQWUpfRGpjMnlrbGRxUW11Vm1JMkFfOTdhUEp6SGttV1dZenVXam1mLVM1NExFOHd3MVpZUHBibnBNd3hHT0xrRGdlRUVXd0dWY29ZcGhIc2V0SmtjUEVrejhmeW5ZeUNYN1U?oc=5",
+      "source": "investingLive",
+      "published_at_utc": "2026-11-30T03:00:23+00:00",
+      "category": "semiconductor",
+      "age_hours": 0.3,
+      "freshness_score": 99,
+      "headline_tone": "혼재/불명",
+      "sectors": [
+        "반도체/AI"
+      ]
     },
     {
       "title": "Asian Stocks, Nasdaq Futures Rise as AI Rebounds: Markets Wrap - Bloomberg.com",
@@ -44,8 +57,8 @@
       "source": "Bloomberg.com",
       "published_at_utc": "2026-11-30T01:45:00+00:00",
       "category": "us_market",
-      "age_hours": 1.2,
-      "freshness_score": 98,
+      "age_hours": 1.6,
+      "freshness_score": 97,
       "headline_tone": "긍정 표현",
       "sectors": [
         "반도체/AI"
@@ -57,23 +70,12 @@
       "source": "BigGo Finance",
       "published_at_utc": "2026-11-30T01:56:00+00:00",
       "category": "semiconductor",
-      "age_hours": 1.1,
-      "freshness_score": 98,
+      "age_hours": 1.4,
+      "freshness_score": 97,
       "headline_tone": "긍정 표현",
       "sectors": [
         "반도체/AI"
       ]
-    },
-    {
-      "title": "KOSPI Surges Over 3% on U.S. Rebound, Stabilization Fund Hopes - 조선일보",
-      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOaVE3bmEtUXJKN196RVVTN0pRSE9FRzFMUlFQSjAtTDR5MHFoY1Y2LUNTMWlRdlg2TE5SaW55bW5COE1MYWpUTEVtOWRJNENtcWxUY2sxWDF3VGxmN2pONW1tc0ZBZThlS1VYN0FsLUJrWExjZGgxeGU4NlFMM0VISzIwUHJmbGFOeW9odjJ3?oc=5",
-      "source": "조선일보",
-      "published_at_utc": "2026-11-30T00:44:56+00:00",
-      "category": "korea",
-      "age_hours": 2.2,
-      "freshness_score": 96,
-      "headline_tone": "긍정 표현",
-      "sectors": []
     },
     {
       "title": "KOSPI’s 116% Rally Unravels in a Boom-Bust Swing With Few Parallels, Bloomberg Says - Businesskorea",
@@ -81,19 +83,32 @@
       "source": "Businesskorea",
       "published_at_utc": "2026-11-30T01:05:34+00:00",
       "category": "korea",
-      "age_hours": 1.9,
+      "age_hours": 2.2,
       "freshness_score": 96,
       "headline_tone": "긍정 표현",
       "sectors": []
     },
     {
-      "title": "Jensen Huang's Congressional Testimony and Jobs Report: A Watershed That Will Decide the Year-End Market's Direction - BigGo Finance",
-      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1mZ01jRUlSbG5qWm84VmJjTFpTaW51eVZJb1h4SEFCeHItOUVlLThVSWFZTDZ3ZXU1VkNOa2hjc2tXVTZKNW1hMFJvNmwtejFPN1BKYXVoeFBoT2l2bTQ5bC01M0R6eU5Fd3VPZk1WaWFFV0FKRXc?oc=5",
-      "source": "BigGo Finance",
-      "published_at_utc": "2026-11-30T00:25:00+00:00",
-      "category": "us_market",
-      "age_hours": 2.6,
+      "title": "U.S. Export Controls Create a $70 Billion Opening for Nvidia’s Chinese Competitors - 24/7 Wall St.",
+      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNSl9Lc081WUQ0WFpXblRad3dsaG93dzVtRHgzVTFrLXh1Z0RnbWtKR3dpM294czFJZlc2OUkwMGhXSDhwNlBHTFlqaUFYSi1fS3VqeldoSUh1M1F4cEpheXhHVWo4NmxCMWlRTFZwUEVoc3RCLXFKN3VLb294UWx5aElMZlkySXU1MUxaa1N5SW5tN0tabDRpS0wxVXlsRnZtVW5KUzBNaTFDQlJ2UE1IWDY0U01TTXZWeFhPTE80aGs?oc=5",
+      "source": "24/7 Wall St.",
+      "published_at_utc": "2026-11-30T00:34:00+00:00",
+      "category": "semiconductor",
+      "age_hours": 2.7,
       "freshness_score": 95,
+      "headline_tone": "혼재/불명",
+      "sectors": [
+        "반도체/AI"
+      ]
+    },
+    {
+      "title": "Korea Exchange Revises Delisting Rules to Exclude Profitable Firms - 조선일보",
+      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQT2lIMDN1SThaQ1I1M0hKZ1YyZW1nRWFlMnFLQXJPdkljYU5sN2F3NVUwQzZfT0plbkF5bVBzN3ZzVkV6bUJNRUtBbEU3djNObnMyQ0V4SnA0cExfc0NhQkdsRm5tdXVtZXNua3NFYXRrZC14eUIwU3B1WnotWHlTd1dGWVc2V2JTdnV3ZnNn?oc=5",
+      "source": "조선일보",
+      "published_at_utc": "2026-11-30T00:26:06+00:00",
+      "category": "korea",
+      "age_hours": 2.9,
+      "freshness_score": 94,
       "headline_tone": "혼재/불명",
       "sectors": []
     },
@@ -103,23 +118,10 @@
       "source": "The Korea Times",
       "published_at_utc": "2026-11-30T00:17:03+00:00",
       "category": "korea",
-      "age_hours": 2.7,
-      "freshness_score": 95,
+      "age_hours": 3.0,
+      "freshness_score": 94,
       "headline_tone": "혼재/불명",
       "sectors": []
-    },
-    {
-      "title": "U.S. Export Controls Create a $70 Billion Opening for Nvidia’s Chinese Competitors - 24/7 Wall St.",
-      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNSl9Lc081WUQ0WFpXblRad3dsaG93dzVtRHgzVTFrLXh1Z0RnbWtKR3dpM294czFJZlc2OUkwMGhXSDhwNlBHTFlqaUFYSi1fS3VqeldoSUh1M1F4cEpheXhHVWo4NmxCMWlRTFZwUEVoc3RCLXFKN3VLb294UWx5aElMZlkySXU1MUxaa1N5SW5tN0tabDRpS0wxVXlsRnZtVW5KUzBNaTFDQlJ2UE1IWDY0U01TTXZWeFhPTE80aGs?oc=5",
-      "source": "24/7 Wall St.",
-      "published_at_utc": "2026-11-30T00:34:00+00:00",
-      "category": "semiconductor",
-      "age_hours": 2.4,
-      "freshness_score": 95,
-      "headline_tone": "혼재/불명",
-      "sectors": [
-        "반도체/AI"
-      ]
     },
     {
       "title": "South Korea's Stock Market Stabilization Fund Nears Deployment, Buying Likely to Concentrate in Samsung Electronics and SK Hynix - BigGo Finance",
@@ -127,8 +129,54 @@
       "source": "BigGo Finance",
       "published_at_utc": "2026-11-29T23:25:00+00:00",
       "category": "korea",
-      "age_hours": 3.6,
-      "freshness_score": 93,
+      "age_hours": 3.9,
+      "freshness_score": 92,
+      "headline_tone": "혼재/불명",
+      "sectors": [
+        "반도체/AI"
+      ]
+    },
+    {
+      "title": "The Fed Is All but Guaranteed to Hike Rates in December. Here's the Good News for Investors. - The Motley Fool",
+      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOVi1teFZVZW5rLVRRNDdrNHItLVh0cmJwQ1pnYk5NRFg5dXJyV0FST0R3WUxySnBLQzBLdXpacjZ3bEgyVTZMTWR5UzB0MlF2Q282TFhoblhCNmxDaVc3RVdpV3NOZ0hGaEhHN0c4N2pKazFHWF9VZnVaTFAydFdpSFQ2aTdDNFFkUlJvcUVCZ1ptN3lZQ3VJbjVvTEpjS2tlNHFzcVRnS21ERDVmdFJEYWRn?oc=5",
+      "source": "The Motley Fool",
+      "published_at_utc": "2026-11-29T20:45:02+00:00",
+      "category": "us_market",
+      "age_hours": 6.6,
+      "freshness_score": 87,
+      "headline_tone": "혼재/불명",
+      "sectors": []
+    },
+    {
+      "title": "S&P 500 Surges 5.6% in a Week, Biggest Gain in a Year; Wall Street Split on What Comes Next - BigGo Finance",
+      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1FdUFHdGNqdzFVRko1OTUtVVJ0OHVtYzhNX0ZzbHpFdWhMV1pxS2pCMEdYQ0VtLThvaldwZU45OVJTVHBYZ2MxMEJOeFl1Sks1Vk9uZHBJTGs4dVVBQ1JNdU1GWUVfVkNkU1VTSW1Yc2RjSE5tMGc?oc=5",
+      "source": "BigGo Finance",
+      "published_at_utc": "2026-11-29T18:05:00+00:00",
+      "category": "us_market",
+      "age_hours": 9.2,
+      "freshness_score": 82,
+      "headline_tone": "긍정 표현",
+      "sectors": []
+    },
+    {
+      "title": "Fed rate hike uncertainty weighs on S&P 500, NASDAQ amid market declines - Crypto Briefing",
+      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNcDgzUDZZdERUb2tnU3RIOUVJZzRPUzV4YTN2OWJuaF9CdkJ6N2JNMVlEWjhKQUEtcXliSjAweUd2aFdtNkxoa0Z0SjZRNndIQ1JJNll0NVpTdUg3aHpvYmFRcFlWcUJHT2RrUlN4WHE5Q0xYOTBQa3J5WHZFWU51eTFPejBDVkZiVGE3ZFItR3RGUDRrdGdzOWN2Z2EyWlE?oc=5",
+      "source": "Crypto Briefing",
+      "published_at_utc": "2026-11-29T14:05:27+00:00",
+      "category": "us_market",
+      "age_hours": 13.2,
+      "freshness_score": 74,
+      "headline_tone": "부정 표현",
+      "sectors": []
+    },
+    {
+      "title": "Not Nvidia. Not AMD. This Is the Artificial Intelligence (AI) Chip Stock I'd Buy Before 2027. - The Motley Fool",
+      "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxONDFyT0FJdTl3enp0ckFRYVM2aVlrS3V6X0xyUzFsMHBKTzZxWFh6UWQ1aFh0Q3Y4TmNKT3JEQk80ZzNTdDFyOS1zQUlsV2pZREloV01YZHBCeFA5eS1hQmo1V0RhUXBzNHJicVcwMktQaGgwd0J1dWVzaTA1MkZQSFhFNWpSREd1bUcxWk5EQkY0d2pqUDdMM0tnYjI2UnpjR2NfUDdUSGExUEhoY0hMR3UzRTRhQzBWNUY4QXlFVzlOUFdCdkZjTWJn?oc=5",
+      "source": "The Motley Fool",
+      "published_at_utc": "2026-11-29T14:12:02+00:00",
+      "category": "semiconductor",
+      "age_hours": 13.1,
+      "freshness_score": 74,
       "headline_tone": "혼재/불명",
       "sectors": [
         "반도체/AI"
@@ -139,30 +187,6 @@
       "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPSVJLZXpxUjlDTExJdm0zUE9id3FYdDlqTldWd3BGTFc2bHVKR2RLZ0pxRGNXLXpkTWdpM0RLRVhYYV94a2xYTFdObC1JcUE0ODVhdVBDXzZDVlQ2X2ViZGFkV0xvUTVNd0g1TXNVaHhpam1xQ2FDTG13LUJka2c1ek1WcS1WUXVuU2wyM2VLRnZqYmVuVFNFOQ?oc=5",
       "source": "Yahoo Finance",
       "published_at_utc": "2026-11-29T14:32:02+00:00",
-      "category": "semiconductor",
-      "age_hours": 12.5,
-      "freshness_score": 75,
-      "headline_tone": "혼재/불명",
-      "sectors": [
-        "반도체/AI"
-      ]
-    },
-    {
-      "title": "Fed rate hike uncertainty weighs on S&P 500, NASDAQ amid market declines - Crypto Briefing",
-      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNcDgzUDZZdERUb2tnU3RIOUVJZzRPUzV4YTN2OWJuaF9CdkJ6N2JNMVlEWjhKQUEtcXliSjAweUd2aFdtNkxoa0Z0SjZRNndIQ1JJNll0NVpTdUg3aHpvYmFRcFlWcUJHT2RrUlN4WHE5Q0xYOTBQa3J5WHZFWU51eTFPejBDVkZiVGE3ZFItR3RGUDRrdGdzOWN2Z2EyWlE?oc=5",
-      "source": "Crypto Briefing",
-      "published_at_utc": "2026-11-29T14:05:27+00:00",
-      "category": "us_market",
-      "age_hours": 12.9,
-      "freshness_score": 74,
-      "headline_tone": "부정 표현",
-      "sectors": []
-    },
-    {
-      "title": "Not Nvidia. Not AMD. This Is the Artificial Intelligence (AI) Chip Stock I'd Buy Before 2027. - The Motley Fool",
-      "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxONDFyT0FJdTl3enp0ckFRYVM2aVlrS3V6X0xyUzFsMHBKTzZxWFh6UWQ1aFh0Q3Y4TmNKT3JEQk80ZzNTdDFyOS1zQUlsV2pZREloV01YZHBCeFA5eS1hQmo1V0RhUXBzNHJicVcwMktQaGgwd0J1dWVzaTA1MkZQSFhFNWpSREd1bUcxWk5EQkY0d2pqUDdMM0tnYjI2UnpjR2NfUDdUSGExUEhoY0hMR3UzRTRhQzBWNUY4QXlFVzlOUFdCdkZjTWJn?oc=5",
-      "source": "The Motley Fool",
-      "published_at_utc": "2026-11-29T14:12:02+00:00",
       "category": "semiconductor",
       "age_hours": 12.8,
       "freshness_score": 74,
@@ -177,36 +201,10 @@
       "source": "CEO Economy",
       "published_at_utc": "2026-11-29T11:00:00+00:00",
       "category": "us_market",
-      "age_hours": 16.0,
-      "freshness_score": 68,
-      "headline_tone": "혼재/불명",
-      "sectors": []
-    },
-    {
-      "title": "The Federal Reserve Just Exposed a Major Problem with the AI Boom. Is This the Knock-Out Punch Wall Street Feared? - The Motley Fool",
-      "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxQNXVXdWNFNnlKQV9SaXphWlZhak9NZVlZaGxsb05GOFlHRm5JZG5TOFlvYUFnT2gxVDcxTUJqVDJHR2gyX1VBbUV1bTVMMEhySW5fY19ydEZ3NThRVWVaalRfQmZUNDRLWC1IdG5DOFo5WEROMF91VmZCNm9oTEpiY2FXZ1VQdkIybnJZZzdUdWFJeVdwMG9GdGI1MU5UOWZyUDA5d1hkRE8zcFBiWi1uVHp0Sm1Va25rSUlONEVNV2tubklRbVFSZHpEam4xOEZtcmRId2pFRFIyTnBqQzlTajJHR1lzdTdseWtJ?oc=5",
-      "source": "The Motley Fool",
-      "published_at_utc": "2026-11-29T10:23:02+00:00",
-      "category": "us_market",
-      "age_hours": 16.6,
+      "age_hours": 16.3,
       "freshness_score": 67,
       "headline_tone": "혼재/불명",
-      "sectors": [
-        "반도체/AI"
-      ]
-    },
-    {
-      "title": "AI stock rout sends Nasdaq tumbling 10% in a week, Nvidia plunges 23% - Gulf Business",
-      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPWEVOMzZyNGRDMWR0TWYzSjhyUW1Hckx0MmphdzFDMmNNbTdjWDhUZ3diZDZxUl9TcTBjdVdoQVFRNGNaOGhiajdPS1BPZHFvbzBYbkhsVzVFejE1N05lNHF2MkRHN0hxOHI4clNmMmk5cTFHVjV6VzVaOFBRVXJuZFYxYWFWamgyTDBWLXJTWl9mZWpjMVdCWllSc2dzWmpEdERxSXVZRGc?oc=5",
-      "source": "Gulf Business",
-      "published_at_utc": "2026-11-29T05:05:39+00:00",
-      "category": "semiconductor",
-      "age_hours": 21.9,
-      "freshness_score": 56,
-      "headline_tone": "부정 표현",
-      "sectors": [
-        "반도체/AI"
-      ]
+      "sectors": []
     }
   ]
 }

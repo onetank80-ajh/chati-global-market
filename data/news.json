@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "generated_at_utc": "2026-11-30T03:15:52.432988+00:00",
-  "generated_at_kst": "2026-11-30T12:15:52.432988+09:00",
+  "generated_at_utc": "2026-11-30T03:18:12.390715+00:00",
+  "generated_at_kst": "2026-11-30T12:18:12.390715+09:00",
   "source": "Google News public RSS (headlines/links; not verified article contents)",
   "news_kind": "headline_links_not_ai_analysis",
   "items": [
@@ -70,10 +70,10 @@
     },
     {
       "category": "semiconductor",
-      "title": "Instead of Rushing to Buy Nvidia, Here Are 3 Artificial Intelligence (AI) Stocks Down More Than 50% to Buy Instead - Yahoo Finance",
-      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOTmdja1NJSDl0RTh1Tlh6UnVkWGhEVWhoNDV1bHBBZmh0QUd3ZHpQS29TOGpHRnhIX2UtbjBGa1NLMmRFVVlaN1N6X2dMTHBnMktKejdGQks0enpDdlBQX3Y2bGl6U3BqckdQU1VlODJ2NExHLWRvNGFndjdZR0RFd19IOWNDcmtTZlR6UDB6anVTaS0taHBF?oc=5",
-      "source": "Yahoo Finance",
-      "published_at_utc": "2026-11-29T22:44:55+00:00"
+      "title": "Trump helped bring Nvidia’s CEO back. But Washington is making its business more complicated - investingLive",
+      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPcjJBM2cxYTg0bWwzdThlX0J0RzNCVkNVQUhIaC03RHZDR2thcDRxeGs5NlAtLTlfVkliM2VtcXNoR2VLb0M1ZDh4QTZlejAxMTFfRUZPZENLbC1qMVBQWUpfRGpjMnlrbGRxUW11Vm1JMkFfOTdhUEp6SGttV1dZenVXam1mLVM1NExFOHd3MVpZUHBibnBNd3hHT0xrRGdlRUVXd0dWY29ZcGhIc2V0SmtjUEVrejhmeW5ZeUNYN1U?oc=5",
+      "source": "investingLive",
+      "published_at_utc": "2026-11-30T03:00:23+00:00"
     },
     {
       "category": "korea",
@@ -98,17 +98,17 @@
     },
     {
       "category": "korea",
+      "title": "Korea Exchange Revises Delisting Rules to Exclude Profitable Firms - 조선일보",
+      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQT2lIMDN1SThaQ1I1M0hKZ1YyZW1nRWFlMnFLQXJPdkljYU5sN2F3NVUwQzZfT0plbkF5bVBzN3ZzVkV6bUJNRUtBbEU3djNObnMyQ0V4SnA0cExfc0NhQkdsRm5tdXVtZXNua3NFYXRrZC14eUIwU3B1WnotWHlTd1dGWVc2V2JTdnV3ZnNn?oc=5",
+      "source": "조선일보",
+      "published_at_utc": "2026-11-30T00:26:06+00:00"
+    },
+    {
+      "category": "korea",
       "title": "Seoul stocks up over 3% Monday morning on hopes for market stabilization fund - The Korea Times",
       "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNVUozVWtwOFJlME5vRDdlcGpuNE5hbDgtSGhiMWVNZVB3MDRHcmxSQjlTUUJQdVF0eXZLOU5MVEZpVmZVcXVMOTBEYkR6OGRqdlVvQTRZZWNBVTBqNksyeW1NNXNkY1drQkkxSm9tbENQeEQtOHVOdGQ5NmtjU3NKVl9sVXpRWDllYjVXcmVYSnE5WG9PRDFFTTJmcExGWFUwMmttLUx6ai1MQTRmZF9fWVZSNUpFVHdKdnZTNDZEa9IBxAFBVV95cUxPenRqWURvazZNYS1FN2VMdnQ3WW9uMk1hek9WVlFnQ3lralZZYWY1Y29PRHRwRkVSTktsWk5rdFBmM2FYSVEwSklKWW1wc19TTklISFAyMnBhazFId3c0NzZMUFZoZU1aUkg0NzNaZ2JkVHJyWEpJMTY5c0hOZXdaWU9zbjRyM1A3VmI5MjlDV0xwVU12QTN4Z3g1cXZ0U05CRzhIMHZtZ083MlB3MXZrOXZkQXRYYVo5YVE1c1Byek9fSG82?oc=5",
       "source": "The Korea Times",
       "published_at_utc": "2026-11-30T00:17:03+00:00"
-    },
-    {
-      "category": "korea",
-      "title": "[Good Morning Stock Market] KOSPI to Try to Reclaim 5,000; Market Stabilization Fund, U.S. Jobs in Focus - 아시아경제",
-      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE92aHRUUXFaQkJzYld1ZU16a1JrUm90VUpvSEozZ2ZETXdjcEZVa2lSOEdSUFZNYlVqd1VReW1nYzUxQ29zYVlobFFncGZ2NnRRaFFHT3hMNzkzRFBMb29UemowLTk?oc=5",
-      "source": "아시아경제",
-      "published_at_utc": "2026-11-29T23:02:43+00:00"
     }
   ],
   "warnings": []
