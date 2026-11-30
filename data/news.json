@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "generated_at_utc": "2026-11-30T02:52:13.473713+00:00",
-  "generated_at_kst": "2026-11-30T11:52:13.473713+09:00",
+  "generated_at_utc": "2026-11-30T02:59:04.264906+00:00",
+  "generated_at_kst": "2026-11-30T11:59:04.264906+09:00",
   "source": "Google News public RSS (headlines/links; not verified article contents)",
   "news_kind": "headline_links_not_ai_analysis",
   "items": [
@@ -14,17 +14,10 @@
     },
     {
       "category": "us_market",
-      "title": "The Fed Is All but Guaranteed to Hike Rates in December. Here's the Good News for Investors. - The Motley Fool",
-      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOVi1teFZVZW5rLVRRNDdrNHItLVh0cmJwQ1pnYk5NRFg5dXJyV0FST0R3WUxySnBLQzBLdXpacjZ3bEgyVTZMTWR5UzB0MlF2Q282TFhoblhCNmxDaVc3RVdpV3NOZ0hGaEhHN0c4N2pKazFHWF9VZnVaTFAydFdpSFQ2aTdDNFFkUlJvcUVCZ1ptN3lZQ3VJbjVvTEpjS2tlNHFzcVRnS21ERDVmdFJEYWRn?oc=5",
+      "title": "The Federal Reserve Just Exposed a Major Problem with the AI Boom. Is This the Knock-Out Punch Wall Street Feared? - The Motley Fool",
+      "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxQNXVXdWNFNnlKQV9SaXphWlZhak9NZVlZaGxsb05GOFlHRm5JZG5TOFlvYUFnT2gxVDcxTUJqVDJHR2gyX1VBbUV1bTVMMEhySW5fY19ydEZ3NThRVWVaalRfQmZUNDRLWC1IdG5DOFo5WEROMF91VmZCNm9oTEpiY2FXZ1VQdkIybnJZZzdUdWFJeVdwMG9GdGI1MU5UOWZyUDA5d1hkRE8zcFBiWi1uVHp0Sm1Va25rSUlONEVNV2tubklRbVFSZHpEam4xOEZtcmRId2pFRFIyTnBqQzlTajJHR1lzdTdseWtJ?oc=5",
       "source": "The Motley Fool",
-      "published_at_utc": "2026-11-29T20:45:02+00:00"
-    },
-    {
-      "category": "us_market",
-      "title": "S&P 500 Surges 5.6% in a Week, Biggest Gain in a Year; Wall Street Split on What Comes Next - BigGo Finance",
-      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1FdUFHdGNqdzFVRko1OTUtVVJ0OHVtYzhNX0ZzbHpFdWhMV1pxS2pCMEdYQ0VtLThvaldwZU45OVJTVHBYZ2MxMEJOeFl1Sks1Vk9uZHBJTGs4dVVBQ1JNdU1GWUVfVkNkU1VTSW1Yc2RjSE5tMGc?oc=5",
-      "source": "BigGo Finance",
-      "published_at_utc": "2026-11-29T18:05:00+00:00"
+      "published_at_utc": "2026-11-29T10:23:02+00:00"
     },
     {
       "category": "us_market",
@@ -32,6 +25,13 @@
       "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNcDgzUDZZdERUb2tnU3RIOUVJZzRPUzV4YTN2OWJuaF9CdkJ6N2JNMVlEWjhKQUEtcXliSjAweUd2aFdtNkxoa0Z0SjZRNndIQ1JJNll0NVpTdUg3aHpvYmFRcFlWcUJHT2RrUlN4WHE5Q0xYOTBQa3J5WHZFWU51eTFPejBDVkZiVGE3ZFItR3RGUDRrdGdzOWN2Z2EyWlE?oc=5",
       "source": "Crypto Briefing",
       "published_at_utc": "2026-11-29T14:05:27+00:00"
+    },
+    {
+      "category": "us_market",
+      "title": "Jensen Huang's Congressional Testimony and Jobs Report: A Watershed That Will Decide the Year-End Market's Direction - BigGo Finance",
+      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1mZ01jRUlSbG5qWm84VmJjTFpTaW51eVZJb1h4SEFCeHItOUVlLThVSWFZTDZ3ZXU1VkNOa2hjc2tXVTZKNW1hMFJvNmwtejFPN1BKYXVoeFBoT2l2bTQ5bC01M0R6eU5Fd3VPZk1WaWFFV0FKRXc?oc=5",
+      "source": "BigGo Finance",
+      "published_at_utc": "2026-11-30T00:25:00+00:00"
     },
     {
       "category": "us_market",
@@ -49,13 +49,6 @@
     },
     {
       "category": "semiconductor",
-      "title": "U.S. Export Controls Create a $70 Billion Opening for Nvidia’s Chinese Competitors - 24/7 Wall St.",
-      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNSl9Lc081WUQ0WFpXblRad3dsaG93dzVtRHgzVTFrLXh1Z0RnbWtKR3dpM294czFJZlc2OUkwMGhXSDhwNlBHTFlqaUFYSi1fS3VqeldoSUh1M1F4cEpheXhHVWo4NmxCMWlRTFZwUEVoc3RCLXFKN3VLb294UWx5aElMZlkySXU1MUxaa1N5SW5tN0tabDRpS0wxVXlsRnZtVW5KUzBNaTFDQlJ2UE1IWDY0U01TTXZWeFhPTE80aGs?oc=5",
-      "source": "24/7 Wall St.",
-      "published_at_utc": "2026-11-30T00:34:00+00:00"
-    },
-    {
-      "category": "semiconductor",
       "title": "Not Nvidia. Not AMD. This Is the Artificial Intelligence (AI) Chip Stock I'd Buy Before 2027. - The Motley Fool",
       "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxONDFyT0FJdTl3enp0ckFRYVM2aVlrS3V6X0xyUzFsMHBKTzZxWFh6UWQ1aFh0Q3Y4TmNKT3JEQk80ZzNTdDFyOS1zQUlsV2pZREloV01YZHBCeFA5eS1hQmo1V0RhUXBzNHJicVcwMktQaGgwd0J1dWVzaTA1MkZQSFhFNWpSREd1bUcxWk5EQkY0d2pqUDdMM0tnYjI2UnpjR2NfUDdUSGExUEhoY0hMR3UzRTRhQzBWNUY4QXlFVzlOUFdCdkZjTWJn?oc=5",
       "source": "The Motley Fool",
@@ -70,10 +63,17 @@
     },
     {
       "category": "semiconductor",
-      "title": "3 Stocks Tied To Export Controls As Chip Rules Raise Compliance Demand - Yahoo Finance",
-      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQdG1QTnM5aVdtVnI2TXQ0ZFpXaENIcGhUZU5jd1lQR25xdzFLNlhMV0tidW5Oajk0WDZPZ1dac0VPb3N0LXB2QnZnTk9hNnVrUlUxT1Uwcy1lZk5MWG8wa0duRUNvRXRybThfeDlEZks4QTZCSVVpanpmd3R6Umw1VmNTUGR1d1kteF9nVnBJRVVUTjFuQ3NVN1NR?oc=5",
-      "source": "Yahoo Finance",
-      "published_at_utc": "2026-11-29T11:09:12+00:00"
+      "title": "U.S. Export Controls Create a $70 Billion Opening for Nvidia’s Chinese Competitors - 24/7 Wall St.",
+      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNSl9Lc081WUQ0WFpXblRad3dsaG93dzVtRHgzVTFrLXh1Z0RnbWtKR3dpM294czFJZlc2OUkwMGhXSDhwNlBHTFlqaUFYSi1fS3VqeldoSUh1M1F4cEpheXhHVWo4NmxCMWlRTFZwUEVoc3RCLXFKN3VLb294UWx5aElMZlkySXU1MUxaa1N5SW5tN0tabDRpS0wxVXlsRnZtVW5KUzBNaTFDQlJ2UE1IWDY0U01TTXZWeFhPTE80aGs?oc=5",
+      "source": "24/7 Wall St.",
+      "published_at_utc": "2026-11-30T00:34:00+00:00"
+    },
+    {
+      "category": "semiconductor",
+      "title": "AI stock rout sends Nasdaq tumbling 10% in a week, Nvidia plunges 23% - Gulf Business",
+      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPWEVOMzZyNGRDMWR0TWYzSjhyUW1Hckx0MmphdzFDMmNNbTdjWDhUZ3diZDZxUl9TcTBjdVdoQVFRNGNaOGhiajdPS1BPZHFvbzBYbkhsVzVFejE1N05lNHF2MkRHN0hxOHI4clNmMmk5cTFHVjV6VzVaOFBRVXJuZFYxYWFWamgyTDBWLXJTWl9mZWpjMVdCWllSc2dzWmpEdERxSXVZRGc?oc=5",
+      "source": "Gulf Business",
+      "published_at_utc": "2026-11-29T05:05:39+00:00"
     },
     {
       "category": "korea",
@@ -98,17 +98,17 @@
     },
     {
       "category": "korea",
+      "title": "KOSPI Surges Over 3% on U.S. Rebound, Stabilization Fund Hopes - 조선일보",
+      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOaVE3bmEtUXJKN196RVVTN0pRSE9FRzFMUlFQSjAtTDR5MHFoY1Y2LUNTMWlRdlg2TE5SaW55bW5COE1MYWpUTEVtOWRJNENtcWxUY2sxWDF3VGxmN2pONW1tc0ZBZThlS1VYN0FsLUJrWExjZGgxeGU4NlFMM0VISzIwUHJmbGFOeW9odjJ3?oc=5",
+      "source": "조선일보",
+      "published_at_utc": "2026-11-30T00:44:56+00:00"
+    },
+    {
+      "category": "korea",
       "title": "Seoul stocks up over 3% Monday morning on hopes for market stabilization fund - The Korea Times",
       "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNVUozVWtwOFJlME5vRDdlcGpuNE5hbDgtSGhiMWVNZVB3MDRHcmxSQjlTUUJQdVF0eXZLOU5MVEZpVmZVcXVMOTBEYkR6OGRqdlVvQTRZZWNBVTBqNksyeW1NNXNkY1drQkkxSm9tbENQeEQtOHVOdGQ5NmtjU3NKVl9sVXpRWDllYjVXcmVYSnE5WG9PRDFFTTJmcExGWFUwMmttLUx6ai1MQTRmZF9fWVZSNUpFVHdKdnZTNDZEa9IBxAFBVV95cUxPenRqWURvazZNYS1FN2VMdnQ3WW9uMk1hek9WVlFnQ3lralZZYWY1Y29PRHRwRkVSTktsWk5rdFBmM2FYSVEwSklKWW1wc19TTklISFAyMnBhazFId3c0NzZMUFZoZU1aUkg0NzNaZ2JkVHJyWEpJMTY5c0hOZXdaWU9zbjRyM1A3VmI5MjlDV0xwVU12QTN4Z3g1cXZ0U05CRzhIMHZtZ083MlB3MXZrOXZkQXRYYVo5YVE1c1Byek9fSG82?oc=5",
       "source": "The Korea Times",
       "published_at_utc": "2026-11-30T00:17:03+00:00"
-    },
-    {
-      "category": "korea",
-      "title": "[Good Morning Stock Market] KOSPI to Try to Reclaim 5,000; Market Stabilization Fund, U.S. Jobs in Focus - 아시아경제",
-      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE92aHRUUXFaQkJzYld1ZU16a1JrUm90VUpvSEozZ2ZETXdjcEZVa2lSOEdSUFZNYlVqd1VReW1nYzUxQ29zYVlobFFncGZ2NnRRaFFHT3hMNzkzRFBMb29UemowLTk?oc=5",
-      "source": "아시아경제",
-      "published_at_utc": "2026-11-29T23:02:43+00:00"
     }
   ],
   "warnings": []

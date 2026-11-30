@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "generated_at_utc": "2026-11-30T02:52:14.616665+00:00",
-  "generated_at_kst": "2026-11-30T11:52:14.616665+09:00",
+  "generated_at_utc": "2026-11-30T02:59:05.729565+00:00",
+  "generated_at_kst": "2026-11-30T11:59:05.729565+09:00",
   "analysis_kind": "rule_based_headline_only_not_ai_not_forecast",
   "method": "48시간 이내 뉴스 제목만 키워드 매칭; 신선도=100-시간*2; 지수 방향 별도 표시",
   "cautions": [
@@ -22,8 +22,8 @@
     },
     {
       "indicator": "원/달러",
-      "change_percent": 0.042,
-      "reference_direction": "주의"
+      "change_percent": -0.688,
+      "reference_direction": "우호적"
     }
   ],
   "headlines": [
@@ -33,7 +33,7 @@
       "source": "Reuters",
       "published_at_utc": "2026-11-30T02:37:00+00:00",
       "category": "korea",
-      "age_hours": 0.3,
+      "age_hours": 0.4,
       "freshness_score": 99,
       "headline_tone": "부정 표현",
       "sectors": []
@@ -44,7 +44,7 @@
       "source": "Bloomberg.com",
       "published_at_utc": "2026-11-30T01:45:00+00:00",
       "category": "us_market",
-      "age_hours": 1.1,
+      "age_hours": 1.2,
       "freshness_score": 98,
       "headline_tone": "긍정 표현",
       "sectors": [
@@ -57,7 +57,7 @@
       "source": "BigGo Finance",
       "published_at_utc": "2026-11-30T01:56:00+00:00",
       "category": "semiconductor",
-      "age_hours": 0.9,
+      "age_hours": 1.1,
       "freshness_score": 98,
       "headline_tone": "긍정 표현",
       "sectors": [
@@ -65,14 +65,36 @@
       ]
     },
     {
+      "title": "KOSPI Surges Over 3% on U.S. Rebound, Stabilization Fund Hopes - 조선일보",
+      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOaVE3bmEtUXJKN196RVVTN0pRSE9FRzFMUlFQSjAtTDR5MHFoY1Y2LUNTMWlRdlg2TE5SaW55bW5COE1MYWpUTEVtOWRJNENtcWxUY2sxWDF3VGxmN2pONW1tc0ZBZThlS1VYN0FsLUJrWExjZGgxeGU4NlFMM0VISzIwUHJmbGFOeW9odjJ3?oc=5",
+      "source": "조선일보",
+      "published_at_utc": "2026-11-30T00:44:56+00:00",
+      "category": "korea",
+      "age_hours": 2.2,
+      "freshness_score": 96,
+      "headline_tone": "긍정 표현",
+      "sectors": []
+    },
+    {
       "title": "KOSPI’s 116% Rally Unravels in a Boom-Bust Swing With Few Parallels, Bloomberg Says - Businesskorea",
       "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1Oa3lvR1k3aVVoWmFuNEI1UV9CUjRRYWZmQVRuNzl3U2g2TXRmRlRzUDE1N1d3a0NRZWJoa1NaanpoSkg5SmZJM3ZOWXdPWmwzNnFvRllCN0lIYmhjaVRmZUpMeFkteUZfSzdraDV3bzMxX0E5?oc=5",
       "source": "Businesskorea",
       "published_at_utc": "2026-11-30T01:05:34+00:00",
       "category": "korea",
-      "age_hours": 1.8,
+      "age_hours": 1.9,
       "freshness_score": 96,
       "headline_tone": "긍정 표현",
+      "sectors": []
+    },
+    {
+      "title": "Jensen Huang's Congressional Testimony and Jobs Report: A Watershed That Will Decide the Year-End Market's Direction - BigGo Finance",
+      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1mZ01jRUlSbG5qWm84VmJjTFpTaW51eVZJb1h4SEFCeHItOUVlLThVSWFZTDZ3ZXU1VkNOa2hjc2tXVTZKNW1hMFJvNmwtejFPN1BKYXVoeFBoT2l2bTQ5bC01M0R6eU5Fd3VPZk1WaWFFV0FKRXc?oc=5",
+      "source": "BigGo Finance",
+      "published_at_utc": "2026-11-30T00:25:00+00:00",
+      "category": "us_market",
+      "age_hours": 2.6,
+      "freshness_score": 95,
+      "headline_tone": "혼재/불명",
       "sectors": []
     },
     {
@@ -81,7 +103,7 @@
       "source": "The Korea Times",
       "published_at_utc": "2026-11-30T00:17:03+00:00",
       "category": "korea",
-      "age_hours": 2.6,
+      "age_hours": 2.7,
       "freshness_score": 95,
       "headline_tone": "혼재/불명",
       "sectors": []
@@ -92,7 +114,7 @@
       "source": "24/7 Wall St.",
       "published_at_utc": "2026-11-30T00:34:00+00:00",
       "category": "semiconductor",
-      "age_hours": 2.3,
+      "age_hours": 2.4,
       "freshness_score": 95,
       "headline_tone": "혼재/불명",
       "sectors": [
@@ -105,54 +127,8 @@
       "source": "BigGo Finance",
       "published_at_utc": "2026-11-29T23:25:00+00:00",
       "category": "korea",
-      "age_hours": 3.5,
+      "age_hours": 3.6,
       "freshness_score": 93,
-      "headline_tone": "혼재/불명",
-      "sectors": [
-        "반도체/AI"
-      ]
-    },
-    {
-      "title": "[Good Morning Stock Market] KOSPI to Try to Reclaim 5,000; Market Stabilization Fund, U.S. Jobs in Focus - 아시아경제",
-      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE92aHRUUXFaQkJzYld1ZU16a1JrUm90VUpvSEozZ2ZETXdjcEZVa2lSOEdSUFZNYlVqd1VReW1nYzUxQ29zYVlobFFncGZ2NnRRaFFHT3hMNzkzRFBMb29UemowLTk?oc=5",
-      "source": "아시아경제",
-      "published_at_utc": "2026-11-29T23:02:43+00:00",
-      "category": "korea",
-      "age_hours": 3.8,
-      "freshness_score": 92,
-      "headline_tone": "혼재/불명",
-      "sectors": []
-    },
-    {
-      "title": "The Fed Is All but Guaranteed to Hike Rates in December. Here's the Good News for Investors. - The Motley Fool",
-      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOVi1teFZVZW5rLVRRNDdrNHItLVh0cmJwQ1pnYk5NRFg5dXJyV0FST0R3WUxySnBLQzBLdXpacjZ3bEgyVTZMTWR5UzB0MlF2Q282TFhoblhCNmxDaVc3RVdpV3NOZ0hGaEhHN0c4N2pKazFHWF9VZnVaTFAydFdpSFQ2aTdDNFFkUlJvcUVCZ1ptN3lZQ3VJbjVvTEpjS2tlNHFzcVRnS21ERDVmdFJEYWRn?oc=5",
-      "source": "The Motley Fool",
-      "published_at_utc": "2026-11-29T20:45:02+00:00",
-      "category": "us_market",
-      "age_hours": 6.1,
-      "freshness_score": 88,
-      "headline_tone": "혼재/불명",
-      "sectors": []
-    },
-    {
-      "title": "S&P 500 Surges 5.6% in a Week, Biggest Gain in a Year; Wall Street Split on What Comes Next - BigGo Finance",
-      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1FdUFHdGNqdzFVRko1OTUtVVJ0OHVtYzhNX0ZzbHpFdWhMV1pxS2pCMEdYQ0VtLThvaldwZU45OVJTVHBYZ2MxMEJOeFl1Sks1Vk9uZHBJTGs4dVVBQ1JNdU1GWUVfVkNkU1VTSW1Yc2RjSE5tMGc?oc=5",
-      "source": "BigGo Finance",
-      "published_at_utc": "2026-11-29T18:05:00+00:00",
-      "category": "us_market",
-      "age_hours": 8.8,
-      "freshness_score": 82,
-      "headline_tone": "긍정 표현",
-      "sectors": []
-    },
-    {
-      "title": "Not Nvidia. Not AMD. This Is the Artificial Intelligence (AI) Chip Stock I'd Buy Before 2027. - The Motley Fool",
-      "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxONDFyT0FJdTl3enp0ckFRYVM2aVlrS3V6X0xyUzFsMHBKTzZxWFh6UWQ1aFh0Q3Y4TmNKT3JEQk80ZzNTdDFyOS1zQUlsV2pZREloV01YZHBCeFA5eS1hQmo1V0RhUXBzNHJicVcwMktQaGgwd0J1dWVzaTA1MkZQSFhFNWpSREd1bUcxWk5EQkY0d2pqUDdMM0tnYjI2UnpjR2NfUDdUSGExUEhoY0hMR3UzRTRhQzBWNUY4QXlFVzlOUFdCdkZjTWJn?oc=5",
-      "source": "The Motley Fool",
-      "published_at_utc": "2026-11-29T14:12:02+00:00",
-      "category": "semiconductor",
-      "age_hours": 12.7,
-      "freshness_score": 75,
       "headline_tone": "혼재/불명",
       "sectors": [
         "반도체/AI"
@@ -164,7 +140,7 @@
       "source": "Yahoo Finance",
       "published_at_utc": "2026-11-29T14:32:02+00:00",
       "category": "semiconductor",
-      "age_hours": 12.3,
+      "age_hours": 12.5,
       "freshness_score": 75,
       "headline_tone": "혼재/불명",
       "sectors": [
@@ -177,19 +153,19 @@
       "source": "Crypto Briefing",
       "published_at_utc": "2026-11-29T14:05:27+00:00",
       "category": "us_market",
-      "age_hours": 12.8,
+      "age_hours": 12.9,
       "freshness_score": 74,
       "headline_tone": "부정 표현",
       "sectors": []
     },
     {
-      "title": "3 Stocks Tied To Export Controls As Chip Rules Raise Compliance Demand - Yahoo Finance",
-      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQdG1QTnM5aVdtVnI2TXQ0ZFpXaENIcGhUZU5jd1lQR25xdzFLNlhMV0tidW5Oajk0WDZPZ1dac0VPb3N0LXB2QnZnTk9hNnVrUlUxT1Uwcy1lZk5MWG8wa0duRUNvRXRybThfeDlEZks4QTZCSVVpanpmd3R6Umw1VmNTUGR1d1kteF9nVnBJRVVUTjFuQ3NVN1NR?oc=5",
-      "source": "Yahoo Finance",
-      "published_at_utc": "2026-11-29T11:09:12+00:00",
+      "title": "Not Nvidia. Not AMD. This Is the Artificial Intelligence (AI) Chip Stock I'd Buy Before 2027. - The Motley Fool",
+      "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxONDFyT0FJdTl3enp0ckFRYVM2aVlrS3V6X0xyUzFsMHBKTzZxWFh6UWQ1aFh0Q3Y4TmNKT3JEQk80ZzNTdDFyOS1zQUlsV2pZREloV01YZHBCeFA5eS1hQmo1V0RhUXBzNHJicVcwMktQaGgwd0J1dWVzaTA1MkZQSFhFNWpSREd1bUcxWk5EQkY0d2pqUDdMM0tnYjI2UnpjR2NfUDdUSGExUEhoY0hMR3UzRTRhQzBWNUY4QXlFVzlOUFdCdkZjTWJn?oc=5",
+      "source": "The Motley Fool",
+      "published_at_utc": "2026-11-29T14:12:02+00:00",
       "category": "semiconductor",
-      "age_hours": 15.7,
-      "freshness_score": 69,
+      "age_hours": 12.8,
+      "freshness_score": 74,
       "headline_tone": "혼재/불명",
       "sectors": [
         "반도체/AI"
@@ -201,10 +177,36 @@
       "source": "CEO Economy",
       "published_at_utc": "2026-11-29T11:00:00+00:00",
       "category": "us_market",
-      "age_hours": 15.9,
+      "age_hours": 16.0,
       "freshness_score": 68,
       "headline_tone": "혼재/불명",
       "sectors": []
+    },
+    {
+      "title": "The Federal Reserve Just Exposed a Major Problem with the AI Boom. Is This the Knock-Out Punch Wall Street Feared? - The Motley Fool",
+      "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxQNXVXdWNFNnlKQV9SaXphWlZhak9NZVlZaGxsb05GOFlHRm5JZG5TOFlvYUFnT2gxVDcxTUJqVDJHR2gyX1VBbUV1bTVMMEhySW5fY19ydEZ3NThRVWVaalRfQmZUNDRLWC1IdG5DOFo5WEROMF91VmZCNm9oTEpiY2FXZ1VQdkIybnJZZzdUdWFJeVdwMG9GdGI1MU5UOWZyUDA5d1hkRE8zcFBiWi1uVHp0Sm1Va25rSUlONEVNV2tubklRbVFSZHpEam4xOEZtcmRId2pFRFIyTnBqQzlTajJHR1lzdTdseWtJ?oc=5",
+      "source": "The Motley Fool",
+      "published_at_utc": "2026-11-29T10:23:02+00:00",
+      "category": "us_market",
+      "age_hours": 16.6,
+      "freshness_score": 67,
+      "headline_tone": "혼재/불명",
+      "sectors": [
+        "반도체/AI"
+      ]
+    },
+    {
+      "title": "AI stock rout sends Nasdaq tumbling 10% in a week, Nvidia plunges 23% - Gulf Business",
+      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPWEVOMzZyNGRDMWR0TWYzSjhyUW1Hckx0MmphdzFDMmNNbTdjWDhUZ3diZDZxUl9TcTBjdVdoQVFRNGNaOGhiajdPS1BPZHFvbzBYbkhsVzVFejE1N05lNHF2MkRHN0hxOHI4clNmMmk5cTFHVjV6VzVaOFBRVXJuZFYxYWFWamgyTDBWLXJTWl9mZWpjMVdCWllSc2dzWmpEdERxSXVZRGc?oc=5",
+      "source": "Gulf Business",
+      "published_at_utc": "2026-11-29T05:05:39+00:00",
+      "category": "semiconductor",
+      "age_hours": 21.9,
+      "freshness_score": 56,
+      "headline_tone": "부정 표현",
+      "sectors": [
+        "반도체/AI"
+      ]
     }
   ]
 }
