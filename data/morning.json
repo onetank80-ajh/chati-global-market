@@ -1,35 +1,35 @@
 {
   "schema_version": 1,
-  "generated_at_kst": "2026-11-27T14:13:29.009826+09:00",
+  "generated_at_kst": "2026-11-30T11:52:09.388825+09:00",
   "analysis_kind": "rule_based_not_ai",
-  "market_snapshot_at": "2026-11-27T13:34:32.712944+09:00",
+  "market_snapshot_at": "2026-11-30T11:52:09.256233+09:00",
   "news_snapshot_at": "2026-11-27T13:04:03.336694+09:00",
-  "market_snapshot_age_hours": 0.65,
+  "market_snapshot_age_hours": 0.0,
   "market_snapshot_fresh": true,
-  "scheduled_briefing_at_kst": "2026-11-27T06:30:00+09:00",
-  "briefing_delay_minutes": 463.5,
-  "briefing_deadline_delay_minutes": 403.5,
+  "scheduled_briefing_at_kst": "2026-11-30T06:30:00+09:00",
+  "briefing_delay_minutes": 322.2,
+  "briefing_deadline_delay_minutes": 262.2,
   "briefing_late_over_10min": true,
-  "briefing_deadline_at_kst": "2026-11-27T07:30:00+09:00",
+  "briefing_deadline_at_kst": "2026-11-30T07:30:00+09:00",
   "briefing_missed_0730_deadline": true,
   "indicators": [
     {
       "name": "미국 대형주",
-      "change_percent": -0.254,
-      "market_date": "2026-11-25",
-      "meaning": "하락"
+      "change_percent": 1.597,
+      "market_date": "2026-11-27",
+      "meaning": "상승"
     },
     {
       "name": "반도체",
-      "change_percent": -0.653,
-      "market_date": "2026-11-25",
-      "meaning": "하락"
+      "change_percent": 4.694,
+      "market_date": "2026-11-27",
+      "meaning": "상승"
     },
     {
       "name": "원/달러",
-      "change_percent": -0.202,
+      "change_percent": 0.042,
       "market_date": "2026-11-27",
-      "meaning": "원화 강세 방향"
+      "meaning": "원화 약세 방향"
     }
   ],
   "sectors": [
@@ -39,74 +39,26 @@
         "삼성전자",
         "SK하이닉스"
       ],
-      "view": "변동성 주의",
-      "basis": "필라델피아 반도체지수와 최근 뉴스 제목"
+      "view": "방향 확인 필요",
+      "basis": "필라델피아 반도체지수(최근 뉴스 근거 없음)"
     },
     {
       "name": "미국 대형주 연동",
       "related_stocks": [],
-      "view": "방향 확인 필요",
+      "view": "우호적 참고",
       "basis": "S&P500 종가 방향"
     },
     {
       "name": "환율 민감 업종",
       "related_stocks": [],
-      "view": "원화 강세 참고",
+      "view": "환율 변동 확인",
       "basis": "원/달러 환율 변화"
     }
   ],
-  "headlines": [
-    {
-      "title": "US Stock Futures Rebound After AI Rout; Traders Brace for a Fed Rate-Hike Replay - BigGo Finance",
-      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBUcFlTR0laRnZ1WE9SanZVVXZXbEs5RzlOTkZ0UXJYdFNrTk5PWGtid3E3bi1PWUtfdWY3SzdIdkFHU2Y1LThUSWtILVkyZjF4cGRwWXRvd0JXM3N6RlVxREJteldkSkJnbE9rbFdMU3paN0hRcWc?oc=5",
-      "source": "BigGo Finance",
-      "published_at_utc": "2026-11-26T23:25:00+00:00"
-    },
-    {
-      "title": "Nasdaq, S&P 500 end down, but well off lows as investors buy bargains - Reuters",
-      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNdUdBTGhVT2V5cDcydUZMX2NTdTkxVDBJSHdCMUgwNXBibGhQc28zdktpLXA2dGVUYzRzV3hpMld1U29KempSNUswd2dNYVdITlFxV2NycEkwbnlpZkdPSDNicVRKM3NCU2l0M0hoWU13UTZkbTAtX2JFempxaUtFbjdTZGMxT2lXM2g3dkR4cy1UYnVfZ09kOWpTNGxtUEZZOTRPaXhENlZ6OGt2ZF94d0RCVjdOSldfc0E?oc=5",
-      "source": "Reuters",
-      "published_at_utc": "2026-11-25T10:08:00+00:00"
-    },
-    {
-      "title": "Stock Market Today: Dow Jones Reclaims 50,000 as S&P 500 and Nasdaq Struggle - Coinpaper",
-      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOWng1VmxGbXBfNUkyWHdETnhnQXYwY3N3RTQ3enVMZ3FJRUpJQ2NwZGVpVHdxUlA2R2hpYnZMTzNUYXEzdWpqeGUxWVJHeUZrU0dScXhfTGkzS29QUGZLZk9hUTRaZHJiT0hhaHRSME5FVGZ2QkdvcVdpb0ZuZlhaQ2ljMWgyakpEQ2pXcVVqTEs3dGRTcjg5dVVmWXRSWVo1eWtEVkZia2NPRFU?oc=5",
-      "source": "Coinpaper",
-      "published_at_utc": "2026-11-26T15:15:18+00:00"
-    },
-    {
-      "title": "Stock Market Today: Dow, S&P 500, Nasdaq Futures Fall as Traders Bet on December Fed Hike; Trump Tells Hu - Benzinga",
-      "url": "https://news.google.com/rss/articles/CBMirwJBVV95cUxNMzFGWHF5OVhuNTdCU2FNeHdKNXdGWklxaXpGMVlDNUp0TVJLbHM4RGZ0aElBbnF6dVJRTVZ5cnFDZ3FRZWg1b3Y4cGNRcWM5MnBROFFkWjBfRThmSmtad0JjcW5HNFRLLXhRLUdCWlRNQ2Q2bU16QjB0Rmg5ejBFSjd5MW04S3M2a00zQzhYbGI0Tkd4Vk9wTXJTUGc5bUZnOHdxNjU3TUJmTnR6NURUbElnZF9pbVduYmNWdFZac0wyTnRVWmVWX2t2ZUVUYVQwWUpuTkdPMEprZ2dEWkxXQ0VCbUdVOEhHNm05bTJaQzRUYzBwWElDbDJocVRrU0czUTVSd1FhQk5sWDZhdkJIZWdtQV90Y0VUU29EZzJsOU9rZGdaQTVnVUFxZ05vdkk?oc=5",
-      "source": "Benzinga",
-      "published_at_utc": "2026-11-25T13:41:00+00:00"
-    },
-    {
-      "title": "Dow Jones (DJIA) erases 1,100-point loss as Nvidia slides and tariffs weigh on Nasdaq and S&P 500 - Beinsure",
-      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPcUZtR2dabmhGSHhheEpmSk5Ea044V09pUzl2cVo2YkhZVUJHdGl3Wlp5dXFWOXRNd2FYT19kZVlYTUxNalE1RFYwaTRfMkJNSXp1bUxBWEZ3NnljU0J5SFRQYXprVkFDbC11Y1d2TnRzcW10VjZPSTZVMjRWYVBDSmhUWQ?oc=5",
-      "source": "Beinsure",
-      "published_at_utc": "2026-11-25T20:43:55+00:00"
-    },
-    {
-      "title": "Not Nvidia. Not Micron. If I Could Buy and Hold Only 1 Artificial Intelligence (AI) Semiconductor Stock Through 2030, This Would Be It. - The Motley Fool",
-      "url": "https://news.google.com/rss/articles/CBMiggJBVV95cUxOaTBJZmFiVkpRU3Y1MVlZZXVvamVQMWZsaXlOaEdmaWtLX29ndlEyc25HNG8ybFloV3Bhd0gzSGM0S1pWbnRoUmV5RVBpSWlFVkdzMW9GbnlFM1d3clVXX2dhckd6SC02RG9pMldmbXZpUjBKNlFEYkJmSWhhVjY0bVdJdnlsaE9tWnQ3S1pfTExKZHAwUmMzenJlakF6YlB2bFNYd2tueXVOUWU0MXcyU0NhdGk2VDlfdjJudW5lbDdDaDloYkZob21VTUtmNHlXMVFxMC1ZXzZObFF2UFNYbXhuYm1hOUIxV3A5MXU2X2V0WXYxYWFwR3I0MXZkRXBxQVE?oc=5",
-      "source": "The Motley Fool",
-      "published_at_utc": "2026-11-26T22:54:44+00:00"
-    },
-    {
-      "title": "Kioxia jumps 14% after Nvidia collaboration as chip stocks rebound - Yahoo Finance",
-      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQOG1SZ0NJWURGMzVNSTdMM2NWdW9mVFhNMUVQZTlMWVBQNFlaVFNLSEVSMnIwNXRYbVM0SnlOVTJkbWNXTmpTZEJnTW81aXlxMm9hU3JWX2NmR2lOQkRKQnBnNnJfQmFVVzJ2RUNIS3RtRjhxdHNKWEJVN3FlX3V2OFU0LUhib3pKcUZFSzhHbTIyVE45dmQtei03UmlKT19wbU1j?oc=5",
-      "source": "Yahoo Finance",
-      "published_at_utc": "2026-11-26T06:28:00+00:00"
-    },
-    {
-      "title": "Kioxia jumps 14% after Nvidia collaboration as chip stocks rebound - Investing.com",
-      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNVWZlSnlUMmJwNS1vUnpfYTBTVldQRVA5Q0M2VlMtUDhVekJySGdCbXdpNFRPbjN0RjlheTdyUTBEU01EeVdrdFpzMUppNld1Y1pnUExRNEJSV3k3bDBuZ0hfczZuQ0NjVWFhQmRuOFA0bzJ0dGlvdENvZXZIOGxLUUp0aTNpVlF4ajhJZVA0dTQyRVg5anBwd1lzRHF3U1BHXzVoN2VYNDl4MkdjRmQySzVDODlyZlF2QWo3Yl82UQ?oc=5",
-      "source": "Investing.com",
-      "published_at_utc": "2026-11-26T06:02:30+00:00"
-    }
-  ],
-  "news_snapshot_fresh": true,
+  "headlines": [],
+  "news_snapshot_fresh": false,
   "warnings": [
+    "뉴스 수집 시각이 오래되었거나 확인되지 않아 이전 헤드라인을 숨겼습니다.",
     "오전 7시 30분 브리핑 게시 목표 시각을 넘겼습니다.",
     "기존 market.json/news.json 스냅샷을 바탕으로 생성",
     "기사 본문 미검증, AI 번역·요약 아님",

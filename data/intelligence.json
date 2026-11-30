@@ -1,30 +1,30 @@
 {
   "schema_version": 1,
-  "generated_at_utc": "2026-11-27T05:13:28.966217+00:00",
+  "generated_at_utc": "2026-11-30T02:52:09.358652+00:00",
   "analysis_kind": "rule_based_headlines_only_no_translation_no_ai_no_prediction",
   "headline_count_before": 15,
-  "headline_count_after": 14,
-  "news_snapshot_fresh": true,
-  "market_snapshot_at": "2026-11-27T13:34:32.712944+09:00",
+  "headline_count_after": 0,
+  "news_snapshot_fresh": false,
+  "market_snapshot_at": "2026-11-30T11:52:09.256233+09:00",
   "market_signals": {
     "sp500": {
-      "change_percent": -0.254,
-      "market_date": "2026-11-25",
+      "change_percent": 1.597,
+      "market_date": "2026-11-27",
       "status": "ok"
     },
     "sox": {
-      "change_percent": -0.653,
-      "market_date": "2026-11-25",
+      "change_percent": 4.694,
+      "market_date": "2026-11-27",
       "status": "ok"
     },
     "usdkrw": {
-      "change_percent": -0.202,
+      "change_percent": 0.042,
       "market_date": "2026-11-27",
       "status": "ok"
     },
     "nasdaq": {
-      "change_percent": -0.622,
-      "market_date": "2026-11-25",
+      "change_percent": 2.305,
+      "market_date": "2026-11-27",
       "status": "ok"
     }
   },
@@ -35,187 +35,25 @@
         "삼성전자",
         "SK하이닉스"
       ],
-      "view": "변동성 주의",
-      "basis": "필라델피아 반도체지수와 최근 뉴스 제목"
+      "view": "방향 확인 필요",
+      "basis": "필라델피아 반도체지수(최근 뉴스 근거 없음)"
     },
     {
       "name": "미국 대형주 연동",
       "related_stocks": [],
-      "view": "방향 확인 필요",
+      "view": "우호적 참고",
       "basis": "S&P500 종가 방향"
     },
     {
       "name": "환율 민감 업종",
       "related_stocks": [],
-      "view": "원화 강세 참고",
+      "view": "환율 변동 확인",
       "basis": "원/달러 환율 변화"
     }
   ],
-  "top_headlines": [
-    {
-      "title": "Bank of Korea Rate Hike Meets KOSPI Struggles: Can Chips Carry Korea? - Yahoo Finance",
-      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNNFc1eG5helRNQWtYbmFNQUpUT0RJd01ONjZZRjdYSEFqcVB6dFRwVzZFOWNSR2NraXRidTUtbEQ1VGtjSm12SzBOUzZQUmFiTGZ0UXI0QUJrazByMkZiWmlfaWRiT2RVYktiWEZBVHI3MFRoWVJpSnE4OUREb0QwaWJzM3k1SjlobWRQMTlOS2FjeU1MUkE?oc=5",
-      "source": "Yahoo Finance",
-      "published_at_utc": "2026-11-26T01:55:00+00:00",
-      "age_hours": 27.3,
-      "relevance_score": 91,
-      "tags": [
-        "한국시장 직접언급",
-        "반도체/AI",
-        "거시경제"
-      ],
-      "category": "korea",
-      "needs_verification": true
-    },
-    {
-      "title": "Korean analyst chokes up on air in viral chip rout clip - The Standard (HK)",
-      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNRmlpdGRuME5pbWRlQ0FibVlTcEV4dGYyb2JhS2Fjdmo4TTlWeVVfcEQ0ZU9IMU80R0RHbWRpb0p1c3ppV0ctWGxuU3BrVGsteEhYZ1doMFFGTTRtWVk1T3hJRkx0LVVxU2gzMlB1MDEzSTNFYVBSSHlDYmFPMEh5ZHU0UTBVdWwwcFZkVjVXU3dXbWJyT25CSHVaZ2x3SlNQMHp2Y3RtZVE1eWZRaGc?oc=5",
-      "source": "The Standard (HK)",
-      "published_at_utc": "2026-11-26T12:28:13+00:00",
-      "age_hours": 16.8,
-      "relevance_score": 75,
-      "tags": [
-        "한국시장 직접언급",
-        "반도체/AI"
-      ],
-      "category": "korea",
-      "needs_verification": true
-    },
-    {
-      "title": "South Korea's KOSPI Battles Around 4,700 as Tariff Relief Fails to Offset Thin Trading - BigGo Finance",
-      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1DaUdfV0xVRml3V3c2ZXRQWkxCaEdBTHRmNlBLQkkxX1dObzRVZjJlU3NraFlDLTRMLVdIS0V2MDZhSUY3ZTc5TGNNYkVtN1BXZkNkY3ktYVdyS2d2Y2dJcFJiZ0pZSmR1YmZRMWVTdC1XclNWRFE?oc=5",
-      "source": "BigGo Finance",
-      "published_at_utc": "2026-11-27T01:26:00+00:00",
-      "age_hours": 3.8,
-      "relevance_score": 74,
-      "tags": [
-        "한국시장 직접언급",
-        "거시경제"
-      ],
-      "category": "korea",
-      "needs_verification": true
-    },
-    {
-      "title": "KOSPI edges up despite BOK rate hike - The Korea Times",
-      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQNUIyZUFrdEdJMHVjYkllZkR6MlRrSEpMc2hVZGsyUUpZcGhTSDR6RDUzd0ZEeWZvVzlROG1kbzZvTUlvdXpFT0xOSURJdVlieTUtaFpsZXBhNG0wWXhBOHBqeGptS052clhXT2JBSDdMRl9WbENuR2t1ZVdUdTNyeXFqaXdJQ3BBN0ktS2Fkb3NwQlV2RDFz0gGcAUFVX3lxTFBDMl9TTDRrVUdhUUZ6bXJtSS1ZVnlBWnE2ZmhwUXJLVGJNaDBoZlJNNTBPQUVlam1IN0hySlVRTUFHeEtDUkQ1Y3kzdWJrLVpPa0l0VXF5dkszMDgwc1RlRkxEdUxaNldMdkpjdGtBc2xCOGlSY29HTkpSRGo2MzdiQjFSbXVnbFZrZmRnSl8zWWd0bXdIT0szNFhJMA?oc=5",
-      "source": "The Korea Times",
-      "published_at_utc": "2026-11-26T07:31:08+00:00",
-      "age_hours": 21.7,
-      "relevance_score": 68,
-      "tags": [
-        "한국시장 직접언급",
-        "거시경제"
-      ],
-      "category": "korea",
-      "needs_verification": true
-    },
-    {
-      "title": "Dow Jones (DJIA) erases 1,100-point loss as Nvidia slides and tariffs weigh on Nasdaq and S&P 500 - Beinsure",
-      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPcUZtR2dabmhGSHhheEpmSk5Ea044V09pUzl2cVo2YkhZVUJHdGl3Wlp5dXFWOXRNd2FYT19kZVlYTUxNalE1RFYwaTRfMkJNSXp1bUxBWEZ3NnljU0J5SFRQYXprVkFDbC11Y1d2TnRzcW10VjZPSTZVMjRWYVBDSmhUWQ?oc=5",
-      "source": "Beinsure",
-      "published_at_utc": "2026-11-25T20:43:55+00:00",
-      "age_hours": 32.5,
-      "relevance_score": 65,
-      "tags": [
-        "반도체/AI",
-        "거시경제"
-      ],
-      "category": "us_market",
-      "needs_verification": true
-    },
-    {
-      "title": "[Opening Market] KOSPI, KOSDAQ Rebound on Foreign Buying - Businesskorea",
-      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9pbW5tT1NHRU1vckFGVmJzczNyMUlhSWwwRVF6NDZkNnk2ZkdJLV9yMG9UNnBSaTk0eGxEQTYyVEI0YUNHUDVlZjdqcUJrU0ZIcXhWU3BDbnRuQU5aOHRtWkxtU28xb3dpYjNnZnFlVzJTVHVW?oc=5",
-      "source": "Businesskorea",
-      "published_at_utc": "2026-11-27T03:05:13+00:00",
-      "age_hours": 2.1,
-      "relevance_score": 55,
-      "tags": [
-        "한국시장 직접언급"
-      ],
-      "category": "korea",
-      "needs_verification": true
-    },
-    {
-      "title": "US Stock Futures Rebound After AI Rout; Traders Brace for a Fed Rate-Hike Replay - BigGo Finance",
-      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBUcFlTR0laRnZ1WE9SanZVVXZXbEs5RzlOTkZ0UXJYdFNrTk5PWGtid3E3bi1PWUtfdWY3SzdIdkFHU2Y1LThUSWtILVkyZjF4cGRwWXRvd0JXM3N6RlVxREJteldkSkJnbE9rbFdMU3paN0hRcWc?oc=5",
-      "source": "BigGo Finance",
-      "published_at_utc": "2026-11-26T23:25:00+00:00",
-      "age_hours": 5.8,
-      "relevance_score": 49,
-      "tags": [
-        "거시경제"
-      ],
-      "category": "us_market",
-      "needs_verification": true
-    },
-    {
-      "title": "Not Nvidia. Not Micron. If I Could Buy and Hold Only 1 Artificial Intelligence (AI) Semiconductor Stock Through 2030, This Would Be It. - The Motley Fool",
-      "url": "https://news.google.com/rss/articles/CBMiggJBVV95cUxOaTBJZmFiVkpRU3Y1MVlZZXVvamVQMWZsaXlOaEdmaWtLX29ndlEyc25HNG8ybFloV3Bhd0gzSGM0S1pWbnRoUmV5RVBpSWlFVkdzMW9GbnlFM1d3clVXX2dhckd6SC02RG9pMldmbXZpUjBKNlFEYkJmSWhhVjY0bVdJdnlsaE9tWnQ3S1pfTExKZHAwUmMzenJlakF6YlB2bFNYd2tueXVOUWU0MXcyU0NhdGk2VDlfdjJudW5lbDdDaDloYkZob21VTUtmNHlXMVFxMC1ZXzZObFF2UFNYbXhuYm1hOUIxV3A5MXU2X2V0WXYxYWFwR3I0MXZkRXBxQVE?oc=5",
-      "source": "The Motley Fool",
-      "published_at_utc": "2026-11-26T22:54:44+00:00",
-      "age_hours": 6.3,
-      "relevance_score": 43,
-      "tags": [
-        "반도체/AI"
-      ],
-      "category": "semiconductor",
-      "needs_verification": true
-    },
-    {
-      "title": "Tiger Global Heavily Boosts Stakes in 3 AI Chip Stocks; Nvidia Becomes Its Largest Holding - BigGo Finance",
-      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5Dc09zcXhDQTJWMWw3Zjl3RW9PZlVmS0J3LUQyWFJ4djFVRW10aVVGMVZtMGE4NXZZMDJLX2xuQ19yYUVnOVlrMFdNX3NHT2g3ZEZuUXF2OXhKdUlRaHlfdDgxVUNiZl9EcDJkQ0xaWWF3RDJpSUE?oc=5",
-      "source": "BigGo Finance",
-      "published_at_utc": "2026-11-26T07:45:00+00:00",
-      "age_hours": 21.5,
-      "relevance_score": 38,
-      "tags": [
-        "반도체/AI"
-      ],
-      "category": "semiconductor",
-      "needs_verification": true
-    },
-    {
-      "title": "Kioxia jumps 14% after Nvidia collaboration as chip stocks rebound - Yahoo Finance",
-      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQOG1SZ0NJWURGMzVNSTdMM2NWdW9mVFhNMUVQZTlMWVBQNFlaVFNLSEVSMnIwNXRYbVM0SnlOVTJkbWNXTmpTZEJnTW81aXlxMm9hU3JWX2NmR2lOQkRKQnBnNnJfQmFVVzJ2RUNIS3RtRjhxdHNKWEJVN3FlX3V2OFU0LUhib3pKcUZFSzhHbTIyVE45dmQtei03UmlKT19wbU1j?oc=5",
-      "source": "Yahoo Finance",
-      "published_at_utc": "2026-11-26T06:28:00+00:00",
-      "age_hours": 22.8,
-      "relevance_score": 38,
-      "tags": [
-        "반도체/AI"
-      ],
-      "category": "semiconductor",
-      "needs_verification": true
-    },
-    {
-      "title": "Stock Market Today: Dow, S&P 500, Nasdaq Futures Fall as Traders Bet on December Fed Hike; Trump Tells Hu - Benzinga",
-      "url": "https://news.google.com/rss/articles/CBMirwJBVV95cUxNMzFGWHF5OVhuNTdCU2FNeHdKNXdGWklxaXpGMVlDNUp0TVJLbHM4RGZ0aElBbnF6dVJRTVZ5cnFDZ3FRZWg1b3Y4cGNRcWM5MnBROFFkWjBfRThmSmtad0JjcW5HNFRLLXhRLUdCWlRNQ2Q2bU16QjB0Rmg5ejBFSjd5MW04S3M2a00zQzhYbGI0Tkd4Vk9wTXJTUGc5bUZnOHdxNjU3TUJmTnR6NURUbElnZF9pbVduYmNWdFZac0wyTnRVWmVWX2t2ZUVUYVQwWUpuTkdPMEprZ2dEWkxXQ0VCbUdVOEhHNm05bTJaQzRUYzBwWElDbDJocVRrU0czUTVSd1FhQk5sWDZhdkJIZWdtQV90Y0VUU29EZzJsOU9rZGdaQTVnVUFxZ05vdkk?oc=5",
-      "source": "Benzinga",
-      "published_at_utc": "2026-11-25T13:41:00+00:00",
-      "age_hours": 39.5,
-      "relevance_score": 37,
-      "tags": [
-        "거시경제"
-      ],
-      "category": "us_market",
-      "needs_verification": true
-    },
-    {
-      "title": "Nvidia, Semtech, Allegro MicroSystems, FormFactor, and Lattice Semiconductor shares are falling, what you need to know - TradingView",
-      "url": "https://news.google.com/rss/articles/CBMihAJBVV95cUxQS2tQd3ZMTjdjOVlKQ3htRTdZTzhJRzNEZnJwNTItTl9GS1o2cWFDQ0hUZ1lzRks5X2RCeEVWMGdOSVpPWkh3OGRhdF9ZNHN4bHo1cmYwWTBIUVJHcWEyQ04zem80dnNUQ0xhZ3ZvaEJKeWdPeUFhTWJSckxYVjhoYWJIdGFQaEFVVVFNekZRc0dfVVNHY0tjYmtfb0FVR1JxUHUxbU02a1pQdjZxMFJnWUYtVTFWOElzaEd0TVNsbHBRcF9JTEZ0OXd5bHMybGtjT0lHcHZEa2MtT01tc1NUa1lhay1RS20wWFByalk3dHdvWmNJRU5SYlNFejlXZnBWbVdCSg?oc=5",
-      "source": "TradingView",
-      "published_at_utc": "2026-11-25T14:20:42+00:00",
-      "age_hours": 38.9,
-      "relevance_score": 33,
-      "tags": [
-        "반도체/AI"
-      ],
-      "category": "semiconductor",
-      "needs_verification": true
-    }
-  ],
+  "top_headlines": [],
   "cautions": [
+    "뉴스 수집 시각이 오래되거나 확인되지 않아 기사 분석을 보류했습니다",
     "기사 본문과 제목 사실관계 미검증",
     "관련성 점수는 확률/매매신호가 아님",
     "뉴스 제목은 자동 번역되지 않음",
