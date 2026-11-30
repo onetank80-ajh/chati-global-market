@@ -1,14 +1,14 @@
 {
   "schema_version": 1,
-  "generated_at_kst": "2026-11-30T11:58:59.000964+09:00",
+  "generated_at_kst": "2026-11-30T12:18:09.497586+09:00",
   "analysis_kind": "rule_based_not_ai",
-  "market_snapshot_at": "2026-11-30T11:58:58.857439+09:00",
-  "news_snapshot_at": "2026-11-30T11:52:13.473713+09:00",
+  "market_snapshot_at": "2026-11-30T12:18:09.346194+09:00",
+  "news_snapshot_at": "2026-11-30T12:15:52.432988+09:00",
   "market_snapshot_age_hours": 0.0,
   "market_snapshot_fresh": true,
   "scheduled_briefing_at_kst": "2026-11-30T06:30:00+09:00",
-  "briefing_delay_minutes": 329.0,
-  "briefing_deadline_delay_minutes": 269.0,
+  "briefing_delay_minutes": 348.2,
+  "briefing_deadline_delay_minutes": 288.2,
   "briefing_late_over_10min": true,
   "briefing_deadline_at_kst": "2026-11-30T07:30:00+09:00",
   "briefing_missed_0730_deadline": true,
@@ -27,7 +27,7 @@
     },
     {
       "name": "원/달러",
-      "change_percent": -0.688,
+      "change_percent": -0.778,
       "market_date": "2026-11-30",
       "meaning": "원화 강세 방향"
     }
@@ -93,16 +93,16 @@
       "published_at_utc": "2026-11-29T14:32:02+00:00"
     },
     {
-      "title": "U.S. Export Controls Create a $70 Billion Opening for Nvidia’s Chinese Competitors - 24/7 Wall St.",
-      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNSl9Lc081WUQ0WFpXblRad3dsaG93dzVtRHgzVTFrLXh1Z0RnbWtKR3dpM294czFJZlc2OUkwMGhXSDhwNlBHTFlqaUFYSi1fS3VqeldoSUh1M1F4cEpheXhHVWo4NmxCMWlRTFZwUEVoc3RCLXFKN3VLb294UWx5aElMZlkySXU1MUxaa1N5SW5tN0tabDRpS0wxVXlsRnZtVW5KUzBNaTFDQlJ2UE1IWDY0U01TTXZWeFhPTE80aGs?oc=5",
-      "source": "24/7 Wall St.",
-      "published_at_utc": "2026-11-30T00:34:00+00:00"
-    },
-    {
       "title": "Not Nvidia. Not AMD. This Is the Artificial Intelligence (AI) Chip Stock I'd Buy Before 2027. - The Motley Fool",
       "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxONDFyT0FJdTl3enp0ckFRYVM2aVlrS3V6X0xyUzFsMHBKTzZxWFh6UWQ1aFh0Q3Y4TmNKT3JEQk80ZzNTdDFyOS1zQUlsV2pZREloV01YZHBCeFA5eS1hQmo1V0RhUXBzNHJicVcwMktQaGgwd0J1dWVzaTA1MkZQSFhFNWpSREd1bUcxWk5EQkY0d2pqUDdMM0tnYjI2UnpjR2NfUDdUSGExUEhoY0hMR3UzRTRhQzBWNUY4QXlFVzlOUFdCdkZjTWJn?oc=5",
       "source": "The Motley Fool",
       "published_at_utc": "2026-11-29T14:12:02+00:00"
+    },
+    {
+      "title": "Kioxia Shares Rebound Sharply From 80% Decline on Nvidia Collaboration Announcement, Reflecting \"Multipolarization\" of Semiconductor Market - BigGo Finance",
+      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9XcDZEZjVUUjNtQXhFaHdHR3h6aUhPejRvUkhhcnJPR29VLVQ0UGVrY2pRTDYwTXlGYVhQTEhNLTRiUTJMVWx6bXo0bzZGaXlqYVp2RnFESDJwLVV6d215ZnpvNm1TMEkxb2dXcTg4bVV6bVVpbHc?oc=5",
+      "source": "BigGo Finance",
+      "published_at_utc": "2026-11-30T01:56:00+00:00"
     }
   ],
   "news_snapshot_fresh": true,
