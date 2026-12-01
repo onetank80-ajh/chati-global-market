@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "generated_at_utc": "2026-12-01T10:14:02.262955+00:00",
-  "generated_at_kst": "2026-12-01T19:14:02.262955+09:00",
+  "generated_at_utc": "2026-12-01T10:33:40.304699+00:00",
+  "generated_at_kst": "2026-12-01T19:33:40.304699+09:00",
   "source": "Google News public RSS (headlines/links; not verified article contents)",
   "news_kind": "headline_links_not_ai_analysis",
   "items": [
@@ -28,17 +28,17 @@
     },
     {
       "category": "us_market",
-      "title": "Will stocks go up in December? What history shows for the Dow, S&P 500 and Nasdaq. - MarketWatch",
-      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPTUJKMzBteDRKZE9iZXBfendWUFJJZ2NwVEZ2di1vRTNNaG85T0tWUHU4dlNmelJxZXpxQXRwTVJVSnZVdGNvaENIUmJsNmpzcE5UUHFQa3BNcHVoUzlTa0ZjcENJdW1zMTMzeTg1NXFnTUo5Q19KbzhfNFphWnZyT3Q1ZDZXLXVwcWxmTG1BcGtCOFl4SVVwWlp5SUR6Q3VVUlUxQnM2WEFKTTlvOURVVUdYWi1KVFQ2OVdDZ2s0VQ?oc=5",
-      "source": "MarketWatch",
-      "published_at_utc": "2026-11-30T22:29:00+00:00"
-    },
-    {
-      "category": "us_market",
       "title": "US stocks rise as AI shares rebound, but major indexes fall for November - Chosunbiz",
       "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNV3B1UmhDVFFYSy1hMy1JVlVHMXoxaXBwdWNnOThmVVRyZ2xpYzRudWxNbzR5Nm4zUzBRVzN3dzYyM3p3U3BQZTY3U2p0RnJNVWxzaHFqVmRKX01xY3FKNUNWOFBGdFAxZmtyZjdweWhqRmFNZWduTWdyUXB1ODRwc0RYRU9SV3Va0gGcAUFVX3lxTE9RQmdUNG81VkZYSzFBOEROQ0k1cFM2U0xTWnFZV1VZV1BWVi1yUEdoR2JKN012c2Z1bllaazZCN18za3UxYlVCYUpnZHNxZlZPMW5PTFBKMmRrRnFyWFNtQzhuS1NDeWdlMWhUc3Z2clhIbnpRaXR1VThQZDNHeGpsR0hsMTM1SDFod1JoUjBCcWJnMkZkZkZBRDZ6aA?oc=5",
       "source": "Chosunbiz",
       "published_at_utc": "2026-11-30T22:39:00+00:00"
+    },
+    {
+      "category": "us_market",
+      "title": "Fed Enters Blackout Period as Market Bets on Three More Rate Hikes, U.S. Stock Rally Faces Test - BigGo Finance",
+      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9kZnB3R3o5ZTktSkJDMmFfRlVtZEJWcDB2SHdVUU9OcnRmQ0ktVU1jSjNjWk1Bb194UHp1dzdaREdSb3pnbEI3Ny1ONWJsejFUV2kxTVI4a1RVMXZ1d1Qtb1dTaEcycWdlM0NvS1FfZE1MZERYVXc?oc=5",
+      "source": "BigGo Finance",
+      "published_at_utc": "2026-11-30T03:25:00+00:00"
     },
     {
       "category": "semiconductor",
@@ -77,24 +77,10 @@
     },
     {
       "category": "korea",
-      "title": "Asian shares are mixed after technology stocks led gains on Wall Street - San Antonio Express-News",
-      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPNG1lZThoT3Vhc2hOMFk1N1E0UU53RnBISS1MMkV4bS05UkFSZ2NYaEV5azZacnRGNzU2SGF1VFg0ajJYdEVEZS1GbmM2NnVSMHc5S3RLMlJiZ3VyQTlORWJNU19NWmRNU0Y2dDAweGluSXVfN3hKbWIyQnpLVl9MX2k5dDRtVmoxODNZejI4enZxUE42SlZNOVBORUhXOTA3c1I5UlAyZVUzbmp1?oc=5",
-      "source": "San Antonio Express-News",
-      "published_at_utc": "2026-12-01T09:19:18+00:00"
-    },
-    {
-      "category": "korea",
-      "title": "World markets are mixed after technology stocks led gains on Wall Street - Post Register",
-      "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxPTFZ5d01GaHFLOFJuQ3hUeEppaFlFclB3aks0Y3pkNVF6MC1xODFhTFNSdG1qQ0huU29sQVlXSkVkWnY5SDZ6QUdBWmpuZWlpYXd6Q29fMV8xLU0zUk92a24tbkUwQ2ZhTlVVRkNQMlp0YTZiSk1wWVcwc1ktdnNxallaaUVyZEQ3OWYxUkg2ZnhWOHpLNVgzdnRER3lwRlFrMllETVhBbm04SExHblh0QnYwR00wX0FRdWRvMnNJMUpRVUJhaWRjT3R3Q0ZLQmFMUXlIVGxGME42UFBxTFZ5QTJnVTBuVlV6bURUNw?oc=5",
-      "source": "Post Register",
-      "published_at_utc": "2026-12-01T09:35:11+00:00"
-    },
-    {
-      "category": "korea",
-      "title": "Asian shares trade mixed after technology stocks led gains on Wall Street - KSAT",
-      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOd2xzWi1ndEFmbTdTTG84bm51cW5ObU9oRUo4aW44YU5VdUMwa0t5T1FMdF9fSV9GWk1fbkZPc1BTemhOemhRQWFCWDlLbHRzclNtc2lDOUhNbUdPNHFxcDhXemF0SVF3cXFVVVdHcEV6SlItZ0g4a01MYXNKVklZV29hVFNKcWczUVBfY2RaNkZsVktPZHJFRnRpRmN0QmQxNWZkc0xhNzFvcXltNTNtUnE0akRiaGZjbWpr?oc=5",
-      "source": "KSAT",
-      "published_at_utc": "2026-12-01T05:43:35+00:00"
+      "title": "World markets are mixed after technology stocks led gains on Wall Street - New Haven Register",
+      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNOHV5Ty1Zd2E4QktVOVlzQ2VOam9TM0NyTFU2cFExNnVCUXVMSWlBUjRXSEZFQVZnUGRaV20xekVtY3dYcTd4VVNhZThYLW9RQzVyV0FwQlVVSzhXeWprZ1Zua0xCUnEtWHdHRVJLa0p4eThMSWtqWjBqNC05eTB2dXdVNmd2YjF5VlAxdjZLVFY4WVlRQU1rcFVSSzVCa0F5d0tONW85WGxaVlU?oc=5",
+      "source": "New Haven Register",
+      "published_at_utc": "2026-12-01T10:07:30+00:00"
     },
     {
       "category": "korea",
@@ -109,6 +95,20 @@
       "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQLWpseVhjVi1YaGVPUVE2UEg1ZURxdC1KUzBndXU3cFl3TWw3Qnhaa0E0RDlDbGRwWGtDeVhIWGpvdjIySW9hbU5WZXlXWnZ0Y0VRb2RtUkZYVzJaNUdkTG9PcHJYU1RHVnZqaUJib1U4b0FnTUlCMm5kVC14SmNXLWNqaGxhanAwdlZKd1I0NDV1TmQ3YW1YdlExUUJMcHI4WTBVSEZXSQ?oc=5",
       "source": "Reuters",
       "published_at_utc": "2026-11-30T02:37:00+00:00"
+    },
+    {
+      "category": "korea",
+      "title": "SK Hynix Jumped 11% in Seoul. Roughly One-Fifth of This South Korea ETF Is Riding on the Stock - 24/7 Wall St.",
+      "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNMkZJdU5BTm9jNjRyVmVCSE5lLWdsVWs0dkZONGNOVzk0VWNaWHc1TEREWEt6VHU5T3NhUWowbElTenhVaEY1dUhDZGFsLUZRajZWd0d1cEFrTlhaY2djeTY1S3lfYzllcld0SjJPdVJnbWxLVUpoamRlX21MSWpUYXEyOFU0MEphZWJNM2JyRU1jd1Fva3hKMjNsZU1xOTJLYnR5LWJha1lzRnFnLXphNHNqcDNYZUpXRWVodVE3LTN4dFJvbW5TcjVNdEswT3liRnoxWGJfaw?oc=5",
+      "source": "24/7 Wall St.",
+      "published_at_utc": "2026-11-30T17:57:00+00:00"
+    },
+    {
+      "category": "korea",
+      "title": "South Korea's KOSPI Rebounds 12.5% in Four Sessions as Securities Lead Gains - 파이낸셜뉴스",
+      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1iZHF1TFd0aG4tNklIUTVjQmRLdTVzdllyU084cXB0cW9ENUFkUENod1NSVkFOWkloZGJSY08xZVZmSVdyZGg1MFdrNzhDd0VHT25UOC01UUI?oc=5",
+      "source": "파이낸셜뉴스",
+      "published_at_utc": "2026-12-01T07:48:34+00:00"
     }
   ],
   "warnings": []
