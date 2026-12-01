@@ -1,14 +1,14 @@
 {
   "schema_version": 1,
-  "generated_at_kst": "2026-12-01T19:05:48.006955+09:00",
+  "generated_at_kst": "2026-12-01T19:13:58.640218+09:00",
   "analysis_kind": "rule_based_not_ai",
-  "market_snapshot_at": "2026-12-01T19:05:47.848987+09:00",
-  "news_snapshot_at": "2026-11-30T12:18:12.390715+09:00",
+  "market_snapshot_at": "2026-12-01T19:13:58.488039+09:00",
+  "news_snapshot_at": "2026-12-01T19:05:51.137457+09:00",
   "market_snapshot_age_hours": 0.0,
   "market_snapshot_fresh": true,
   "scheduled_briefing_at_kst": "2026-12-01T06:30:00+09:00",
-  "briefing_delay_minutes": 755.8,
-  "briefing_deadline_delay_minutes": 695.8,
+  "briefing_delay_minutes": 764.0,
+  "briefing_deadline_delay_minutes": 704.0,
   "briefing_late_over_10min": true,
   "briefing_deadline_at_kst": "2026-12-01T07:30:00+09:00",
   "briefing_missed_0730_deadline": true,
@@ -40,7 +40,7 @@
         "SK하이닉스"
       ],
       "view": "방향 확인 필요",
-      "basis": "필라델피아 반도체지수(최근 뉴스 근거 없음)"
+      "basis": "필라델피아 반도체지수와 최근 뉴스 제목"
     },
     {
       "name": "미국 대형주 연동",
@@ -55,10 +55,58 @@
       "basis": "원/달러 환율 변화"
     }
   ],
-  "headlines": [],
-  "news_snapshot_fresh": false,
+  "headlines": [
+    {
+      "title": "Wall Street ends up, led by rebounding Alphabet, other AI stocks - Reuters",
+      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPRlJmVlBoSVZOT3o1cWxPemdBdWhRWktXZWJLWDFXbTNTSXJvZUpteU93N0RSNmI4MURtUlBPVk1DX3p5dnRaV3oxM3ZrN25KRUpPMnhGWkFMbzVoQWVhTVliZTVmSEZtMGtlc3I2NEUxVTZXOUVNNWhOVXdocFdYVWxwM2NicU41LS1mM01OMTF3SzItYTJWWkFBRFFLclZOSXIyNGM0YngyTlloNlNR?oc=5",
+      "source": "Reuters",
+      "published_at_utc": "2026-11-30T23:51:41+00:00"
+    },
+    {
+      "title": "Nasdaq Futures Rise 0.33% Today as AI Stocks Lead Wall Street Recovery Ahead of US Jobs Report - Kotak Neo",
+      "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQcEpqb19fQzU5eEExSXZnN2JtYWgwcGN0OXNEel9pbGQ3Qlg3alhHOVR1OC1sLXkwTzIzNThXbzk0SGFDNlRjQU52MENzYkJLcUM5ZVBIem9ReHFRUkpEYUw5V1h3T3QzeVFwRW5Ua0NYbzVaLU9sRDhXNmdYQkY1OEpGTlpOd0FmVWNsaWVnQ0dZc3o0QU9hamV4WmczNk1kZHQtX1JkZnRJczRJc0ZCRUdCTDZUcFBud2FxN2dHbFhEMzk2bFBB?oc=5",
+      "source": "Kotak Neo",
+      "published_at_utc": "2026-12-01T07:49:46+00:00"
+    },
+    {
+      "title": "Stock market today: Dow, S&P 500, Nasdaq 100 futures rise as tech stocks gain ground — SNDK, TSLA, SPCX in focus - MSN",
+      "url": "https://news.google.com/rss/articles/CBMilAJBVV95cUxQMF9hTFNCZjMyUjBOcFJCUlVKWFlMWFNZSlNaMUN3QloxUHpNYXpkWWZNSEVhdzFNalhCdko0UzFpOXd1VnRyTkVLZU1qWG9tMU9hdDVlNDFpTlU3VmlrM3N2bDFwWEd0SmFydnBVbjdzTGc4clBlbl85TlRYVFJuelZWQThoNG5fcld5SDhqZVpNZ3gyRjhMblU0bmNQelgtR0ZVZEdySmp1Y203ejIzNEVxc2lqalIyR2tWWnc0VlFPSWxKcllkSlFsZ2ZMYk5KQUx3VnNneFY4ajhTbUNwcWowZUptczh2QWxNYXRFVGlvaF9kU3JZdURmelJoQzlIbjg1YkphZkFkcm54RTJkRndsdzc?oc=5",
+      "source": "MSN",
+      "published_at_utc": "2026-11-30T19:00:34+00:00"
+    },
+    {
+      "title": "Will stocks go up in December? What history shows for the Dow, S&P 500 and Nasdaq. - MarketWatch",
+      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPTUJKMzBteDRKZE9iZXBfendWUFJJZ2NwVEZ2di1vRTNNaG85T0tWUHU4dlNmelJxZXpxQXRwTVJVSnZVdGNvaENIUmJsNmpzcE5UUHFQa3BNcHVoUzlTa0ZjcENJdW1zMTMzeTg1NXFnTUo5Q19KbzhfNFphWnZyT3Q1ZDZXLXVwcWxmTG1BcGtCOFl4SVVwWlp5SUR6Q3VVUlUxQnM2WEFKTTlvOURVVUdYWi1KVFQ2OVdDZ2s0VQ?oc=5",
+      "source": "MarketWatch",
+      "published_at_utc": "2026-11-30T22:29:00+00:00"
+    },
+    {
+      "title": "US stocks rise as AI shares rebound, but major indexes fall for November - Chosunbiz",
+      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNV3B1UmhDVFFYSy1hMy1JVlVHMXoxaXBwdWNnOThmVVRyZ2xpYzRudWxNbzR5Nm4zUzBRVzN3dzYyM3p3U3BQZTY3U2p0RnJNVWxzaHFqVmRKX01xY3FKNUNWOFBGdFAxZmtyZjdweWhqRmFNZWduTWdyUXB1ODRwc0RYRU9SV3Va0gGcAUFVX3lxTE9RQmdUNG81VkZYSzFBOEROQ0k1cFM2U0xTWnFZV1VZV1BWVi1yUEdoR2JKN012c2Z1bllaazZCN18za3UxYlVCYUpnZHNxZlZPMW5PTFBKMmRrRnFyWFNtQzhuS1NDeWdlMWhUc3Z2clhIbnpRaXR1VThQZDNHeGpsR0hsMTM1SDFod1JoUjBCcWJnMkZkZkZBRDZ6aA?oc=5",
+      "source": "Chosunbiz",
+      "published_at_utc": "2026-11-30T22:39:00+00:00"
+    },
+    {
+      "title": "Memory chip stocks Micron, SK Hynix, and Sandisk extend gains ahead of Nvidia's Huang hearings - Yahoo Finance",
+      "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxNcGdKaDhXcENXUUVoT20yT05OZmhreVlkcTFqSFpzeFRpenI2WkFzaGIzYXZIVUw5SUptemFlOVU3ZVYxYm10eXpVbTE1ZW9Cb1hVMGh6M21tLUItVlliSnNKRThOdi16RE1tSE94RF9IWkhhc29uVjhEd0ROVnJUMEdPVElYa3hsYmxzYVhKSVpTSllQTmNlaHBUQmR5M3JsSjBFWVNjcTllcGJlQk9XSDhyLTV0eTlmZ2VSbF9XWEFCRVdwWnpNUEp3b3IxTVFzRXd6NVRhTTBNaWJWd2cwdHJEX0V2cU1GUnc?oc=5",
+      "source": "Yahoo Finance",
+      "published_at_utc": "2026-11-30T18:28:06+00:00"
+    },
+    {
+      "title": "Nvidia vs. Taiwan Semiconductor: Which Is the Better Buy for 2027? - The Globe and Mail",
+      "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxPWGg3b2FrRnUyM2QtRDc5eTNBelV4MEh4dUFLY2dEY1MxbGdYRTFKNVJfR2ZQQXI5d1gzUm15WF9CbG9qbUNRMDlPSkFZNllMZjRhV3h5bHh0NmFXLVZQOUhIMG1oVWlqaDYxREY0MW01c3Y0QXdBZnJCTXdnMXdSdGdTcW1PalkwRHZqaEFmd081R3N1YlpMSnVhOHNNM0hpVS1SQlJWU0tJTXBVS2x1QllmTkFWbl83bmdqckQzQVkwcFVHN2xvcm1GMnJMU2laY1MxVmZVdGExTkVDd3ozX0RB?oc=5",
+      "source": "The Globe and Mail",
+      "published_at_utc": "2026-11-30T21:11:48+00:00"
+    },
+    {
+      "title": "Broadcom Replaces Nvidia as Morgan Stanley's Top AI Chip Pick - TradingView",
+      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOWFJvUGxVUEU4WnlqRXJqZVZuQmk4TTY1UTl5N1MxcVlWZFVUclh1ZF9SSnRvZU9TWlUwZEFTSklWMTNKYWNDY19Id1ZkQVJqV29uZl9hcThtbW92ajNSdWthMjh1dEFkQ0ZpTERKcDlrMTNRNVRCNHY3U3N1THJJT1BkVGhJLXJmNXlIMjE5Nk1oZGpHYjB2ZEZVa0RIalJwaXhRUXVWMFNILU1PWlhaOWItNGlKYXM2elE1ay1n?oc=5",
+      "source": "TradingView",
+      "published_at_utc": "2026-11-30T18:02:29+00:00"
+    }
+  ],
+  "news_snapshot_fresh": true,
   "warnings": [
-    "뉴스 수집 시각이 오래되었거나 확인되지 않아 이전 헤드라인을 숨겼습니다.",
     "오전 7시 30분 브리핑 게시 목표 시각을 넘겼습니다.",
     "기존 market.json/news.json 스냅샷을 바탕으로 생성",
     "기사 본문 미검증, AI 번역·요약 아님",

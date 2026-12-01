@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "generated_at_utc": "2026-12-01T10:05:47.848987+00:00",
-  "generated_at_kst": "2026-12-01T19:05:47.848987+09:00",
+  "generated_at_utc": "2026-12-01T10:13:58.488039+00:00",
+  "generated_at_kst": "2026-12-01T19:13:58.488039+09:00",
   "data_kind": "daily_close_snapshot_not_live",
   "source": "Yahoo Finance via yfinance (unofficial, may be delayed)",
   "markets": {
