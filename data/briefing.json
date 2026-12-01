@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "generated_at_utc": "2026-12-01T10:05:52.256174+00:00",
-  "generated_at_kst": "2026-12-01T19:05:52.256174+09:00",
+  "generated_at_utc": "2026-12-01T10:14:03.295660+00:00",
+  "generated_at_kst": "2026-12-01T19:14:03.295660+09:00",
   "analysis_kind": "rule_based_headline_only_not_ai_not_forecast",
   "method": "48시간 이내 뉴스 제목만 키워드 매칭; 신선도=100-시간*2; 지수 방향 별도 표시",
   "cautions": [
@@ -28,13 +28,24 @@
   ],
   "headlines": [
     {
-      "title": "World markets are mixed after technology stocks led gains on Wall Street - San Francisco Chronicle",
-      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOekhzeXZyS0V2eGJUSnZQSk03bDNQSDMwQkZsbXBza2xmMXU5Snc0SFdMLXZpak5mdGNFMFR2Ukx5UDNNRGM4Z0pZTXpyWTg1T0M1cm8xQWEzbDJTLW1hOE10Vmo3bHdIZXRiSmN1OE1QUGVKRjZ3ck1vTlU3SGd4TkxWa1NBZU9lOExxX1ZsQ0JZYmdZRWFwR0VaT2Jia2p4by1adTA2eFIwd3Jm?oc=5",
-      "source": "San Francisco Chronicle",
-      "published_at_utc": "2026-12-01T09:56:15+00:00",
+      "title": "World markets are mixed after technology stocks led gains on Wall Street - Post Register",
+      "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxPTFZ5d01GaHFLOFJuQ3hUeEppaFlFclB3aks0Y3pkNVF6MC1xODFhTFNSdG1qQ0huU29sQVlXSkVkWnY5SDZ6QUdBWmpuZWlpYXd6Q29fMV8xLU0zUk92a24tbkUwQ2ZhTlVVRkNQMlp0YTZiSk1wWVcwc1ktdnNxallaaUVyZEQ3OWYxUkg2ZnhWOHpLNVgzdnRER3lwRlFrMllETVhBbm04SExHblh0QnYwR00wX0FRdWRvMnNJMUpRVUJhaWRjT3R3Q0ZLQmFMUXlIVGxGME42UFBxTFZ5QTJnVTBuVlV6bURUNw?oc=5",
+      "source": "Post Register",
+      "published_at_utc": "2026-12-01T09:35:11+00:00",
       "category": "korea",
-      "age_hours": 0.2,
-      "freshness_score": 100,
+      "age_hours": 0.6,
+      "freshness_score": 99,
+      "headline_tone": "혼재/불명",
+      "sectors": []
+    },
+    {
+      "title": "Asian shares are mixed after technology stocks led gains on Wall Street - San Antonio Express-News",
+      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPNG1lZThoT3Vhc2hOMFk1N1E0UU53RnBISS1MMkV4bS05UkFSZ2NYaEV5azZacnRGNzU2SGF1VFg0ajJYdEVEZS1GbmM2NnVSMHc5S3RLMlJiZ3VyQTlORWJNU19NWmRNU0Y2dDAweGluSXVfN3hKbWIyQnpLVl9MX2k5dDRtVmoxODNZejI4enZxUE42SlZNOVBORUhXOTA3c1I5UlAyZVUzbmp1?oc=5",
+      "source": "San Antonio Express-News",
+      "published_at_utc": "2026-12-01T09:19:18+00:00",
+      "category": "korea",
+      "age_hours": 0.9,
+      "freshness_score": 98,
       "headline_tone": "혼재/불명",
       "sectors": []
     },
@@ -44,7 +55,7 @@
       "source": "Demokratis.co.id",
       "published_at_utc": "2026-12-01T09:13:36+00:00",
       "category": "semiconductor",
-      "age_hours": 0.9,
+      "age_hours": 1.0,
       "freshness_score": 98,
       "headline_tone": "혼재/불명",
       "sectors": [
@@ -57,7 +68,7 @@
       "source": "Businesskorea",
       "published_at_utc": "2026-12-01T08:10:19+00:00",
       "category": "korea",
-      "age_hours": 1.9,
+      "age_hours": 2.1,
       "freshness_score": 96,
       "headline_tone": "혼재/불명",
       "sectors": []
@@ -68,7 +79,7 @@
       "source": "Kotak Neo",
       "published_at_utc": "2026-12-01T07:49:46+00:00",
       "category": "us_market",
-      "age_hours": 2.3,
+      "age_hours": 2.4,
       "freshness_score": 95,
       "headline_tone": "긍정 표현",
       "sectors": [
@@ -76,13 +87,13 @@
       ]
     },
     {
-      "title": "Asian shares trade mixed after technology stocks led gains on Wall Street - Bozeman Daily Chronicle",
-      "url": "https://news.google.com/rss/articles/CBMihgJBVV95cUxOYTJrRFlIUUdLRmJvdmFyaVZ4dUhYQUdDV1MtdDVpb0JPZ0t4ZkVrVnZlaGNGLXU0QnB5cHl0T0JXdUxySURLeks1RnJoSmhXX1pXRC1OWE1DVjBzV0ZVT3BOdy1qdXBzMklndFZtNER0YVNRRGtIUHB4ay1TdHA3bEw2MW9sWGdXZFpMZlNUbTVnT0lGNUxBRXBTcHhoZDNSTk4zeFVxQ0tReHNqVFBUQ2xyVDVaQ2VoMnNrSWxJWnFHUE5lVHZ3U0lPRFNmcFVuWW53Nzk1Tm5oampnMVlnS28tVE9hMG95Z3pGX2lPVmplQXFQakVjdTZaa3hYNHRxRllfVFhR?oc=5",
-      "source": "Bozeman Daily Chronicle",
-      "published_at_utc": "2026-12-01T05:11:57+00:00",
+      "title": "Asian shares trade mixed after technology stocks led gains on Wall Street - KSAT",
+      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOd2xzWi1ndEFmbTdTTG84bm51cW5ObU9oRUo4aW44YU5VdUMwa0t5T1FMdF9fSV9GWk1fbkZPc1BTemhOemhRQWFCWDlLbHRzclNtc2lDOUhNbUdPNHFxcDhXemF0SVF3cXFVVVdHcEV6SlItZ0g4a01MYXNKVklZV29hVFNKcWczUVBfY2RaNkZsVktPZHJFRnRpRmN0QmQxNWZkc0xhNzFvcXltNTNtUnE0akRiaGZjbWpr?oc=5",
+      "source": "KSAT",
+      "published_at_utc": "2026-12-01T05:43:35+00:00",
       "category": "korea",
-      "age_hours": 4.9,
-      "freshness_score": 90,
+      "age_hours": 4.5,
+      "freshness_score": 91,
       "headline_tone": "혼재/불명",
       "sectors": []
     },
@@ -92,8 +103,8 @@
       "source": "Reuters",
       "published_at_utc": "2026-11-30T23:51:41+00:00",
       "category": "us_market",
-      "age_hours": 10.2,
-      "freshness_score": 80,
+      "age_hours": 10.4,
+      "freshness_score": 79,
       "headline_tone": "혼재/불명",
       "sectors": [
         "반도체/AI"
@@ -105,7 +116,7 @@
       "source": "Chosunbiz",
       "published_at_utc": "2026-11-30T22:39:00+00:00",
       "category": "us_market",
-      "age_hours": 11.4,
+      "age_hours": 11.6,
       "freshness_score": 77,
       "headline_tone": "긍정 표현",
       "sectors": [
@@ -118,8 +129,8 @@
       "source": "MarketWatch",
       "published_at_utc": "2026-11-30T22:29:00+00:00",
       "category": "us_market",
-      "age_hours": 11.6,
-      "freshness_score": 77,
+      "age_hours": 11.8,
+      "freshness_score": 76,
       "headline_tone": "혼재/불명",
       "sectors": []
     },
@@ -129,7 +140,7 @@
       "source": "The Globe and Mail",
       "published_at_utc": "2026-11-30T21:11:48+00:00",
       "category": "semiconductor",
-      "age_hours": 12.9,
+      "age_hours": 13.0,
       "freshness_score": 74,
       "headline_tone": "혼재/불명",
       "sectors": [
@@ -142,23 +153,10 @@
       "source": "MSN",
       "published_at_utc": "2026-11-30T19:00:34+00:00",
       "category": "us_market",
-      "age_hours": 15.1,
+      "age_hours": 15.2,
       "freshness_score": 70,
       "headline_tone": "긍정 표현",
       "sectors": []
-    },
-    {
-      "title": "Memory chip stocks Micron, SK Hynix, and Sandisk extend gains ahead of Nvidia's Huang hearings - Yahoo Finance",
-      "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxNcGdKaDhXcENXUUVoT20yT05OZmhreVlkcTFqSFpzeFRpenI2WkFzaGIzYXZIVUw5SUptemFlOVU3ZVYxYm10eXpVbTE1ZW9Cb1hVMGh6M21tLUItVlliSnNKRThOdi16RE1tSE94RF9IWkhhc29uVjhEd0ROVnJUMEdPVElYa3hsYmxzYVhKSVpTSllQTmNlaHBUQmR5M3JsSjBFWVNjcTllcGJlQk9XSDhyLTV0eTlmZ2VSbF9XWEFCRVdwWnpNUEp3b3IxTVFzRXd6NVRhTTBNaWJWd2cwdHJEX0V2cU1GUnc?oc=5",
-      "source": "Yahoo Finance",
-      "published_at_utc": "2026-11-30T18:28:06+00:00",
-      "category": "semiconductor",
-      "age_hours": 15.6,
-      "freshness_score": 69,
-      "headline_tone": "혼재/불명",
-      "sectors": [
-        "반도체/AI"
-      ]
     },
     {
       "title": "Broadcom Replaces Nvidia as Morgan Stanley's Top AI Chip Pick - TradingView",
@@ -166,7 +164,7 @@
       "source": "TradingView",
       "published_at_utc": "2026-11-30T18:02:29+00:00",
       "category": "semiconductor",
-      "age_hours": 16.1,
+      "age_hours": 16.2,
       "freshness_score": 68,
       "headline_tone": "혼재/불명",
       "sectors": [
@@ -174,12 +172,12 @@
       ]
     },
     {
-      "title": "SK Hynix Jumped 11% in Seoul. Roughly One-Fifth of This South Korea ETF Is Riding on the Stock - 24/7 Wall St.",
-      "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNMkZJdU5BTm9jNjRyVmVCSE5lLWdsVWs0dkZONGNOVzk0VWNaWHc1TEREWEt6VHU5T3NhUWowbElTenhVaEY1dUhDZGFsLUZRajZWd0d1cEFrTlhaY2djeTY1S3lfYzllcld0SjJPdVJnbWxLVUpoamRlX21MSWpUYXEyOFU0MEphZWJNM2JyRU1jd1Fva3hKMjNsZU1xOTJLYnR5LWJha1lzRnFnLXphNHNqcDNYZUpXRWVodVE3LTN4dFJvbW5TcjVNdEswT3liRnoxWGJfaw?oc=5",
-      "source": "24/7 Wall St.",
-      "published_at_utc": "2026-11-30T17:57:00+00:00",
-      "category": "korea",
-      "age_hours": 16.1,
+      "title": "Memory chip stocks Micron, SK Hynix, and Sandisk extend gains ahead of Nvidia's Huang hearings - Yahoo Finance",
+      "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxNcGdKaDhXcENXUUVoT20yT05OZmhreVlkcTFqSFpzeFRpenI2WkFzaGIzYXZIVUw5SUptemFlOVU3ZVYxYm10eXpVbTE1ZW9Cb1hVMGh6M21tLUItVlliSnNKRThOdi16RE1tSE94RF9IWkhhc29uVjhEd0ROVnJUMEdPVElYa3hsYmxzYVhKSVpTSllQTmNlaHBUQmR5M3JsSjBFWVNjcTllcGJlQk9XSDhyLTV0eTlmZ2VSbF9XWEFCRVdwWnpNUEp3b3IxTVFzRXd6NVRhTTBNaWJWd2cwdHJEX0V2cU1GUnc?oc=5",
+      "source": "Yahoo Finance",
+      "published_at_utc": "2026-11-30T18:28:06+00:00",
+      "category": "semiconductor",
+      "age_hours": 15.8,
       "freshness_score": 68,
       "headline_tone": "혼재/불명",
       "sectors": [
@@ -192,7 +190,7 @@
       "source": "Reuters",
       "published_at_utc": "2026-11-30T02:37:00+00:00",
       "category": "korea",
-      "age_hours": 31.5,
+      "age_hours": 31.6,
       "freshness_score": 37,
       "headline_tone": "부정 표현",
       "sectors": []
@@ -203,8 +201,8 @@
       "source": "BigGo Finance",
       "published_at_utc": "2026-11-30T01:56:00+00:00",
       "category": "semiconductor",
-      "age_hours": 32.2,
-      "freshness_score": 36,
+      "age_hours": 32.3,
+      "freshness_score": 35,
       "headline_tone": "긍정 표현",
       "sectors": [
         "반도체/AI"

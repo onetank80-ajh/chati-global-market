@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "generated_at_utc": "2026-12-01T10:05:51.137457+00:00",
-  "generated_at_kst": "2026-12-01T19:05:51.137457+09:00",
+  "generated_at_utc": "2026-12-01T10:14:02.262955+00:00",
+  "generated_at_kst": "2026-12-01T19:14:02.262955+09:00",
   "source": "Google News public RSS (headlines/links; not verified article contents)",
   "news_kind": "headline_links_not_ai_analysis",
   "items": [
@@ -77,31 +77,24 @@
     },
     {
       "category": "korea",
-      "title": "World markets are mixed after technology stocks led gains on Wall Street - San Francisco Chronicle",
-      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOekhzeXZyS0V2eGJUSnZQSk03bDNQSDMwQkZsbXBza2xmMXU5Snc0SFdMLXZpak5mdGNFMFR2Ukx5UDNNRGM4Z0pZTXpyWTg1T0M1cm8xQWEzbDJTLW1hOE10Vmo3bHdIZXRiSmN1OE1QUGVKRjZ3ck1vTlU3SGd4TkxWa1NBZU9lOExxX1ZsQ0JZYmdZRWFwR0VaT2Jia2p4by1adTA2eFIwd3Jm?oc=5",
-      "source": "San Francisco Chronicle",
-      "published_at_utc": "2026-12-01T09:56:15+00:00"
+      "title": "Asian shares are mixed after technology stocks led gains on Wall Street - San Antonio Express-News",
+      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPNG1lZThoT3Vhc2hOMFk1N1E0UU53RnBISS1MMkV4bS05UkFSZ2NYaEV5azZacnRGNzU2SGF1VFg0ajJYdEVEZS1GbmM2NnVSMHc5S3RLMlJiZ3VyQTlORWJNU19NWmRNU0Y2dDAweGluSXVfN3hKbWIyQnpLVl9MX2k5dDRtVmoxODNZejI4enZxUE42SlZNOVBORUhXOTA3c1I5UlAyZVUzbmp1?oc=5",
+      "source": "San Antonio Express-News",
+      "published_at_utc": "2026-12-01T09:19:18+00:00"
     },
     {
       "category": "korea",
-      "title": "Asian shares trade mixed after technology stocks led gains on Wall Street - Bozeman Daily Chronicle",
-      "url": "https://news.google.com/rss/articles/CBMihgJBVV95cUxOYTJrRFlIUUdLRmJvdmFyaVZ4dUhYQUdDV1MtdDVpb0JPZ0t4ZkVrVnZlaGNGLXU0QnB5cHl0T0JXdUxySURLeks1RnJoSmhXX1pXRC1OWE1DVjBzV0ZVT3BOdy1qdXBzMklndFZtNER0YVNRRGtIUHB4ay1TdHA3bEw2MW9sWGdXZFpMZlNUbTVnT0lGNUxBRXBTcHhoZDNSTk4zeFVxQ0tReHNqVFBUQ2xyVDVaQ2VoMnNrSWxJWnFHUE5lVHZ3U0lPRFNmcFVuWW53Nzk1Tm5oampnMVlnS28tVE9hMG95Z3pGX2lPVmplQXFQakVjdTZaa3hYNHRxRllfVFhR?oc=5",
-      "source": "Bozeman Daily Chronicle",
-      "published_at_utc": "2026-12-01T05:11:57+00:00"
+      "title": "World markets are mixed after technology stocks led gains on Wall Street - Post Register",
+      "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxPTFZ5d01GaHFLOFJuQ3hUeEppaFlFclB3aks0Y3pkNVF6MC1xODFhTFNSdG1qQ0huU29sQVlXSkVkWnY5SDZ6QUdBWmpuZWlpYXd6Q29fMV8xLU0zUk92a24tbkUwQ2ZhTlVVRkNQMlp0YTZiSk1wWVcwc1ktdnNxallaaUVyZEQ3OWYxUkg2ZnhWOHpLNVgzdnRER3lwRlFrMllETVhBbm04SExHblh0QnYwR00wX0FRdWRvMnNJMUpRVUJhaWRjT3R3Q0ZLQmFMUXlIVGxGME42UFBxTFZ5QTJnVTBuVlV6bURUNw?oc=5",
+      "source": "Post Register",
+      "published_at_utc": "2026-12-01T09:35:11+00:00"
     },
     {
       "category": "korea",
-      "title": "South Korea to increase size of stock stabilisation fund after market slump - Reuters",
-      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQLWpseVhjVi1YaGVPUVE2UEg1ZURxdC1KUzBndXU3cFl3TWw3Qnhaa0E0RDlDbGRwWGtDeVhIWGpvdjIySW9hbU5WZXlXWnZ0Y0VRb2RtUkZYVzJaNUdkTG9PcHJYU1RHVnZqaUJib1U4b0FnTUlCMm5kVC14SmNXLWNqaGxhanAwdlZKd1I0NDV1TmQ3YW1YdlExUUJMcHI4WTBVSEZXSQ?oc=5",
-      "source": "Reuters",
-      "published_at_utc": "2026-11-30T02:37:00+00:00"
-    },
-    {
-      "category": "korea",
-      "title": "SK Hynix Jumped 11% in Seoul. Roughly One-Fifth of This South Korea ETF Is Riding on the Stock - 24/7 Wall St.",
-      "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNMkZJdU5BTm9jNjRyVmVCSE5lLWdsVWs0dkZONGNOVzk0VWNaWHc1TEREWEt6VHU5T3NhUWowbElTenhVaEY1dUhDZGFsLUZRajZWd0d1cEFrTlhaY2djeTY1S3lfYzllcld0SjJPdVJnbWxLVUpoamRlX21MSWpUYXEyOFU0MEphZWJNM2JyRU1jd1Fva3hKMjNsZU1xOTJLYnR5LWJha1lzRnFnLXphNHNqcDNYZUpXRWVodVE3LTN4dFJvbW5TcjVNdEswT3liRnoxWGJfaw?oc=5",
-      "source": "24/7 Wall St.",
-      "published_at_utc": "2026-11-30T17:57:00+00:00"
+      "title": "Asian shares trade mixed after technology stocks led gains on Wall Street - KSAT",
+      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOd2xzWi1ndEFmbTdTTG84bm51cW5ObU9oRUo4aW44YU5VdUMwa0t5T1FMdF9fSV9GWk1fbkZPc1BTemhOemhRQWFCWDlLbHRzclNtc2lDOUhNbUdPNHFxcDhXemF0SVF3cXFVVVdHcEV6SlItZ0g4a01MYXNKVklZV29hVFNKcWczUVBfY2RaNkZsVktPZHJFRnRpRmN0QmQxNWZkc0xhNzFvcXltNTNtUnE0akRiaGZjbWpr?oc=5",
+      "source": "KSAT",
+      "published_at_utc": "2026-12-01T05:43:35+00:00"
     },
     {
       "category": "korea",
@@ -109,6 +102,13 @@
       "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBCeWxpVXAtRlEwZUJaeWdTTWJUSktpVlQ3QUtUaDlUbl9LbXA4dk5DWlppY0dJUmx4Ymg4MjJCZk15R01QMWdIemJ6ek5QYUs2OWc3MEJRTXN3Y1RfNXBRb1RXeE9IOWFvZ3RXZzYtdXVydHpK?oc=5",
       "source": "Businesskorea",
       "published_at_utc": "2026-12-01T08:10:19+00:00"
+    },
+    {
+      "category": "korea",
+      "title": "South Korea to increase size of stock stabilisation fund after market slump - Reuters",
+      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQLWpseVhjVi1YaGVPUVE2UEg1ZURxdC1KUzBndXU3cFl3TWw3Qnhaa0E0RDlDbGRwWGtDeVhIWGpvdjIySW9hbU5WZXlXWnZ0Y0VRb2RtUkZYVzJaNUdkTG9PcHJYU1RHVnZqaUJib1U4b0FnTUlCMm5kVC14SmNXLWNqaGxhanAwdlZKd1I0NDV1TmQ3YW1YdlExUUJMcHI4WTBVSEZXSQ?oc=5",
+      "source": "Reuters",
+      "published_at_utc": "2026-11-30T02:37:00+00:00"
     }
   ],
   "warnings": []
