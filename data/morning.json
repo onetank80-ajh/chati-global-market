@@ -1,33 +1,33 @@
 {
   "schema_version": 1,
-  "generated_at_kst": "2026-12-03T01:57:18.564530+09:00",
+  "generated_at_kst": "2026-12-03T02:02:38.912672+09:00",
   "analysis_kind": "rule_based_not_ai",
-  "market_snapshot_at": "2026-12-03T01:57:18.408244+09:00",
-  "news_snapshot_at": "2026-12-01T19:39:22.255123+09:00",
+  "market_snapshot_at": "2026-12-03T02:02:38.737516+09:00",
+  "news_snapshot_at": "2026-12-03T01:57:21.941169+09:00",
   "market_snapshot_age_hours": 0.0,
   "market_snapshot_fresh": true,
   "scheduled_briefing_at_kst": "2026-12-03T06:30:00+09:00",
-  "briefing_delay_minutes": -272.7,
-  "briefing_deadline_delay_minutes": -332.7,
+  "briefing_delay_minutes": -267.4,
+  "briefing_deadline_delay_minutes": -327.4,
   "briefing_late_over_10min": false,
   "briefing_deadline_at_kst": "2026-12-03T07:30:00+09:00",
   "briefing_missed_0730_deadline": false,
   "indicators": [
     {
       "name": "미국 대형주",
-      "change_percent": 0.011,
+      "change_percent": -0.064,
       "market_date": "2026-12-02",
-      "meaning": "상승"
+      "meaning": "하락"
     },
     {
       "name": "반도체",
-      "change_percent": -2.514,
+      "change_percent": -2.614,
       "market_date": "2026-12-02",
       "meaning": "하락"
     },
     {
       "name": "원/달러",
-      "change_percent": 0.187,
+      "change_percent": 0.17,
       "market_date": "2026-12-02",
       "meaning": "원화 약세 방향"
     }
@@ -40,12 +40,12 @@
         "SK하이닉스"
       ],
       "view": "변동성 주의",
-      "basis": "필라델피아 반도체지수(최근 뉴스 근거 없음)"
+      "basis": "필라델피아 반도체지수와 최근 뉴스 제목"
     },
     {
       "name": "미국 대형주 연동",
       "related_stocks": [],
-      "view": "우호적 참고",
+      "view": "방향 확인 필요",
       "basis": "S&P500 종가 방향"
     },
     {
@@ -55,10 +55,58 @@
       "basis": "원/달러 환율 변화"
     }
   ],
-  "headlines": [],
-  "news_snapshot_fresh": false,
+  "headlines": [
+    {
+      "title": "Stock Market Today: Dow, S&P 500, Nasdaq Futures Trade Mixed as Trump Hails ‘Most Significant Bipartisan - Benzinga",
+      "url": "https://news.google.com/rss/articles/CBMivAJBVV95cUxPeThyZzJiV1k3U2UweG5fZElzY0JDNkVxc2gtbU50bHBkdHFUZUd2azZ4ZnJObW9XdURsWnZQMF81azdfVVVxWlR1cnRiU3J5ODM0d2FlSnNmMDlTaWdmV09VVmx4aU1CaWJsczFXcDlRX3A2MFd1eE4wSWhOdTBWbUpzV0hPMUFLNC12NUoyR1N5aFpSVThra2VNUkNFSERMVW9GdzMyQ2xTSFNpQnRwQ05xSEFQX005dU9GMWxJbGVNaFpFc0NtZmhmTlpBbk1McjVMYy1MU3g4cXMyc2g0U0d5b2w0YmdJMG5VMkVEb2VTWVJRY2hQQXRtX0g4QnkzYzVIamdqWTg2d1lqcldaRjJWWThaejBGM3JqcEFmVV9pMjB2YnFCSEtUZVJXajh4bjl3amV3UmJjdWVk?oc=5",
+      "source": "Benzinga",
+      "published_at_utc": "2026-12-02T13:32:00+00:00"
+    },
+    {
+      "title": "Wall Street ends up, led by rebounding Alphabet, other AI stocks - Reuters",
+      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPRlJmVlBoSVZOT3o1cWxPemdBdWhRWktXZWJLWDFXbTNTSXJvZUpteU93N0RSNmI4MURtUlBPVk1DX3p5dnRaV3oxM3ZrN25KRUpPMnhGWkFMbzVoQWVhTVliZTVmSEZtMGtlc3I2NEUxVTZXOUVNNWhOVXdocFdYVWxwM2NicU41LS1mM01OMTF3SzItYTJWWkFBRFFLclZOSXIyNGM0YngyTlloNlNR?oc=5",
+      "source": "Reuters",
+      "published_at_utc": "2026-11-30T23:51:41+00:00"
+    },
+    {
+      "title": "Stock market today: Dow, S&P 500, Nasdaq futures waver as investors mourn Warren Buffett, AI rally comes under pressure - AOL.com",
+      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBOa1RUakVIb3BTRTZQNkVRY3ctQi13TXB6OV9hVzhrX2tpX1NnUzRGZ2Zoc3k5b1d0ZWk0elhtaUhWdVlpV050bklBdnUyclNrb1lOWFBFX3hXRUk1ZVBlaW05QlhnaElfWXM4Wmt6Y3R0OXlsdnQ4?oc=5",
+      "source": "AOL.com",
+      "published_at_utc": "2026-12-02T09:05:03+00:00"
+    },
+    {
+      "title": "Stock Market Today: S&P 500 & Nasdaq Rally as Nvidia Gains Over 3% - Coinpaper",
+      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOS0hZanZ6Y2F6QWZJQTlval8tZXZkWjVyTUJaZUIza1owS1ZHWndFWmljYVdubjkxWGtETGVPRXBRSkZTYm95RDRmVVJBT2ZxNVdST01uZUVfYk92ZlY1dTJXT1ZXZ2JPY0NxVDlsVm9vMHZMZU4xckhtbURBSnpWTVJNTzBmeTFDd3FpaE5HYVhwNE1nMnQtak1OazJoWEU?oc=5",
+      "source": "Coinpaper",
+      "published_at_utc": "2026-12-01T17:43:16+00:00"
+    },
+    {
+      "title": "Stock Market Today: Dow, S&P 500 and Nasdaq 100 Futures Rise as Investors Focus on Jensen Huang Hearings - Benzinga",
+      "url": "https://news.google.com/rss/articles/CBMilAJBVV95cUxPOVZId3A1ejVYcW11VEJNaFBlNk9PWlU3TVlfYk85S2oySnBKWDVZb2pSQm4wMXlzNUpIaHoxTFNIdmZlck5sdkVTMF9BUHdRSFhESWtldDVOTUlNelI5NktSVVNBZnhlVmo1V2Ric192eFpKZC1Cem84WWRSTVU3cDhmeUJsQjJwUjdieVg1RTgtVHZsSXlFeGVKOGdPR2NSQXJIbGJzOEVHVmpia2V6V0g3NnRCX0twSkR4VHRPNktTcU5JXy1kaHc1N3JfWHJ1RGtzRnBIZVRrQ2FGcFFVSEs3S09XNm5XYUp6bE5zamFNb3gzZVVmbjlkTEZNWUFkTmZSeS1mVVVYMHVOU0xqajlaOF8?oc=5",
+      "source": "Benzinga",
+      "published_at_utc": "2026-12-01T13:29:00+00:00"
+    },
+    {
+      "title": "Nvidia leads chip stocks lower after a $2 trillion rebound as Washington scrutiny builds: AlphaCheck - Yahoo Finance",
+      "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxNQTVzaElxY1FPM281bHdkTGxiOV9VZG5IYjdyZ2RvSGRYVW1RZnZqTmI1ck5vWTJCaHNSaXNjaEdqU0FqMWxCOHlCMzhOZ1FWYUhZcHJ5ZDlpam1vQlhOcDI3OVRlQnEzanhBWU1KSFhWRU1uOUdlOVRORDc0LUxFMTRJYVU2cjIwVEdDQkFJdWVpTS1mVmtiTlN3X0VzVjg3T09CUEVGVFR3TFpDbS1rWS15QXFIQm5kSjYzSFdnMWFDZVp4Tkx5a0dEUHV2UngzS1NKLTVadmFLdFdVV0JGZDVUWFdMREh4WDRr?oc=5",
+      "source": "Yahoo Finance",
+      "published_at_utc": "2026-12-02T14:43:28+00:00"
+    },
+    {
+      "title": "Semiconductor Crash: 3 AI Chip Stocks I'd Buy Instead of Nvidia - The Motley Fool",
+      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPdUVjQktXa3Q1cUdkaklDX0ZBbGhPUnAwZFY5ay02VFpGOW9aRllJOHdHVVpsajBWMjFOZmlmWEx1dlJVS3VBaGMtWmhOWk5xN2NlOVAtVVJRMU1XSEtUNFVTc3hlTXROWVRFTU9aMDFiaUQyUnlrT0Vrakl0eEpYb0kxVUU0SXdnZWtzVWkwR1ZFc3ZBNjdOYVhFbVI5Z1l4b1JMNmtSdnU?oc=5",
+      "source": "The Motley Fool",
+      "published_at_utc": "2026-12-01T20:20:02+00:00"
+    },
+    {
+      "title": "Chip Stocks Open December With a 5% Surge, Adding $500 Billion as Nvidia and Broadcom Lead - BigGo Finance",
+      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1nNU95a3BRZVZ4QkdURzByR1dSRjhfZW50Q2hZSThKZlNrX2NTZUxOZWRGRm1jM2Z3Y2pBcnFKZ3o4Y0VYTXZBM25CVnlaMUF1QVpGRHBCV0ljRkdXUGRad2R6U0hOSXJuNjBSM1FCQUJKMktLcFE?oc=5",
+      "source": "BigGo Finance",
+      "published_at_utc": "2026-12-01T21:05:00+00:00"
+    }
+  ],
+  "news_snapshot_fresh": true,
   "warnings": [
-    "뉴스 수집 시각이 오래되었거나 확인되지 않아 이전 헤드라인을 숨겼습니다.",
     "기존 market.json/news.json 스냅샷을 바탕으로 생성",
     "기사 본문 미검증, AI 번역·요약 아님",
     "한국 증시 주가 예측 또는 매매 신호 아님"
