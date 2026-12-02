@@ -1,30 +1,30 @@
 {
   "schema_version": 1,
-  "generated_at_utc": "2026-12-01T11:58:45.634360+00:00",
+  "generated_at_utc": "2026-12-02T16:57:18.525130+00:00",
   "analysis_kind": "rule_based_headlines_only_no_translation_no_ai_no_prediction",
   "headline_count_before": 15,
-  "headline_count_after": 15,
-  "news_snapshot_fresh": true,
-  "market_snapshot_at": "2026-12-01T20:13:39.326915+09:00",
+  "headline_count_after": 0,
+  "news_snapshot_fresh": false,
+  "market_snapshot_at": "2026-12-03T01:57:18.408244+09:00",
   "market_signals": {
     "sp500": {
-      "change_percent": 0.647,
-      "market_date": "2026-11-30",
+      "change_percent": 0.011,
+      "market_date": "2026-12-02",
       "status": "ok"
     },
     "sox": {
-      "change_percent": 2.743,
-      "market_date": "2026-11-30",
+      "change_percent": -2.514,
+      "market_date": "2026-12-02",
       "status": "ok"
     },
     "usdkrw": {
-      "change_percent": -0.314,
-      "market_date": "2026-12-01",
+      "change_percent": 0.187,
+      "market_date": "2026-12-02",
       "status": "ok"
     },
     "nasdaq": {
-      "change_percent": 1.449,
-      "market_date": "2026-11-30",
+      "change_percent": -0.593,
+      "market_date": "2026-12-02",
       "status": "ok"
     }
   },
@@ -35,8 +35,8 @@
         "삼성전자",
         "SK하이닉스"
       ],
-      "view": "방향 확인 필요",
-      "basis": "필라델피아 반도체지수와 최근 뉴스 제목"
+      "view": "변동성 주의",
+      "basis": "필라델피아 반도체지수(최근 뉴스 근거 없음)"
     },
     {
       "name": "미국 대형주 연동",
@@ -47,162 +47,13 @@
     {
       "name": "환율 민감 업종",
       "related_stocks": [],
-      "view": "원화 강세 참고",
+      "view": "환율 변동 확인",
       "basis": "원/달러 환율 변화"
     }
   ],
-  "top_headlines": [
-    {
-      "title": "Memory chip stocks Micron, SK Hynix, and Sandisk extend gains ahead of Nvidia's Huang hearings - Yahoo Finance",
-      "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxNcGdKaDhXcENXUUVoT20yT05OZmhreVlkcTFqSFpzeFRpenI2WkFzaGIzYXZIVUw5SUptemFlOVU3ZVYxYm10eXpVbTE1ZW9Cb1hVMGh6M21tLUItVlliSnNKRThOdi16RE1tSE94RF9IWkhhc29uVjhEd0ROVnJUMEdPVElYa3hsYmxzYVhKSVpTSllQTmNlaHBUQmR5M3JsSjBFWVNjcTllcGJlQk9XSDhyLTV0eTlmZ2VSbF9XWEFCRVdwWnpNUEp3b3IxTVFzRXd6NVRhTTBNaWJWd2cwdHJEX0V2cU1GUnc?oc=5",
-      "source": "Yahoo Finance",
-      "published_at_utc": "2026-11-30T18:28:06+00:00",
-      "age_hours": 17.5,
-      "relevance_score": 75,
-      "tags": [
-        "한국시장 직접언급",
-        "반도체/AI"
-      ],
-      "category": "semiconductor",
-      "needs_verification": true
-    },
-    {
-      "title": "[Closing Market] KOSPI Holds Above 5,280 As Foreign Buyers Extend Spree - Businesskorea",
-      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBCeWxpVXAtRlEwZUJaeWdTTWJUSktpVlQ3QUtUaDlUbl9LbXA4dk5DWlppY0dJUmx4Ymg4MjJCZk15R01QMWdIemJ6ek5QYUs2OWc3MEJRTXN3Y1RfNXBRb1RXeE9IOWFvZ3RXZzYtdXVydHpK?oc=5",
-      "source": "Businesskorea",
-      "published_at_utc": "2026-12-01T08:10:19+00:00",
-      "age_hours": 3.8,
-      "relevance_score": 54,
-      "tags": [
-        "한국시장 직접언급"
-      ],
-      "category": "korea",
-      "needs_verification": true
-    },
-    {
-      "title": "Morgan Stanley Names Broadcom Its Top Semiconductor Pick - Demokratis.co.id",
-      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9xY1VNT1dIYzJSUXVlaENWd0F3Y0xmenhvTmU1U1dhTzJ5UV93dlVneGYxU2plc0k0Mko5bU5EYWxqYUE0aXVHcVFJV0VBblpMUmtiMmtmZC1aRjN5WkNPTi10dTY1ajJ6ekJyWg?oc=5",
-      "source": "Demokratis.co.id",
-      "published_at_utc": "2026-12-01T09:13:36+00:00",
-      "age_hours": 2.8,
-      "relevance_score": 45,
-      "tags": [
-        "반도체/AI"
-      ],
-      "category": "semiconductor",
-      "needs_verification": true
-    },
-    {
-      "title": "South Korea to increase size of stock stabilisation fund after market slump - Reuters",
-      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQLWpseVhjVi1YaGVPUVE2UEg1ZURxdC1KUzBndXU3cFl3TWw3Qnhaa0E0RDlDbGRwWGtDeVhIWGpvdjIySW9hbU5WZXlXWnZ0Y0VRb2RtUkZYVzJaNUdkTG9PcHJYU1RHVnZqaUJib1U4b0FnTUlCMm5kVC14SmNXLWNqaGxhanAwdlZKd1I0NDV1TmQ3YW1YdlExUUJMcHI4WTBVSEZXSQ?oc=5",
-      "source": "Reuters",
-      "published_at_utc": "2026-11-30T02:37:00+00:00",
-      "age_hours": 33.4,
-      "relevance_score": 44,
-      "tags": [
-        "한국시장 직접언급"
-      ],
-      "category": "korea",
-      "needs_verification": true
-    },
-    {
-      "title": "Nvidia vs. Taiwan Semiconductor: Which Is the Better Buy for 2027? - The Globe and Mail",
-      "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxPWGg3b2FrRnUyM2QtRDc5eTNBelV4MEh4dUFLY2dEY1MxbGdYRTFKNVJfR2ZQQXI5d1gzUm15WF9CbG9qbUNRMDlPSkFZNllMZjRhV3h5bHh0NmFXLVZQOUhIMG1oVWlqaDYxREY0MW01c3Y0QXdBZnJCTXdnMXdSdGdTcW1PalkwRHZqaEFmd081R3N1YlpMSnVhOHNNM0hpVS1SQlJWU0tJTXBVS2x1QllmTkFWbl83bmdqckQzQVkwcFVHN2xvcm1GMnJMU2laY1MxVmZVdGExTkVDd3ozX0RB?oc=5",
-      "source": "The Globe and Mail",
-      "published_at_utc": "2026-11-30T21:11:48+00:00",
-      "age_hours": 14.8,
-      "relevance_score": 41,
-      "tags": [
-        "반도체/AI"
-      ],
-      "category": "semiconductor",
-      "needs_verification": true
-    },
-    {
-      "title": "Broadcom Replaces Nvidia as Morgan Stanley's Top AI Chip Pick - TradingView",
-      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOWFJvUGxVUEU4WnlqRXJqZVZuQmk4TTY1UTl5N1MxcVlWZFVUclh1ZF9SSnRvZU9TWlUwZEFTSklWMTNKYWNDY19Id1ZkQVJqV29uZl9hcThtbW92ajNSdWthMjh1dEFkQ0ZpTERKcDlrMTNRNVRCNHY3U3N1THJJT1BkVGhJLXJmNXlIMjE5Nk1oZGpHYjB2ZEZVa0RIalJwaXhRUXVWMFNILU1PWlhaOWItNGlKYXM2elE1ay1n?oc=5",
-      "source": "TradingView",
-      "published_at_utc": "2026-11-30T18:02:29+00:00",
-      "age_hours": 17.9,
-      "relevance_score": 40,
-      "tags": [
-        "반도체/AI"
-      ],
-      "category": "semiconductor",
-      "needs_verification": true
-    },
-    {
-      "title": "Fed Enters Blackout Period as Market Bets on Three More Rate Hikes, U.S. Stock Rally Faces Test - BigGo Finance",
-      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9kZnB3R3o5ZTktSkJDMmFfRlVtZEJWcDB2SHdVUU9OcnRmQ0ktVU1jSjNjWk1Bb194UHp1dzdaREdSb3pnbEI3Ny1ONWJsejFUV2kxTVI4a1RVMXZ1d1Qtb1dTaEcycWdlM0NvS1FfZE1MZERYVXc?oc=5",
-      "source": "BigGo Finance",
-      "published_at_utc": "2026-11-30T03:25:00+00:00",
-      "age_hours": 32.6,
-      "relevance_score": 40,
-      "tags": [
-        "거시경제"
-      ],
-      "category": "us_market",
-      "needs_verification": true
-    },
-    {
-      "title": "AMD vs. Nvidia: Which Artificial Intelligence (AI) Chip Stock Is a Better Buy Through 2030? - The Motley Fool",
-      "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOSjZBVE44djFDekNmS19oWHBBRjAtUGsxWXMxQmwzT0swZlRPSDV2N3VFR3lvdGFuT0Nka3FEci1jM25ESEhzRUZGblJqa3BQLWJBYk9VUy1sUDQxcm9tbWRQLXhaVzNPazFNUThCMEZQSjA4MjlnbnFCQmdjOXZDMDRCUC1nbXp2MWFHTVZLY2JqRjk5N1YyX0NWc2xKYTk1MXowMDl0WEY3N01sdm0zVTNFaUtISHA5MEw5NW9YN2FVeDFvZU0wSg?oc=5",
-      "source": "The Motley Fool",
-      "published_at_utc": "2026-11-30T15:38:02+00:00",
-      "age_hours": 20.3,
-      "relevance_score": 39,
-      "tags": [
-        "반도체/AI"
-      ],
-      "category": "semiconductor",
-      "needs_verification": true
-    },
-    {
-      "title": "Nasdaq Futures Rise 0.33% Today as AI Stocks Lead Wall Street Recovery Ahead of US Jobs Report - Kotak Neo",
-      "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQcEpqb19fQzU5eEExSXZnN2JtYWgwcGN0OXNEel9pbGQ3Qlg3alhHOVR1OC1sLXkwTzIzNThXbzk0SGFDNlRjQU52MENzYkJLcUM5ZVBIem9ReHFRUkpEYUw5V1h3T3QzeVFwRW5Ua0NYbzVaLU9sRDhXNmdYQkY1OEpGTlpOd0FmVWNsaWVnQ0dZc3o0QU9hamV4WmczNk1kZHQtX1JkZnRJczRJc0ZCRUdCTDZUcFBud2FxN2dHbFhEMzk2bFBB?oc=5",
-      "source": "Kotak Neo",
-      "published_at_utc": "2026-12-01T07:49:46+00:00",
-      "age_hours": 4.1,
-      "relevance_score": 29,
-      "tags": [],
-      "category": "us_market",
-      "needs_verification": true
-    },
-    {
-      "title": "Wall Street ends up, led by rebounding Alphabet, other AI stocks - Reuters",
-      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPRlJmVlBoSVZOT3o1cWxPemdBdWhRWktXZWJLWDFXbTNTSXJvZUpteU93N0RSNmI4MURtUlBPVk1DX3p5dnRaV3oxM3ZrN25KRUpPMnhGWkFMbzVoQWVhTVliZTVmSEZtMGtlc3I2NEUxVTZXOUVNNWhOVXdocFdYVWxwM2NicU41LS1mM01OMTF3SzItYTJWWkFBRFFLclZOSXIyNGM0YngyTlloNlNR?oc=5",
-      "source": "Reuters",
-      "published_at_utc": "2026-11-30T23:51:41+00:00",
-      "age_hours": 12.1,
-      "relevance_score": 26,
-      "tags": [],
-      "category": "us_market",
-      "needs_verification": true
-    },
-    {
-      "title": "Will stocks go up in December? What history shows for the Dow, S&P 500 and Nasdaq. - MarketWatch",
-      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPTUJKMzBteDRKZE9iZXBfendWUFJJZ2NwVEZ2di1vRTNNaG85T0tWUHU4dlNmelJxZXpxQXRwTVJVSnZVdGNvaENIUmJsNmpzcE5UUHFQa3BNcHVoUzlTa0ZjcENJdW1zMTMzeTg1NXFnTUo5Q19KbzhfNFphWnZyT3Q1ZDZXLXVwcWxmTG1BcGtCOFl4SVVwWlp5SUR6Q3VVUlUxQnM2WEFKTTlvOURVVUdYWi1KVFQ2OVdDZ2s0VQ?oc=5",
-      "source": "MarketWatch",
-      "published_at_utc": "2026-11-30T22:29:00+00:00",
-      "age_hours": 13.5,
-      "relevance_score": 26,
-      "tags": [],
-      "category": "us_market",
-      "needs_verification": true
-    },
-    {
-      "title": "Stock Market Today: Dow, S&P 500, Nasdaq 100 Futures Rise as Tech Stocks Gain Ground — SNDK, TSLA, SPCX i - Benzinga",
-      "url": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxNb0ZwV0UwRzFCbzcydEZ6LU5FeFJKYVJ6MjNSRng4MHZPb3owUU1xeW1tdTBrdFRtVUE3bU1hVzRCRF94UUNCUjZCYjQwVkVfSmtwRDFhMWpJTjVvRER4blFrWEZRamFPSy1YR0NYclhYVl9CN3RIczd6LTF0dndaSmJzUHNyVWFvRkRfYzNjZy1jTDN5NVpBZS15TmowWFFaU0t5c1BhdGtSSnFicWc1alh4cTdIbldNZFZHakJ4amF2a2xNQ2tZemhxZWhjal9WTW9DSk56VEh6NDlGOFg1YVp5czkzd3dxckNDdGJmTUozX28?oc=5",
-      "source": "Benzinga",
-      "published_at_utc": "2026-11-30T10:31:03+00:00",
-      "age_hours": 25.5,
-      "relevance_score": 22,
-      "tags": [],
-      "category": "us_market",
-      "needs_verification": true
-    }
-  ],
+  "top_headlines": [],
   "cautions": [
+    "뉴스 수집 시각이 오래되거나 확인되지 않아 기사 분석을 보류했습니다",
     "기사 본문과 제목 사실관계 미검증",
     "관련성 점수는 확률/매매신호가 아님",
     "뉴스 제목은 자동 번역되지 않음",
