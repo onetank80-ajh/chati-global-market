@@ -620,8 +620,38 @@
       },
       "actual": null,
       "status": "pending"
+    },
+    {
+      "date": "2026-12-03",
+      "market": "kospi",
+      "prediction": "flat",
+      "score": -1,
+      "predicted_at_kst": "2026-12-03T02:18:11.589752+09:00",
+      "source_snapshot_utc": "2026-12-02T17:02:38.737516+00:00",
+      "source_dates": {
+        "sp500": "2026-12-02",
+        "sox": "2026-12-02",
+        "usdkrw": "2026-12-02"
+      },
+      "actual": null,
+      "status": "pending"
+    },
+    {
+      "date": "2026-12-03",
+      "market": "kosdaq",
+      "prediction": "flat",
+      "score": -1,
+      "predicted_at_kst": "2026-12-03T02:18:11.589752+09:00",
+      "source_snapshot_utc": "2026-12-02T17:02:38.737516+00:00",
+      "source_dates": {
+        "sp500": "2026-12-02",
+        "sox": "2026-12-02",
+        "usdkrw": "2026-12-02"
+      },
+      "actual": null,
+      "status": "pending"
     }
   ],
-  "generated_at_kst": "2026-11-16T07:06:06.400990+09:00",
+  "generated_at_kst": "2026-12-03T02:18:11.589752+09:00",
   "method": "S&P500 ±0.3%, SOX ±0.5%, USDKRW ±0.3%; sum >=2 up, <=-2 down, else flat. Flat actual ±0.1%."
 }
