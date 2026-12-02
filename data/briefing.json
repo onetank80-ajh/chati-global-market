@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "generated_at_utc": "2026-12-02T17:02:43.116982+00:00",
-  "generated_at_kst": "2026-12-03T02:02:43.116982+09:00",
+  "generated_at_utc": "2026-12-02T17:22:37.039883+00:00",
+  "generated_at_kst": "2026-12-03T02:22:37.039883+09:00",
   "analysis_kind": "rule_based_headline_only_not_ai_not_forecast",
   "method": "48시간 이내 뉴스 제목만 키워드 매칭; 신선도=100-시간*2; 지수 방향 별도 표시",
   "cautions": [
@@ -12,28 +12,54 @@
   "market_signals": [
     {
       "indicator": "미국 대형주",
-      "change_percent": -0.064,
+      "change_percent": -0.026,
       "reference_direction": "주의"
     },
     {
       "indicator": "반도체",
-      "change_percent": -2.614,
+      "change_percent": -2.296,
       "reference_direction": "주의"
     },
     {
       "indicator": "원/달러",
-      "change_percent": 0.17,
+      "change_percent": 0.187,
       "reference_direction": "주의"
     }
   ],
   "headlines": [
+    {
+      "title": "Bitcoin drops further below $60K as Nvidia chip controversy weighs on stocks - TradingView",
+      "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNRzl2M1NFN1JiMG9MRWdBU0FXTFhac19FNG1tWUhRSjVYeEd0VW8xVUF4a3Q1T25yc2RNc1c0SW9MdXU5VjUxdXpHeDNaVmNyWTdOZ1VxR2pFdGlZRERhTmxIVkU5ZWFjaGoxTDZ5YU44SVVReHc1MjlndHpTSEo5UWVWNFdGdW1EV29BRmFSaVllVkt0RVdYY0FoOW5QN3hRSU04UC1SZ216OTE2d1hiTzdDZGJPWE1oOEVUMXhUUmV6M1I4bVg5akFzMTRQc2I3dE5LYXBR?oc=5",
+      "source": "TradingView",
+      "published_at_utc": "2026-12-02T17:10:07+00:00",
+      "category": "semiconductor",
+      "age_hours": 0.2,
+      "freshness_score": 100,
+      "headline_tone": "혼재/불명",
+      "sectors": [
+        "반도체/AI"
+      ]
+    },
+    {
+      "title": "Much of Wall Street rises, but Nvidia's drop helps keep the US stock market mixed - Eagle-Tribune",
+      "url": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxOV3RHMmpkbGgyZDkxc0FJNm43YjlZWEsydm85S1g5bENqSTFsbVNid2pIZTVId1RiQnlYOWtoWHhGYWdxcEpMVzIwVklIa2EtQnlMYVQzNlFnUDdiS2VlQm1NalIybVAtcXljeUhTMWsxdy16Mk9pT1RVNnFHS1ZlVFRnNDBRM0FkMlloOXpRMng5b1pZTzB6Q2xLYWJUUnZWVVRFX2lzMDZ3WnFWNmdlOC1Zem5vbUNYUVdIQ3FYN1pUd2xqYzNhTm1Wc1BWYzI0VVJ4VXU1RkdKOXF4cXdfZ1pfTUdBTHpCNFNrenFXT0k4cWxYR3BDWA?oc=5",
+      "source": "Eagle-Tribune",
+      "published_at_utc": "2026-12-02T16:54:15+00:00",
+      "category": "korea",
+      "age_hours": 0.5,
+      "freshness_score": 99,
+      "headline_tone": "부정 표현",
+      "sectors": [
+        "반도체/AI"
+      ]
+    },
     {
       "title": "Much of Wall Street rises, but Nvidia's drop helps keep the US stock market mixed - Dayton Daily News",
       "url": "https://news.google.com/rss/articles/CBMihAJBVV95cUxQQ1d2aDk5TFhRa3dOZ25yWWt5aFJ0VmpWRjhCd2dkSFVZM0NEWjJ1MkN5UkhYM1B4RGtfckpwY2FSRFg5bE4ydTJJQTkySEJQcUpJTlluLUFsRndOTzN0d3BJVThwUGhIeHI0ai16Q1N0cUNkaVYzVGtKUW9kMmtBamZ3UFRwMnI0c0o2ZGp6WWZKTnUySkc3QW5jQV9OQ3M5dU1uS2xGZ1R3Rm82cFVnWmhyc1NPUGxYOEVrN2ZyM2czWUdsb2FBdmpRdElyd3dSRHZmdldYeHlud2VJckhMSnU5ekZ3RG5lZTI3S0wwNW1xbk1oX0xjLTVoQ3czUU5wNG5lNg?oc=5",
       "source": "Dayton Daily News",
       "published_at_utc": "2026-12-02T15:44:40+00:00",
       "category": "korea",
-      "age_hours": 1.3,
+      "age_hours": 1.6,
       "freshness_score": 97,
       "headline_tone": "부정 표현",
       "sectors": [
@@ -41,25 +67,12 @@
       ]
     },
     {
-      "title": "Much of Wall Street rises, but Nvidia's drop helps keep the US stock market mixed - Post Register",
-      "url": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxPOGVTRFM5MVBDclZTTHhFTG81Ql91WXdtSlViaXB2d1ZmMGNESk1wNlZseDVDakpQUW01NnFzU1Y3cmlZbFBxdkE2d19iaU9hWkloUnZTc0tUN1NYNEdnclNiSjRZN0RfemoxRzlqci1tZWtZbnRTZGNucDRWLVI4SmE4WEE2dUFZQmdqU0ZqdllpZDNYRElBeHhIZ3pMM0VrYmdfdE9yRWNkVFYxdUJwQkVKMWZTbHpJbV9VMzBQc0J4QTZHbmxOdWtsQ3VDdkcyNXhKMnNYV1hETWZ4bXVCNTBaQnpGb0NReXRZaER1TW1QekE4bWVSc3hjUQ?oc=5",
-      "source": "Post Register",
-      "published_at_utc": "2026-12-02T15:44:40+00:00",
-      "category": "korea",
-      "age_hours": 1.3,
-      "freshness_score": 97,
-      "headline_tone": "부정 표현",
-      "sectors": [
-        "반도체/AI"
-      ]
-    },
-    {
-      "title": "Most of Wall Street rises, but drops for Nvidia and other AI stocks keep the market mixed - Idaho State Journal",
-      "url": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxPbHFsZUMzOU5uejJfa2hZWGU4VXNVV1RudmVKVVVnTmx0d1VuY05pbXJJbFR2cDN6c3BTZm81ZnA5T0xNRGRWYTNYSV9YU0ZVOTdCTlNSNzFYVGVuRXQ1bHFGRU9BR19PZVNMelZwbjZmNlIySDlmN0J6ZHk1WmlpajhYQjhINTVNSzdfQ04yRk8zWnVabXc4QUpwR0VtbW13eGdPQjRFaEtwMG8wOHdfZmoteW5Wa3ZmLUtEOG5sMjBONFpHVUdmQmktaDQzR1lDZnA3eUdqc2tQNEhWSmx4UHp4M19GRGNBNWIwRTlaQ3FiU2RkWE5F?oc=5",
+      "title": "Much of Wall Street rises, but drops for Nvidia and other AI stocks keep the market mixed - Idaho State Journal",
+      "url": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxOa3JZREx2RzZ6R292aXFRR3dVWUVYeWNaNXFjdk9CU1BtUE5kYlE4TUVtTDI5dEhtSU9aUnU0a1NjN3ZUZTdXWmcwMFY0bm9XNF90NmJlV0huTUh4LUlaVXdXQXlfMW1hdllKMm5jN0lqOXUxMDdnX051OEtuOVpOVWVnR2p5SXNwUW1IOXQyMDdwbDlIbkFfUHlEX2RSbHVQbWpKLTc0VWNpd3NBc2ZNcm1wSk84V2ozMmJkYlpUY05tSEtLNFZvZmlxXzVxOUViWnZON2drU1IwVklpYkM1TTFWZW9yc3dOUDFJd2tDVUM2dkxMbFE?oc=5",
       "source": "Idaho State Journal",
-      "published_at_utc": "2026-12-02T14:38:03+00:00",
+      "published_at_utc": "2026-12-02T14:52:09+00:00",
       "category": "korea",
-      "age_hours": 2.4,
+      "age_hours": 2.5,
       "freshness_score": 95,
       "headline_tone": "혼재/불명",
       "sectors": [
@@ -72,7 +85,7 @@
       "source": "TradingView",
       "published_at_utc": "2026-12-02T14:42:02+00:00",
       "category": "us_market",
-      "age_hours": 2.3,
+      "age_hours": 2.7,
       "freshness_score": 95,
       "headline_tone": "부정 표현",
       "sectors": [
@@ -85,7 +98,7 @@
       "source": "Yahoo Finance",
       "published_at_utc": "2026-12-02T14:43:28+00:00",
       "category": "semiconductor",
-      "age_hours": 2.3,
+      "age_hours": 2.7,
       "freshness_score": 95,
       "headline_tone": "혼재/불명",
       "sectors": [
@@ -98,34 +111,21 @@
       "source": "Benzinga",
       "published_at_utc": "2026-12-02T13:32:00+00:00",
       "category": "us_market",
-      "age_hours": 3.5,
-      "freshness_score": 93,
+      "age_hours": 3.8,
+      "freshness_score": 92,
       "headline_tone": "혼재/불명",
       "sectors": []
     },
     {
-      "title": "World stocks are mixed after a tech-led rebound on Wall Street - Times Union",
-      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPaFFBSW5lVHBtR19IRDg4d01naUtkbEh1anlHcmFoX09ja3ZZUklHQlptUXdXS3NEQTlsTkxmU0pXYXBwaFZzMGE5c1VLWE9xd2RjTHdkMk91eUd1WTBoMklPMlEyM0N4eS1DMGdkT3NOTnRmaEpwT1Y2RHpFVXZ1cU5ONFFENmR2bnctYmt4RFFGTVRsYTBud1dRbnNKY3V1cDhjSkdqX09DWnFv?oc=5",
-      "source": "Times Union",
-      "published_at_utc": "2026-12-02T10:49:02+00:00",
+      "title": "World stocks are mixed after a tech-led rebound on Wall Street - WKMG",
+      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQaG00c2xpTHptakd2TTlNNmhVVEM1N2F6bWZNRW5xOG53Z0FIbWdFbXVNNm50aWtDNi1yMWo0NnBCYlVSeHdzZzdRd3V1aFIxa01fdjBSRm12NTViNWFjV1ZmTDBQRnMyU0xEd1BkaDJUZUI1ZTJnYmV6TFFyaGlNQlBRY0tXTkloR1lJU2JNcGNOU1RLQ2JXNmM2MnpRQzFqYVMwT1dXUkViYWlFVTFicFlRODY?oc=5",
+      "source": "WKMG",
+      "published_at_utc": "2026-12-02T10:33:25+00:00",
       "category": "korea",
-      "age_hours": 6.2,
-      "freshness_score": 88,
+      "age_hours": 6.8,
+      "freshness_score": 86,
       "headline_tone": "긍정 표현",
       "sectors": []
-    },
-    {
-      "title": "US futures mixed, tech sector falls, ahead of appearance by Nvidia's general counsel before Congress - dailyadvance.com",
-      "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxQeDhNVjBBM1FjNTAtdkJ3RXJ4VWNPS0lPdGhxZFp1bkFyMnJRSG03ZWtZY3h5STVKNTBrZVlBVHQ2aVlrcHJ3bjQ1dGlDN0NlSnQxMS1VMW9CTDRqR3E0ZEkyYkZmdEQ4Y0Rhc2N1bjZfMzE4T2dOQ0kwdE92VHFvVE1hVU1Hck5yemM5ZXdJLU5hd1pQVXpTbm45M2hKZ3VseUpFT2xRejdzSHI1SUppZ1lBVG5oN1pCRU50MzdkOXB5a195a2pYVW45WExKdTNabVREYXk0RnI5eE9yLXZQblRwVzk4Smc?oc=5",
-      "source": "dailyadvance.com",
-      "published_at_utc": "2026-12-02T10:44:27+00:00",
-      "category": "korea",
-      "age_hours": 6.3,
-      "freshness_score": 87,
-      "headline_tone": "혼재/불명",
-      "sectors": [
-        "반도체/AI"
-      ]
     },
     {
       "title": "Stock market today: Dow, S&P 500, Nasdaq futures waver as investors mourn Warren Buffett, AI rally comes under pressure - AOL.com",
@@ -133,12 +133,23 @@
       "source": "AOL.com",
       "published_at_utc": "2026-12-02T09:05:03+00:00",
       "category": "us_market",
-      "age_hours": 8.0,
-      "freshness_score": 84,
+      "age_hours": 8.3,
+      "freshness_score": 83,
       "headline_tone": "긍정 표현",
       "sectors": [
         "반도체/AI"
       ]
+    },
+    {
+      "title": "Asian stocks mostly rise after a tech-led rebound on Wall Street - Bozeman Daily Chronicle",
+      "url": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxOM0RwdVVVOU54RjRHYXgwUzhxQjl4RkhHbWdfUkx0N0UwRXFkTS15dXlkRXQyZkhISnphZDVBZ05lSTBIbk1PX091bkxSZG41RFB5a2wyTUdwN0hfd2l4NmhxUS1KYUtsZXFiMmJNVVVBNEIxS3BrcEFzMkN0S0pwb2ZGY2pjbWtxTW1pOVhFQnJKQ2FKQWpaTTRENWJIbDUwQXZnSE1iMUdyUVRJXzQ2bUJYMzF1S2ZRWllnWm1BWlhKLVlqQWdpNDh6WEw0YWs1aEFEbWdPWGt6aTFScW80X3FRUEJuaGhQVUxKUHQyRmIyekN5MTgweDJ3?oc=5",
+      "source": "Bozeman Daily Chronicle",
+      "published_at_utc": "2026-12-02T04:33:18+00:00",
+      "category": "korea",
+      "age_hours": 12.8,
+      "freshness_score": 74,
+      "headline_tone": "긍정 표현",
+      "sectors": []
     },
     {
       "title": "Bernstein Names Its Top Chip Stocks After 37% Semiconductor Sell-Off - Yahoo Finance",
@@ -146,8 +157,8 @@
       "source": "Yahoo Finance",
       "published_at_utc": "2026-12-01T20:49:18+00:00",
       "category": "semiconductor",
-      "age_hours": 20.2,
-      "freshness_score": 60,
+      "age_hours": 20.6,
+      "freshness_score": 59,
       "headline_tone": "부정 표현",
       "sectors": [
         "반도체/AI"
@@ -159,8 +170,8 @@
       "source": "BigGo Finance",
       "published_at_utc": "2026-12-01T21:05:00+00:00",
       "category": "semiconductor",
-      "age_hours": 20.0,
-      "freshness_score": 60,
+      "age_hours": 20.3,
+      "freshness_score": 59,
       "headline_tone": "긍정 표현",
       "sectors": [
         "반도체/AI"
@@ -172,8 +183,8 @@
       "source": "The Motley Fool",
       "published_at_utc": "2026-12-01T20:20:02+00:00",
       "category": "semiconductor",
-      "age_hours": 20.7,
-      "freshness_score": 59,
+      "age_hours": 21.0,
+      "freshness_score": 58,
       "headline_tone": "혼재/불명",
       "sectors": [
         "반도체/AI"
@@ -185,22 +196,9 @@
       "source": "Coinpaper",
       "published_at_utc": "2026-12-01T17:43:16+00:00",
       "category": "us_market",
-      "age_hours": 23.3,
+      "age_hours": 23.7,
       "freshness_score": 53,
       "headline_tone": "긍정 표현",
-      "sectors": [
-        "반도체/AI"
-      ]
-    },
-    {
-      "title": "What's Going On With NVIDIA, AMD, Broadcom Stocks Tuesday? - NVIDIA (NASDAQ:NVDA) - Benzinga",
-      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOeEVZdVd2dDVoTFUyZ19TeTh2RTZIcDhoX3BrNWkxajdVYUZVdWs0TnhFSGhCLTBMQ3M4NXNKNnpfWnJFak43MmpHRnZneUJzLWhvYTlvUzNMVFBqQ2t5QlUtSlN6NG9RSVJqM09PZTd3YXF6TVI0VG42b29KSXZEZHZyRndRTGhkUlpYemtGd3RldWxWc3R1ajVXM1VfTW5WSXZVRmFNMkxsekc0d0E?oc=5",
-      "source": "Benzinga",
-      "published_at_utc": "2026-12-01T13:13:09+00:00",
-      "category": "semiconductor",
-      "age_hours": 27.8,
-      "freshness_score": 44,
-      "headline_tone": "혼재/불명",
       "sectors": [
         "반도체/AI"
       ]
@@ -211,8 +209,8 @@
       "source": "Reuters",
       "published_at_utc": "2026-11-30T23:51:41+00:00",
       "category": "us_market",
-      "age_hours": 41.2,
-      "freshness_score": 18,
+      "age_hours": 41.5,
+      "freshness_score": 17,
       "headline_tone": "혼재/불명",
       "sectors": [
         "반도체/AI"
