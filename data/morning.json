@@ -1,14 +1,14 @@
 {
   "schema_version": 1,
-  "generated_at_kst": "2026-12-04T06:12:57.301837+09:00",
+  "generated_at_kst": "2026-12-04T06:27:28.951658+09:00",
   "analysis_kind": "rule_based_not_ai",
-  "market_snapshot_at": "2026-12-04T06:12:57.177330+09:00",
-  "news_snapshot_at": "2026-12-04T06:05:51.157676+09:00",
+  "market_snapshot_at": "2026-12-04T06:27:28.736358+09:00",
+  "news_snapshot_at": "2026-12-04T06:25:54.564171+09:00",
   "market_snapshot_age_hours": 0.0,
   "market_snapshot_fresh": true,
   "scheduled_briefing_at_kst": "2026-12-04T06:30:00+09:00",
-  "briefing_delay_minutes": -17.0,
-  "briefing_deadline_delay_minutes": -77.0,
+  "briefing_delay_minutes": -2.5,
+  "briefing_deadline_delay_minutes": -62.5,
   "briefing_late_over_10min": false,
   "briefing_deadline_at_kst": "2026-12-04T07:30:00+09:00",
   "briefing_missed_0730_deadline": false,
@@ -27,7 +27,7 @@
     },
     {
       "name": "원/달러",
-      "change_percent": -0.719,
+      "change_percent": -0.612,
       "market_date": "2026-12-03",
       "meaning": "원화 강세 방향"
     }
@@ -81,10 +81,10 @@
       "published_at_utc": "2026-12-03T13:32:27+00:00"
     },
     {
-      "title": "is the stock market open today? S&P 500 opens 0.18% lower - JournalArta",
-      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNaHJaUGxkMUZVMy0yRjRoUVNlTU5sUFR2S21iM0RFNmwzVFl6VkZDM3RKRmh2cUVjMUtvWjNxREpnOTZZZ25GZzB4NDdWZXZueWJabXp4ZHpJYTA3OUoyMzhRS0JfZXJoMFpzamxHUE1SejhNOHNNTzY3eHhtN1VKbEdwVWN4YVk4WmVwaC1CRUJkSFFyOHpaQ2dpdGZrZw?oc=5",
-      "source": "JournalArta",
-      "published_at_utc": "2026-12-03T05:53:50+00:00"
+      "title": "Much of Wall Street rises, but Nvidia’s drop keeps the U.S. stock market in check - Florida Politics",
+      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxONVo3LVgtX0lCWURNT1JzbVNPU1hZaHlmVmhOVy1fTlZTQXcxdS0teDdkM0hPanlzNzhnT1FPME5iV1libG8wYkFMc1IwQ0NGNXJRaFN1XzlPV09MRE5VSWx0Yl9lclRQaUUtY2VGN1hOUVBVOVdTXzJzUklUd3h5X0h4aU9ULWxYcW1VeVo1REZ4WkFzU2FWN3BLcnFsanpZWHFhSWZ0V3h2cjJESmVpdElkQ2E4NUV5SDVTRzFwd08?oc=5",
+      "source": "Florida Politics",
+      "published_at_utc": "2026-12-02T22:41:39+00:00"
     },
     {
       "title": "TSMC Stocks Slide 2.62% as China Curbs and Nvidia Scrutiny Rattle Chips - Yahoo Finance",
@@ -93,16 +93,16 @@
       "published_at_utc": "2026-12-03T11:21:50+00:00"
     },
     {
+      "title": "Taiwan Semiconductor Is Up 24% This Year. Can TSM Stock Hit Wall Street's $590 Target by 2028? - 24/7 Wall St.",
+      "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPbW1CalpqdEZzaXRZRUR5b3kyUmNGc0xjZWU3eEs5cXZURmY4TWg5X29pc0J0U1dTSUx6REpBX3hPb09DaVh1S3RXbDg3US13YnkxRUxKamRzSVpCN1BVaTFNRldHQTBMTTZISVNiWGN3QllpWHd1U0dBdWZaSjNYSkNZVGNiMG9QcDlLemlKMEtMYXd2WXBfLUZRcTMzbHpwQ09QZlVjWXFrQWtMUE9KZk5MdDBBUXViVUNXaEkzbFF3U2ozZDFLRFZBeXJoQQ?oc=5",
+      "source": "24/7 Wall St.",
+      "published_at_utc": "2026-12-03T19:12:00+00:00"
+    },
+    {
       "title": "Broadcom vs. NVIDIA: One AI Giant May Offer Investors a Better Opportunity Heading Into 2027 - Nasdaq",
       "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOZVVBdHdBZC1SNkphUGlqY3VRSzlxTThaQWpqSDlLUlV2Mm92UzlRRGhVSGdjU1p5c2Q5RzdaUnZNdlY5WEhKbEhGNW1vY0VKdElQWGJ2VnlxNlEtMjB1UF84SF9iQ2lUNzZkX25wQ1JmYUpMdHE2UE9ZV1BUV2ZpbmIyWjFRQktWV2FVc3pfQk1PRkJGNnlrSDRrY1JWNTJjdjhCdTBTdjlnT1FVMUFJd3pod21mdw?oc=5",
       "source": "Nasdaq",
       "published_at_utc": "2026-12-03T18:12:00+00:00"
-    },
-    {
-      "title": "Chip Stocks Surged on Wall Street as Congress Interrogated Nvidia's CEO - Israel Defense",
-      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBfcUZpREtOWEVWNHYyRnJILW4xZEFidUx6VEx2NWxDcDM1OUFBRWxBUmw3TjlPazNmRzlJQ3VlNjAydkN2WjlpTEVMQVdMR2k4MDhTbXBfU3E?oc=5",
-      "source": "Israel Defense",
-      "published_at_utc": "2026-12-03T12:03:07+00:00"
     }
   ],
   "news_snapshot_fresh": true,
