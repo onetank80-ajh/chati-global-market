@@ -1,11 +1,11 @@
 {
   "schema_version": 1,
-  "generated_at_utc": "2026-12-03T21:27:28.917177+00:00",
+  "generated_at_utc": "2026-12-03T22:12:23.437838+00:00",
   "analysis_kind": "rule_based_headlines_only_no_translation_no_ai_no_prediction",
   "headline_count_before": 15,
-  "headline_count_after": 15,
+  "headline_count_after": 13,
   "news_snapshot_fresh": true,
-  "market_snapshot_at": "2026-12-04T06:27:28.736358+09:00",
+  "market_snapshot_at": "2026-12-04T06:50:10.171277+09:00",
   "market_signals": {
     "sp500": {
       "change_percent": 0.064,
@@ -18,7 +18,7 @@
       "status": "ok"
     },
     "usdkrw": {
-      "change_percent": -0.612,
+      "change_percent": -0.714,
       "market_date": "2026-12-03",
       "status": "ok"
     },
@@ -57,7 +57,7 @@
       "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNNXpPZElQUllRTDJxeXZxNHpOOUQ0SktUdVlVYW10bHBsVklJYkFzMWM0WlJrYm5EOTQycktZclI0Q3BVV3JyZlhaU3QtQ1Axd3JaOGo3QWVvbHJrc0I4RDBEdFZuMnk1T1Nlc0twY1dxLWhZZlJKeGJEUWxCOW9HMV95R0xrbXppbVNpYW9YMU92elUwVXRkLWNYbFpLdEU?oc=5",
       "source": "Coinpaper",
       "published_at_utc": "2026-12-03T15:19:46+00:00",
-      "age_hours": 6.1,
+      "age_hours": 6.9,
       "relevance_score": 53,
       "tags": [
         "반도체/AI"
@@ -66,37 +66,11 @@
       "needs_verification": true
     },
     {
-      "title": "[Closing Market] KOSPI Rallies Six Days, Reclaiming 5,500 Level - Businesskorea",
-      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE4xcFNVRmoxcmY1c1lseGd1bjR4VEt4Q1hfZVdhQTVfdHpGcFlRQlJBb2tEWm9RM2g0OER0dG85XzFadUN6ZEluYkQyYW5SWHl1bVFfOEk0dVNTVG16S083ZGlDVkZuSXZYcV9xTGhZZmhjaGZi?oc=5",
-      "source": "Businesskorea",
-      "published_at_utc": "2026-12-03T08:03:38+00:00",
-      "age_hours": 13.4,
-      "relevance_score": 51,
-      "tags": [
-        "한국시장 직접언급"
-      ],
-      "category": "korea",
-      "needs_verification": true
-    },
-    {
-      "title": "[Opening Market] KOSPI Reclaims 5,400 on Institutional Buying - Businesskorea",
-      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1SeFNILUFmWDlNT3hrNi1LcEJtcXI0c1gwZm5KS2llQzRHblFoRndDZTA3aDhzM0Y3V3VpbzM5QnYzZU9seVF0elFBVG9OQURNRG9pTUZsdFN2cHpZdXlJV3VZVWtNS2Q5UkpNaFdzanZfMzBM?oc=5",
-      "source": "Businesskorea",
-      "published_at_utc": "2026-12-03T02:48:35+00:00",
-      "age_hours": 18.6,
-      "relevance_score": 49,
-      "tags": [
-        "한국시장 직접언급"
-      ],
-      "category": "korea",
-      "needs_verification": true
-    },
-    {
       "title": "Much of Wall Street rises, but Nvidia’s drop keeps the U.S. stock market in check - Florida Politics",
       "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxONVo3LVgtX0lCWURNT1JzbVNPU1hZaHlmVmhOVy1fTlZTQXcxdS0teDdkM0hPanlzNzhnT1FPME5iV1libG8wYkFMc1IwQ0NGNXJRaFN1XzlPV09MRE5VSWx0Yl9lclRQaUUtY2VGN1hOUVBVOVdTXzJzUklUd3h5X0h4aU9ULWxYcW1VeVo1REZ4WkFzU2FWN3BLcnFsanpZWHFhSWZ0V3h2cjJESmVpdElkQ2E4NUV5SDVTRzFwd08?oc=5",
       "source": "Florida Politics",
       "published_at_utc": "2026-12-02T22:41:39+00:00",
-      "age_hours": 22.8,
+      "age_hours": 23.5,
       "relevance_score": 48,
       "tags": [
         "반도체/AI"
@@ -109,8 +83,8 @@
       "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPbW1CalpqdEZzaXRZRUR5b3kyUmNGc0xjZWU3eEs5cXZURmY4TWg5X29pc0J0U1dTSUx6REpBX3hPb09DaVh1S3RXbDg3US13YnkxRUxKamRzSVpCN1BVaTFNRldHQTBMTTZISVNiWGN3QllpWHd1U0dBdWZaSjNYSkNZVGNiMG9QcDlLemlKMEtMYXd2WXBfLUZRcTMzbHpwQ09QZlVjWXFrQWtMUE9KZk5MdDBBUXViVUNXaEkzbFF3U2ozZDFLRFZBeXJoQQ?oc=5",
       "source": "24/7 Wall St.",
       "published_at_utc": "2026-12-03T19:12:00+00:00",
-      "age_hours": 2.3,
-      "relevance_score": 45,
+      "age_hours": 3.0,
+      "relevance_score": 44,
       "tags": [
         "반도체/AI"
       ],
@@ -122,7 +96,7 @@
       "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOZVVBdHdBZC1SNkphUGlqY3VRSzlxTThaQWpqSDlLUlV2Mm92UzlRRGhVSGdjU1p5c2Q5RzdaUnZNdlY5WEhKbEhGNW1vY0VKdElQWGJ2VnlxNlEtMjB1UF84SF9iQ2lUNzZkX25wQ1JmYUpMdHE2UE9ZV1BUV2ZpbmIyWjFRQktWV2FVc3pfQk1PRkJGNnlrSDRrY1JWNTJjdjhCdTBTdjlnT1FVMUFJd3pod21mdw?oc=5",
       "source": "Nasdaq",
       "published_at_utc": "2026-12-03T18:12:00+00:00",
-      "age_hours": 3.3,
+      "age_hours": 4.0,
       "relevance_score": 44,
       "tags": [
         "반도체/AI"
@@ -135,7 +109,7 @@
       "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBfcUZpREtOWEVWNHYyRnJILW4xZEFidUx6VEx2NWxDcDM1OUFBRWxBUmw3TjlPazNmRzlJQ3VlNjAydkN2WjlpTEVMQVdMR2k4MDhTbXBfU3E?oc=5",
       "source": "Israel Defense",
       "published_at_utc": "2026-12-03T12:03:07+00:00",
-      "age_hours": 9.4,
+      "age_hours": 10.2,
       "relevance_score": 42,
       "tags": [
         "반도체/AI"
@@ -148,7 +122,7 @@
       "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNNUM3NkE1d3hxRE9TREdoN19XakxtMi1ZOU1MdjMxV091eEhtbTJGeGFwMmRtYlpDZ05IaUtJZmxKSm1Va3ZGV2FTUDhueXRYeF9LWXlZUlNIQm16WmxJN0YtZGFzdE1UWTdqWDMzNU9WU010N1o4RDUxMWJhTjNFYlcwcEtPOW52alNTSWtsQXQ?oc=5",
       "source": "Yahoo Finance",
       "published_at_utc": "2026-12-03T11:21:50+00:00",
-      "age_hours": 10.1,
+      "age_hours": 10.8,
       "relevance_score": 42,
       "tags": [
         "반도체/AI"
@@ -157,38 +131,25 @@
       "needs_verification": true
     },
     {
-      "title": "Much of Wall Street rises, but Nvidia's drop keeps the US stock market in check - Bozeman Daily Chronicle",
-      "url": "https://news.google.com/rss/articles/CBMiiwJBVV95cUxNQ1lnVDFGQko5RjlXU0h4SzZnZnNLb3N3dHhuS0xvcm42ZVA1ZWI2dC10c1dJelhZZ183Tmd1eC1YVkVQVWNnelZTVS10ajl3eVJhLVdmNmtyYTFyXzhibzNCSDVqb0JYY3dBTGFsQUlhcU9ScEVTUGdOSExtV1dkcEhDSEhHS3NhelVsbUZtbG9BcXNyQUYwMDgzeGZLUl9WVnloMjVGSlFLUU9aV09LbVlqQmVkc3RCQnMzRm5EVlZjY3p6WV80VEdtWTdid3kwOEM2eC1JYnJHUkhZODJjMVVodFA3cThpMlNsZWtuUHF3RUt1VEFhRW5UNHFjSHg4T3NqZFFfZ09CYW8?oc=5",
-      "source": "Bozeman Daily Chronicle",
-      "published_at_utc": "2026-12-02T21:49:00+00:00",
-      "age_hours": 23.6,
+      "title": "Asian stocks are mixed as the Nvidia inquiry widens in the US - KWKT - FOX 44",
+      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNY3g2Q25QM2h2UGpxTXFhcWVaeWV3eUlkaXNCZTdGak5QUVRIenZzQV9kWVVQTXY1cVh2RFZ3cEpaNUFtLU53RmJ2OWtwQWw0SGpGR2ZxNUt4SUZ1a0hmbXN5QlZMS3dRQjV6enNFYkhoNFpFSk42ZEFqVW9zM2tTUk00NTJLdlhDVEJ4Z0plR24xUXZWSWVhTUYyVldLZTNUN2swZlZ1NDE1QkVoNjln0gG0AUFVX3lxTE9QX29lZmZ6T0Z5dDR2MVVIQzh0VHRoQlBwMHFMSjFEaGtpZ1pzY0xRN2lFMTM0MFNPS0s1QjBrejlSWWloYWI2N2gxbEVoYzViZjg5U0lTS29CeGQtWk5yVHIyOXlvdk5iVjREVFlSd2ViR1RyVjJTc2lhRjhBSE5zdGMteUk4Wmx5c3M2blBMVlhyenduc1A2Vl9wQ3BCVzlHOHZaX21XeGMxMGt0ZmZKVUlPMg?oc=5",
+      "source": "KWKT - FOX 44",
+      "published_at_utc": "2026-12-03T05:25:37+00:00",
+      "age_hours": 16.8,
+      "relevance_score": 40,
+      "tags": [
+        "반도체/AI"
+      ],
+      "category": "korea",
+      "needs_verification": true
+    },
+    {
+      "title": "Nvidia Named in Export Probe, Dragging Down AI Stocks; Dow Extends Winning Streak to 7, Philadelphia Semiconductor Index Plunges 2.59% - BigGo Finance",
+      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1BLU5ObmFJZkJPWDItUU9iYmF0YkJyd1NWNDdRdV80R2FnYklOTXZkZTcybHJ4UWMzejRfVm1KZTBxcTFJSEt3VVcwVUlYRE1KMHo2ZTg4cGNBc202VEpiMjJtVWNuSXRybHI0Y3IxUW5vcnJvZUE?oc=5",
+      "source": "BigGo Finance",
+      "published_at_utc": "2026-12-02T22:55:00+00:00",
+      "age_hours": 23.3,
       "relevance_score": 38,
-      "tags": [
-        "반도체/AI"
-      ],
-      "category": "korea",
-      "needs_verification": true
-    },
-    {
-      "title": "Much of Wall Street rises, but Nvidia's drop helps keep the US stock market mixed - The Herald Journal",
-      "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxQUFFweHJxT1VMSEl0UlFrR0o2UVhfTkpRVnk1N3FFd1ZRaHNENDFWVUFadHdnQm9RTXpHTVY1clNyWVh6MlNpWUhPVE1Kd2xScUdlVEd2Z3g1T1Vqb19oTzFtNWYtNFZRdm1xbklGWkZWbW1DOGlBZmIzbWNtNzNiZmtRakE4VGtjQ1lEZlFxb0Z0T1JzVnJuN2FWQVA0SDVORDdhWVRsNU1SUDVtdTZCeVJFUi1Qcnhwa1IyY2NULVNrY3Q3Q256amtLU2dIU010Q0FydnVnclJ5LVQ5aHlPcU93aw?oc=5",
-      "source": "The Herald Journal",
-      "published_at_utc": "2026-12-02T16:54:15+00:00",
-      "age_hours": 28.6,
-      "relevance_score": 36,
-      "tags": [
-        "반도체/AI"
-      ],
-      "category": "korea",
-      "needs_verification": true
-    },
-    {
-      "title": "Don't Panic Over the AI Sell-Off: 4 Chip Stocks to Buy on the Dip - The Motley Fool",
-      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNQ0pySnhMbTFxcF9va1JxTkFIRjRQa2RKWko4LUNES2VvSG5rX3M0S184cnQ5VS1SclZMN29RaXdyZDIwLTNsY3hBMUhnRVRKZFJvZ0drRW1SWllSV29IalhnRGJ0T1I5dzJfWXBPaGhicUVWUmU1UG5Oa0ZNYUttS2tJUmYzOHN5MTMzZlZWQTgzSklZYXZwamhaajRWLS1fNUctbFVEQWtMZm9oVzJ2dWJZWQ?oc=5",
-      "source": "The Motley Fool",
-      "published_at_utc": "2026-12-02T13:55:02+00:00",
-      "age_hours": 31.5,
-      "relevance_score": 35,
       "tags": [
         "반도체/AI"
       ],
@@ -196,12 +157,47 @@
       "needs_verification": true
     },
     {
+      "title": "Much of Wall Street rises, but Nvidia’s drop keeps the US stock market in check - WOWK 13 News",
+      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOa3Z5WUdlM3RiR2NTVXBfTEpfdlIyamNqRXNxQTZiNHo2MWFXM2h4eVkycW5KNGtiM01EQWN3OVdQMDJJMzRmeFVLZ2VwVzl6TWpCZlREQ2E1TlJCbnhrYTZ1UVhkN2FlV2pWTmc4b2NGeU1TRVdqYmM3UnBlUUtIQm4tc2Qza0ZZUU1HNmtoYnBsb1IzaVM3eE5yTUxGNGdtX0NISS1OUXBFZ9IBrwFBVV95cUxOdWZZb0VWWEhFTTFhMndLcmFjQjJtTngzZkpWZ3dDZ1lQa1hwbVZZVkZidFNwVW1lVW43X1BKdmNNM0U4M0ZLekE5Ul8wb2Y2czEzelI0T3g2S2F0c0hSSUJRRV9pU0M1M2dSQUdDUThwQm9YUzZXaU9UQW5HQ28zb1d6cDI0OEl6N0UxN1QtMl9WcWZVeDZfYmxDLWpCd2ktcE9qYmhuc3dneUQ3RzNv?oc=5",
+      "source": "WOWK 13 News",
+      "published_at_utc": "2026-12-02T21:49:37+00:00",
+      "age_hours": 24.4,
+      "relevance_score": 37,
+      "tags": [
+        "반도체/AI"
+      ],
+      "category": "korea",
+      "needs_verification": true
+    },
+    {
       "title": "US stock market today: Dow Jones, S&P 500, Nasdaq fall – Wall Street forecasts - Beinsure",
       "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOLUtRdGxpbkVEc250THVCMnk1QTlKXzVuQ04yd3U1ZTc0MmExd2NXR0ZlNDNoenlxdTk3dHdOeWx2YTJJc1RvWll0Wm8tVmp0V3NvU09PRmVZWXNDRjExbDdMN0VRWW9KWnoxY2ZiUDhHcEh2R3RBdF9nYi1tWWcxaEd1Zmk0MllSVVlxaTFzOEw3SDJaeVVn?oc=5",
       "source": "Beinsure",
       "published_at_utc": "2026-12-03T16:20:10+00:00",
-      "age_hours": 5.1,
+      "age_hours": 5.9,
       "relevance_score": 29,
+      "tags": [],
+      "category": "us_market",
+      "needs_verification": true
+    },
+    {
+      "title": "Stock Market Today: Dow, S&P 500, Nasdaq Futures Fall as Scott Bessent Touts ‘Unequivocal Success’ in Ira - Benzinga",
+      "url": "https://news.google.com/rss/articles/CBMirAJBVV95cUxOQmliam1VclkzUTlFV05oa1l6YVJ4NE8tZk1mMkhhelNaY0had2lFRDRtVTNtcVpIb0p2OWhmTFRpc202S1Y0R0doRU0xWEhPRk1WQjlibzAtd3RkT0thdUxEQlR1TXhqYnl5bG1oTnMweW96SzZldjRCdVhRSFBOZEZwcFlyZEprY1g4a2pnRndJbEFoZThPbFg2NGk2XzdrYXFOcklXODd1REh1eTFMRm5FaEdRbXRDa09yTHgtSkVaZ185ZXRQSkduRnlzcGFlaE51dkRoU21ZVFcwX3hob1QyRkd3anFiRDFfZDA5Tk5aS1ZybHJOSk1UVjY0cEk2ZC1WNFZtcVhNdk80M2RrTjVjc1hNR2NtM21reUZzalRfbThNdVJmUTFNeFo?oc=5",
+      "source": "Benzinga",
+      "published_at_utc": "2026-12-03T13:37:00+00:00",
+      "age_hours": 8.6,
+      "relevance_score": 28,
+      "tags": [],
+      "category": "us_market",
+      "needs_verification": true
+    },
+    {
+      "title": "Stock Market Today: Live Dow, S&P 500 and Nasdaq, Biggest Movers and What's Driving Stocks - Around Prague",
+      "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1tM3lGWmU3WkQ2M0RQNnJYVkpVU0U3cmFDdk90eXZxYmJvTDZKYXo1WWZuM0NYbWh4QVJqRFN2SUtsNjZSY1c1b0FNckx0dk9qTjJoaDVvTlJTZVJFTHV1VFNucw?oc=5",
+      "source": "Around Prague",
+      "published_at_utc": "2026-12-03T13:32:27+00:00",
+      "age_hours": 8.7,
+      "relevance_score": 28,
       "tags": [],
       "category": "us_market",
       "needs_verification": true
