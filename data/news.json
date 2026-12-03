@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "generated_at_utc": "2026-12-03T21:25:54.564171+00:00",
-  "generated_at_kst": "2026-12-04T06:25:54.564171+09:00",
+  "generated_at_utc": "2026-12-03T21:27:31.902846+00:00",
+  "generated_at_kst": "2026-12-04T06:27:31.902846+09:00",
   "source": "Google News public RSS (headlines/links; not verified article contents)",
   "news_kind": "headline_links_not_ai_analysis",
   "items": [
@@ -70,10 +70,10 @@
     },
     {
       "category": "semiconductor",
-      "title": "Don't Panic Over the AI Sell-Off: 4 Chip Stocks to Buy on the Dip - The Motley Fool",
-      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNQ0pySnhMbTFxcF9va1JxTkFIRjRQa2RKWko4LUNES2VvSG5rX3M0S184cnQ5VS1SclZMN29RaXdyZDIwLTNsY3hBMUhnRVRKZFJvZ0drRW1SWllSV29IalhnRGJ0T1I5dzJfWXBPaGhicUVWUmU1UG5Oa0ZNYUttS2tJUmYzOHN5MTMzZlZWQTgzSklZYXZwamhaajRWLS1fNUctbFVEQWtMZm9oVzJ2dWJZWQ?oc=5",
-      "source": "The Motley Fool",
-      "published_at_utc": "2026-12-02T13:55:02+00:00"
+      "title": "Nvidia Named in Export Probe, Dragging Down AI Stocks; Dow Extends Winning Streak to 7, Philadelphia Semiconductor Index Plunges 2.59% - BigGo Finance",
+      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1BLU5ObmFJZkJPWDItUU9iYmF0YkJyd1NWNDdRdV80R2FnYklOTXZkZTcybHJ4UWMzejRfVm1KZTBxcTFJSEt3VVcwVUlYRE1KMHo2ZTg4cGNBc202VEpiMjJtVWNuSXRybHI0Y3IxUW5vcnJvZUE?oc=5",
+      "source": "BigGo Finance",
+      "published_at_utc": "2026-12-02T22:55:00+00:00"
     },
     {
       "category": "korea",
@@ -84,31 +84,31 @@
     },
     {
       "category": "korea",
-      "title": "[Closing Market] KOSPI Rallies Six Days, Reclaiming 5,500 Level - Businesskorea",
-      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE4xcFNVRmoxcmY1c1lseGd1bjR4VEt4Q1hfZVdhQTVfdHpGcFlRQlJBb2tEWm9RM2g0OER0dG85XzFadUN6ZEluYkQyYW5SWHl1bVFfOEk0dVNTVG16S083ZGlDVkZuSXZYcV9xTGhZZmhjaGZi?oc=5",
-      "source": "Businesskorea",
-      "published_at_utc": "2026-12-03T08:03:38+00:00"
+      "title": "Much of Wall Street rises, but Nvidia’s drop keeps the US stock market in check - WOWK 13 News",
+      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOa3Z5WUdlM3RiR2NTVXBfTEpfdlIyamNqRXNxQTZiNHo2MWFXM2h4eVkycW5KNGtiM01EQWN3OVdQMDJJMzRmeFVLZ2VwVzl6TWpCZlREQ2E1TlJCbnhrYTZ1UVhkN2FlV2pWTmc4b2NGeU1TRVdqYmM3UnBlUUtIQm4tc2Qza0ZZUU1HNmtoYnBsb1IzaVM3eE5yTUxGNGdtX0NISS1OUXBFZ9IBrwFBVV95cUxOdWZZb0VWWEhFTTFhMndLcmFjQjJtTngzZkpWZ3dDZ1lQa1hwbVZZVkZidFNwVW1lVW43X1BKdmNNM0U4M0ZLekE5Ul8wb2Y2czEzelI0T3g2S2F0c0hSSUJRRV9pU0M1M2dSQUdDUThwQm9YUzZXaU9UQW5HQ28zb1d6cDI0OEl6N0UxN1QtMl9WcWZVeDZfYmxDLWpCd2ktcE9qYmhuc3dneUQ3RzNv?oc=5",
+      "source": "WOWK 13 News",
+      "published_at_utc": "2026-12-02T21:49:37+00:00"
     },
     {
       "category": "korea",
-      "title": "Much of Wall Street rises, but Nvidia's drop keeps the US stock market in check - Bozeman Daily Chronicle",
-      "url": "https://news.google.com/rss/articles/CBMiiwJBVV95cUxNQ1lnVDFGQko5RjlXU0h4SzZnZnNLb3N3dHhuS0xvcm42ZVA1ZWI2dC10c1dJelhZZ183Tmd1eC1YVkVQVWNnelZTVS10ajl3eVJhLVdmNmtyYTFyXzhibzNCSDVqb0JYY3dBTGFsQUlhcU9ScEVTUGdOSExtV1dkcEhDSEhHS3NhelVsbUZtbG9BcXNyQUYwMDgzeGZLUl9WVnloMjVGSlFLUU9aV09LbVlqQmVkc3RCQnMzRm5EVlZjY3p6WV80VEdtWTdid3kwOEM2eC1JYnJHUkhZODJjMVVodFA3cThpMlNsZWtuUHF3RUt1VEFhRW5UNHFjSHg4T3NqZFFfZ09CYW8?oc=5",
-      "source": "Bozeman Daily Chronicle",
-      "published_at_utc": "2026-12-02T21:49:00+00:00"
+      "title": "Much of Wall Street rises, but Nvidia's drop keeps the US stock market in check - Idaho State Journal",
+      "url": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxOV1RqMUtqNmJvZkhOZzZxOFA4XzF3VUNud21RdEZhLS1fQ21xWEFZWk5TajZMTHhHNjdFUFZQMlJtNFBpYlV5N0J0ek5Sa2pFSEtGVnE4T2Y2UGFLRFBncUZhOVRwV01rdFdyOW93Z0xiRnI5ZUpqRmZGNkNERGtnLXRucXRkd002REk3Rk5OT0ltakRXeWh0LTd0MENfSGlhbFA2QmxuWVRrVndNVzgxbGN5U3RMeTVjNVVLbnBDYVpjVjlCRklCOEs0dGstZHgzYUlUNGVwM0F6X2drUHpfSTlpZklxZnIxV3pTX0NUTjJSb3FkYl9BLQ?oc=5",
+      "source": "Idaho State Journal",
+      "published_at_utc": "2026-12-02T21:04:29+00:00"
     },
     {
       "category": "korea",
-      "title": "Much of Wall Street rises, but Nvidia's drop helps keep the US stock market mixed - The Herald Journal",
-      "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxQUFFweHJxT1VMSEl0UlFrR0o2UVhfTkpRVnk1N3FFd1ZRaHNENDFWVUFadHdnQm9RTXpHTVY1clNyWVh6MlNpWUhPVE1Kd2xScUdlVEd2Z3g1T1Vqb19oTzFtNWYtNFZRdm1xbklGWkZWbW1DOGlBZmIzbWNtNzNiZmtRakE4VGtjQ1lEZlFxb0Z0T1JzVnJuN2FWQVA0SDVORDdhWVRsNU1SUDVtdTZCeVJFUi1Qcnhwa1IyY2NULVNrY3Q3Q256amtLU2dIU010Q0FydnVnclJ5LVQ5aHlPcU93aw?oc=5",
-      "source": "The Herald Journal",
-      "published_at_utc": "2026-12-02T16:54:15+00:00"
+      "title": "Asian stocks are mixed as the Nvidia inquiry widens in the US - KWKT - FOX 44",
+      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNY3g2Q25QM2h2UGpxTXFhcWVaeWV3eUlkaXNCZTdGak5QUVRIenZzQV9kWVVQTXY1cVh2RFZ3cEpaNUFtLU53RmJ2OWtwQWw0SGpGR2ZxNUt4SUZ1a0hmbXN5QlZMS3dRQjV6enNFYkhoNFpFSk42ZEFqVW9zM2tTUk00NTJLdlhDVEJ4Z0plR24xUXZWSWVhTUYyVldLZTNUN2swZlZ1NDE1QkVoNjln0gG0AUFVX3lxTE9QX29lZmZ6T0Z5dDR2MVVIQzh0VHRoQlBwMHFMSjFEaGtpZ1pzY0xRN2lFMTM0MFNPS0s1QjBrejlSWWloYWI2N2gxbEVoYzViZjg5U0lTS29CeGQtWk5yVHIyOXlvdk5iVjREVFlSd2ViR1RyVjJTc2lhRjhBSE5zdGMteUk4Wmx5c3M2blBMVlhyenduc1A2Vl9wQ3BCVzlHOHZaX21XeGMxMGt0ZmZKVUlPMg?oc=5",
+      "source": "KWKT - FOX 44",
+      "published_at_utc": "2026-12-03T05:25:37+00:00"
     },
     {
       "category": "korea",
-      "title": "[Opening Market] KOSPI Reclaims 5,400 on Institutional Buying - Businesskorea",
-      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1SeFNILUFmWDlNT3hrNi1LcEJtcXI0c1gwZm5KS2llQzRHblFoRndDZTA3aDhzM0Y3V3VpbzM5QnYzZU9seVF0elFBVG9OQURNRG9pTUZsdFN2cHpZdXlJV3VZVWtNS2Q5UkpNaFdzanZfMzBM?oc=5",
-      "source": "Businesskorea",
-      "published_at_utc": "2026-12-03T02:48:35+00:00"
+      "title": "Much of Wall Street rises, but Nvidia's drop keeps the US stock market in check - Oskaloosa Herald",
+      "url": "https://news.google.com/rss/articles/CBMiggJBVV95cUxPUVVXWjZRTmx1WjhkUXpxSzNaVmFFdlVIaXBGMlV3eEE0c3hVcGItUzJEeFBteFBfZ2VfNTVlYmlma0RIWWs5MUR3djZ6cDBIY0NtaVBHQ1BCNFlRWWs4Qm8tMHAtaUFDakNFdTdqdXNDQmxVd3JRaENyaUhZQUR3MTFvaUxYalA5YWxRZ2h2OVlHek43dmxxWE5nZUdJdU14QWdQNmRVeFQ5UU9GVm44R3BKQnVka0tQR2ItTmRETV9yQmxya2FJX2RudmlMUzhjZzJ6NHBqa1F1cmN1V2hQTnp4ZWRzdFVfa0kwWHR2ajQ5M1RUR3N6U2N4eVViN3BZeGc?oc=5",
+      "source": "Oskaloosa Herald",
+      "published_at_utc": "2026-12-02T21:43:30+00:00"
     }
   ],
   "warnings": []

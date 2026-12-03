@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "generated_at_utc": "2026-12-03T21:13:01.857355+00:00",
-  "generated_at_kst": "2026-12-04T06:13:01.857355+09:00",
+  "generated_at_utc": "2026-12-03T21:27:32.933534+00:00",
+  "generated_at_kst": "2026-12-04T06:27:32.933534+09:00",
   "analysis_kind": "rule_based_headline_only_not_ai_not_forecast",
   "method": "48시간 이내 뉴스 제목만 키워드 매칭; 신선도=100-시간*2; 지수 방향 별도 표시",
   "cautions": [
@@ -22,7 +22,7 @@
     },
     {
       "indicator": "원/달러",
-      "change_percent": -0.719,
+      "change_percent": -0.612,
       "reference_direction": "우호적"
     }
   ],
@@ -33,8 +33,8 @@
       "source": "24/7 Wall St.",
       "published_at_utc": "2026-12-03T19:12:00+00:00",
       "category": "semiconductor",
-      "age_hours": 2.0,
-      "freshness_score": 96,
+      "age_hours": 2.3,
+      "freshness_score": 95,
       "headline_tone": "혼재/불명",
       "sectors": [
         "반도체/AI"
@@ -46,8 +46,8 @@
       "source": "Nasdaq",
       "published_at_utc": "2026-12-03T18:12:00+00:00",
       "category": "semiconductor",
-      "age_hours": 3.0,
-      "freshness_score": 94,
+      "age_hours": 3.3,
+      "freshness_score": 93,
       "headline_tone": "혼재/불명",
       "sectors": [
         "반도체/AI"
@@ -59,7 +59,7 @@
       "source": "Beinsure",
       "published_at_utc": "2026-12-03T16:20:10+00:00",
       "category": "us_market",
-      "age_hours": 4.9,
+      "age_hours": 5.1,
       "freshness_score": 90,
       "headline_tone": "부정 표현",
       "sectors": []
@@ -70,7 +70,7 @@
       "source": "Coinpaper",
       "published_at_utc": "2026-12-03T15:19:46+00:00",
       "category": "us_market",
-      "age_hours": 5.9,
+      "age_hours": 6.1,
       "freshness_score": 88,
       "headline_tone": "부정 표현",
       "sectors": [
@@ -83,7 +83,7 @@
       "source": "Chicago Tribune",
       "published_at_utc": "2026-12-03T14:57:52+00:00",
       "category": "korea",
-      "age_hours": 6.3,
+      "age_hours": 6.5,
       "freshness_score": 87,
       "headline_tone": "부정 표현",
       "sectors": [
@@ -96,8 +96,8 @@
       "source": "Benzinga",
       "published_at_utc": "2026-12-03T13:37:00+00:00",
       "category": "us_market",
-      "age_hours": 7.6,
-      "freshness_score": 85,
+      "age_hours": 7.8,
+      "freshness_score": 84,
       "headline_tone": "부정 표현",
       "sectors": []
     },
@@ -107,8 +107,8 @@
       "source": "Around Prague",
       "published_at_utc": "2026-12-03T13:32:27+00:00",
       "category": "us_market",
-      "age_hours": 7.7,
-      "freshness_score": 85,
+      "age_hours": 7.9,
+      "freshness_score": 84,
       "headline_tone": "혼재/불명",
       "sectors": []
     },
@@ -118,8 +118,8 @@
       "source": "Israel Defense",
       "published_at_utc": "2026-12-03T12:03:07+00:00",
       "category": "semiconductor",
-      "age_hours": 9.2,
-      "freshness_score": 82,
+      "age_hours": 9.4,
+      "freshness_score": 81,
       "headline_tone": "혼재/불명",
       "sectors": [
         "반도체/AI",
@@ -132,8 +132,34 @@
       "source": "Yahoo Finance",
       "published_at_utc": "2026-12-03T11:21:50+00:00",
       "category": "semiconductor",
-      "age_hours": 9.9,
+      "age_hours": 10.1,
       "freshness_score": 80,
+      "headline_tone": "혼재/불명",
+      "sectors": [
+        "반도체/AI"
+      ]
+    },
+    {
+      "title": "Asian stocks are mixed as the Nvidia inquiry widens in the US - KWKT - FOX 44",
+      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNY3g2Q25QM2h2UGpxTXFhcWVaeWV3eUlkaXNCZTdGak5QUVRIenZzQV9kWVVQTXY1cVh2RFZ3cEpaNUFtLU53RmJ2OWtwQWw0SGpGR2ZxNUt4SUZ1a0hmbXN5QlZMS3dRQjV6enNFYkhoNFpFSk42ZEFqVW9zM2tTUk00NTJLdlhDVEJ4Z0plR24xUXZWSWVhTUYyVldLZTNUN2swZlZ1NDE1QkVoNjln0gG0AUFVX3lxTE9QX29lZmZ6T0Z5dDR2MVVIQzh0VHRoQlBwMHFMSjFEaGtpZ1pzY0xRN2lFMTM0MFNPS0s1QjBrejlSWWloYWI2N2gxbEVoYzViZjg5U0lTS29CeGQtWk5yVHIyOXlvdk5iVjREVFlSd2ViR1RyVjJTc2lhRjhBSE5zdGMteUk4Wmx5c3M2blBMVlhyenduc1A2Vl9wQ3BCVzlHOHZaX21XeGMxMGt0ZmZKVUlPMg?oc=5",
+      "source": "KWKT - FOX 44",
+      "published_at_utc": "2026-12-03T05:25:37+00:00",
+      "category": "korea",
+      "age_hours": 16.0,
+      "freshness_score": 68,
+      "headline_tone": "혼재/불명",
+      "sectors": [
+        "반도체/AI"
+      ]
+    },
+    {
+      "title": "Nvidia Named in Export Probe, Dragging Down AI Stocks; Dow Extends Winning Streak to 7, Philadelphia Semiconductor Index Plunges 2.59% - BigGo Finance",
+      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1BLU5ObmFJZkJPWDItUU9iYmF0YkJyd1NWNDdRdV80R2FnYklOTXZkZTcybHJ4UWMzejRfVm1KZTBxcTFJSEt3VVcwVUlYRE1KMHo2ZTg4cGNBc202VEpiMjJtVWNuSXRybHI0Y3IxUW5vcnJvZUE?oc=5",
+      "source": "BigGo Finance",
+      "published_at_utc": "2026-12-02T22:55:00+00:00",
+      "category": "semiconductor",
+      "age_hours": 22.5,
+      "freshness_score": 55,
       "headline_tone": "혼재/불명",
       "sectors": [
         "반도체/AI"
@@ -145,22 +171,9 @@
       "source": "Florida Politics",
       "published_at_utc": "2026-12-02T22:41:39+00:00",
       "category": "us_market",
-      "age_hours": 22.5,
-      "freshness_score": 55,
+      "age_hours": 22.8,
+      "freshness_score": 54,
       "headline_tone": "부정 표현",
-      "sectors": [
-        "반도체/AI"
-      ]
-    },
-    {
-      "title": "Nvidia Named in Export Probe, Dragging Down AI Stocks; Dow Extends Winning Streak to 7, Philadelphia Semiconductor Index Plunges 2.59% - BigGo Finance",
-      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1BLU5ObmFJZkJPWDItUU9iYmF0YkJyd1NWNDdRdV80R2FnYklOTXZkZTcybHJ4UWMzejRfVm1KZTBxcTFJSEt3VVcwVUlYRE1KMHo2ZTg4cGNBc202VEpiMjJtVWNuSXRybHI0Y3IxUW5vcnJvZUE?oc=5",
-      "source": "BigGo Finance",
-      "published_at_utc": "2026-12-02T22:55:00+00:00",
-      "category": "semiconductor",
-      "age_hours": 22.3,
-      "freshness_score": 55,
-      "headline_tone": "혼재/불명",
       "sectors": [
         "반도체/AI"
       ]
@@ -171,7 +184,7 @@
       "source": "Oskaloosa Herald",
       "published_at_utc": "2026-12-02T21:43:30+00:00",
       "category": "korea",
-      "age_hours": 23.5,
+      "age_hours": 23.7,
       "freshness_score": 53,
       "headline_tone": "부정 표현",
       "sectors": [
@@ -184,7 +197,7 @@
       "source": "WOWK 13 News",
       "published_at_utc": "2026-12-02T21:49:37+00:00",
       "category": "korea",
-      "age_hours": 23.4,
+      "age_hours": 23.6,
       "freshness_score": 53,
       "headline_tone": "부정 표현",
       "sectors": [
@@ -197,23 +210,12 @@
       "source": "Idaho State Journal",
       "published_at_utc": "2026-12-02T21:04:29+00:00",
       "category": "korea",
-      "age_hours": 24.1,
-      "freshness_score": 52,
+      "age_hours": 24.4,
+      "freshness_score": 51,
       "headline_tone": "부정 표현",
       "sectors": [
         "반도체/AI"
       ]
-    },
-    {
-      "title": "Asian stocks mostly rise after a tech-led rebound on Wall Street - KWKT - FOX 44",
-      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxORUN1LVlxVEFMS3l6eEVlVjlWSnZmU19INHVDRXRQbjU4UkJqT2RXV18yOWVoeXRUbXdBZzBWMTQteXRzY3d6dG5DeG80OFRSVUFaRXc5d0t5WG9TS2hZeGpyXzlfMmdpa3l5cGxTS3AxWEpLQlRFWnJvcUlHYXI5Nkt2RXNOa1dBdG1GTHpLeVptRkM4QTlNeUUxNkE2TUQybHpaQzRrSVY1NWNjelVvc3JuTdIBuAFBVV95cUxPNU9WM3JjcHlUdDA3ZF81QWEwV0dzTHBCZlhkeUJhWDQ1Z1BTN216N3FvVkpDSHRSemxVcVEtQlJJcmNxczhkTEVvNHBVWW9KNWtIcGg4OUFTcDAxU3pSRUhJTUFzV1RPaDJsNl9Fd0ZqNC1WSHk3LXNJaXRxWGRLRUZXYVppT1hJY0Jib05hNUZFbXJTQUo4VlVHSHppdXoySGZCMGk5d1lScFUtOEJ3ZjZDaDZjX1dh?oc=5",
-      "source": "KWKT - FOX 44",
-      "published_at_utc": "2026-12-02T04:33:18+00:00",
-      "category": "korea",
-      "age_hours": 40.7,
-      "freshness_score": 19,
-      "headline_tone": "긍정 표현",
-      "sectors": []
     }
   ]
 }
