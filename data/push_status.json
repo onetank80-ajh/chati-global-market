@@ -1,6 +1,6 @@
 {
-  "last_sent_date_kst": "2026-11-16",
-  "last_sent_at_kst": "2026-11-16T07:30:00.729589+09:00",
-  "status_recorded_at_kst": "2026-11-16T07:30:00.820089+09:00",
+  "last_sent_date_kst": "2026-12-04",
+  "last_sent_at_kst": "2026-12-04T07:30:00.160325+09:00",
+  "status_recorded_at_kst": "2026-12-04T07:30:00.243686+09:00",
   "note": "ntfy HTTP success; device receipt not independently verified"
 }
