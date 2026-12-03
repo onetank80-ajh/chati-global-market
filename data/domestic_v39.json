@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "generated_at_utc": "2026-12-02T04:25:02.853001+00:00",
-  "generated_at_kst": "2026-12-02T13:25:02.853001+09:00",
+  "generated_at_utc": "2026-12-03T08:59:17.175093+00:00",
+  "generated_at_kst": "2026-12-03T17:59:17.175093+09:00",
   "data_kind": "daily_close_snapshot_not_live",
   "source": "Yahoo Finance via yfinance (unofficial, may be delayed)",
   "markets": {
@@ -9,41 +9,41 @@
       "symbol": "^KS11",
       "name": "코스피",
       "status": "ok",
-      "market_date": "2026-12-02",
-      "close": 5359.43,
-      "previous_close": 5284.58,
-      "change_percent": 1.416,
-      "volume": 203188
+      "market_date": "2026-12-03",
+      "close": 5518.27,
+      "previous_close": 5348.86,
+      "change_percent": 3.167,
+      "volume": 262631
     },
     "kosdaq": {
       "symbol": "^KQ11",
       "name": "코스닥",
       "status": "ok",
-      "market_date": "2026-12-02",
-      "close": 737.2,
-      "previous_close": 731.72,
-      "change_percent": 0.749,
-      "volume": 409332
+      "market_date": "2026-12-03",
+      "close": 756.13,
+      "previous_close": 732.2,
+      "change_percent": 3.268,
+      "volume": 624337
     },
     "samsung": {
       "symbol": "005930.KS",
       "name": "삼성전자",
       "status": "ok",
-      "market_date": "2026-12-02",
-      "close": 195700.0,
-      "previous_close": 193200.0,
-      "change_percent": 1.294,
-      "volume": 11026662
+      "market_date": "2026-12-03",
+      "close": 201000.0,
+      "previous_close": 195500.0,
+      "change_percent": 2.813,
+      "volume": 14890583
     },
     "skhynix": {
       "symbol": "000660.KS",
       "name": "SK하이닉스",
       "status": "ok",
-      "market_date": "2026-12-02",
-      "close": 1303000.0,
-      "previous_close": 1260000.0,
-      "change_percent": 3.413,
-      "volume": 2522847
+      "market_date": "2026-12-03",
+      "close": 1337000.0,
+      "previous_close": 1291000.0,
+      "change_percent": 3.563,
+      "volume": 3477442
     }
   }
 }
