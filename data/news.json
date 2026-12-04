@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "generated_at_utc": "2026-12-04T10:58:45.147460+00:00",
-  "generated_at_kst": "2026-12-04T19:58:45.147460+09:00",
+  "generated_at_utc": "2026-12-04T10:59:29.432389+00:00",
+  "generated_at_kst": "2026-12-04T19:59:29.432389+09:00",
   "source": "Google News public RSS (headlines/links; not verified article contents)",
   "news_kind": "headline_links_not_ai_analysis",
   "items": [
@@ -49,17 +49,17 @@
     },
     {
       "category": "semiconductor",
-      "title": "Taiwan Semiconductor Is Up 24% This Year. Can TSM Stock Hit Wall Street's $590 Target by 2028? - 24/7 Wall St.",
-      "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPbW1CalpqdEZzaXRZRUR5b3kyUmNGc0xjZWU3eEs5cXZURmY4TWg5X29pc0J0U1dTSUx6REpBX3hPb09DaVh1S3RXbDg3US13YnkxRUxKamRzSVpCN1BVaTFNRldHQTBMTTZISVNiWGN3QllpWHd1U0dBdWZaSjNYSkNZVGNiMG9QcDlLemlKMEtMYXd2WXBfLUZRcTMzbHpwQ09QZlVjWXFrQWtMUE9KZk5MdDBBUXViVUNXaEkzbFF3U2ozZDFLRFZBeXJoQQ?oc=5",
-      "source": "24/7 Wall St.",
-      "published_at_utc": "2026-12-03T19:12:00+00:00"
-    },
-    {
-      "category": "semiconductor",
       "title": "TSMC Stocks Slide 2.62% as China Curbs and Nvidia Scrutiny Rattle Chips - Yahoo Finance",
       "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNNUM3NkE1d3hxRE9TREdoN19XakxtMi1ZOU1MdjMxV091eEhtbTJGeGFwMmRtYlpDZ05IaUtJZmxKSm1Va3ZGV2FTUDhueXRYeF9LWXlZUlNIQm16WmxJN0YtZGFzdE1UWTdqWDMzNU9WU010N1o4RDUxMWJhTjNFYlcwcEtPOW52alNTSWtsQXQ?oc=5",
       "source": "Yahoo Finance",
       "published_at_utc": "2026-12-03T11:21:50+00:00"
+    },
+    {
+      "category": "semiconductor",
+      "title": "Taiwan Semiconductor Is Up 24% This Year. Can TSM Stock Hit Wall Street's $590 Target by 2028? - 24/7 Wall St.",
+      "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPbW1CalpqdEZzaXRZRUR5b3kyUmNGc0xjZWU3eEs5cXZURmY4TWg5X29pc0J0U1dTSUx6REpBX3hPb09DaVh1S3RXbDg3US13YnkxRUxKamRzSVpCN1BVaTFNRldHQTBMTTZISVNiWGN3QllpWHd1U0dBdWZaSjNYSkNZVGNiMG9QcDlLemlKMEtMYXd2WXBfLUZRcTMzbHpwQ09QZlVjWXFrQWtMUE9KZk5MdDBBUXViVUNXaEkzbFF3U2ozZDFLRFZBeXJoQQ?oc=5",
+      "source": "24/7 Wall St.",
+      "published_at_utc": "2026-12-03T19:12:00+00:00"
     },
     {
       "category": "semiconductor",
@@ -70,10 +70,10 @@
     },
     {
       "category": "semiconductor",
-      "title": "Nvidia leads chip stocks lower after a $2 trillion rebound as Washington scrutiny builds: AlphaCheck - Yahoo Finance",
-      "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxNQTVzaElxY1FPM281bHdkTGxiOV9VZG5IYjdyZ2RvSGRYVW1RZnZqTmI1ck5vWTJCaHNSaXNjaEdqU0FqMWxCOHlCMzhOZ1FWYUhZcHJ5ZDlpam1vQlhOcDI3OVRlQnEzanhBWU1KSFhWRU1uOUdlOVRORDc0LUxFMTRJYVU2cjIwVEdDQkFJdWVpTS1mVmtiTlN3X0VzVjg3T09CUEVGVFR3TFpDbS1rWS15QXFIQm5kSjYzSFdnMWFDZVp4Tkx5a0dEUHV2UngzS1NKLTVadmFLdFdVV0JGZDVUWFdMREh4WDRr?oc=5",
-      "source": "Yahoo Finance",
-      "published_at_utc": "2026-12-02T14:43:28+00:00"
+      "title": "This Super Semiconductor Stock Is Obliterating Nvidia in 2026, and It Could Soar Further in 2027 - The Globe and Mail",
+      "url": "https://news.google.com/rss/articles/CBMiiwJBVV95cUxPVzIyZjVtcGI2cEw3SWc1LWxXSzZTUlhVRDdzdE15LURxdWRHUWh4V25Sc0dqck92blhDd3lSTzZZYjZITnZCTVh1bTl2RlpKWmJ6TERuako1UmFCYzlndjRxOEJpekltR0hDUXhZZG1fNUpTb3ZtR0d5M0FrTXMtbDNGWGtEU2ZxcW50UWxveFRoaUVhbXd3MmhONDJ2amZPUm05QkNuajNMdW14N1p1T2ZzN2V2U2lwNXQtMURwNXBhMFVxbkJMa0JJcG1SckhSTExWNVRIM2hfaE1QSXVBQzhsSjhYTDhQdXFOemc3MWlOai1BTFkwckNCT0kyUHd3SUxTaUc3ZDU5aFE?oc=5",
+      "source": "The Globe and Mail",
+      "published_at_utc": "2026-12-03T11:06:50+00:00"
     },
     {
       "category": "korea",

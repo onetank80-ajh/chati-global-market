@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "generated_at_utc": "2026-12-04T10:49:48.249800+00:00",
-  "generated_at_kst": "2026-12-04T19:49:48.249800+09:00",
+  "generated_at_utc": "2026-12-04T10:59:30.342258+00:00",
+  "generated_at_kst": "2026-12-04T19:59:30.342258+09:00",
   "analysis_kind": "rule_based_headline_only_not_ai_not_forecast",
   "method": "48시간 이내 뉴스 제목만 키워드 매칭; 신선도=100-시간*2; 지수 방향 별도 표시",
   "cautions": [
@@ -22,7 +22,7 @@
     },
     {
       "indicator": "원/달러",
-      "change_percent": -0.237,
+      "change_percent": -0.287,
       "reference_direction": "우호적"
     }
   ],
@@ -33,8 +33,8 @@
       "source": "Benzinga",
       "published_at_utc": "2026-12-04T09:41:00+00:00",
       "category": "us_market",
-      "age_hours": 1.1,
-      "freshness_score": 98,
+      "age_hours": 1.3,
+      "freshness_score": 97,
       "headline_tone": "부정 표현",
       "sectors": []
     },
@@ -44,8 +44,8 @@
       "source": "Yahoo Finance",
       "published_at_utc": "2026-12-04T09:42:35+00:00",
       "category": "us_market",
-      "age_hours": 1.1,
-      "freshness_score": 98,
+      "age_hours": 1.3,
+      "freshness_score": 97,
       "headline_tone": "부정 표현",
       "sectors": [
         "반도체/AI"
@@ -57,8 +57,8 @@
       "source": "Businesskorea",
       "published_at_utc": "2026-12-04T09:04:53+00:00",
       "category": "korea",
-      "age_hours": 1.7,
-      "freshness_score": 97,
+      "age_hours": 1.9,
+      "freshness_score": 96,
       "headline_tone": "혼재/불명",
       "sectors": [
         "반도체/AI"
@@ -70,8 +70,8 @@
       "source": "BigGo Finance",
       "published_at_utc": "2026-12-04T08:35:00+00:00",
       "category": "semiconductor",
-      "age_hours": 2.2,
-      "freshness_score": 96,
+      "age_hours": 2.4,
+      "freshness_score": 95,
       "headline_tone": "혼재/불명",
       "sectors": [
         "반도체/AI"
@@ -83,7 +83,7 @@
       "source": "The New Indian Express",
       "published_at_utc": "2026-12-04T07:33:33+00:00",
       "category": "korea",
-      "age_hours": 3.3,
+      "age_hours": 3.4,
       "freshness_score": 93,
       "headline_tone": "부정 표현",
       "sectors": []
@@ -94,7 +94,7 @@
       "source": "TradingView",
       "published_at_utc": "2026-12-04T04:51:00+00:00",
       "category": "us_market",
-      "age_hours": 6.0,
+      "age_hours": 6.1,
       "freshness_score": 88,
       "headline_tone": "혼재/불명",
       "sectors": []
@@ -105,21 +105,8 @@
       "source": "Reuters",
       "published_at_utc": "2026-12-04T00:07:42+00:00",
       "category": "us_market",
-      "age_hours": 10.7,
-      "freshness_score": 79,
-      "headline_tone": "혼재/불명",
-      "sectors": [
-        "반도체/AI"
-      ]
-    },
-    {
-      "title": "3 Non U.S. AI Chip Stocks Investors May Watch As Nvidia Pressure Spreads - Yahoo Finance",
-      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNYmE0U3g0ZHRVcklXYld4cE13MUp1emNuTmh1c0w0T2ZOeUI1SHM5VUd4NkFHZTdBSmhYMWd0SEJ2SlBzQXo2cUxlbV9iUEZ2Qzd3RVJHZ09jX1NHLXhKWXhGck41WDFtYkZ6SWpFZHBmVm5ueGd6TEpseDAzbEFzbXZYRFl5Zw?oc=5",
-      "source": "Yahoo Finance",
-      "published_at_utc": "2026-12-03T19:07:53+00:00",
-      "category": "semiconductor",
-      "age_hours": 15.7,
-      "freshness_score": 69,
+      "age_hours": 10.9,
+      "freshness_score": 78,
       "headline_tone": "혼재/불명",
       "sectors": [
         "반도체/AI"
@@ -131,8 +118,8 @@
       "source": "24/7 Wall St.",
       "published_at_utc": "2026-12-03T19:12:00+00:00",
       "category": "semiconductor",
-      "age_hours": 15.6,
-      "freshness_score": 69,
+      "age_hours": 15.8,
+      "freshness_score": 68,
       "headline_tone": "혼재/불명",
       "sectors": [
         "반도체/AI"
@@ -144,7 +131,7 @@
       "source": "The Motley Fool",
       "published_at_utc": "2026-12-03T17:52:17+00:00",
       "category": "semiconductor",
-      "age_hours": 17.0,
+      "age_hours": 17.1,
       "freshness_score": 66,
       "headline_tone": "혼재/불명",
       "sectors": [
@@ -157,7 +144,7 @@
       "source": "Beinsure",
       "published_at_utc": "2026-12-03T17:50:10+00:00",
       "category": "us_market",
-      "age_hours": 17.0,
+      "age_hours": 17.2,
       "freshness_score": 66,
       "headline_tone": "부정 표현",
       "sectors": []
@@ -168,9 +155,22 @@
       "source": "Chicago Tribune",
       "published_at_utc": "2026-12-03T14:57:52+00:00",
       "category": "korea",
-      "age_hours": 19.9,
+      "age_hours": 20.0,
       "freshness_score": 60,
       "headline_tone": "부정 표현",
+      "sectors": [
+        "반도체/AI"
+      ]
+    },
+    {
+      "title": "TSMC Stocks Slide 2.62% as China Curbs and Nvidia Scrutiny Rattle Chips - Yahoo Finance",
+      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNNUM3NkE1d3hxRE9TREdoN19XakxtMi1ZOU1MdjMxV091eEhtbTJGeGFwMmRtYlpDZ05IaUtJZmxKSm1Va3ZGV2FTUDhueXRYeF9LWXlZUlNIQm16WmxJN0YtZGFzdE1UWTdqWDMzNU9WU010N1o4RDUxMWJhTjNFYlcwcEtPOW52alNTSWtsQXQ?oc=5",
+      "source": "Yahoo Finance",
+      "published_at_utc": "2026-12-03T11:21:50+00:00",
+      "category": "semiconductor",
+      "age_hours": 23.6,
+      "freshness_score": 53,
+      "headline_tone": "혼재/불명",
       "sectors": [
         "반도체/AI"
       ]
@@ -181,34 +181,34 @@
       "source": "The Globe and Mail",
       "published_at_utc": "2026-12-03T11:06:50+00:00",
       "category": "semiconductor",
-      "age_hours": 23.7,
-      "freshness_score": 53,
+      "age_hours": 23.9,
+      "freshness_score": 52,
       "headline_tone": "혼재/불명",
       "sectors": [
         "반도체/AI"
       ]
     },
     {
-      "title": "Much of Wall Street rises, but Nvidia's drop keeps the US stock market in check - thecanadianpressnews.ca",
-      "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxOM2lyTkdLakhvcFQyTDlqN0p2bnZLWWJ4c2pYWWk2X0NpQnptanZzM3pEUm8yWk1uRS15LUd0OFlrSkw3Rk9CWFFRa3VHLW9DU0pzOC03Nm1SeFdybFB6SXJCRS1aQ1pKNkRfSjE0bVdlM3JCM09DU2c1aHYxVWZVUDhNQlJHRzJrX0Fxd1ZQTmpKc2g2bzFxVm1MZ091RW93cHdFREROM1pKM214UUxXRS13LUxzREU1ekJSS19nOGhNNTBpeVFDNFl3X0JJdzJzMndwbUY2S0JkN0lTTzZGdzdHbGUyc0tUekstNjRB?oc=5",
-      "source": "thecanadianpressnews.ca",
-      "published_at_utc": "2026-12-02T21:09:13+00:00",
+      "title": "Much of Wall Street rises, but Nvidia's drop keeps the US stock market in check - Bozeman Daily Chronicle",
+      "url": "https://news.google.com/rss/articles/CBMiiwJBVV95cUxNQ1lnVDFGQko5RjlXU0h4SzZnZnNLb3N3dHhuS0xvcm42ZVA1ZWI2dC10c1dJelhZZ183Tmd1eC1YVkVQVWNnelZTVS10ajl3eVJhLVdmNmtyYTFyXzhibzNCSDVqb0JYY3dBTGFsQUlhcU9ScEVTUGdOSExtV1dkcEhDSEhHS3NhelVsbUZtbG9BcXNyQUYwMDgzeGZLUl9WVnloMjVGSlFLUU9aV09LbVlqQmVkc3RCQnMzRm5EVlZjY3p6WV80VEdtWTdid3kwOEM2eC1JYnJHUkhZODJjMVVodFA3cThpMlNsZWtuUHF3RUt1VEFhRW5UNHFjSHg4T3NqZFFfZ09CYW8?oc=5",
+      "source": "Bozeman Daily Chronicle",
+      "published_at_utc": "2026-12-02T21:49:00+00:00",
       "category": "korea",
-      "age_hours": 37.7,
-      "freshness_score": 25,
+      "age_hours": 37.2,
+      "freshness_score": 26,
       "headline_tone": "부정 표현",
       "sectors": [
         "반도체/AI"
       ]
     },
     {
-      "title": "Much of Wall Street rises, but Nvidia's drop keeps the US stock market in check - Idaho State Journal",
-      "url": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxOV1RqMUtqNmJvZkhOZzZxOFA4XzF3VUNud21RdEZhLS1fQ21xWEFZWk5TajZMTHhHNjdFUFZQMlJtNFBpYlV5N0J0ek5Sa2pFSEtGVnE4T2Y2UGFLRFBncUZhOVRwV01rdFdyOW93Z0xiRnI5ZUpqRmZGNkNERGtnLXRucXRkd002REk3Rk5OT0ltakRXeWh0LTd0MENfSGlhbFA2QmxuWVRrVndNVzgxbGN5U3RMeTVjNVVLbnBDYVpjVjlCRklCOEs0dGstZHgzYUlUNGVwM0F6X2drUHpfSTlpZklxZnIxV3pTX0NUTjJSb3FkYl9BLQ?oc=5",
-      "source": "Idaho State Journal",
-      "published_at_utc": "2026-12-02T21:04:29+00:00",
+      "title": "Much of Wall Street rises, but Nvidia's drop keeps the US stock market in check - Oskaloosa Herald",
+      "url": "https://news.google.com/rss/articles/CBMiggJBVV95cUxPUVVXWjZRTmx1WjhkUXpxSzNaVmFFdlVIaXBGMlV3eEE0c3hVcGItUzJEeFBteFBfZ2VfNTVlYmlma0RIWWs5MUR3djZ6cDBIY0NtaVBHQ1BCNFlRWWs4Qm8tMHAtaUFDakNFdTdqdXNDQmxVd3JRaENyaUhZQUR3MTFvaUxYalA5YWxRZ2h2OVlHek43dmxxWE5nZUdJdU14QWdQNmRVeFQ5UU9GVm44R3BKQnVka0tQR2ItTmRETV9yQmxya2FJX2RudmlMUzhjZzJ6NHBqa1F1cmN1V2hQTnp4ZWRzdFVfa0kwWHR2ajQ5M1RUR3N6U2N4eVViN3BZeGc?oc=5",
+      "source": "Oskaloosa Herald",
+      "published_at_utc": "2026-12-02T21:43:30+00:00",
       "category": "korea",
-      "age_hours": 37.8,
-      "freshness_score": 24,
+      "age_hours": 37.3,
+      "freshness_score": 25,
       "headline_tone": "부정 표현",
       "sectors": [
         "반도체/AI"
