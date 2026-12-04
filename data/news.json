@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "generated_at_utc": "2026-12-04T10:45:10.012516+00:00",
-  "generated_at_kst": "2026-12-04T19:45:10.012516+09:00",
+  "generated_at_utc": "2026-12-04T10:49:47.121805+00:00",
+  "generated_at_kst": "2026-12-04T19:49:47.121805+09:00",
   "source": "Google News public RSS (headlines/links; not verified article contents)",
   "news_kind": "headline_links_not_ai_analysis",
   "items": [
@@ -56,10 +56,10 @@
     },
     {
       "category": "semiconductor",
-      "title": "TSMC Stocks Slide 2.62% as China Curbs and Nvidia Scrutiny Rattle Chips - Yahoo Finance",
-      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNNUM3NkE1d3hxRE9TREdoN19XakxtMi1ZOU1MdjMxV091eEhtbTJGeGFwMmRtYlpDZ05IaUtJZmxKSm1Va3ZGV2FTUDhueXRYeF9LWXlZUlNIQm16WmxJN0YtZGFzdE1UWTdqWDMzNU9WU010N1o4RDUxMWJhTjNFYlcwcEtPOW52alNTSWtsQXQ?oc=5",
+      "title": "3 Non U.S. AI Chip Stocks Investors May Watch As Nvidia Pressure Spreads - Yahoo Finance",
+      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNYmE0U3g0ZHRVcklXYld4cE13MUp1emNuTmh1c0w0T2ZOeUI1SHM5VUd4NkFHZTdBSmhYMWd0SEJ2SlBzQXo2cUxlbV9iUEZ2Qzd3RVJHZ09jX1NHLXhKWXhGck41WDFtYkZ6SWpFZHBmVm5ueGd6TEpseDAzbEFzbXZYRFl5Zw?oc=5",
       "source": "Yahoo Finance",
-      "published_at_utc": "2026-12-03T11:21:50+00:00"
+      "published_at_utc": "2026-12-03T19:07:53+00:00"
     },
     {
       "category": "semiconductor",
@@ -98,17 +98,17 @@
     },
     {
       "category": "korea",
+      "title": "Asian shares fall after US stocks zigzag, while bitcoin tumbles to a 2-year low - The New Indian Express",
+      "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOM2N3SlFucE5ZOXN6X3RKWm1oYzdtaU5FRWJhVFBqbldYU2poWjczSkJRUG9HT1JYblN2dmJKdTVTTi1acGw3alVDd0ktRjRVVjhXZmt4RHlIWmN3OGdzX2owcm1ac1dNUFhFMk5BRERxWnFoeFBwcTV1d01RWDZLR1o5SXQ2dEFSUXowMjkzcUVzVnU5MmZ4RHlkWU1fTHY4Z1czS0MxSG5Hc0tqdlV4V0VvTUJ3SVlVSG1LVWdEOFR1Z3FvSmNFdlRjUFDSAdoBQVVfeXFMTlZ3bDYxWWtSdXlJWVR5UmExSE1jVFN2X1ltMkhmdEx5R2tvZ04xMVdyOWdJYmlDYWFPQ2drQ1RmQXRuVG1uOVpUQmw4R0hCN1FyRXBWeXl2M2NWMFB1aENXX3BZamc3QWNSaXlYYzVXZXhDSUpNSXE1RDV3RmpxUGktb2FoRWwteE5yQUwzakFyYTdxNUw5SURNQkFmaEFMYjlhZG8ybm8tTmVsT2ZKY2s1UkVVd3Z5Ujg4RTN5MFVhaEZ6VF9vQ011Tmt5VmhOVTc3VGNmLWJJV1E?oc=5",
+      "source": "The New Indian Express",
+      "published_at_utc": "2026-12-04T07:33:33+00:00"
+    },
+    {
+      "category": "korea",
       "title": "Much of Wall Street rises, but Nvidia's drop keeps the US stock market in check - thecanadianpressnews.ca",
       "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxOM2lyTkdLakhvcFQyTDlqN0p2bnZLWWJ4c2pYWWk2X0NpQnptanZzM3pEUm8yWk1uRS15LUd0OFlrSkw3Rk9CWFFRa3VHLW9DU0pzOC03Nm1SeFdybFB6SXJCRS1aQ1pKNkRfSjE0bVdlM3JCM09DU2c1aHYxVWZVUDhNQlJHRzJrX0Fxd1ZQTmpKc2g2bzFxVm1MZ091RW93cHdFREROM1pKM214UUxXRS13LUxzREU1ekJSS19nOGhNNTBpeVFDNFl3X0JJdzJzMndwbUY2S0JkN0lTTzZGdzdHbGUyc0tUekstNjRB?oc=5",
       "source": "thecanadianpressnews.ca",
       "published_at_utc": "2026-12-02T21:09:13+00:00"
-    },
-    {
-      "category": "korea",
-      "title": "[Opening Market] KOSPI Tops 5,680 on Semiconductor Rally - Businesskorea",
-      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE45bkRwZ1hTNHYxU19DajJsMmxvVVMxOFJ5a3ljUzNqS3U1QW9OUHFOMmZOelZaWEFUam8yak1RZEhyQVBNMVZHMEhCeHlzRnhsdjA5bjZKdjRBQ2p1SVRKOW1pYmk3MVBZWDFlMEJiX3UtSzJ5?oc=5",
-      "source": "Businesskorea",
-      "published_at_utc": "2026-12-04T05:28:00+00:00"
     }
   ],
   "warnings": []
