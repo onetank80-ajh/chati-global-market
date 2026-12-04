@@ -1,14 +1,14 @@
 {
   "schema_version": 1,
-  "generated_at_kst": "2026-12-04T19:59:25.598563+09:00",
+  "generated_at_kst": "2026-12-04T20:36:40.224823+09:00",
   "analysis_kind": "rule_based_not_ai",
-  "market_snapshot_at": "2026-12-04T19:59:25.465230+09:00",
-  "news_snapshot_at": "2026-12-04T19:58:45.147460+09:00",
-  "market_snapshot_age_hours": 0.0,
+  "market_snapshot_at": "2026-12-04T20:17:54.161255+09:00",
+  "news_snapshot_at": "2026-12-04T19:59:29.432389+09:00",
+  "market_snapshot_age_hours": 0.31,
   "market_snapshot_fresh": true,
   "scheduled_briefing_at_kst": "2026-12-04T06:30:00+09:00",
-  "briefing_delay_minutes": 809.4,
-  "briefing_deadline_delay_minutes": 749.4,
+  "briefing_delay_minutes": 846.7,
+  "briefing_deadline_delay_minutes": 786.7,
   "briefing_late_over_10min": true,
   "briefing_deadline_at_kst": "2026-12-04T07:30:00+09:00",
   "briefing_missed_0730_deadline": true,
@@ -27,7 +27,7 @@
     },
     {
       "name": "원/달러",
-      "change_percent": -0.287,
+      "change_percent": -0.327,
       "market_date": "2026-12-04",
       "meaning": "원화 강세 방향"
     }
@@ -93,16 +93,16 @@
       "published_at_utc": "2026-12-03T17:52:17+00:00"
     },
     {
-      "title": "Taiwan Semiconductor Is Up 24% This Year. Can TSM Stock Hit Wall Street's $590 Target by 2028? - 24/7 Wall St.",
-      "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPbW1CalpqdEZzaXRZRUR5b3kyUmNGc0xjZWU3eEs5cXZURmY4TWg5X29pc0J0U1dTSUx6REpBX3hPb09DaVh1S3RXbDg3US13YnkxRUxKamRzSVpCN1BVaTFNRldHQTBMTTZISVNiWGN3QllpWHd1U0dBdWZaSjNYSkNZVGNiMG9QcDlLemlKMEtMYXd2WXBfLUZRcTMzbHpwQ09QZlVjWXFrQWtMUE9KZk5MdDBBUXViVUNXaEkzbFF3U2ozZDFLRFZBeXJoQQ?oc=5",
-      "source": "24/7 Wall St.",
-      "published_at_utc": "2026-12-03T19:12:00+00:00"
-    },
-    {
       "title": "TSMC Stocks Slide 2.62% as China Curbs and Nvidia Scrutiny Rattle Chips - Yahoo Finance",
       "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNNUM3NkE1d3hxRE9TREdoN19XakxtMi1ZOU1MdjMxV091eEhtbTJGeGFwMmRtYlpDZ05IaUtJZmxKSm1Va3ZGV2FTUDhueXRYeF9LWXlZUlNIQm16WmxJN0YtZGFzdE1UWTdqWDMzNU9WU010N1o4RDUxMWJhTjNFYlcwcEtPOW52alNTSWtsQXQ?oc=5",
       "source": "Yahoo Finance",
       "published_at_utc": "2026-12-03T11:21:50+00:00"
+    },
+    {
+      "title": "Taiwan Semiconductor Is Up 24% This Year. Can TSM Stock Hit Wall Street's $590 Target by 2028? - 24/7 Wall St.",
+      "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPbW1CalpqdEZzaXRZRUR5b3kyUmNGc0xjZWU3eEs5cXZURmY4TWg5X29pc0J0U1dTSUx6REpBX3hPb09DaVh1S3RXbDg3US13YnkxRUxKamRzSVpCN1BVaTFNRldHQTBMTTZISVNiWGN3QllpWHd1U0dBdWZaSjNYSkNZVGNiMG9QcDlLemlKMEtMYXd2WXBfLUZRcTMzbHpwQ09QZlVjWXFrQWtMUE9KZk5MdDBBUXViVUNXaEkzbFF3U2ozZDFLRFZBeXJoQQ?oc=5",
+      "source": "24/7 Wall St.",
+      "published_at_utc": "2026-12-03T19:12:00+00:00"
     }
   ],
   "news_snapshot_fresh": true,
