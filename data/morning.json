@@ -1,14 +1,14 @@
 {
   "schema_version": 1,
-  "generated_at_kst": "2026-12-04T19:45:05.298745+09:00",
+  "generated_at_kst": "2026-12-04T19:49:43.234878+09:00",
   "analysis_kind": "rule_based_not_ai",
-  "market_snapshot_at": "2026-12-04T19:45:05.140282+09:00",
-  "news_snapshot_at": "2026-12-04T06:27:31.902846+09:00",
+  "market_snapshot_at": "2026-12-04T19:49:43.086270+09:00",
+  "news_snapshot_at": "2026-12-04T19:45:10.012516+09:00",
   "market_snapshot_age_hours": 0.0,
   "market_snapshot_fresh": true,
   "scheduled_briefing_at_kst": "2026-12-04T06:30:00+09:00",
-  "briefing_delay_minutes": 795.1,
-  "briefing_deadline_delay_minutes": 735.1,
+  "briefing_delay_minutes": 799.7,
+  "briefing_deadline_delay_minutes": 739.7,
   "briefing_late_over_10min": true,
   "briefing_deadline_at_kst": "2026-12-04T07:30:00+09:00",
   "briefing_missed_0730_deadline": true,
@@ -27,7 +27,7 @@
     },
     {
       "name": "원/달러",
-      "change_percent": -0.232,
+      "change_percent": -0.237,
       "market_date": "2026-12-04",
       "meaning": "원화 강세 방향"
     }
@@ -57,40 +57,40 @@
   ],
   "headlines": [
     {
+      "title": "Wall Street ends mixed after US senators grill Nvidia CEO - Reuters",
+      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPMUdXMmhMdklhMnpqbnM2X0JpRnhmZlVSSmNaczZzUy1Kb1A0Q0FWTFNsbGxaSFMxWk9PcXROV2dyWFQ3Y1NKaEk2akFlWFZXZmN6dTZ0MWw5V19vaEVrSkYwNkFiQnY2LVk4RmNyZE9Od2J2R3ZsZk9MdHA2cDlkcUFWQWd5a2FwS2hJRlU3RHFkVVJfQWN2NDZqYm1fZ0FFOURJVXFB?oc=5",
+      "source": "Reuters",
+      "published_at_utc": "2026-12-04T00:07:42+00:00"
+    },
+    {
+      "title": "US Stock Futures Fall as OpenAI Revenue Concerns and Bitcoin Sell-Off Weigh on Markets Ahead of Jobs Report: Dow Jones, S&P, Nasdaq, Wall Street - Yahoo Finance",
+      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPZkdCb2lwVW1OV0xZbzg4aEJpWVpURXNKTFE1bk0zcE5PMEMyUzlNbE1USm5YOXZ1aHUyYzBHckN6QVk5YnlXd3VkV194ZHF2LXd1akp4Zkk4aWR1ejYwVXNaemdkUllWRDhvdk5acjlqaVVQdTFUUDRkMDNVNUN1bUU4X3pjSElFUkFzUlhXdVcxOEtRdm81TA?oc=5",
+      "source": "Yahoo Finance",
+      "published_at_utc": "2026-12-04T09:42:35+00:00"
+    },
+    {
+      "title": "Stock Market Today: Dow Jones, S&P 500 Futures Fall as Trump Calls for Lower Interest Rates Ahead of Nove - Benzinga",
+      "url": "https://news.google.com/rss/articles/CBMipAJBVV95cUxPcnl4akJ4eHZ4VXRNQ05wRHE0amdVbG8yTjROVjhNcUdhdUk5QXllcm1OR2FBRnA1cHNxbE1IT0tTTmJIeXY1RHI0WGtTQi03RTY2N1doRDZGV01BZ2hSYkd2SlpRR0hkRHhNekxrTXg5WUxNeFBpQzZPb1ZIOVk3OEF0a2lNQmVTYzVqRC1MQlo3QU9DSXVwQnRqeXJ1eV8zdzVMR2NOXzlqYzk1dzZPdHh1VXo0R3lKQ3A1QTJsN3ZrakZrYWtVM2JnZHJ0UjJVSkNUdGdCZFFNejA4UnR3ZHRFMDNTTkg1ZFBIcnlYWkpTcEV6azY1TE91ZFhqdHNZRjcydEY3aEtycWdUVXlZTXpXLVgydGl3Q0pJeUtTTUxKUTVJ?oc=5",
+      "source": "Benzinga",
+      "published_at_utc": "2026-12-04T09:41:00+00:00"
+    },
+    {
       "title": "US stock market today: Dow Jones, S&P 500, Nasdaq fall – Wall Street forecasts - Beinsure",
       "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOLUtRdGxpbkVEc250THVCMnk1QTlKXzVuQ04yd3U1ZTc0MmExd2NXR0ZlNDNoenlxdTk3dHdOeWx2YTJJc1RvWll0Wm8tVmp0V3NvU09PRmVZWXNDRjExbDdMN0VRWW9KWnoxY2ZiUDhHcEh2R3RBdF9nYi1tWWcxaEd1Zmk0MllSVVlxaTFzOEw3SDJaeVVn?oc=5",
       "source": "Beinsure",
-      "published_at_utc": "2026-12-03T16:20:10+00:00"
+      "published_at_utc": "2026-12-03T17:50:10+00:00"
     },
     {
-      "title": "Stock Market Today: S&P 500 Falls as Nasdaq Weathers Nvidia Selloff - Coinpaper",
-      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNNXpPZElQUllRTDJxeXZxNHpOOUQ0SktUdVlVYW10bHBsVklJYkFzMWM0WlJrYm5EOTQycktZclI0Q3BVV3JyZlhaU3QtQ1Axd3JaOGo3QWVvbHJrc0I4RDBEdFZuMnk1T1Nlc0twY1dxLWhZZlJKeGJEUWxCOW9HMV95R0xrbXppbVNpYW9YMU92elUwVXRkLWNYbFpLdEU?oc=5",
-      "source": "Coinpaper",
-      "published_at_utc": "2026-12-03T15:19:46+00:00"
+      "title": "Dow, S&P 500, Nasdaq Futures Slip Amid Cybersecurity Risks Ahead Of Key Jobs Report: QQQ, SPY, MU, SNDK In Focus - TradingView",
+      "url": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxPM1RzNG9HeWpOeXJMTTFhQXpHNlNJMjJENzFibTQtZjJtWXZ5WDU3TVR6SUlqSzdoVGdzVWNwRExsOFo0ajBLSHpQX19Bd0xDZlp4NjFxVXR2VV9WbjBBU0tXeHJqd3ZQa1RtSS1JSWxyc19RbUczRE9tbjlYN2xsc0tERWRQMHhZUzJtT3BZTFdKa2ZESkczVjZFWkkzTkV3Nm5EcDc4LTFiTW9OY29UbmU3WmFUMGhjbzJpdy1MX2xJS0lMMm1CUVpHX0tNOHF2TTlCaGd2SXlEVEwxYi1fa1ljZUNSZzA2X0dRNk1TM1FfRkdsTVAtMGNwMA?oc=5",
+      "source": "TradingView",
+      "published_at_utc": "2026-12-04T04:51:00+00:00"
     },
     {
-      "title": "Stock Market Today: Dow, S&P 500, Nasdaq Futures Fall as Scott Bessent Touts ‘Unequivocal Success’ in Ira - Benzinga",
-      "url": "https://news.google.com/rss/articles/CBMirAJBVV95cUxOQmliam1VclkzUTlFV05oa1l6YVJ4NE8tZk1mMkhhelNaY0had2lFRDRtVTNtcVpIb0p2OWhmTFRpc202S1Y0R0doRU0xWEhPRk1WQjlibzAtd3RkT0thdUxEQlR1TXhqYnl5bG1oTnMweW96SzZldjRCdVhRSFBOZEZwcFlyZEprY1g4a2pnRndJbEFoZThPbFg2NGk2XzdrYXFOcklXODd1REh1eTFMRm5FaEdRbXRDa09yTHgtSkVaZ185ZXRQSkduRnlzcGFlaE51dkRoU21ZVFcwX3hob1QyRkd3anFiRDFfZDA5Tk5aS1ZybHJOSk1UVjY0cEk2ZC1WNFZtcVhNdk80M2RrTjVjc1hNR2NtM21reUZzalRfbThNdVJmUTFNeFo?oc=5",
-      "source": "Benzinga",
-      "published_at_utc": "2026-12-03T13:37:00+00:00"
-    },
-    {
-      "title": "Stock Market Today: Live Dow, S&P 500 and Nasdaq, Biggest Movers and What's Driving Stocks - Around Prague",
-      "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1tM3lGWmU3WkQ2M0RQNnJYVkpVU0U3cmFDdk90eXZxYmJvTDZKYXo1WWZuM0NYbWh4QVJqRFN2SUtsNjZSY1c1b0FNckx0dk9qTjJoaDVvTlJTZVJFTHV1VFNucw?oc=5",
-      "source": "Around Prague",
-      "published_at_utc": "2026-12-03T13:32:27+00:00"
-    },
-    {
-      "title": "Much of Wall Street rises, but Nvidia’s drop keeps the U.S. stock market in check - Florida Politics",
-      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxONVo3LVgtX0lCWURNT1JzbVNPU1hZaHlmVmhOVy1fTlZTQXcxdS0teDdkM0hPanlzNzhnT1FPME5iV1libG8wYkFMc1IwQ0NGNXJRaFN1XzlPV09MRE5VSWx0Yl9lclRQaUUtY2VGN1hOUVBVOVdTXzJzUklUd3h5X0h4aU9ULWxYcW1VeVo1REZ4WkFzU2FWN3BLcnFsanpZWHFhSWZ0V3h2cjJESmVpdElkQ2E4NUV5SDVTRzFwd08?oc=5",
-      "source": "Florida Politics",
-      "published_at_utc": "2026-12-02T22:41:39+00:00"
-    },
-    {
-      "title": "TSMC Stocks Slide 2.62% as China Curbs and Nvidia Scrutiny Rattle Chips - Yahoo Finance",
-      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNNUM3NkE1d3hxRE9TREdoN19XakxtMi1ZOU1MdjMxV091eEhtbTJGeGFwMmRtYlpDZ05IaUtJZmxKSm1Va3ZGV2FTUDhueXRYeF9LWXlZUlNIQm16WmxJN0YtZGFzdE1UWTdqWDMzNU9WU010N1o4RDUxMWJhTjNFYlcwcEtPOW52alNTSWtsQXQ?oc=5",
-      "source": "Yahoo Finance",
-      "published_at_utc": "2026-12-03T11:21:50+00:00"
+      "title": "Broadcom vs. NVIDIA: One AI Giant May Offer Investors a Better Opportunity Heading Into 2027 - The Motley Fool",
+      "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxPZDVGaWw2N0M4ejdZbFRzbHhaamVUNlpwS2o0bml5WTBfc3Itd19NTkZtYWFmNTJ6VDJIMF9Va0UyWDhBZ0ZnZlA5Snl1V2RQc3pfczQ3UFVJTFRGaWhJSTJWSS0zcVBPTWZpLVJ3V1ktb3RmRHBKekZFMVlQMUhNVm52WmIzTVhSNlRISEQ0ZlVGRk1LLVdxcTlpNkZtazBLeWtERmY2UU9kMGp6OWM4Z1FsQVhUVC1uTjFmSTZKM1VFMHNpSUlia3ZGWTdCNzNuVnB4T0c1MmljcjA?oc=5",
+      "source": "The Motley Fool",
+      "published_at_utc": "2026-12-03T17:52:17+00:00"
     },
     {
       "title": "Taiwan Semiconductor Is Up 24% This Year. Can TSM Stock Hit Wall Street's $590 Target by 2028? - 24/7 Wall St.",
@@ -99,10 +99,10 @@
       "published_at_utc": "2026-12-03T19:12:00+00:00"
     },
     {
-      "title": "Broadcom vs. NVIDIA: One AI Giant May Offer Investors a Better Opportunity Heading Into 2027 - Nasdaq",
-      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOZVVBdHdBZC1SNkphUGlqY3VRSzlxTThaQWpqSDlLUlV2Mm92UzlRRGhVSGdjU1p5c2Q5RzdaUnZNdlY5WEhKbEhGNW1vY0VKdElQWGJ2VnlxNlEtMjB1UF84SF9iQ2lUNzZkX25wQ1JmYUpMdHE2UE9ZV1BUV2ZpbmIyWjFRQktWV2FVc3pfQk1PRkJGNnlrSDRrY1JWNTJjdjhCdTBTdjlnT1FVMUFJd3pod21mdw?oc=5",
-      "source": "Nasdaq",
-      "published_at_utc": "2026-12-03T18:12:00+00:00"
+      "title": "TSMC Stocks Slide 2.62% as China Curbs and Nvidia Scrutiny Rattle Chips - Yahoo Finance",
+      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNNUM3NkE1d3hxRE9TREdoN19XakxtMi1ZOU1MdjMxV091eEhtbTJGeGFwMmRtYlpDZ05IaUtJZmxKSm1Va3ZGV2FTUDhueXRYeF9LWXlZUlNIQm16WmxJN0YtZGFzdE1UWTdqWDMzNU9WU010N1o4RDUxMWJhTjNFYlcwcEtPOW52alNTSWtsQXQ?oc=5",
+      "source": "Yahoo Finance",
+      "published_at_utc": "2026-12-03T11:21:50+00:00"
     }
   ],
   "news_snapshot_fresh": true,
