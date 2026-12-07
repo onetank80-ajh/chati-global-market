@@ -1,11 +1,11 @@
 {
   "schema_version": 1,
-  "generated_at_utc": "2026-12-07T02:46:20.343402+00:00",
+  "generated_at_utc": "2026-12-07T02:54:49.931335+00:00",
   "analysis_kind": "rule_based_headlines_only_no_translation_no_ai_no_prediction",
-  "headline_count_before": 15,
-  "headline_count_after": 0,
-  "news_snapshot_fresh": false,
-  "market_snapshot_at": "2026-12-07T11:46:20.228193+09:00",
+  "headline_count_before": 10,
+  "headline_count_after": 10,
+  "news_snapshot_fresh": true,
+  "market_snapshot_at": "2026-12-07T11:54:49.827663+09:00",
   "market_signals": {
     "sp500": {
       "change_percent": -1.471,
@@ -18,7 +18,7 @@
       "status": "ok"
     },
     "usdkrw": {
-      "change_percent": -0.024,
+      "change_percent": -0.01,
       "market_date": "2026-12-07",
       "status": "ok"
     },
@@ -36,7 +36,7 @@
         "SK하이닉스"
       ],
       "view": "변동성 주의",
-      "basis": "필라델피아 반도체지수(최근 뉴스 근거 없음)"
+      "basis": "필라델피아 반도체지수와 최근 뉴스 제목"
     },
     {
       "name": "미국 대형주 연동",
@@ -51,9 +51,136 @@
       "basis": "원/달러 환율 변화"
     }
   ],
-  "top_headlines": [],
+  "top_headlines": [
+    {
+      "title": "TSMC and SK Hynix Seek to Reduce Their Dependence on Nvidia - Coinpaper",
+      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNYk94ZGlQMnRZSjJacWhLa3A0UGViMVlqb1JQclNMRWNLdE1TSEdWN1RGamVUNGk0Tmlvb3Z4czdyX1RNWXhzRWl6eXgzZzZ6Y09YS3N0MGNQTDlvM3dPOXpIV1g0Ykc5WGt1N1JtcnVlcHR2dVg5OWFpYzF4YjB2VXZCb3Rrd1BsY1FzUndOY0E?oc=5",
+      "source": "Coinpaper",
+      "published_at_utc": "2026-12-06T20:56:34+00:00",
+      "age_hours": 6.0,
+      "relevance_score": 79,
+      "tags": [
+        "한국시장 직접언급",
+        "반도체/AI"
+      ],
+      "category": "semiconductor",
+      "needs_verification": true
+    },
+    {
+      "title": "Futures Fall With Nvidia In Focus. All-Night Trading Begins. - Investor's Business Daily",
+      "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQODBLbnU0UTFldDVQNktuMFBka2M1U1dyYWthWkQwOHBHTXc0Zk5Xd0pNSEs1OWhhME5qZl9OTlhwZ2lrbDNfU04zT25vbklCV3NsZGVuUVZCTzM3RGgyNmgzV0twT0pwaWlFVkRZNmpWUm5QXzc5WlFmdDFuYjhBaHdSSnpmZUZlaGx1ZEpqWjI2bU5aVlZZTV9WZ0tqUFVMWVFqR3gwWEpMd1dBRVlQdmV4U2dNNDZuN210RnhCMHhuc2xySXFhczRrTHJ2SWM?oc=5",
+      "source": "Investor's Business Daily",
+      "published_at_utc": "2026-12-07T01:18:00+00:00",
+      "age_hours": 1.6,
+      "relevance_score": 55,
+      "tags": [
+        "반도체/AI"
+      ],
+      "category": "us_market",
+      "needs_verification": true
+    },
+    {
+      "title": "S&P 500 and Nasdaq Forecast: Will the Fed Trigger Another Stock Market Crash? - Coinpaper",
+      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQQV9SUTNLdWxRQ0cxUnhubVhKdDltMVhpcDA3T3FhUF8xWlJNakpjRzFhbEgzUVBYRWV5S0k3aHNBczhLS09hblU5dll1Uk80ZkJFaUZCSXJ2eGhib0hxX1d3QnU5aWlMRWNYckJQUnpUM1ZDQUUwZzFBQkt4YkNRT2xTdjhUemdqcGhJYTZ5bjUycDh3Zi1KQ0ZJYTdOSU5SZmtPTkFpMFJiY2M?oc=5",
+      "source": "Coinpaper",
+      "published_at_utc": "2026-12-07T00:01:41+00:00",
+      "age_hours": 2.9,
+      "relevance_score": 50,
+      "tags": [
+        "거시경제"
+      ],
+      "category": "us_market",
+      "needs_verification": true
+    },
+    {
+      "title": "Stock Futures Edge Higher Ahead of Historic 23-Hour Trading Launch and Fed Week - Barron's",
+      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOc2FoNzZob2otakc0d2hNS2ZwdW9FZEMzMGZVS0NhdUl3TEtORkJxYlVIdElDenlwMk4wV0V2eHFUOW1UV1Ywa2R4cnRvMlJmR1QtZlR0eGlrcUtXSFFLOUNfUFQzODE4NXFreGJVUVlLVHl6QTZ0SzhVSkw5MHAyT0tIMlpFb2xFdjZPZFA0eHkyRDV6QXQ1TQ?oc=5",
+      "source": "Barron's",
+      "published_at_utc": "2026-12-06T23:27:00+00:00",
+      "age_hours": 3.5,
+      "relevance_score": 49,
+      "tags": [
+        "거시경제"
+      ],
+      "category": "us_market",
+      "needs_verification": true
+    },
+    {
+      "title": "Deutsche Bank Slashes Price Targets on Eight European Semiconductor Stocks at Once; Lithography Leader ASML Cut by More Than 18% - BigGo Finance",
+      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE8tUXhoZ1dyT2RjQWZleFJwbDM5eU9hQ1I5Si1QMkhKT1p5T0V0cFRLb0xCMDU5cTlINFNHclQwT19SdzBuX0hQVXotZVpVNENwLXBPOWZDb3JxRXJxSDVqaG9tUWRJeFpOMEtEWE5pOHdPRjA4YWc?oc=5",
+      "source": "BigGo Finance",
+      "published_at_utc": "2026-12-07T01:56:00+00:00",
+      "age_hours": 1.0,
+      "relevance_score": 45,
+      "tags": [
+        "반도체/AI"
+      ],
+      "category": "semiconductor",
+      "needs_verification": true
+    },
+    {
+      "title": "Taiwan Stocks Tumble 5% as Nvidia Reviews Chip Shipments - Bloomberg",
+      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxORzJxSlBaaUFRdktnT0o4dXR1MXlDNk05R2FySzR5UDAxZm5SNmdRUzczUGd3aWMzSkhqQ3JWR0NFbTZ1NGJzRXUwTEVQbXhuc0FkSlZMdWpwVjdVLVVrSi1rWjRvbmRxR0hPQUdTTUcyV1VzQk9Yc3hZTmtfYVJ5cV9jU3FRdTQwQzFHcTg0Rk50cERkdkE5NENXN0o0dWVrZ0txblRlN2diUQ?oc=5",
+      "source": "Bloomberg",
+      "published_at_utc": "2026-12-07T01:31:00+00:00",
+      "age_hours": 1.4,
+      "relevance_score": 45,
+      "tags": [
+        "반도체/AI"
+      ],
+      "category": "semiconductor",
+      "needs_verification": true
+    },
+    {
+      "title": "Intel vs. Nvidia: With the AI Trade Under Pressure, Which Stock Is the Better Buy for 2027? - The Globe and Mail",
+      "url": "https://news.google.com/rss/articles/CBMiggJBVV95cUxQWU1YSjQxTVVCcmdyV1ROa3R0YzZTalpkTG1fbUJmRDRZSWcxUkhYTVdpZDFQd2xOelI2WjkycExPQnh5RGJfbjdRMEdFTjZjZTFZMG1FbkRBMzlwaVJoTmhrNDc1U240QTByVFpaeGV1dVNmaG1URFVzZFlNT2pMdGlSbFA3QTZsU0Z3dlJOYUo1ZHpfZHlCb25YVTMyZW5FbkF6cU5waV81c241d21qY21JRW9pNDBxY2VkYmZDOFliNDA3OFdtRm5WQTI0Nzd0UkRVTFhacGJwS1ozZTNJbldkQ2x4T3d6LS1LeE15dGtVbkdybTdkVGhXNkVXa29uRWc?oc=5",
+      "source": "The Globe and Mail",
+      "published_at_utc": "2026-12-06T18:11:58+00:00",
+      "age_hours": 8.7,
+      "relevance_score": 43,
+      "tags": [
+        "반도체/AI"
+      ],
+      "category": "semiconductor",
+      "needs_verification": true
+    },
+    {
+      "title": "2 Artificial Intelligence (AI) Chip Stocks That Could Help Set You Up for Life - Yahoo Finance",
+      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQWXN3QWFGVHdXQkFEVDVaT0JFRlhyd1V2eEhQWDQyb0Y0SktMTjBmSDJpWWNCMVhvUzdvNHJySXFXcEFKN2tSUlo1blhjY2MtajdZWEpDZTRwLVZjLXc5cExLYmJwUy12TnpDdXpGdlVHQXdlWFRJVmVpbVJHb2hzNWNaUHpKMmNTNVhVQjd1ZENpc0JoMG8yRG5ZZkJxUQ?oc=5",
+      "source": "Yahoo Finance",
+      "published_at_utc": "2026-12-06T08:50:02+00:00",
+      "age_hours": 18.1,
+      "relevance_score": 39,
+      "tags": [
+        "반도체/AI"
+      ],
+      "category": "semiconductor",
+      "needs_verification": true
+    },
+    {
+      "title": "Asia Stocks May Track US Peers Lower on AI Worries: Markets Wrap - Bloomberg",
+      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPUkltcHZPbzdfblRtWFl6XzlkMlNDbTJXc3hUc3VvMzFaRmR3Rko2MlZ2QjFmb3JVanFDVUZISDZKcW5zcUE1QU9XSTNVQnc5TnJWRVY5MXhlcVpTVHd4Qk5RYVJlRmthcUFXUnJNcEJkcjF5bkNlUW5XdzdvcUJfeEctU3dnOGNxclJpTFlnTXpmcE5mRVJzSXA1RVBHT2ZpNnpickFXdm5MN1JYUzRoZTEwQ1o?oc=5",
+      "source": "Bloomberg",
+      "published_at_utc": "2026-12-07T01:35:00+00:00",
+      "age_hours": 1.3,
+      "relevance_score": 30,
+      "tags": [],
+      "category": "us_market",
+      "needs_verification": true
+    },
+    {
+      "title": "S&P 500 & Nasdaq 100 Outlooks: Top Stock Market News to Watch This Week - State Street SPDR S&P 500 ETF T - Benzinga",
+      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPdnM4NHFVNlRkR3pBTTFwOUtTWDgtSFhpZ1g3Tnp4WmxsS0NDd0tFQTZfQldKYmN1bGZ0bUg0OTlPaTN1akxWOVRlbi01REpWQ2RGMXNDRU1mT0o2aU5sUFJLSENpU0YxcXJSYjhwYm5zYzZfMWxicWVidzI1T3hTVDJCTUpZN0gybVN3RzVJYXNUc3N5b1lMc3NISGRRU09Rb0VDUDNSOWtudkwxNkFPMzg3ejhRUE5XZzdUcHVtQkJ2QQ?oc=5",
+      "source": "Benzinga",
+      "published_at_utc": "2026-12-06T17:30:08+00:00",
+      "age_hours": 9.4,
+      "relevance_score": 27,
+      "tags": [],
+      "category": "us_market",
+      "needs_verification": true
+    }
+  ],
   "cautions": [
-    "뉴스 수집 시각이 오래되거나 확인되지 않아 기사 분석을 보류했습니다",
     "기사 본문과 제목 사실관계 미검증",
     "관련성 점수는 확률/매매신호가 아님",
     "뉴스 제목은 자동 번역되지 않음",
