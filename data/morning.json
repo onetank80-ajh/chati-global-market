@@ -1,14 +1,14 @@
 {
   "schema_version": 1,
-  "generated_at_kst": "2026-12-07T11:54:49.966598+09:00",
+  "generated_at_kst": "2026-12-07T12:17:20.414781+09:00",
   "analysis_kind": "rule_based_not_ai",
-  "market_snapshot_at": "2026-12-07T11:54:49.827663+09:00",
-  "news_snapshot_at": "2026-12-07T11:46:24.075673+09:00",
+  "market_snapshot_at": "2026-12-07T12:17:20.269999+09:00",
+  "news_snapshot_at": "2026-12-07T12:12:07.596052+09:00",
   "market_snapshot_age_hours": 0.0,
   "market_snapshot_fresh": true,
   "scheduled_briefing_at_kst": "2026-12-07T06:30:00+09:00",
-  "briefing_delay_minutes": 324.8,
-  "briefing_deadline_delay_minutes": 264.8,
+  "briefing_delay_minutes": 347.3,
+  "briefing_deadline_delay_minutes": 287.3,
   "briefing_late_over_10min": true,
   "briefing_deadline_at_kst": "2026-12-07T07:30:00+09:00",
   "briefing_missed_0730_deadline": true,
@@ -27,7 +27,7 @@
     },
     {
       "name": "원/달러",
-      "change_percent": -0.01,
+      "change_percent": -0.049,
       "market_date": "2026-12-07",
       "meaning": "원화 강세 방향"
     }
@@ -63,28 +63,28 @@
       "published_at_utc": "2026-12-06T23:27:00+00:00"
     },
     {
-      "title": "S&P 500 and Nasdaq Forecast: Will the Fed Trigger Another Stock Market Crash? - Coinpaper",
-      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQQV9SUTNLdWxRQ0cxUnhubVhKdDltMVhpcDA3T3FhUF8xWlJNakpjRzFhbEgzUVBYRWV5S0k3aHNBczhLS09hblU5dll1Uk80ZkJFaUZCSXJ2eGhib0hxX1d3QnU5aWlMRWNYckJQUnpUM1ZDQUUwZzFBQkt4YkNRT2xTdjhUemdqcGhJYTZ5bjUycDh3Zi1KQ0ZJYTdOSU5SZmtPTkFpMFJiY2M?oc=5",
-      "source": "Coinpaper",
-      "published_at_utc": "2026-12-07T00:01:41+00:00"
-    },
-    {
-      "title": "Asia Stocks May Track US Peers Lower on AI Worries: Markets Wrap - Bloomberg",
-      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPUkltcHZPbzdfblRtWFl6XzlkMlNDbTJXc3hUc3VvMzFaRmR3Rko2MlZ2QjFmb3JVanFDVUZISDZKcW5zcUE1QU9XSTNVQnc5TnJWRVY5MXhlcVpTVHd4Qk5RYVJlRmthcUFXUnJNcEJkcjF5bkNlUW5XdzdvcUJfeEctU3dnOGNxclJpTFlnTXpmcE5mRVJzSXA1RVBHT2ZpNnpickFXdm5MN1JYUzRoZTEwQ1o?oc=5",
-      "source": "Bloomberg",
-      "published_at_utc": "2026-12-07T01:35:00+00:00"
-    },
-    {
       "title": "Futures Fall With Nvidia In Focus. All-Night Trading Begins. - Investor's Business Daily",
       "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQODBLbnU0UTFldDVQNktuMFBka2M1U1dyYWthWkQwOHBHTXc0Zk5Xd0pNSEs1OWhhME5qZl9OTlhwZ2lrbDNfU04zT25vbklCV3NsZGVuUVZCTzM3RGgyNmgzV0twT0pwaWlFVkRZNmpWUm5QXzc5WlFmdDFuYjhBaHdSSnpmZUZlaGx1ZEpqWjI2bU5aVlZZTV9WZ0tqUFVMWVFqR3gwWEpMd1dBRVlQdmV4U2dNNDZuN210RnhCMHhuc2xySXFhczRrTHJ2SWM?oc=5",
       "source": "Investor's Business Daily",
       "published_at_utc": "2026-12-07T01:18:00+00:00"
     },
     {
+      "title": "S&P 500 and Nasdaq Forecast: Will the Fed Trigger Another Stock Market Crash? - Coinpaper",
+      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQQV9SUTNLdWxRQ0cxUnhubVhKdDltMVhpcDA3T3FhUF8xWlJNakpjRzFhbEgzUVBYRWV5S0k3aHNBczhLS09hblU5dll1Uk80ZkJFaUZCSXJ2eGhib0hxX1d3QnU5aWlMRWNYckJQUnpUM1ZDQUUwZzFBQkt4YkNRT2xTdjhUemdqcGhJYTZ5bjUycDh3Zi1KQ0ZJYTdOSU5SZmtPTkFpMFJiY2M?oc=5",
+      "source": "Coinpaper",
+      "published_at_utc": "2026-12-07T00:01:41+00:00"
+    },
+    {
       "title": "S&P 500 & Nasdaq 100 Outlooks: Top Stock Market News to Watch This Week - State Street SPDR S&P 500 ETF T - Benzinga",
       "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPdnM4NHFVNlRkR3pBTTFwOUtTWDgtSFhpZ1g3Tnp4WmxsS0NDd0tFQTZfQldKYmN1bGZ0bUg0OTlPaTN1akxWOVRlbi01REpWQ2RGMXNDRU1mT0o2aU5sUFJLSENpU0YxcXJSYjhwYm5zYzZfMWxicWVidzI1T3hTVDJCTUpZN0gybVN3RzVJYXNUc3N5b1lMc3NISGRRU09Rb0VDUDNSOWtudkwxNkFPMzg3ejhRUE5XZzdUcHVtQkJ2QQ?oc=5",
       "source": "Benzinga",
       "published_at_utc": "2026-12-06T17:30:08+00:00"
+    },
+    {
+      "title": "US Stock Market prediction for Monday: S&P 500, Nasdaq, Dow Jones look for recovery but Wall Street invest - The Economic Times",
+      "url": "https://news.google.com/rss/articles/CBMiuwJBVV95cUxONGFicm0yWTJEU05MN1JBQy1NR0NUajl1azI5UnJWbVlnVjNvbXo3Ul9kY280OWpsSF80alFrMXhmWnRwTkE5T2JxbmhERGpfMVVLdHdYMHJVbFdMV3dxdkpDeFBDeU1xY0liOXJJZVZ0ekpxNEJzVjY5bU02cDJxNTcxNGszNGRFMU0zRGF0ZERWZURpS3RIM1B6X3h4WVcxcnNsWS1sdXdDQ0dzc2hkMVpWSk92eFU4T3hDOGZzb0NvYUJJQUh2djd2RDhWV0pEMzJvYl9MUXl3U1JEV1B6WGhlTDlBUzhzT3M5eVZiU0xrQjJHb053ZENzcnZtZEtQY0RQd0NNX0xzbjhnbmsxYzdWM1FjZjBQNHpUTnZPSEVlWFFScHR0NU1tMFF0ZmFXUW9sZGJTZjVvX2_SAbQCQVVfeXFMT29uTzNaV1hhRGUwY1U0d0FUS3YtcEdOTGFjblB0RVRNcURWaC03ZVhxUjdfWHhwNGQtNFE3M3oydUJHWnZaelpKTTRjb2M1aDY3Rm5QcTRPYlFfbTlsZG1KU3Z3TTRSODQyQk9IejFLZ3lKRE95eUtXVy1XcTU4VDBibGEzUndFZXNPMFE5d3ptTXJBS3E3Y3lDc2dkak9UaERpWlNqVzZwM3JmNHhwT1hxeUgwT0oyYzdEbHN4eE0yYUN5ZFBoaFFmdU5QLW14WGUtTDBZVkZCOHVwLTd5OEJsZEpmT3g0SkNMcGZVcjZjeThpSlZDdFF4aXhTYncxZ2I1ZDQ0UEFBdDhjNG1sTkY3NkdvbEhfakFNUVRibVZXNW9FMWdqYnZUeXc5cmxNUlFScnI?oc=5",
+      "source": "The Economic Times",
+      "published_at_utc": "2026-12-06T22:20:52+00:00"
     },
     {
       "title": "Taiwan Stocks Tumble 5% as Nvidia Reviews Chip Shipments - Bloomberg",
