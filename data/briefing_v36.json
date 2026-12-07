@@ -1,39 +1,39 @@
 {
   "schema_version": 1,
   "version": "3.6-preview",
-  "generated_at_kst": "2026-12-04T19:58:46.129624+09:00",
-  "data_cutoff_utc": "2026-12-04T10:58:46.129624+00:00",
+  "generated_at_kst": "2026-12-07T12:12:08.966463+09:00",
+  "data_cutoff_utc": "2026-12-07T03:12:08.966463+00:00",
   "kind": "sourced_headline_theme_watchlist_not_ai",
-  "market_snapshot_age_hours": 0.2,
+  "market_snapshot_age_hours": 0.3,
   "market_stale": false,
   "market_indicators": [
     {
       "key": "sp500",
       "label": "S&P 500",
       "status": "ok",
-      "change_percent": 0.064,
-      "market_date": "2026-12-03"
+      "change_percent": -1.471,
+      "market_date": "2026-12-04"
     },
     {
       "key": "nasdaq",
       "label": "나스닥",
       "status": "ok",
-      "change_percent": 0.34,
-      "market_date": "2026-12-03"
+      "change_percent": -2.366,
+      "market_date": "2026-12-04"
     },
     {
       "key": "sox",
       "label": "필라델피아 반도체",
       "status": "ok",
-      "change_percent": 3.9,
-      "market_date": "2026-12-03"
+      "change_percent": -6.397,
+      "market_date": "2026-12-04"
     },
     {
       "key": "usdkrw",
       "label": "달러/원",
       "status": "ok",
-      "change_percent": -0.237,
-      "market_date": "2026-12-04"
+      "change_percent": -0.01,
+      "market_date": "2026-12-07"
     }
   ],
   "v33_scenarios": [
@@ -54,7 +54,7 @@
   "themes": [
     {
       "theme": "반도체/AI",
-      "headline_count": 9,
+      "headline_count": 7,
       "stocks_to_watch": [
         "삼성전자",
         "SK하이닉스"
@@ -62,42 +62,76 @@
       "verification": "SOX와 국내 외국인 수급 확인",
       "headlines": [
         {
-          "title": "European Stocks Slip as AI Doubts Hit Chips and Nvidia Hearing Rattles Markets - BigGo Finance",
+          "title": "Deutsche Bank Slashes Price Targets on Eight European Semiconductor Stocks at Once; Lithography Leader ASML Cut by More Than 18% - BigGo Finance",
           "source": "BigGo Finance",
-          "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5YUGhnODFxZEZGZHBMYW5hWTJ5cVlZcDFMMlNtU1FkeEppRnZzSTlBZGVmRHVrQW1VcVVXeVVhU2dlZldhbF8tV1RlTXFEdTN2TXZ3NXVEVU9VdnozTHZoMldzWEkyYUg1ellkRTh3bTJSdF9nM3c?oc=5",
-          "published_at_utc": "2026-12-04T08:35:00+00:00",
+          "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE8tUXhoZ1dyT2RjQWZleFJwbDM5eU9hQ1I5Si1QMkhKT1p5T0V0cFRLb0xCMDU5cTlINFNHclQwT19SdzBuX0hQVXotZVpVNENwLXBPOWZDb3JxRXJxSDVqaG9tUWRJeFpOMEtEWE5pOHdPRjA4YWc?oc=5",
+          "published_at_utc": "2026-12-07T01:56:00+00:00",
           "themes": [
             "반도체/AI"
           ],
           "kind": "headline_only_not_verified_article"
         },
         {
-          "title": "Wall Street ends mixed after US senators grill Nvidia CEO - Reuters",
-          "source": "Reuters",
-          "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPMUdXMmhMdklhMnpqbnM2X0JpRnhmZlVSSmNaczZzUy1Kb1A0Q0FWTFNsbGxaSFMxWk9PcXROV2dyWFQ3Y1NKaEk2akFlWFZXZmN6dTZ0MWw5V19vaEVrSkYwNkFiQnY2LVk4RmNyZE9Od2J2R3ZsZk9MdHA2cDlkcUFWQWd5a2FwS2hJRlU3RHFkVVJfQWN2NDZqYm1fZ0FFOURJVXFB?oc=5",
-          "published_at_utc": "2026-12-04T00:07:42+00:00",
+          "title": "Taiwan Stocks Tumble 5% as Nvidia Reviews Chip Shipments - Bloomberg",
+          "source": "Bloomberg",
+          "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxORzJxSlBaaUFRdktnT0o4dXR1MXlDNk05R2FySzR5UDAxZm5SNmdRUzczUGd3aWMzSkhqQ3JWR0NFbTZ1NGJzRXUwTEVQbXhuc0FkSlZMdWpwVjdVLVVrSi1rWjRvbmRxR0hPQUdTTUcyV1VzQk9Yc3hZTmtfYVJ5cV9jU3FRdTQwQzFHcTg0Rk50cERkdkE5NENXN0o0dWVrZ0txblRlN2diUQ?oc=5",
+          "published_at_utc": "2026-12-07T01:31:00+00:00",
           "themes": [
             "반도체/AI"
           ],
           "kind": "headline_only_not_verified_article"
         },
         {
-          "title": "Taiwan Semiconductor Is Up 24% This Year. Can TSM Stock Hit Wall Street's $590 Target by 2028? - 24/7 Wall St.",
-          "source": "24/7 Wall St.",
-          "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPbW1CalpqdEZzaXRZRUR5b3kyUmNGc0xjZWU3eEs5cXZURmY4TWg5X29pc0J0U1dTSUx6REpBX3hPb09DaVh1S3RXbDg3US13YnkxRUxKamRzSVpCN1BVaTFNRldHQTBMTTZISVNiWGN3QllpWHd1U0dBdWZaSjNYSkNZVGNiMG9QcDlLemlKMEtMYXd2WXBfLUZRcTMzbHpwQ09QZlVjWXFrQWtMUE9KZk5MdDBBUXViVUNXaEkzbFF3U2ozZDFLRFZBeXJoQQ?oc=5",
-          "published_at_utc": "2026-12-03T19:12:00+00:00",
+          "title": "Futures Fall With Nvidia In Focus. All-Night Trading Begins. - Investor's Business Daily",
+          "source": "Investor's Business Daily",
+          "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQODBLbnU0UTFldDVQNktuMFBka2M1U1dyYWthWkQwOHBHTXc0Zk5Xd0pNSEs1OWhhME5qZl9OTlhwZ2lrbDNfU04zT25vbklCV3NsZGVuUVZCTzM3RGgyNmgzV0twT0pwaWlFVkRZNmpWUm5QXzc5WlFmdDFuYjhBaHdSSnpmZUZlaGx1ZEpqWjI2bU5aVlZZTV9WZ0tqUFVMWVFqR3gwWEpMd1dBRVlQdmV4U2dNNDZuN210RnhCMHhuc2xySXFhczRrTHJ2SWM?oc=5",
+          "published_at_utc": "2026-12-07T01:18:00+00:00",
           "themes": [
             "반도체/AI"
           ],
           "kind": "headline_only_not_verified_article"
         },
         {
-          "title": "Broadcom vs. NVIDIA: One AI Giant May Offer Investors a Better Opportunity Heading Into 2027 - The Motley Fool",
-          "source": "The Motley Fool",
-          "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxPZDVGaWw2N0M4ejdZbFRzbHhaamVUNlpwS2o0bml5WTBfc3Itd19NTkZtYWFmNTJ6VDJIMF9Va0UyWDhBZ0ZnZlA5Snl1V2RQc3pfczQ3UFVJTFRGaWhJSTJWSS0zcVBPTWZpLVJ3V1ktb3RmRHBKekZFMVlQMUhNVm52WmIzTVhSNlRISEQ0ZlVGRk1LLVdxcTlpNkZtazBLeWtERmY2UU9kMGp6OWM4Z1FsQVhUVC1uTjFmSTZKM1VFMHNpSUlia3ZGWTdCNzNuVnB4T0c1MmljcjA?oc=5",
-          "published_at_utc": "2026-12-03T17:52:17+00:00",
+          "title": "KOSPI Opens 1.9% Higher at 5341.38 Amid AI Bubble Concerns - 조선일보",
+          "source": "조선일보",
+          "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNbFpJT2VfcWFweEtTMUhVX0tsaVZBY3JaejBfNDdDWkhaYVdnWjlpMUU3aHo2ajRIVFFhOWh0T2l3SUJLS0FlVDR5bzV0R2RnRjBlNkx5bF9DNUNoaFVGLTFrZFA4M21LdnVOTHQtdlFTdWFHUU1QLTR1eXBPejYyLU80QXZDREZmcGZCMnBR?oc=5",
+          "published_at_utc": "2026-12-07T01:04:02+00:00",
           "themes": [
-            "반도체/AI"
+            "반도체/AI",
+            "환율/한국"
+          ],
+          "kind": "headline_only_not_verified_article"
+        }
+      ],
+      "interpretation": "기사 제목에 주제어가 언급됨. 본문과 전문가 발언을 확인하지 않았으며 방향 예측이 아님"
+    },
+    {
+      "theme": "금리/연준",
+      "headline_count": 2,
+      "stocks_to_watch": [
+        "코스피 성장주",
+        "코스닥 성장주"
+      ],
+      "verification": "미국 10년물 국채금리와 원/달러 확인",
+      "headlines": [
+        {
+          "title": "S&P 500 and Nasdaq Forecast: Will the Fed Trigger Another Stock Market Crash? - Coinpaper",
+          "source": "Coinpaper",
+          "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQQV9SUTNLdWxRQ0cxUnhubVhKdDltMVhpcDA3T3FhUF8xWlJNakpjRzFhbEgzUVBYRWV5S0k3aHNBczhLS09hblU5dll1Uk80ZkJFaUZCSXJ2eGhib0hxX1d3QnU5aWlMRWNYckJQUnpUM1ZDQUUwZzFBQkt4YkNRT2xTdjhUemdqcGhJYTZ5bjUycDh3Zi1KQ0ZJYTdOSU5SZmtPTkFpMFJiY2M?oc=5",
+          "published_at_utc": "2026-12-07T00:01:41+00:00",
+          "themes": [
+            "금리/연준",
+            "기술주"
+          ],
+          "kind": "headline_only_not_verified_article"
+        },
+        {
+          "title": "Stock Futures Edge Higher Ahead of Historic 23-Hour Trading Launch and Fed Week - Barron's",
+          "source": "Barron's",
+          "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOc2FoNzZob2otakc0d2hNS2ZwdW9FZEMzMGZVS0NhdUl3TEtORkJxYlVIdElDenlwMk4wV0V2eHFUOW1UV1Ywa2R4cnRvMlJmR1QtZlR0eGlrcUtXSFFLOUNfUFQzODE4NXFreGJVUVlLVHl6QTZ0SzhVSkw5MHAyT0tIMlpFb2xFdjZPZFA0eHkyRDV6QXQ1TQ?oc=5",
+          "published_at_utc": "2026-12-06T23:27:00+00:00",
+          "themes": [
+            "금리/연준"
           ],
           "kind": "headline_only_not_verified_article"
         }
@@ -113,30 +147,31 @@
       "verification": "나스닥·국내 장초반 거래대금 확인",
       "headlines": [
         {
-          "title": "US Stock Futures Fall as OpenAI Revenue Concerns and Bitcoin Sell-Off Weigh on Markets Ahead of Jobs Report: Dow Jones, S&P, Nasdaq, Wall Street - Yahoo Finance",
-          "source": "Yahoo Finance",
-          "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPZkdCb2lwVW1OV0xZbzg4aEJpWVpURXNKTFE1bk0zcE5PMEMyUzlNbE1USm5YOXZ1aHUyYzBHckN6QVk5YnlXd3VkV194ZHF2LXd1akp4Zkk4aWR1ejYwVXNaemdkUllWRDhvdk5acjlqaVVQdTFUUDRkMDNVNUN1bUU4X3pjSElFUkFzUlhXdVcxOEtRdm81TA?oc=5",
-          "published_at_utc": "2026-12-04T09:42:35+00:00",
+          "title": "S&P 500 and Nasdaq Forecast: Will the Fed Trigger Another Stock Market Crash? - Coinpaper",
+          "source": "Coinpaper",
+          "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQQV9SUTNLdWxRQ0cxUnhubVhKdDltMVhpcDA3T3FhUF8xWlJNakpjRzFhbEgzUVBYRWV5S0k3aHNBczhLS09hblU5dll1Uk80ZkJFaUZCSXJ2eGhib0hxX1d3QnU5aWlMRWNYckJQUnpUM1ZDQUUwZzFBQkt4YkNRT2xTdjhUemdqcGhJYTZ5bjUycDh3Zi1KQ0ZJYTdOSU5SZmtPTkFpMFJiY2M?oc=5",
+          "published_at_utc": "2026-12-07T00:01:41+00:00",
+          "themes": [
+            "금리/연준",
+            "기술주"
+          ],
+          "kind": "headline_only_not_verified_article"
+        },
+        {
+          "title": "US Stock Market prediction for Monday: S&P 500, Nasdaq, Dow Jones look for recovery but Wall Street invest - The Economic Times",
+          "source": "The Economic Times",
+          "url": "https://news.google.com/rss/articles/CBMiuwJBVV95cUxONGFicm0yWTJEU05MN1JBQy1NR0NUajl1azI5UnJWbVlnVjNvbXo3Ul9kY280OWpsSF80alFrMXhmWnRwTkE5T2JxbmhERGpfMVVLdHdYMHJVbFdMV3dxdkpDeFBDeU1xY0liOXJJZVZ0ekpxNEJzVjY5bU02cDJxNTcxNGszNGRFMU0zRGF0ZERWZURpS3RIM1B6X3h4WVcxcnNsWS1sdXdDQ0dzc2hkMVpWSk92eFU4T3hDOGZzb0NvYUJJQUh2djd2RDhWV0pEMzJvYl9MUXl3U1JEV1B6WGhlTDlBUzhzT3M5eVZiU0xrQjJHb053ZENzcnZtZEtQY0RQd0NNX0xzbjhnbmsxYzdWM1FjZjBQNHpUTnZPSEVlWFFScHR0NU1tMFF0ZmFXUW9sZGJTZjVvX2_SAbQCQVVfeXFMT29uTzNaV1hhRGUwY1U0d0FUS3YtcEdOTGFjblB0RVRNcURWaC03ZVhxUjdfWHhwNGQtNFE3M3oydUJHWnZaelpKTTRjb2M1aDY3Rm5QcTRPYlFfbTlsZG1KU3Z3TTRSODQyQk9IejFLZ3lKRE95eUtXVy1XcTU4VDBibGEzUndFZXNPMFE5d3ptTXJBS3E3Y3lDc2dkak9UaERpWlNqVzZwM3JmNHhwT1hxeUgwT0oyYzdEbHN4eE0yYUN5ZFBoaFFmdU5QLW14WGUtTDBZVkZCOHVwLTd5OEJsZEpmT3g0SkNMcGZVcjZjeThpSlZDdFF4aXhTYncxZ2I1ZDQ0UEFBdDhjNG1sTkY3NkdvbEhfakFNUVRibVZXNW9FMWdqYnZUeXc5cmxNUlFScnI?oc=5",
+          "published_at_utc": "2026-12-06T22:20:52+00:00",
           "themes": [
             "기술주"
           ],
           "kind": "headline_only_not_verified_article"
         },
         {
-          "title": "Dow, S&P 500, Nasdaq Futures Slip Amid Cybersecurity Risks Ahead Of Key Jobs Report: QQQ, SPY, MU, SNDK In Focus - TradingView",
-          "source": "TradingView",
-          "url": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxPM1RzNG9HeWpOeXJMTTFhQXpHNlNJMjJENzFibTQtZjJtWXZ5WDU3TVR6SUlqSzdoVGdzVWNwRExsOFo0ajBLSHpQX19Bd0xDZlp4NjFxVXR2VV9WbjBBU0tXeHJqd3ZQa1RtSS1JSWxyc19RbUczRE9tbjlYN2xsc0tERWRQMHhZUzJtT3BZTFdKa2ZESkczVjZFWkkzTkV3Nm5EcDc4LTFiTW9OY29UbmU3WmFUMGhjbzJpdy1MX2xJS0lMMm1CUVpHX0tNOHF2TTlCaGd2SXlEVEwxYi1fa1ljZUNSZzA2X0dRNk1TM1FfRkdsTVAtMGNwMA?oc=5",
-          "published_at_utc": "2026-12-04T04:51:00+00:00",
-          "themes": [
-            "기술주"
-          ],
-          "kind": "headline_only_not_verified_article"
-        },
-        {
-          "title": "US stock market today: Dow Jones, S&P 500, Nasdaq fall – Wall Street forecasts - Beinsure",
-          "source": "Beinsure",
-          "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOLUtRdGxpbkVEc250THVCMnk1QTlKXzVuQ04yd3U1ZTc0MmExd2NXR0ZlNDNoenlxdTk3dHdOeWx2YTJJc1RvWll0Wm8tVmp0V3NvU09PRmVZWXNDRjExbDdMN0VRWW9KWnoxY2ZiUDhHcEh2R3RBdF9nYi1tWWcxaEd1Zmk0MllSVVlxaTFzOEw3SDJaeVVn?oc=5",
-          "published_at_utc": "2026-12-03T17:50:10+00:00",
+          "title": "S&P 500 & Nasdaq 100 Outlooks: Top Stock Market News to Watch This Week - State Street SPDR S&P 500 ETF T - Benzinga",
+          "source": "Benzinga",
+          "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPdnM4NHFVNlRkR3pBTTFwOUtTWDgtSFhpZ1g3Tnp4WmxsS0NDd0tFQTZfQldKYmN1bGZ0bUg0OTlPaTN1akxWOVRlbi01REpWQ2RGMXNDRU1mT0o2aU5sUFJLSENpU0YxcXJSYjhwYm5zYzZfMWxicWVidzI1T3hTVDJCTUpZN0gybVN3RzVJYXNUc3N5b1lMc3NISGRRU09Rb0VDUDNSOWtudkwxNkFPMzg3ejhRUE5XZzdUcHVtQkJ2QQ?oc=5",
+          "published_at_utc": "2026-12-06T17:30:08+00:00",
           "themes": [
             "기술주"
           ],
@@ -147,17 +182,48 @@
     },
     {
       "theme": "환율/한국",
-      "headline_count": 1,
+      "headline_count": 5,
       "stocks_to_watch": [
         "국내 수출주"
       ],
       "verification": "원/달러 방향과 외국인 현물 수급 확인",
       "headlines": [
         {
-          "title": "[Closing Market] KOSPI Falls 5.01%, KOSDAQ Drops 5.92% on OpenAI Shock - Businesskorea",
-          "source": "Businesskorea",
-          "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5vVWQ5NFZTWlBtM3FBWjZienZESDJOaFg1TjZ1bV80UXpwNy04Q0hzMHV4UVdMTy1iMkxQNmNQU2plc2trX0tlWFN6VXVnX0hVXzVCTEtLR3VWR2RQNXFfWXRGc1E0dlVlS28xQ0oySVJiTkJH?oc=5",
-          "published_at_utc": "2026-12-04T09:04:53+00:00",
+          "title": "South Korea's KOSPI Gives Up Early Gains to Trade in the 5,100s as Foreigners Net Sell 300 Billion Won - BigGo Finance",
+          "source": "BigGo Finance",
+          "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1zbUVNTHc5d1lKZ3h6enNhcm5jZXJ4b25Xb1JTRl9VVmVISVFad0h2TXJOdVBhZWstZUl3eHQ0VHgzVTV5ZnluWXNoY2l6ZkFBMzZ3QnJDbTJ1cm9DS1BuR3lSSjRFZ2ExaEdKWnBUbFIxWHhmdnc?oc=5",
+          "published_at_utc": "2026-12-07T01:41:05+00:00",
+          "themes": [
+            "환율/한국"
+          ],
+          "kind": "headline_only_not_verified_article"
+        },
+        {
+          "title": "KOSPI Opens 1.9% Higher at 5341.38 Amid AI Bubble Concerns - 조선일보",
+          "source": "조선일보",
+          "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNbFpJT2VfcWFweEtTMUhVX0tsaVZBY3JaejBfNDdDWkhaYVdnWjlpMUU3aHo2ajRIVFFhOWh0T2l3SUJLS0FlVDR5bzV0R2RnRjBlNkx5bF9DNUNoaFVGLTFrZFA4M21LdnVOTHQtdlFTdWFHUU1QLTR1eXBPejYyLU80QXZDREZmcGZCMnBR?oc=5",
+          "published_at_utc": "2026-12-07T01:04:02+00:00",
+          "themes": [
+            "반도체/AI",
+            "환율/한국"
+          ],
+          "kind": "headline_only_not_verified_article"
+        },
+        {
+          "title": "KOSPI rises in early trading despite shock from OpenAI - 머니투데이",
+          "source": "머니투데이",
+          "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFB0eUZYUnMzUWQ3TmtBM1BiUDVWUmRqQmExV3BMRUdpWGpXcktCUHNubldNYjI3TnRWdVVfRmZVQzl6RVV0U21ISHBrWlMxeGV3d0J1TS16dDVBZi1sVkpsNTRYVVQ4d2QyX0tkTA?oc=5",
+          "published_at_utc": "2026-12-07T00:35:56+00:00",
+          "themes": [
+            "환율/한국"
+          ],
+          "kind": "headline_only_not_verified_article"
+        },
+        {
+          "title": "South Korea's KOSPI Rises 6 Straight Sessions, Parking Funds Flee to Index ETFs With approximately $1.2 Billion Inflow - BigGo Finance",
+          "source": "BigGo Finance",
+          "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBFSzNENUlMWHBWbWFFYlpodjBfakxQOWwzQlBabFdCVUh0WE4xUHlnYVRGYlZrNFIyNUdnampqSWJ0ZmRfQkg2T1NGT2RnY3hsTUlxR3luY29tZTRDTnhIU3VlUFJVcjd1X3hnTXl6RlllaUtTNHc?oc=5",
+          "published_at_utc": "2026-12-06T21:30:37+00:00",
           "themes": [
             "환율/한국"
           ],
@@ -169,146 +235,152 @@
   ],
   "headlines": [
     {
-      "title": "US Stock Futures Fall as OpenAI Revenue Concerns and Bitcoin Sell-Off Weigh on Markets Ahead of Jobs Report: Dow Jones, S&P, Nasdaq, Wall Street - Yahoo Finance",
-      "source": "Yahoo Finance",
-      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPZkdCb2lwVW1OV0xZbzg4aEJpWVpURXNKTFE1bk0zcE5PMEMyUzlNbE1USm5YOXZ1aHUyYzBHckN6QVk5YnlXd3VkV194ZHF2LXd1akp4Zkk4aWR1ejYwVXNaemdkUllWRDhvdk5acjlqaVVQdTFUUDRkMDNVNUN1bUU4X3pjSElFUkFzUlhXdVcxOEtRdm81TA?oc=5",
-      "published_at_utc": "2026-12-04T09:42:35+00:00",
+      "title": "Deutsche Bank Slashes Price Targets on Eight European Semiconductor Stocks at Once; Lithography Leader ASML Cut by More Than 18% - BigGo Finance",
+      "source": "BigGo Finance",
+      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE8tUXhoZ1dyT2RjQWZleFJwbDM5eU9hQ1I5Si1QMkhKT1p5T0V0cFRLb0xCMDU5cTlINFNHclQwT19SdzBuX0hQVXotZVpVNENwLXBPOWZDb3JxRXJxSDVqaG9tUWRJeFpOMEtEWE5pOHdPRjA4YWc?oc=5",
+      "published_at_utc": "2026-12-07T01:56:00+00:00",
       "themes": [
-        "기술주"
+        "반도체/AI"
       ],
       "kind": "headline_only_not_verified_article"
     },
     {
-      "title": "Stock Market Today: Dow Jones, S&P 500 Futures Fall as Trump Calls for Lower Interest Rates Ahead of Nove - Benzinga",
-      "source": "Benzinga",
-      "url": "https://news.google.com/rss/articles/CBMipAJBVV95cUxPcnl4akJ4eHZ4VXRNQ05wRHE0amdVbG8yTjROVjhNcUdhdUk5QXllcm1OR2FBRnA1cHNxbE1IT0tTTmJIeXY1RHI0WGtTQi03RTY2N1doRDZGV01BZ2hSYkd2SlpRR0hkRHhNekxrTXg5WUxNeFBpQzZPb1ZIOVk3OEF0a2lNQmVTYzVqRC1MQlo3QU9DSXVwQnRqeXJ1eV8zdzVMR2NOXzlqYzk1dzZPdHh1VXo0R3lKQ3A1QTJsN3ZrakZrYWtVM2JnZHJ0UjJVSkNUdGdCZFFNejA4UnR3ZHRFMDNTTkg1ZFBIcnlYWkpTcEV6azY1TE91ZFhqdHNZRjcydEY3aEtycWdUVXlZTXpXLVgydGl3Q0pJeUtTTUxKUTVJ?oc=5",
-      "published_at_utc": "2026-12-04T09:41:00+00:00",
-      "themes": [],
-      "kind": "headline_only_not_verified_article"
-    },
-    {
-      "title": "[Closing Market] KOSPI Falls 5.01%, KOSDAQ Drops 5.92% on OpenAI Shock - Businesskorea",
-      "source": "Businesskorea",
-      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5vVWQ5NFZTWlBtM3FBWjZienZESDJOaFg1TjZ1bV80UXpwNy04Q0hzMHV4UVdMTy1iMkxQNmNQU2plc2trX0tlWFN6VXVnX0hVXzVCTEtLR3VWR2RQNXFfWXRGc1E0dlVlS28xQ0oySVJiTkJH?oc=5",
-      "published_at_utc": "2026-12-04T09:04:53+00:00",
+      "title": "South Korea's KOSPI Gives Up Early Gains to Trade in the 5,100s as Foreigners Net Sell 300 Billion Won - BigGo Finance",
+      "source": "BigGo Finance",
+      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1zbUVNTHc5d1lKZ3h6enNhcm5jZXJ4b25Xb1JTRl9VVmVISVFad0h2TXJOdVBhZWstZUl3eHQ0VHgzVTV5ZnluWXNoY2l6ZkFBMzZ3QnJDbTJ1cm9DS1BuR3lSSjRFZ2ExaEdKWnBUbFIxWHhmdnc?oc=5",
+      "published_at_utc": "2026-12-07T01:41:05+00:00",
       "themes": [
         "환율/한국"
       ],
       "kind": "headline_only_not_verified_article"
     },
     {
-      "title": "European Stocks Slip as AI Doubts Hit Chips and Nvidia Hearing Rattles Markets - BigGo Finance",
+      "title": "Taiwan Stocks Tumble 5% as Nvidia Reviews Chip Shipments - Bloomberg",
+      "source": "Bloomberg",
+      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxORzJxSlBaaUFRdktnT0o4dXR1MXlDNk05R2FySzR5UDAxZm5SNmdRUzczUGd3aWMzSkhqQ3JWR0NFbTZ1NGJzRXUwTEVQbXhuc0FkSlZMdWpwVjdVLVVrSi1rWjRvbmRxR0hPQUdTTUcyV1VzQk9Yc3hZTmtfYVJ5cV9jU3FRdTQwQzFHcTg0Rk50cERkdkE5NENXN0o0dWVrZ0txblRlN2diUQ?oc=5",
+      "published_at_utc": "2026-12-07T01:31:00+00:00",
+      "themes": [
+        "반도체/AI"
+      ],
+      "kind": "headline_only_not_verified_article"
+    },
+    {
+      "title": "Futures Fall With Nvidia In Focus. All-Night Trading Begins. - Investor's Business Daily",
+      "source": "Investor's Business Daily",
+      "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQODBLbnU0UTFldDVQNktuMFBka2M1U1dyYWthWkQwOHBHTXc0Zk5Xd0pNSEs1OWhhME5qZl9OTlhwZ2lrbDNfU04zT25vbklCV3NsZGVuUVZCTzM3RGgyNmgzV0twT0pwaWlFVkRZNmpWUm5QXzc5WlFmdDFuYjhBaHdSSnpmZUZlaGx1ZEpqWjI2bU5aVlZZTV9WZ0tqUFVMWVFqR3gwWEpMd1dBRVlQdmV4U2dNNDZuN210RnhCMHhuc2xySXFhczRrTHJ2SWM?oc=5",
+      "published_at_utc": "2026-12-07T01:18:00+00:00",
+      "themes": [
+        "반도체/AI"
+      ],
+      "kind": "headline_only_not_verified_article"
+    },
+    {
+      "title": "KOSPI Opens 1.9% Higher at 5341.38 Amid AI Bubble Concerns - 조선일보",
+      "source": "조선일보",
+      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNbFpJT2VfcWFweEtTMUhVX0tsaVZBY3JaejBfNDdDWkhaYVdnWjlpMUU3aHo2ajRIVFFhOWh0T2l3SUJLS0FlVDR5bzV0R2RnRjBlNkx5bF9DNUNoaFVGLTFrZFA4M21LdnVOTHQtdlFTdWFHUU1QLTR1eXBPejYyLU80QXZDREZmcGZCMnBR?oc=5",
+      "published_at_utc": "2026-12-07T01:04:02+00:00",
+      "themes": [
+        "반도체/AI",
+        "환율/한국"
+      ],
+      "kind": "headline_only_not_verified_article"
+    },
+    {
+      "title": "KOSPI rises in early trading despite shock from OpenAI - 머니투데이",
+      "source": "머니투데이",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFB0eUZYUnMzUWQ3TmtBM1BiUDVWUmRqQmExV3BMRUdpWGpXcktCUHNubldNYjI3TnRWdVVfRmZVQzl6RVV0U21ISHBrWlMxeGV3d0J1TS16dDVBZi1sVkpsNTRYVVQ4d2QyX0tkTA?oc=5",
+      "published_at_utc": "2026-12-07T00:35:56+00:00",
+      "themes": [
+        "환율/한국"
+      ],
+      "kind": "headline_only_not_verified_article"
+    },
+    {
+      "title": "S&P 500 and Nasdaq Forecast: Will the Fed Trigger Another Stock Market Crash? - Coinpaper",
+      "source": "Coinpaper",
+      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQQV9SUTNLdWxRQ0cxUnhubVhKdDltMVhpcDA3T3FhUF8xWlJNakpjRzFhbEgzUVBYRWV5S0k3aHNBczhLS09hblU5dll1Uk80ZkJFaUZCSXJ2eGhib0hxX1d3QnU5aWlMRWNYckJQUnpUM1ZDQUUwZzFBQkt4YkNRT2xTdjhUemdqcGhJYTZ5bjUycDh3Zi1KQ0ZJYTdOSU5SZmtPTkFpMFJiY2M?oc=5",
+      "published_at_utc": "2026-12-07T00:01:41+00:00",
+      "themes": [
+        "금리/연준",
+        "기술주"
+      ],
+      "kind": "headline_only_not_verified_article"
+    },
+    {
+      "title": "Stock Futures Edge Higher Ahead of Historic 23-Hour Trading Launch and Fed Week - Barron's",
+      "source": "Barron's",
+      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOc2FoNzZob2otakc0d2hNS2ZwdW9FZEMzMGZVS0NhdUl3TEtORkJxYlVIdElDenlwMk4wV0V2eHFUOW1UV1Ywa2R4cnRvMlJmR1QtZlR0eGlrcUtXSFFLOUNfUFQzODE4NXFreGJVUVlLVHl6QTZ0SzhVSkw5MHAyT0tIMlpFb2xFdjZPZFA0eHkyRDV6QXQ1TQ?oc=5",
+      "published_at_utc": "2026-12-06T23:27:00+00:00",
+      "themes": [
+        "금리/연준"
+      ],
+      "kind": "headline_only_not_verified_article"
+    },
+    {
+      "title": "US Stock Market prediction for Monday: S&P 500, Nasdaq, Dow Jones look for recovery but Wall Street invest - The Economic Times",
+      "source": "The Economic Times",
+      "url": "https://news.google.com/rss/articles/CBMiuwJBVV95cUxONGFicm0yWTJEU05MN1JBQy1NR0NUajl1azI5UnJWbVlnVjNvbXo3Ul9kY280OWpsSF80alFrMXhmWnRwTkE5T2JxbmhERGpfMVVLdHdYMHJVbFdMV3dxdkpDeFBDeU1xY0liOXJJZVZ0ekpxNEJzVjY5bU02cDJxNTcxNGszNGRFMU0zRGF0ZERWZURpS3RIM1B6X3h4WVcxcnNsWS1sdXdDQ0dzc2hkMVpWSk92eFU4T3hDOGZzb0NvYUJJQUh2djd2RDhWV0pEMzJvYl9MUXl3U1JEV1B6WGhlTDlBUzhzT3M5eVZiU0xrQjJHb053ZENzcnZtZEtQY0RQd0NNX0xzbjhnbmsxYzdWM1FjZjBQNHpUTnZPSEVlWFFScHR0NU1tMFF0ZmFXUW9sZGJTZjVvX2_SAbQCQVVfeXFMT29uTzNaV1hhRGUwY1U0d0FUS3YtcEdOTGFjblB0RVRNcURWaC03ZVhxUjdfWHhwNGQtNFE3M3oydUJHWnZaelpKTTRjb2M1aDY3Rm5QcTRPYlFfbTlsZG1KU3Z3TTRSODQyQk9IejFLZ3lKRE95eUtXVy1XcTU4VDBibGEzUndFZXNPMFE5d3ptTXJBS3E3Y3lDc2dkak9UaERpWlNqVzZwM3JmNHhwT1hxeUgwT0oyYzdEbHN4eE0yYUN5ZFBoaFFmdU5QLW14WGUtTDBZVkZCOHVwLTd5OEJsZEpmT3g0SkNMcGZVcjZjeThpSlZDdFF4aXhTYncxZ2I1ZDQ0UEFBdDhjNG1sTkY3NkdvbEhfakFNUVRibVZXNW9FMWdqYnZUeXc5cmxNUlFScnI?oc=5",
+      "published_at_utc": "2026-12-06T22:20:52+00:00",
+      "themes": [
+        "기술주"
+      ],
+      "kind": "headline_only_not_verified_article"
+    },
+    {
+      "title": "South Korea's KOSPI Rises 6 Straight Sessions, Parking Funds Flee to Index ETFs With approximately $1.2 Billion Inflow - BigGo Finance",
       "source": "BigGo Finance",
-      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5YUGhnODFxZEZGZHBMYW5hWTJ5cVlZcDFMMlNtU1FkeEppRnZzSTlBZGVmRHVrQW1VcVVXeVVhU2dlZldhbF8tV1RlTXFEdTN2TXZ3NXVEVU9VdnozTHZoMldzWEkyYUg1ellkRTh3bTJSdF9nM3c?oc=5",
-      "published_at_utc": "2026-12-04T08:35:00+00:00",
+      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBFSzNENUlMWHBWbWFFYlpodjBfakxQOWwzQlBabFdCVUh0WE4xUHlnYVRGYlZrNFIyNUdnampqSWJ0ZmRfQkg2T1NGT2RnY3hsTUlxR3luY29tZTRDTnhIU3VlUFJVcjd1X3hnTXl6RlllaUtTNHc?oc=5",
+      "published_at_utc": "2026-12-06T21:30:37+00:00",
+      "themes": [
+        "환율/한국"
+      ],
+      "kind": "headline_only_not_verified_article"
+    },
+    {
+      "title": "TSMC and SK Hynix Seek to Reduce Their Dependence on Nvidia - Coinpaper",
+      "source": "Coinpaper",
+      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNYk94ZGlQMnRZSjJacWhLa3A0UGViMVlqb1JQclNMRWNLdE1TSEdWN1RGamVUNGk0Tmlvb3Z4czdyX1RNWXhzRWl6eXgzZzZ6Y09YS3N0MGNQTDlvM3dPOXpIV1g0Ykc5WGt1N1JtcnVlcHR2dVg5OWFpYzF4YjB2VXZCb3Rrd1BsY1FzUndOY0E?oc=5",
+      "published_at_utc": "2026-12-06T20:56:34+00:00",
       "themes": [
         "반도체/AI"
       ],
       "kind": "headline_only_not_verified_article"
     },
     {
-      "title": "Asian shares fall after US stocks zigzag, while bitcoin tumbles to a 2-year low - The New Indian Express",
-      "source": "The New Indian Express",
-      "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOM2N3SlFucE5ZOXN6X3RKWm1oYzdtaU5FRWJhVFBqbldYU2poWjczSkJRUG9HT1JYblN2dmJKdTVTTi1acGw3alVDd0ktRjRVVjhXZmt4RHlIWmN3OGdzX2owcm1ac1dNUFhFMk5BRERxWnFoeFBwcTV1d01RWDZLR1o5SXQ2dEFSUXowMjkzcUVzVnU5MmZ4RHlkWU1fTHY4Z1czS0MxSG5Hc0tqdlV4V0VvTUJ3SVlVSG1LVWdEOFR1Z3FvSmNFdlRjUFDSAdoBQVVfeXFMTlZ3bDYxWWtSdXlJWVR5UmExSE1jVFN2X1ltMkhmdEx5R2tvZ04xMVdyOWdJYmlDYWFPQ2drQ1RmQXRuVG1uOVpUQmw4R0hCN1FyRXBWeXl2M2NWMFB1aENXX3BZamc3QWNSaXlYYzVXZXhDSUpNSXE1RDV3RmpxUGktb2FoRWwteE5yQUwzakFyYTdxNUw5SURNQkFmaEFMYjlhZG8ybm8tTmVsT2ZKY2s1UkVVd3Z5Ujg4RTN5MFVhaEZ6VF9vQ011Tmt5VmhOVTc3VGNmLWJJV1E?oc=5",
-      "published_at_utc": "2026-12-04T07:33:33+00:00",
-      "themes": [],
+      "title": "Intel vs. Nvidia: With the AI Trade Under Pressure, Which Stock Is the Better Buy for 2027? - The Globe and Mail",
+      "source": "The Globe and Mail",
+      "url": "https://news.google.com/rss/articles/CBMihAJBVV95cUxQZ1FYN0FWQlpLV2o2RXV0NV81X3A0WUN3dDNtTThScmgtN2Fjb1JMRDZEVGNnR0pSRjNNWjYyamQyOU9oSDhpZGxsbDBRRE9hdVRHTTBoX1JqSGpQVldKQUd4aFFJLVFIbWQ2OXRaZzViakhLekU2c1FFUzFDeXp0VDJsUVMzZnhfMHN4aGZjeVB4X2JOTjQzanByQ3I1R29ESjY1aC1VLUwtaDRlSE9UTVdDVWVLWWZYR3k1ZTUzVldNRFlUWTlDWWI5V19vZG03UVF3ZXNNVE5kTjZkOU8wQVZVUWZybktoZkVQNWN3eE1IWEEzbVZwcTM4ZFNVTllPWG5pTg?oc=5",
+      "published_at_utc": "2026-12-06T18:00:50+00:00",
+      "themes": [
+        "반도체/AI"
+      ],
       "kind": "headline_only_not_verified_article"
     },
     {
-      "title": "Dow, S&P 500, Nasdaq Futures Slip Amid Cybersecurity Risks Ahead Of Key Jobs Report: QQQ, SPY, MU, SNDK In Focus - TradingView",
-      "source": "TradingView",
-      "url": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxPM1RzNG9HeWpOeXJMTTFhQXpHNlNJMjJENzFibTQtZjJtWXZ5WDU3TVR6SUlqSzdoVGdzVWNwRExsOFo0ajBLSHpQX19Bd0xDZlp4NjFxVXR2VV9WbjBBU0tXeHJqd3ZQa1RtSS1JSWxyc19RbUczRE9tbjlYN2xsc0tERWRQMHhZUzJtT3BZTFdKa2ZESkczVjZFWkkzTkV3Nm5EcDc4LTFiTW9OY29UbmU3WmFUMGhjbzJpdy1MX2xJS0lMMm1CUVpHX0tNOHF2TTlCaGd2SXlEVEwxYi1fa1ljZUNSZzA2X0dRNk1TM1FfRkdsTVAtMGNwMA?oc=5",
-      "published_at_utc": "2026-12-04T04:51:00+00:00",
+      "title": "S&P 500 & Nasdaq 100 Outlooks: Top Stock Market News to Watch This Week - State Street SPDR S&P 500 ETF T - Benzinga",
+      "source": "Benzinga",
+      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPdnM4NHFVNlRkR3pBTTFwOUtTWDgtSFhpZ1g3Tnp4WmxsS0NDd0tFQTZfQldKYmN1bGZ0bUg0OTlPaTN1akxWOVRlbi01REpWQ2RGMXNDRU1mT0o2aU5sUFJLSENpU0YxcXJSYjhwYm5zYzZfMWxicWVidzI1T3hTVDJCTUpZN0gybVN3RzVJYXNUc3N5b1lMc3NISGRRU09Rb0VDUDNSOWtudkwxNkFPMzg3ejhRUE5XZzdUcHVtQkJ2QQ?oc=5",
+      "published_at_utc": "2026-12-06T17:30:08+00:00",
       "themes": [
         "기술주"
       ],
       "kind": "headline_only_not_verified_article"
     },
     {
-      "title": "Wall Street ends mixed after US senators grill Nvidia CEO - Reuters",
-      "source": "Reuters",
-      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPMUdXMmhMdklhMnpqbnM2X0JpRnhmZlVSSmNaczZzUy1Kb1A0Q0FWTFNsbGxaSFMxWk9PcXROV2dyWFQ3Y1NKaEk2akFlWFZXZmN6dTZ0MWw5V19vaEVrSkYwNkFiQnY2LVk4RmNyZE9Od2J2R3ZsZk9MdHA2cDlkcUFWQWd5a2FwS2hJRlU3RHFkVVJfQWN2NDZqYm1fZ0FFOURJVXFB?oc=5",
-      "published_at_utc": "2026-12-04T00:07:42+00:00",
+      "title": "South Korea's Top 10 ETFs by Trading Value Include Five Leveraged or Inverse Funds - 매일경제",
+      "source": "매일경제",
+      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE1qbG5fenNuZWFSM1FZTUVXM2pOS21GTl9VMGM5Ui1uZjJWZWhjRWNNNHRYTUI4WDlvOWVmampOVGRZSWI0Z2JFSDJ2bDh1OWs?oc=5",
+      "published_at_utc": "2026-12-06T12:25:37+00:00",
       "themes": [
-        "반도체/AI"
+        "환율/한국"
       ],
       "kind": "headline_only_not_verified_article"
     },
     {
-      "title": "Taiwan Semiconductor Is Up 24% This Year. Can TSM Stock Hit Wall Street's $590 Target by 2028? - 24/7 Wall St.",
-      "source": "24/7 Wall St.",
-      "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPbW1CalpqdEZzaXRZRUR5b3kyUmNGc0xjZWU3eEs5cXZURmY4TWg5X29pc0J0U1dTSUx6REpBX3hPb09DaVh1S3RXbDg3US13YnkxRUxKamRzSVpCN1BVaTFNRldHQTBMTTZISVNiWGN3QllpWHd1U0dBdWZaSjNYSkNZVGNiMG9QcDlLemlKMEtMYXd2WXBfLUZRcTMzbHpwQ09QZlVjWXFrQWtMUE9KZk5MdDBBUXViVUNXaEkzbFF3U2ozZDFLRFZBeXJoQQ?oc=5",
-      "published_at_utc": "2026-12-03T19:12:00+00:00",
-      "themes": [
-        "반도체/AI"
-      ],
-      "kind": "headline_only_not_verified_article"
-    },
-    {
-      "title": "Broadcom vs. NVIDIA: One AI Giant May Offer Investors a Better Opportunity Heading Into 2027 - The Motley Fool",
-      "source": "The Motley Fool",
-      "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxPZDVGaWw2N0M4ejdZbFRzbHhaamVUNlpwS2o0bml5WTBfc3Itd19NTkZtYWFmNTJ6VDJIMF9Va0UyWDhBZ0ZnZlA5Snl1V2RQc3pfczQ3UFVJTFRGaWhJSTJWSS0zcVBPTWZpLVJ3V1ktb3RmRHBKekZFMVlQMUhNVm52WmIzTVhSNlRISEQ0ZlVGRk1LLVdxcTlpNkZtazBLeWtERmY2UU9kMGp6OWM4Z1FsQVhUVC1uTjFmSTZKM1VFMHNpSUlia3ZGWTdCNzNuVnB4T0c1MmljcjA?oc=5",
-      "published_at_utc": "2026-12-03T17:52:17+00:00",
-      "themes": [
-        "반도체/AI"
-      ],
-      "kind": "headline_only_not_verified_article"
-    },
-    {
-      "title": "US stock market today: Dow Jones, S&P 500, Nasdaq fall – Wall Street forecasts - Beinsure",
-      "source": "Beinsure",
-      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOLUtRdGxpbkVEc250THVCMnk1QTlKXzVuQ04yd3U1ZTc0MmExd2NXR0ZlNDNoenlxdTk3dHdOeWx2YTJJc1RvWll0Wm8tVmp0V3NvU09PRmVZWXNDRjExbDdMN0VRWW9KWnoxY2ZiUDhHcEh2R3RBdF9nYi1tWWcxaEd1Zmk0MllSVVlxaTFzOEw3SDJaeVVn?oc=5",
-      "published_at_utc": "2026-12-03T17:50:10+00:00",
-      "themes": [
-        "기술주"
-      ],
-      "kind": "headline_only_not_verified_article"
-    },
-    {
-      "title": "Bitcoin drops toward $53,000, and US stocks slip on worries about AI threats to encryption - Chicago Tribune",
-      "source": "Chicago Tribune",
-      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNR1BqUXBMQzctbkNDeVVwNEk1UzByMUR2ZTFiQTA1MnZIMTZxajhvb3ZFelE5Uk5fbmhuOHdiTzAzbmNHX0NmeGd2djRFTEwtMTI4WkRaczU1V2pqaERrckkxdzFiaV9jUGt0MzJoWXNnSVdEOFdFZlR3RGI2aWlpaTZ4WDNac194MlR4bnVyRVM?oc=5",
-      "published_at_utc": "2026-12-03T14:57:52+00:00",
-      "themes": [
-        "반도체/AI"
-      ],
-      "kind": "headline_only_not_verified_article"
-    },
-    {
-      "title": "TSMC Stocks Slide 2.62% as China Curbs and Nvidia Scrutiny Rattle Chips - Yahoo Finance",
+      "title": "2 Artificial Intelligence (AI) Chip Stocks That Could Help Set You Up for Life - Yahoo Finance",
       "source": "Yahoo Finance",
-      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNNUM3NkE1d3hxRE9TREdoN19XakxtMi1ZOU1MdjMxV091eEhtbTJGeGFwMmRtYlpDZ05IaUtJZmxKSm1Va3ZGV2FTUDhueXRYeF9LWXlZUlNIQm16WmxJN0YtZGFzdE1UWTdqWDMzNU9WU010N1o4RDUxMWJhTjNFYlcwcEtPOW52alNTSWtsQXQ?oc=5",
-      "published_at_utc": "2026-12-03T11:21:50+00:00",
-      "themes": [
-        "반도체/AI"
-      ],
-      "kind": "headline_only_not_verified_article"
-    },
-    {
-      "title": "Much of Wall Street rises, but Nvidia's drop keeps the US stock market in check - Bozeman Daily Chronicle",
-      "source": "Bozeman Daily Chronicle",
-      "url": "https://news.google.com/rss/articles/CBMiiwJBVV95cUxNQ1lnVDFGQko5RjlXU0h4SzZnZnNLb3N3dHhuS0xvcm42ZVA1ZWI2dC10c1dJelhZZ183Tmd1eC1YVkVQVWNnelZTVS10ajl3eVJhLVdmNmtyYTFyXzhibzNCSDVqb0JYY3dBTGFsQUlhcU9ScEVTUGdOSExtV1dkcEhDSEhHS3NhelVsbUZtbG9BcXNyQUYwMDgzeGZLUl9WVnloMjVGSlFLUU9aV09LbVlqQmVkc3RCQnMzRm5EVlZjY3p6WV80VEdtWTdid3kwOEM2eC1JYnJHUkhZODJjMVVodFA3cThpMlNsZWtuUHF3RUt1VEFhRW5UNHFjSHg4T3NqZFFfZ09CYW8?oc=5",
-      "published_at_utc": "2026-12-02T21:49:00+00:00",
-      "themes": [
-        "반도체/AI"
-      ],
-      "kind": "headline_only_not_verified_article"
-    },
-    {
-      "title": "Much of Wall Street rises, but Nvidia's drop keeps the US stock market in check - Oskaloosa Herald",
-      "source": "Oskaloosa Herald",
-      "url": "https://news.google.com/rss/articles/CBMiggJBVV95cUxPUVVXWjZRTmx1WjhkUXpxSzNaVmFFdlVIaXBGMlV3eEE0c3hVcGItUzJEeFBteFBfZ2VfNTVlYmlma0RIWWs5MUR3djZ6cDBIY0NtaVBHQ1BCNFlRWWs4Qm8tMHAtaUFDakNFdTdqdXNDQmxVd3JRaENyaUhZQUR3MTFvaUxYalA5YWxRZ2h2OVlHek43dmxxWE5nZUdJdU14QWdQNmRVeFQ5UU9GVm44R3BKQnVka0tQR2ItTmRETV9yQmxya2FJX2RudmlMUzhjZzJ6NHBqa1F1cmN1V2hQTnp4ZWRzdFVfa0kwWHR2ajQ5M1RUR3N6U2N4eVViN3BZeGc?oc=5",
-      "published_at_utc": "2026-12-02T21:43:30+00:00",
-      "themes": [
-        "반도체/AI"
-      ],
-      "kind": "headline_only_not_verified_article"
-    },
-    {
-      "title": "Nvidia leads chip stocks lower after a $2 trillion rebound as Washington scrutiny builds: AlphaCheck - Yahoo Finance",
-      "source": "Yahoo Finance",
-      "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxNQTVzaElxY1FPM281bHdkTGxiOV9VZG5IYjdyZ2RvSGRYVW1RZnZqTmI1ck5vWTJCaHNSaXNjaEdqU0FqMWxCOHlCMzhOZ1FWYUhZcHJ5ZDlpam1vQlhOcDI3OVRlQnEzanhBWU1KSFhWRU1uOUdlOVRORDc0LUxFMTRJYVU2cjIwVEdDQkFJdWVpTS1mVmtiTlN3X0VzVjg3T09CUEVGVFR3TFpDbS1rWS15QXFIQm5kSjYzSFdnMWFDZVp4Tkx5a0dEUHV2UngzS1NKLTVadmFLdFdVV0JGZDVUWFdMREh4WDRr?oc=5",
-      "published_at_utc": "2026-12-02T14:43:28+00:00",
+      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQWXN3QWFGVHdXQkFEVDVaT0JFRlhyd1V2eEhQWDQyb0Y0SktMTjBmSDJpWWNCMVhvUzdvNHJySXFXcEFKN2tSUlo1blhjY2MtajdZWEpDZTRwLVZjLXc5cExLYmJwUy12TnpDdXpGdlVHQXdlWFRJVmVpbVJHb2hzNWNaUHpKMmNTNVhVQjd1ZENpc0JoMG8yRG5ZZkJxUQ?oc=5",
+      "published_at_utc": "2026-12-06T08:50:02+00:00",
       "themes": [
         "반도체/AI"
       ],
