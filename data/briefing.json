@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "generated_at_utc": "2026-12-07T02:54:54.864309+00:00",
-  "generated_at_kst": "2026-12-07T11:54:54.864309+09:00",
+  "generated_at_utc": "2026-12-07T03:17:25.820576+00:00",
+  "generated_at_kst": "2026-12-07T12:17:25.820576+09:00",
   "analysis_kind": "rule_based_headline_only_not_ai_not_forecast",
   "method": "48시간 이내 뉴스 제목만 키워드 매칭; 신선도=100-시간*2; 지수 방향 별도 표시",
   "cautions": [
@@ -22,19 +22,32 @@
     },
     {
       "indicator": "원/달러",
-      "change_percent": -0.01,
+      "change_percent": -0.049,
       "reference_direction": "우호적"
     }
   ],
   "headlines": [
+    {
+      "title": "Taiwan Stocks Tumble 5% as Nvidia Reviews Chip Shipments - Bloomberg",
+      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxORzJxSlBaaUFRdktnT0o4dXR1MXlDNk05R2FySzR5UDAxZm5SNmdRUzczUGd3aWMzSkhqQ3JWR0NFbTZ1NGJzRXUwTEVQbXhuc0FkSlZMdWpwVjdVLVVrSi1rWjRvbmRxR0hPQUdTTUcyV1VzQk9Yc3hZTmtfYVJ5cV9jU3FRdTQwQzFHcTg0Rk50cERkdkE5NENXN0o0dWVrZ0txblRlN2diUQ?oc=5",
+      "source": "Bloomberg",
+      "published_at_utc": "2026-12-07T02:14:00+00:00",
+      "category": "semiconductor",
+      "age_hours": 1.1,
+      "freshness_score": 98,
+      "headline_tone": "혼재/불명",
+      "sectors": [
+        "반도체/AI"
+      ]
+    },
     {
       "title": "Deutsche Bank Slashes Price Targets on Eight European Semiconductor Stocks at Once; Lithography Leader ASML Cut by More Than 18% - BigGo Finance",
       "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE8tUXhoZ1dyT2RjQWZleFJwbDM5eU9hQ1I5Si1QMkhKT1p5T0V0cFRLb0xCMDU5cTlINFNHclQwT19SdzBuX0hQVXotZVpVNENwLXBPOWZDb3JxRXJxSDVqaG9tUWRJeFpOMEtEWE5pOHdPRjA4YWc?oc=5",
       "source": "BigGo Finance",
       "published_at_utc": "2026-12-07T01:56:00+00:00",
       "category": "semiconductor",
-      "age_hours": 1.0,
-      "freshness_score": 98,
+      "age_hours": 1.4,
+      "freshness_score": 97,
       "headline_tone": "혼재/불명",
       "sectors": [
         "반도체/AI"
@@ -46,23 +59,10 @@
       "source": "BigGo Finance",
       "published_at_utc": "2026-12-07T01:41:05+00:00",
       "category": "korea",
-      "age_hours": 1.2,
-      "freshness_score": 98,
+      "age_hours": 1.6,
+      "freshness_score": 97,
       "headline_tone": "혼재/불명",
       "sectors": []
-    },
-    {
-      "title": "Asia Stocks May Track US Peers Lower on AI Worries: Markets Wrap - Bloomberg",
-      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPUkltcHZPbzdfblRtWFl6XzlkMlNDbTJXc3hUc3VvMzFaRmR3Rko2MlZ2QjFmb3JVanFDVUZISDZKcW5zcUE1QU9XSTNVQnc5TnJWRVY5MXhlcVpTVHd4Qk5RYVJlRmthcUFXUnJNcEJkcjF5bkNlUW5XdzdvcUJfeEctU3dnOGNxclJpTFlnTXpmcE5mRVJzSXA1RVBHT2ZpNnpickFXdm5MN1JYUzRoZTEwQ1o?oc=5",
-      "source": "Bloomberg",
-      "published_at_utc": "2026-12-07T01:35:00+00:00",
-      "category": "us_market",
-      "age_hours": 1.3,
-      "freshness_score": 97,
-      "headline_tone": "부정 표현",
-      "sectors": [
-        "반도체/AI"
-      ]
     },
     {
       "title": "Futures Fall With Nvidia In Focus. All-Night Trading Begins. - Investor's Business Daily",
@@ -70,22 +70,9 @@
       "source": "Investor's Business Daily",
       "published_at_utc": "2026-12-07T01:18:00+00:00",
       "category": "us_market",
-      "age_hours": 1.6,
-      "freshness_score": 97,
+      "age_hours": 2.0,
+      "freshness_score": 96,
       "headline_tone": "부정 표현",
-      "sectors": [
-        "반도체/AI"
-      ]
-    },
-    {
-      "title": "Taiwan Stocks Tumble 5% as Nvidia Reviews Chip Shipments - Bloomberg",
-      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxORzJxSlBaaUFRdktnT0o4dXR1MXlDNk05R2FySzR5UDAxZm5SNmdRUzczUGd3aWMzSkhqQ3JWR0NFbTZ1NGJzRXUwTEVQbXhuc0FkSlZMdWpwVjdVLVVrSi1rWjRvbmRxR0hPQUdTTUcyV1VzQk9Yc3hZTmtfYVJ5cV9jU3FRdTQwQzFHcTg0Rk50cERkdkE5NENXN0o0dWVrZ0txblRlN2diUQ?oc=5",
-      "source": "Bloomberg",
-      "published_at_utc": "2026-12-07T01:31:00+00:00",
-      "category": "semiconductor",
-      "age_hours": 1.4,
-      "freshness_score": 97,
-      "headline_tone": "혼재/불명",
       "sectors": [
         "반도체/AI"
       ]
@@ -96,7 +83,7 @@
       "source": "조선일보",
       "published_at_utc": "2026-12-07T01:04:02+00:00",
       "category": "korea",
-      "age_hours": 1.8,
+      "age_hours": 2.2,
       "freshness_score": 96,
       "headline_tone": "긍정 표현",
       "sectors": [
@@ -109,7 +96,7 @@
       "source": "머니투데이",
       "published_at_utc": "2026-12-07T00:35:56+00:00",
       "category": "korea",
-      "age_hours": 2.3,
+      "age_hours": 2.7,
       "freshness_score": 95,
       "headline_tone": "혼재/불명",
       "sectors": [
@@ -122,8 +109,8 @@
       "source": "Coinpaper",
       "published_at_utc": "2026-12-07T00:01:41+00:00",
       "category": "us_market",
-      "age_hours": 2.9,
-      "freshness_score": 94,
+      "age_hours": 3.3,
+      "freshness_score": 93,
       "headline_tone": "혼재/불명",
       "sectors": []
     },
@@ -133,9 +120,20 @@
       "source": "Barron's",
       "published_at_utc": "2026-12-06T23:27:00+00:00",
       "category": "us_market",
-      "age_hours": 3.5,
-      "freshness_score": 93,
+      "age_hours": 3.8,
+      "freshness_score": 92,
       "headline_tone": "긍정 표현",
+      "sectors": []
+    },
+    {
+      "title": "US Stock Market prediction for Monday: S&P 500, Nasdaq, Dow Jones look for recovery but Wall Street invest - The Economic Times",
+      "url": "https://news.google.com/rss/articles/CBMiuwJBVV95cUxONGFicm0yWTJEU05MN1JBQy1NR0NUajl1azI5UnJWbVlnVjNvbXo3Ul9kY280OWpsSF80alFrMXhmWnRwTkE5T2JxbmhERGpfMVVLdHdYMHJVbFdMV3dxdkpDeFBDeU1xY0liOXJJZVZ0ekpxNEJzVjY5bU02cDJxNTcxNGszNGRFMU0zRGF0ZERWZURpS3RIM1B6X3h4WVcxcnNsWS1sdXdDQ0dzc2hkMVpWSk92eFU4T3hDOGZzb0NvYUJJQUh2djd2RDhWV0pEMzJvYl9MUXl3U1JEV1B6WGhlTDlBUzhzT3M5eVZiU0xrQjJHb053ZENzcnZtZEtQY0RQd0NNX0xzbjhnbmsxYzdWM1FjZjBQNHpUTnZPSEVlWFFScHR0NU1tMFF0ZmFXUW9sZGJTZjVvX2_SAbQCQVVfeXFMT29uTzNaV1hhRGUwY1U0d0FUS3YtcEdOTGFjblB0RVRNcURWaC03ZVhxUjdfWHhwNGQtNFE3M3oydUJHWnZaelpKTTRjb2M1aDY3Rm5QcTRPYlFfbTlsZG1KU3Z3TTRSODQyQk9IejFLZ3lKRE95eUtXVy1XcTU4VDBibGEzUndFZXNPMFE5d3ptTXJBS3E3Y3lDc2dkak9UaERpWlNqVzZwM3JmNHhwT1hxeUgwT0oyYzdEbHN4eE0yYUN5ZFBoaFFmdU5QLW14WGUtTDBZVkZCOHVwLTd5OEJsZEpmT3g0SkNMcGZVcjZjeThpSlZDdFF4aXhTYncxZ2I1ZDQ0UEFBdDhjNG1sTkY3NkdvbEhfakFNUVRibVZXNW9FMWdqYnZUeXc5cmxNUlFScnI?oc=5",
+      "source": "The Economic Times",
+      "published_at_utc": "2026-12-06T22:20:52+00:00",
+      "category": "us_market",
+      "age_hours": 4.9,
+      "freshness_score": 90,
+      "headline_tone": "혼재/불명",
       "sectors": []
     },
     {
@@ -144,8 +142,8 @@
       "source": "BigGo Finance",
       "published_at_utc": "2026-12-06T21:30:37+00:00",
       "category": "korea",
-      "age_hours": 5.4,
-      "freshness_score": 89,
+      "age_hours": 5.8,
+      "freshness_score": 88,
       "headline_tone": "혼재/불명",
       "sectors": []
     },
@@ -155,8 +153,8 @@
       "source": "Coinpaper",
       "published_at_utc": "2026-12-06T20:56:34+00:00",
       "category": "semiconductor",
-      "age_hours": 6.0,
-      "freshness_score": 88,
+      "age_hours": 6.3,
+      "freshness_score": 87,
       "headline_tone": "혼재/불명",
       "sectors": [
         "반도체/AI"
@@ -164,12 +162,12 @@
     },
     {
       "title": "Intel vs. Nvidia: With the AI Trade Under Pressure, Which Stock Is the Better Buy for 2027? - The Globe and Mail",
-      "url": "https://news.google.com/rss/articles/CBMiggJBVV95cUxQWU1YSjQxTVVCcmdyV1ROa3R0YzZTalpkTG1fbUJmRDRZSWcxUkhYTVdpZDFQd2xOelI2WjkycExPQnh5RGJfbjdRMEdFTjZjZTFZMG1FbkRBMzlwaVJoTmhrNDc1U240QTByVFpaeGV1dVNmaG1URFVzZFlNT2pMdGlSbFA3QTZsU0Z3dlJOYUo1ZHpfZHlCb25YVTMyZW5FbkF6cU5waV81c241d21qY21JRW9pNDBxY2VkYmZDOFliNDA3OFdtRm5WQTI0Nzd0UkRVTFhacGJwS1ozZTNJbldkQ2x4T3d6LS1LeE15dGtVbkdybTdkVGhXNkVXa29uRWc?oc=5",
+      "url": "https://news.google.com/rss/articles/CBMihAJBVV95cUxQZ1FYN0FWQlpLV2o2RXV0NV81X3A0WUN3dDNtTThScmgtN2Fjb1JMRDZEVGNnR0pSRjNNWjYyamQyOU9oSDhpZGxsbDBRRE9hdVRHTTBoX1JqSGpQVldKQUd4aFFJLVFIbWQ2OXRaZzViakhLekU2c1FFUzFDeXp0VDJsUVMzZnhfMHN4aGZjeVB4X2JOTjQzanByQ3I1R29ESjY1aC1VLUwtaDRlSE9UTVdDVWVLWWZYR3k1ZTUzVldNRFlUWTlDWWI5V19vZG03UVF3ZXNNVE5kTjZkOU8wQVZVUWZybktoZkVQNWN3eE1IWEEzbVZwcTM4ZFNVTllPWG5pTg?oc=5",
       "source": "The Globe and Mail",
-      "published_at_utc": "2026-12-06T18:11:58+00:00",
+      "published_at_utc": "2026-12-06T18:00:50+00:00",
       "category": "semiconductor",
-      "age_hours": 8.7,
-      "freshness_score": 83,
+      "age_hours": 9.3,
+      "freshness_score": 81,
       "headline_tone": "혼재/불명",
       "sectors": [
         "반도체/AI"
@@ -181,8 +179,8 @@
       "source": "Benzinga",
       "published_at_utc": "2026-12-06T17:30:08+00:00",
       "category": "us_market",
-      "age_hours": 9.4,
-      "freshness_score": 81,
+      "age_hours": 9.8,
+      "freshness_score": 80,
       "headline_tone": "혼재/불명",
       "sectors": []
     },
@@ -192,8 +190,8 @@
       "source": "매일경제",
       "published_at_utc": "2026-12-06T12:25:37+00:00",
       "category": "korea",
-      "age_hours": 14.5,
-      "freshness_score": 71,
+      "age_hours": 14.9,
+      "freshness_score": 70,
       "headline_tone": "혼재/불명",
       "sectors": []
     },
@@ -203,8 +201,8 @@
       "source": "Yahoo Finance",
       "published_at_utc": "2026-12-06T08:50:02+00:00",
       "category": "semiconductor",
-      "age_hours": 18.1,
-      "freshness_score": 64,
+      "age_hours": 18.5,
+      "freshness_score": 63,
       "headline_tone": "혼재/불명",
       "sectors": [
         "반도체/AI"
