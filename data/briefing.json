@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "generated_at_utc": "2026-12-07T02:46:25.120187+00:00",
-  "generated_at_kst": "2026-12-07T11:46:25.120187+09:00",
+  "generated_at_utc": "2026-12-07T02:54:54.864309+00:00",
+  "generated_at_kst": "2026-12-07T11:54:54.864309+09:00",
   "analysis_kind": "rule_based_headline_only_not_ai_not_forecast",
   "method": "48시간 이내 뉴스 제목만 키워드 매칭; 신선도=100-시간*2; 지수 방향 별도 표시",
   "cautions": [
@@ -22,33 +22,44 @@
     },
     {
       "indicator": "원/달러",
-      "change_percent": -0.024,
+      "change_percent": -0.01,
       "reference_direction": "우호적"
     }
   ],
   "headlines": [
-    {
-      "title": "Asia Stocks May Track US Peers Lower on AI Worries: Markets Wrap - Bloomberg",
-      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPUkltcHZPbzdfblRtWFl6XzlkMlNDbTJXc3hUc3VvMzFaRmR3Rko2MlZ2QjFmb3JVanFDVUZISDZKcW5zcUE1QU9XSTNVQnc5TnJWRVY5MXhlcVpTVHd4Qk5RYVJlRmthcUFXUnJNcEJkcjF5bkNlUW5XdzdvcUJfeEctU3dnOGNxclJpTFlnTXpmcE5mRVJzSXA1RVBHT2ZpNnpickFXdm5MN1JYUzRoZTEwQ1o?oc=5",
-      "source": "Bloomberg",
-      "published_at_utc": "2026-12-07T01:35:00+00:00",
-      "category": "us_market",
-      "age_hours": 1.2,
-      "freshness_score": 98,
-      "headline_tone": "부정 표현",
-      "sectors": [
-        "반도체/AI"
-      ]
-    },
     {
       "title": "Deutsche Bank Slashes Price Targets on Eight European Semiconductor Stocks at Once; Lithography Leader ASML Cut by More Than 18% - BigGo Finance",
       "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE8tUXhoZ1dyT2RjQWZleFJwbDM5eU9hQ1I5Si1QMkhKT1p5T0V0cFRLb0xCMDU5cTlINFNHclQwT19SdzBuX0hQVXotZVpVNENwLXBPOWZDb3JxRXJxSDVqaG9tUWRJeFpOMEtEWE5pOHdPRjA4YWc?oc=5",
       "source": "BigGo Finance",
       "published_at_utc": "2026-12-07T01:56:00+00:00",
       "category": "semiconductor",
-      "age_hours": 0.8,
+      "age_hours": 1.0,
       "freshness_score": 98,
       "headline_tone": "혼재/불명",
+      "sectors": [
+        "반도체/AI"
+      ]
+    },
+    {
+      "title": "South Korea's KOSPI Gives Up Early Gains to Trade in the 5,100s as Foreigners Net Sell 300 Billion Won - BigGo Finance",
+      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1zbUVNTHc5d1lKZ3h6enNhcm5jZXJ4b25Xb1JTRl9VVmVISVFad0h2TXJOdVBhZWstZUl3eHQ0VHgzVTV5ZnluWXNoY2l6ZkFBMzZ3QnJDbTJ1cm9DS1BuR3lSSjRFZ2ExaEdKWnBUbFIxWHhmdnc?oc=5",
+      "source": "BigGo Finance",
+      "published_at_utc": "2026-12-07T01:41:05+00:00",
+      "category": "korea",
+      "age_hours": 1.2,
+      "freshness_score": 98,
+      "headline_tone": "혼재/불명",
+      "sectors": []
+    },
+    {
+      "title": "Asia Stocks May Track US Peers Lower on AI Worries: Markets Wrap - Bloomberg",
+      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPUkltcHZPbzdfblRtWFl6XzlkMlNDbTJXc3hUc3VvMzFaRmR3Rko2MlZ2QjFmb3JVanFDVUZISDZKcW5zcUE1QU9XSTNVQnc5TnJWRVY5MXhlcVpTVHd4Qk5RYVJlRmthcUFXUnJNcEJkcjF5bkNlUW5XdzdvcUJfeEctU3dnOGNxclJpTFlnTXpmcE5mRVJzSXA1RVBHT2ZpNnpickFXdm5MN1JYUzRoZTEwQ1o?oc=5",
+      "source": "Bloomberg",
+      "published_at_utc": "2026-12-07T01:35:00+00:00",
+      "category": "us_market",
+      "age_hours": 1.3,
+      "freshness_score": 97,
+      "headline_tone": "부정 표현",
       "sectors": [
         "반도체/AI"
       ]
@@ -59,7 +70,7 @@
       "source": "Investor's Business Daily",
       "published_at_utc": "2026-12-07T01:18:00+00:00",
       "category": "us_market",
-      "age_hours": 1.5,
+      "age_hours": 1.6,
       "freshness_score": 97,
       "headline_tone": "부정 표현",
       "sectors": [
@@ -72,8 +83,34 @@
       "source": "Bloomberg",
       "published_at_utc": "2026-12-07T01:31:00+00:00",
       "category": "semiconductor",
-      "age_hours": 1.3,
+      "age_hours": 1.4,
       "freshness_score": 97,
+      "headline_tone": "혼재/불명",
+      "sectors": [
+        "반도체/AI"
+      ]
+    },
+    {
+      "title": "KOSPI Opens 1.9% Higher at 5341.38 Amid AI Bubble Concerns - 조선일보",
+      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNbFpJT2VfcWFweEtTMUhVX0tsaVZBY3JaejBfNDdDWkhaYVdnWjlpMUU3aHo2ajRIVFFhOWh0T2l3SUJLS0FlVDR5bzV0R2RnRjBlNkx5bF9DNUNoaFVGLTFrZFA4M21LdnVOTHQtdlFTdWFHUU1QLTR1eXBPejYyLU80QXZDREZmcGZCMnBR?oc=5",
+      "source": "조선일보",
+      "published_at_utc": "2026-12-07T01:04:02+00:00",
+      "category": "korea",
+      "age_hours": 1.8,
+      "freshness_score": 96,
+      "headline_tone": "긍정 표현",
+      "sectors": [
+        "반도체/AI"
+      ]
+    },
+    {
+      "title": "KOSPI rises in early trading despite shock from OpenAI - 머니투데이",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFB0eUZYUnMzUWQ3TmtBM1BiUDVWUmRqQmExV3BMRUdpWGpXcktCUHNubldNYjI3TnRWdVVfRmZVQzl6RVV0U21ISHBrWlMxeGV3d0J1TS16dDVBZi1sVkpsNTRYVVQ4d2QyX0tkTA?oc=5",
+      "source": "머니투데이",
+      "published_at_utc": "2026-12-07T00:35:56+00:00",
+      "category": "korea",
+      "age_hours": 2.3,
+      "freshness_score": 95,
       "headline_tone": "혼재/불명",
       "sectors": [
         "반도체/AI"
@@ -85,8 +122,8 @@
       "source": "Coinpaper",
       "published_at_utc": "2026-12-07T00:01:41+00:00",
       "category": "us_market",
-      "age_hours": 2.7,
-      "freshness_score": 95,
+      "age_hours": 2.9,
+      "freshness_score": 94,
       "headline_tone": "혼재/불명",
       "sectors": []
     },
@@ -96,9 +133,20 @@
       "source": "Barron's",
       "published_at_utc": "2026-12-06T23:27:00+00:00",
       "category": "us_market",
-      "age_hours": 3.3,
+      "age_hours": 3.5,
       "freshness_score": 93,
       "headline_tone": "긍정 표현",
+      "sectors": []
+    },
+    {
+      "title": "South Korea's KOSPI Rises 6 Straight Sessions, Parking Funds Flee to Index ETFs With approximately $1.2 Billion Inflow - BigGo Finance",
+      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBFSzNENUlMWHBWbWFFYlpodjBfakxQOWwzQlBabFdCVUh0WE4xUHlnYVRGYlZrNFIyNUdnampqSWJ0ZmRfQkg2T1NGT2RnY3hsTUlxR3luY29tZTRDTnhIU3VlUFJVcjd1X3hnTXl6RlllaUtTNHc?oc=5",
+      "source": "BigGo Finance",
+      "published_at_utc": "2026-12-06T21:30:37+00:00",
+      "category": "korea",
+      "age_hours": 5.4,
+      "freshness_score": 89,
+      "headline_tone": "혼재/불명",
       "sectors": []
     },
     {
@@ -107,7 +155,7 @@
       "source": "Coinpaper",
       "published_at_utc": "2026-12-06T20:56:34+00:00",
       "category": "semiconductor",
-      "age_hours": 5.8,
+      "age_hours": 6.0,
       "freshness_score": 88,
       "headline_tone": "혼재/불명",
       "sectors": [
@@ -120,7 +168,7 @@
       "source": "The Globe and Mail",
       "published_at_utc": "2026-12-06T18:11:58+00:00",
       "category": "semiconductor",
-      "age_hours": 8.6,
+      "age_hours": 8.7,
       "freshness_score": 83,
       "headline_tone": "혼재/불명",
       "sectors": [
@@ -133,8 +181,19 @@
       "source": "Benzinga",
       "published_at_utc": "2026-12-06T17:30:08+00:00",
       "category": "us_market",
-      "age_hours": 9.3,
+      "age_hours": 9.4,
       "freshness_score": 81,
+      "headline_tone": "혼재/불명",
+      "sectors": []
+    },
+    {
+      "title": "South Korea's Top 10 ETFs by Trading Value Include Five Leveraged or Inverse Funds - 매일경제",
+      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE1qbG5fenNuZWFSM1FZTUVXM2pOS21GTl9VMGM5Ui1uZjJWZWhjRWNNNHRYTUI4WDlvOWVmampOVGRZSWI0Z2JFSDJ2bDh1OWs?oc=5",
+      "source": "매일경제",
+      "published_at_utc": "2026-12-06T12:25:37+00:00",
+      "category": "korea",
+      "age_hours": 14.5,
+      "freshness_score": 71,
       "headline_tone": "혼재/불명",
       "sectors": []
     },
@@ -144,7 +203,7 @@
       "source": "Yahoo Finance",
       "published_at_utc": "2026-12-06T08:50:02+00:00",
       "category": "semiconductor",
-      "age_hours": 17.9,
+      "age_hours": 18.1,
       "freshness_score": 64,
       "headline_tone": "혼재/불명",
       "sectors": [

@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "generated_at_utc": "2026-12-07T02:46:24.075673+00:00",
-  "generated_at_kst": "2026-12-07T11:46:24.075673+09:00",
+  "generated_at_utc": "2026-12-07T02:54:53.751326+00:00",
+  "generated_at_kst": "2026-12-07T11:54:53.751326+09:00",
   "source": "Google News public RSS (headlines/links; not verified article contents)",
   "news_kind": "headline_links_not_ai_analysis",
   "items": [
@@ -74,9 +74,42 @@
       "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNYk94ZGlQMnRZSjJacWhLa3A0UGViMVlqb1JQclNMRWNLdE1TSEdWN1RGamVUNGk0Tmlvb3Z4czdyX1RNWXhzRWl6eXgzZzZ6Y09YS3N0MGNQTDlvM3dPOXpIV1g0Ykc5WGt1N1JtcnVlcHR2dVg5OWFpYzF4YjB2VXZCb3Rrd1BsY1FzUndOY0E?oc=5",
       "source": "Coinpaper",
       "published_at_utc": "2026-12-06T20:56:34+00:00"
+    },
+    {
+      "category": "korea",
+      "title": "South Korea's KOSPI Gives Up Early Gains to Trade in the 5,100s as Foreigners Net Sell 300 Billion Won - BigGo Finance",
+      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1zbUVNTHc5d1lKZ3h6enNhcm5jZXJ4b25Xb1JTRl9VVmVISVFad0h2TXJOdVBhZWstZUl3eHQ0VHgzVTV5ZnluWXNoY2l6ZkFBMzZ3QnJDbTJ1cm9DS1BuR3lSSjRFZ2ExaEdKWnBUbFIxWHhmdnc?oc=5",
+      "source": "BigGo Finance",
+      "published_at_utc": "2026-12-07T01:41:05+00:00"
+    },
+    {
+      "category": "korea",
+      "title": "KOSPI Opens 1.9% Higher at 5341.38 Amid AI Bubble Concerns - 조선일보",
+      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNbFpJT2VfcWFweEtTMUhVX0tsaVZBY3JaejBfNDdDWkhaYVdnWjlpMUU3aHo2ajRIVFFhOWh0T2l3SUJLS0FlVDR5bzV0R2RnRjBlNkx5bF9DNUNoaFVGLTFrZFA4M21LdnVOTHQtdlFTdWFHUU1QLTR1eXBPejYyLU80QXZDREZmcGZCMnBR?oc=5",
+      "source": "조선일보",
+      "published_at_utc": "2026-12-07T01:04:02+00:00"
+    },
+    {
+      "category": "korea",
+      "title": "South Korea's KOSPI Rises 6 Straight Sessions, Parking Funds Flee to Index ETFs With approximately $1.2 Billion Inflow - BigGo Finance",
+      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBFSzNENUlMWHBWbWFFYlpodjBfakxQOWwzQlBabFdCVUh0WE4xUHlnYVRGYlZrNFIyNUdnampqSWJ0ZmRfQkg2T1NGT2RnY3hsTUlxR3luY29tZTRDTnhIU3VlUFJVcjd1X3hnTXl6RlllaUtTNHc?oc=5",
+      "source": "BigGo Finance",
+      "published_at_utc": "2026-12-06T21:30:37+00:00"
+    },
+    {
+      "category": "korea",
+      "title": "KOSPI rises in early trading despite shock from OpenAI - 머니투데이",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFB0eUZYUnMzUWQ3TmtBM1BiUDVWUmRqQmExV3BMRUdpWGpXcktCUHNubldNYjI3TnRWdVVfRmZVQzl6RVV0U21ISHBrWlMxeGV3d0J1TS16dDVBZi1sVkpsNTRYVVQ4d2QyX0tkTA?oc=5",
+      "source": "머니투데이",
+      "published_at_utc": "2026-12-07T00:35:56+00:00"
+    },
+    {
+      "category": "korea",
+      "title": "South Korea's Top 10 ETFs by Trading Value Include Five Leveraged or Inverse Funds - 매일경제",
+      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE1qbG5fenNuZWFSM1FZTUVXM2pOS21GTl9VMGM5Ui1uZjJWZWhjRWNNNHRYTUI4WDlvOWVmampOVGRZSWI0Z2JFSDJ2bDh1OWs?oc=5",
+      "source": "매일경제",
+      "published_at_utc": "2026-12-06T12:25:37+00:00"
     }
   ],
-  "warnings": [
-    "korea: HTTPError: HTTP Error 429: Too Many Requests"
-  ]
+  "warnings": []
 }
