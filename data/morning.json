@@ -1,14 +1,14 @@
 {
   "schema_version": 1,
-  "generated_at_kst": "2026-12-08T16:32:13.812623+09:00",
+  "generated_at_kst": "2026-12-08T17:24:27.932921+09:00",
   "analysis_kind": "rule_based_not_ai",
-  "market_snapshot_at": "2026-12-08T16:32:13.685634+09:00",
-  "news_snapshot_at": "2026-12-08T16:29:14.274055+09:00",
-  "market_snapshot_age_hours": 0.0,
+  "market_snapshot_at": "2026-12-08T16:53:03.165992+09:00",
+  "news_snapshot_at": "2026-12-08T16:32:17.053402+09:00",
+  "market_snapshot_age_hours": 0.52,
   "market_snapshot_fresh": true,
   "scheduled_briefing_at_kst": "2026-12-08T06:30:00+09:00",
-  "briefing_delay_minutes": 602.2,
-  "briefing_deadline_delay_minutes": 542.2,
+  "briefing_delay_minutes": 654.5,
+  "briefing_deadline_delay_minutes": 594.5,
   "briefing_late_over_10min": true,
   "briefing_deadline_at_kst": "2026-12-08T07:30:00+09:00",
   "briefing_missed_0730_deadline": true,
@@ -27,7 +27,7 @@
     },
     {
       "name": "원/달러",
-      "change_percent": 0.34,
+      "change_percent": 0.388,
       "market_date": "2026-12-08",
       "meaning": "원화 약세 방향"
     }
@@ -99,10 +99,10 @@
       "published_at_utc": "2026-12-07T22:00:02+00:00"
     },
     {
-      "title": "US Chip Stocks Fall on Nvidia Filing and Export Concerns - grafa.com",
-      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNcGxFell1dUlYR2RiVGVQdjNvbkRVTHFjVlRUX3IzWXB5c2dXZEFBUFNjSDBIWTFYVWp1MmVXSGxSdTlqQWZmY3QwZjdmRWhtOVlJanVyaXZ2eHpnMmxpWGIxYTF4bFljMjBIUGFPZTZac2NrVnZ5OHJkb05iSVZlYXVIaUgwdFliQmhuVjF2MA?oc=5",
-      "source": "grafa.com",
-      "published_at_utc": "2026-12-07T15:51:58+00:00"
+      "title": "Chip stocks slide as Nvidia, AMD and Micron fall amid AI sell-off and analyst downgrades | Hindustan Times - Hindustan Times",
+      "url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxNV2RZUW1YQlRJWjdXSFM4a1ZDR0ZKQjFGZG1LM3VHVG54cFZBMmkyYXQ2YzhYX05pMkhLNW93OEN0ajFteFhpZzlsbjdVUFNTemU2MDM0S3FsanI1OThiSmJjMTkxcGtGSTBWOURsTzRsTmxpY0xKMzY2V0lwaTN3VUM3OHRWZVRRanRLZUF2cDZaQ3ZGNmlBTWV6VmZXX2lfMjhpRWVrcU9IUmtKeTFmRVJkVnZaMEJtMHBRTTUwR29jTmJLNUNwTk80d1FKYzJ4Uk9keDZ1YWpEU2RPNlBTeUhkM1lGWkFkYzhIMTJfUdIB9AFBVV95cUxQeU4ySENZbm5VaTd3M3lSU2xuVzBMNlQtbVJMMTl3cVFGa1VlWTcxSTExazlPLTBaS3hLdEMtVm5abldMeUVvTmhwZktka21LY2pBb0ZGMklSSlVmMkFEU3pCeHNBdEtydEhoekdpX2xxcFdiVVpvVThDdDh1ZldOWktxX25wb3dlVUpORW5MM0NRdFU2VWVGaUY1WU54Z1BNdjAwdlFFZ2p3MFZIa0NDUGJTMEh4YlpSOWhQalRCVXJBajNZdHBnXzVEejZSWkRDNXRYcGNjUDFfRHlCVV9uWExVbno0ZHdpRG51U0V3eEZlclBF?oc=5",
+      "source": "Hindustan Times",
+      "published_at_utc": "2026-12-07T17:13:36+00:00"
     }
   ],
   "news_snapshot_fresh": true,
