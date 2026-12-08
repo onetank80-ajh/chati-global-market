@@ -1,11 +1,11 @@
 {
   "schema_version": 1,
-  "generated_at_utc": "2026-12-08T07:13:19.801767+00:00",
+  "generated_at_utc": "2026-12-08T07:18:30.122236+00:00",
   "analysis_kind": "rule_based_headlines_only_no_translation_no_ai_no_prediction",
   "headline_count_before": 15,
-  "headline_count_after": 0,
-  "news_snapshot_fresh": false,
-  "market_snapshot_at": "2026-12-08T16:13:19.676673+09:00",
+  "headline_count_after": 12,
+  "news_snapshot_fresh": true,
+  "market_snapshot_at": "2026-12-08T16:18:30.017773+09:00",
   "market_signals": {
     "sp500": {
       "change_percent": -1.021,
@@ -18,7 +18,7 @@
       "status": "ok"
     },
     "usdkrw": {
-      "change_percent": 0.379,
+      "change_percent": 0.4,
       "market_date": "2026-12-08",
       "status": "ok"
     },
@@ -36,7 +36,7 @@
         "SK하이닉스"
       ],
       "view": "변동성 주의",
-      "basis": "필라델피아 반도체지수(최근 뉴스 근거 없음)"
+      "basis": "필라델피아 반도체지수와 최근 뉴스 제목"
     },
     {
       "name": "미국 대형주 연동",
@@ -51,9 +51,163 @@
       "basis": "원/달러 환율 변화"
     }
   ],
-  "top_headlines": [],
+  "top_headlines": [
+    {
+      "title": "[Opening Market] KOSPI Rebounds Above 5,260 After Early 2% Plunge Amid Tech Selloff - Businesskorea",
+      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1UenBIRUtIV0tDaXdBZUN4N2FkN1pIV1BxMVZqSy1yc01lOHdsRjhIeXVYNm90T0R5S0htTFdfWjBCbDdIdnQ3cWVNNEZ6blpCQlNLOE5oQW51TG1xUURRTmJablA4MHFiODBWV0VlcEg5VFZ2?oc=5",
+      "source": "Businesskorea",
+      "published_at_utc": "2026-12-08T03:55:48+00:00",
+      "age_hours": 3.4,
+      "relevance_score": 54,
+      "tags": [
+        "한국시장 직접언급"
+      ],
+      "category": "korea",
+      "needs_verification": true
+    },
+    {
+      "title": "Stock Market Today: S&P 500, Nasdaq Fall as Tesla, Nvidia Sink - Coinpaper",
+      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNQmZqd3Z4dThGUDQtYmFaT3U1WkQxOVM5WnVmOTBNeTg5UHJlTXRXTmZhclFCMjUzby1mRjFrajk2RTU4RjNib29JQ08zQjhNdC1HZEVoUUd0dW42VTBkcDBqZFJacXBkZVJ4Q3J6b09UeVpjM01FRF9fazhzQ0NhdDAtTGVkV282U04ycXl2NDdLUkhNX3c?oc=5",
+      "source": "Coinpaper",
+      "published_at_utc": "2026-12-07T20:52:19+00:00",
+      "age_hours": 10.4,
+      "relevance_score": 52,
+      "tags": [
+        "반도체/AI"
+      ],
+      "category": "us_market",
+      "needs_verification": true
+    },
+    {
+      "title": "Nasdaq Futures Struggle To Rebound After Tech Rout On AI Jitters, Fed Rate Hike Concerns: TSLA, OKLO, COGT, SOXX In Focus - TradingView",
+      "url": "https://news.google.com/rss/articles/CBMiiAJBVV95cUxPUzdmdjN2UU9pZU5hRzR2eVl2ejhiUXRFWG5tNHBMT04yZXQtaXdHMjNBYk12NTVwa3dRcm52dlJXU0lFZi1OOG9wZjN1LVdGTWdJbXFrOWdXTnJCdmY0ZmthdWc1RTJVTExxSWJkcEowd2gzX2ZnQTNhc3hNM25OcEtDTGdkX1VLUng5TWh2QU9wSE5fR1dmclJPcTZoXzNmR19FS05nbmxyNXZ5WHpneE04MTdjaWowbDQ1S2JoLXJxWE5SZElCYjdDVUYyR3Y4SzRTbGptTlpOaTBMWlh6dldIUkwxQkxKZTNyOVZRYlVHN2JmR01IVjAtVHpJV0J6YngxNjFmR2k?oc=5",
+      "source": "TradingView",
+      "published_at_utc": "2026-12-08T03:59:00+00:00",
+      "age_hours": 3.3,
+      "relevance_score": 49,
+      "tags": [
+        "거시경제"
+      ],
+      "category": "us_market",
+      "needs_verification": true
+    },
+    {
+      "title": "Asian stocks are mixed after Nvidia and other AI stocks drag Wall St lower - Post Register",
+      "url": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxPTnVxMzdpNnkxVjZ5eFh2MTdISkJDZ1NBTjZaUnNQV1MyakszTGNjcUoxNjZyMlpncV9XckU5SWE0dC0tUkdDN3F6TVMxSnB4QS1GMFQ2ajlUaXI5dWRBTVlLNVY2WjVsSkk0X1E1UDFlNkJZenQ3XzE4SWxTTFd0VXI1djJyMlRKQVVVblZVR3k0QjdSWkxoTWtNQVFIUURiOGxzZWMwZklFeDRsSi1WZmk4aXRpMzNZM0JZeUotMW52TnNrN2RoVWQyNy1jTGF6enNHellpZk5iT2FlaUNmdXc2UlZpZ0NrdzhLWUpsQVctSDls?oc=5",
+      "source": "Post Register",
+      "published_at_utc": "2026-12-08T05:10:09+00:00",
+      "age_hours": 2.1,
+      "relevance_score": 45,
+      "tags": [
+        "반도체/AI"
+      ],
+      "category": "korea",
+      "needs_verification": true
+    },
+    {
+      "title": "Asian stocks are mixed after Nvidia and other AI stocks drag Wall St lower - Eagle-Tribune",
+      "url": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxOaFpoQ1RFX183MTUtb1dKZmlPUU5wSHVkYjdWczZtdFBBU0htRWVaZFA1YzVvY1RDTlo3V0hXaE1iYi0xYXBXWXEtMmlWdDYwTzdrbG01bHMtaUo0TVkwZ2ZGUHE4N2FnUXNIdk5tYUJmMktqY0RIQVZJa1RRNXJiX1VZSkdqRjlvMUhCcEtZQjM4UnRDeUJoTXZ2bHIwTVp3OXJwWlA3WlR6ZWhWeXBORU1OU0FoVkxWbHF2TWFQaGpxMUE0V085bjloZ3pHZ1Bna1ZlQ29XaC1CMDFHQVZIQlE0emR6OTdpc2gydTdjbVdvQQ?oc=5",
+      "source": "Eagle-Tribune",
+      "published_at_utc": "2026-12-08T05:10:09+00:00",
+      "age_hours": 2.1,
+      "relevance_score": 45,
+      "tags": [
+        "반도체/AI"
+      ],
+      "category": "korea",
+      "needs_verification": true
+    },
+    {
+      "title": "S&P 500, Nasdaq fall as AI stocks slide ahead of Fed meeting - The Journal Record",
+      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxON3NUWjBXTDBPWDlDcFRUNUtpWUh4LURtNk5tOUh3dzhJdGQtYjVIT0dqMEF5TEVQWmpnTndLbzdNdzJPSmxLZUFUZGh5WjE2c1Ryelc5encyaVRuLTNpVkhVWWU3dmVPaF9leHBSM2RIWUUwWFFMOTBvaHF6ZWZreWRiQng2RUtUNW1YUkllTkhlT1FIYktSRUM2b081MnlxY2RZbA?oc=5",
+      "source": "The Journal Record",
+      "published_at_utc": "2026-12-07T16:16:36+00:00",
+      "age_hours": 15.0,
+      "relevance_score": 45,
+      "tags": [
+        "거시경제"
+      ],
+      "category": "us_market",
+      "needs_verification": true
+    },
+    {
+      "title": "Stock Market Today: Dow, S&P 500, Nasdaq Futures Mixed After Trump Calls for a ‘Giant’ Fed Rate Cut — MOD - Benzinga",
+      "url": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxPZjVmdmg2UFhBelVxVUhUVWNtZnFHT1FiN2ktbVFpVXUxbHk4SVpwc2RVcmlUVTJIcDAtYlVVVnpRalhuTmVXSXpzRUxKNDk0dklfT3kzUVplWklOSmZGQ0ladE1UTGJLY1k5TW8tQ3B1VVlfV2g5b1RiUjYtaC1iWXlXeDVRcTFjM3VRSEU3QnE5a3g5SlppV3RpVEtQTWxLZ3VGSEZyTzNvdlMtUmxMVkhpclFGVnI0VG4zeTM3NE5xeGk0SFB1eTdjX0w0NTN5ZjN2V2dXNVRuT0lTVHFMWUtYenlaYXlUb2M3TkJfSWZtbjRSV0F0Sw?oc=5",
+      "source": "Benzinga",
+      "published_at_utc": "2026-12-07T13:39:00+00:00",
+      "age_hours": 17.7,
+      "relevance_score": 45,
+      "tags": [
+        "거시경제"
+      ],
+      "category": "us_market",
+      "needs_verification": true
+    },
+    {
+      "title": "Not Nvidia. Not Broadcom. This Is the Artificial Intelligence (AI) Chip Stock Wall Street Is Underestimating for 2027. - Yahoo Finance",
+      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOc3hYbzl2NTFJRENPSlNVM3g4WDgxTEpxbXVZVjc3NHBLcDkwUWZRbENkcExtRk9sVzFIeWJqTGFyMEtkS1NRZjhCaTlYaVZWZzRUYXh0blYyS25nLXV4WW9KcWx3QWxyeVctaGtkWXZGMC1fbW51RU9maFhndVFDVGJBLXpyemtaS191Rnp1X25QdTRiTDFtX1hHVWp3YW8?oc=5",
+      "source": "Yahoo Finance",
+      "published_at_utc": "2026-12-07T22:20:02+00:00",
+      "age_hours": 9.0,
+      "relevance_score": 43,
+      "tags": [
+        "반도체/AI"
+      ],
+      "category": "semiconductor",
+      "needs_verification": true
+    },
+    {
+      "title": "US Chip Stocks Fall on Nvidia Filing and Export Concerns - grafa.com",
+      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNcGxFell1dUlYR2RiVGVQdjNvbkRVTHFjVlRUX3IzWXB5c2dXZEFBUFNjSDBIWTFYVWp1MmVXSGxSdTlqQWZmY3QwZjdmRWhtOVlJanVyaXZ2eHpnMmxpWGIxYTF4bFljMjBIUGFPZTZac2NrVnZ5OHJkb05iSVZlYXVIaUgwdFliQmhuVjF2MA?oc=5",
+      "source": "grafa.com",
+      "published_at_utc": "2026-12-07T15:51:58+00:00",
+      "age_hours": 15.4,
+      "relevance_score": 40,
+      "tags": [
+        "반도체/AI"
+      ],
+      "category": "semiconductor",
+      "needs_verification": true
+    },
+    {
+      "title": "Nvidia Shares Fall as Delayed Financial Filing Deepens AI Market Concerns - Dawan Africa",
+      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQM21hdWk0d1RLLWg5MC1ZdUgwS3V2WDVXUXVfQkdUMzJIT1I5WE12Y1pIY0hPXzhkcmQ5bjVlenRILXRMM0Y2MkVIaXViTVdKdzdXMGoxR19vek5ZSTVHTDhJT1otdUYyMlYtUTRVUm43RnpKb1RpeE9IUDN2cGRuLWNnZURCc3FXTUJuOEhEVmRLWU0zS3VJb3ZsaDRuUFBkZzFXQzFB?oc=5",
+      "source": "Dawan Africa",
+      "published_at_utc": "2026-12-07T14:36:55+00:00",
+      "age_hours": 16.7,
+      "relevance_score": 40,
+      "tags": [
+        "반도체/AI"
+      ],
+      "category": "semiconductor",
+      "needs_verification": true
+    },
+    {
+      "title": "Fed Decision, Broadcom Earnings, Bitcoin's Losing Streak: 3 Charts To Watch This Week - TradingView",
+      "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxPSVU5S1NxR19zajVQSWQyYWREdWxNalZtUkE0SmhCXzlMUGJwclJmOWtuWFg1bTN2Ui1NZk8wWmtvQUMwN2NJOHhleC1Yd3IzTFQ5WUVWTGNKOHFIT21mdXdpdV9zVFlrRFJaUE1CaXBCekg5Y21GRThlVDVBN196cDdjRTJ4RndVX2h3VTRNdE9CNFhudFp6SjZwU1RVWWEyc2RjSG1pMzg3YWZQeHozQkFOODhEZzIyWHJubTJNRDIwcVMyTnRSaFFPbHpYYVEwZjNzV0pRVnRrQ1E?oc=5",
+      "source": "TradingView",
+      "published_at_utc": "2026-12-07T11:51:03+00:00",
+      "age_hours": 19.5,
+      "relevance_score": 34,
+      "tags": [
+        "거시경제"
+      ],
+      "category": "semiconductor",
+      "needs_verification": true
+    },
+    {
+      "title": "Wall Street drops as AI growth worries mount, Tesla tumbles - Reuters",
+      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQSGpWN0Y1bUNFR3Y2RHEySTRFTy1JWEhVWmNXSTk2X1YtY2VXNmV5LWVMajJlNlFDQlFuQkU1Rkl1UmtEQW4zaGN0c2NDaVhHU3FfcXdhU01rSmxkQUd2ZG9xWmhhblAtWmV3c2xXczlmZ3hDQW42RWdlaW42SGVSQTRka0R6YlpQTlFKMklkV0RuM0JKMG51RHJZcXdYMGx0N3VfNFE1OUZRa3FxYkE?oc=5",
+      "source": "Reuters",
+      "published_at_utc": "2026-12-08T01:17:52+00:00",
+      "age_hours": 6.0,
+      "relevance_score": 28,
+      "tags": [],
+      "category": "us_market",
+      "needs_verification": true
+    }
+  ],
   "cautions": [
-    "뉴스 수집 시각이 오래되거나 확인되지 않아 기사 분석을 보류했습니다",
     "기사 본문과 제목 사실관계 미검증",
     "관련성 점수는 확률/매매신호가 아님",
     "뉴스 제목은 자동 번역되지 않음",
