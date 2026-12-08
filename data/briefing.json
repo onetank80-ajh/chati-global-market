@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "generated_at_utc": "2026-12-08T07:13:24.851984+00:00",
-  "generated_at_kst": "2026-12-08T16:13:24.851984+09:00",
+  "generated_at_utc": "2026-12-08T07:18:35.058776+00:00",
+  "generated_at_kst": "2026-12-08T16:18:35.058776+09:00",
   "analysis_kind": "rule_based_headline_only_not_ai_not_forecast",
   "method": "48시간 이내 뉴스 제목만 키워드 매칭; 신선도=100-시간*2; 지수 방향 별도 표시",
   "cautions": [
@@ -22,7 +22,7 @@
     },
     {
       "indicator": "원/달러",
-      "change_percent": 0.379,
+      "change_percent": 0.4,
       "reference_direction": "주의"
     }
   ],
@@ -80,13 +80,26 @@
       ]
     },
     {
+      "title": "Nvidia and the ripple effect in the global technology market. - Vietnam.vn",
+      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNck9MbnplZlRhSVVVdE1oUmVyOGxCa1EwendzZTNoOTIwdU9YLVkyUVhHSjNOM21mOHFLdF9qT3dsbXloeHRNRUFtcm1HX1hZSUxSNm1CRlVfSUthVjBBZ1RFZ2Q5UGtjb1l4ckNibHp1UVRxdm5zSFY1aDVwampZa1FvMU0yMHowSnp5c0swWTFIVW1G?oc=5",
+      "source": "Vietnam.vn",
+      "published_at_utc": "2026-12-08T04:23:38+00:00",
+      "category": "semiconductor",
+      "age_hours": 2.9,
+      "freshness_score": 94,
+      "headline_tone": "혼재/불명",
+      "sectors": [
+        "반도체/AI"
+      ]
+    },
+    {
       "title": "Nasdaq Futures Struggle To Rebound After Tech Rout On AI Jitters, Fed Rate Hike Concerns: TSLA, OKLO, COGT, SOXX In Focus - TradingView",
       "url": "https://news.google.com/rss/articles/CBMiiAJBVV95cUxPUzdmdjN2UU9pZU5hRzR2eVl2ejhiUXRFWG5tNHBMT04yZXQtaXdHMjNBYk12NTVwa3dRcm52dlJXU0lFZi1OOG9wZjN1LVdGTWdJbXFrOWdXTnJCdmY0ZmthdWc1RTJVTExxSWJkcEowd2gzX2ZnQTNhc3hNM25OcEtDTGdkX1VLUng5TWh2QU9wSE5fR1dmclJPcTZoXzNmR19FS05nbmxyNXZ5WHpneE04MTdjaWowbDQ1S2JoLXJxWE5SZElCYjdDVUYyR3Y4SzRTbGptTlpOaTBMWlh6dldIUkwxQkxKZTNyOVZRYlVHN2JmR01IVjAtVHpJV0J6YngxNjFmR2k?oc=5",
       "source": "TradingView",
       "published_at_utc": "2026-12-08T03:59:00+00:00",
       "category": "us_market",
-      "age_hours": 3.2,
-      "freshness_score": 94,
+      "age_hours": 3.3,
+      "freshness_score": 93,
       "headline_tone": "부정 표현",
       "sectors": [
         "반도체/AI"
@@ -98,7 +111,7 @@
       "source": "Businesskorea",
       "published_at_utc": "2026-12-08T03:55:48+00:00",
       "category": "korea",
-      "age_hours": 3.3,
+      "age_hours": 3.4,
       "freshness_score": 93,
       "headline_tone": "부정 표현",
       "sectors": []
@@ -109,22 +122,9 @@
       "source": "Reuters",
       "published_at_utc": "2026-12-08T01:17:52+00:00",
       "category": "us_market",
-      "age_hours": 5.9,
+      "age_hours": 6.0,
       "freshness_score": 88,
       "headline_tone": "부정 표현",
-      "sectors": [
-        "반도체/AI"
-      ]
-    },
-    {
-      "title": "Not Nvidia. Not Broadcom. This Is the Artificial Intelligence (AI) Chip Stock Wall Street Is Underestimating for 2027. - The Motley Fool",
-      "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxPYm5sNjFwY2VPUWRkSWZxTkM1eEFTUVVsdmNvSHd2eWlPUktQR1ZTWkQyZHdsVDYyUlVtVzk2T0M1eExlbFF4SER0UVY4VFRlNnNxQ3NRODVvdzJtWXhtUmQyOVVIMXc5OUp2YlU0S1hkaWFSTEdHVFhLZnlDMWxtVTR6VzFrTlpmak9HTFZyUXdMSXBZZVZRR3BMY0VIUDZxcHVZQ1RkQkNlcDdvUGtsMUNFckhwNGZ2TXVMLWFPT2hZMk5tQ01WMnhvU3NWd0tQV1V0UGZsUGdVWUpiWFJvX1JrSzRwRGVXaUZhcg?oc=5",
-      "source": "The Motley Fool",
-      "published_at_utc": "2026-12-07T22:00:02+00:00",
-      "category": "semiconductor",
-      "age_hours": 9.2,
-      "freshness_score": 82,
-      "headline_tone": "혼재/불명",
       "sectors": [
         "반도체/AI"
       ]
@@ -135,8 +135,21 @@
       "source": "Yahoo Finance",
       "published_at_utc": "2026-12-07T22:20:02+00:00",
       "category": "semiconductor",
-      "age_hours": 8.9,
+      "age_hours": 9.0,
       "freshness_score": 82,
+      "headline_tone": "혼재/불명",
+      "sectors": [
+        "반도체/AI"
+      ]
+    },
+    {
+      "title": "Not Nvidia. Not Broadcom. This Is the Artificial Intelligence (AI) Chip Stock Wall Street Is Underestimating for 2027. - The Motley Fool",
+      "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxPYm5sNjFwY2VPUWRkSWZxTkM1eEFTUVVsdmNvSHd2eWlPUktQR1ZTWkQyZHdsVDYyUlVtVzk2T0M1eExlbFF4SER0UVY4VFRlNnNxQ3NRODVvdzJtWXhtUmQyOVVIMXc5OUp2YlU0S1hkaWFSTEdHVFhLZnlDMWxtVTR6VzFrTlpmak9HTFZyUXdMSXBZZVZRR3BMY0VIUDZxcHVZQ1RkQkNlcDdvUGtsMUNFckhwNGZ2TXVMLWFPT2hZMk5tQ01WMnhvU3NWd0tQV1V0UGZsUGdVWUpiWFJvX1JrSzRwRGVXaUZhcg?oc=5",
+      "source": "The Motley Fool",
+      "published_at_utc": "2026-12-07T22:00:02+00:00",
+      "category": "semiconductor",
+      "age_hours": 9.3,
+      "freshness_score": 81,
       "headline_tone": "혼재/불명",
       "sectors": [
         "반도체/AI"
@@ -161,7 +174,7 @@
       "source": "The Journal Record",
       "published_at_utc": "2026-12-07T16:16:36+00:00",
       "category": "us_market",
-      "age_hours": 14.9,
+      "age_hours": 15.0,
       "freshness_score": 70,
       "headline_tone": "부정 표현",
       "sectors": [
@@ -187,7 +200,7 @@
       "source": "Dawan Africa",
       "published_at_utc": "2026-12-07T14:36:55+00:00",
       "category": "semiconductor",
-      "age_hours": 16.6,
+      "age_hours": 16.7,
       "freshness_score": 67,
       "headline_tone": "부정 표현",
       "sectors": [
@@ -200,19 +213,8 @@
       "source": "Benzinga",
       "published_at_utc": "2026-12-07T13:39:00+00:00",
       "category": "us_market",
-      "age_hours": 17.6,
+      "age_hours": 17.7,
       "freshness_score": 65,
-      "headline_tone": "혼재/불명",
-      "sectors": []
-    },
-    {
-      "title": "Fed Decision, Broadcom Earnings, Bitcoin's Losing Streak: 3 Charts To Watch This Week - TradingView",
-      "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxPSVU5S1NxR19zajVQSWQyYWREdWxNalZtUkE0SmhCXzlMUGJwclJmOWtuWFg1bTN2Ui1NZk8wWmtvQUMwN2NJOHhleC1Yd3IzTFQ5WUVWTGNKOHFIT21mdXdpdV9zVFlrRFJaUE1CaXBCekg5Y21GRThlVDVBN196cDdjRTJ4RndVX2h3VTRNdE9CNFhudFp6SjZwU1RVWWEyc2RjSG1pMzg3YWZQeHozQkFOODhEZzIyWHJubTJNRDIwcVMyTnRSaFFPbHpYYVEwZjNzV0pRVnRrQ1E?oc=5",
-      "source": "TradingView",
-      "published_at_utc": "2026-12-07T11:51:03+00:00",
-      "category": "semiconductor",
-      "age_hours": 19.4,
-      "freshness_score": 61,
       "headline_tone": "혼재/불명",
       "sectors": []
     }

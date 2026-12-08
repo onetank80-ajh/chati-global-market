@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "generated_at_utc": "2026-12-08T07:13:23.605639+00:00",
-  "generated_at_kst": "2026-12-08T16:13:23.605639+09:00",
+  "generated_at_utc": "2026-12-08T07:18:33.936004+00:00",
+  "generated_at_kst": "2026-12-08T16:18:33.936004+09:00",
   "source": "Google News public RSS (headlines/links; not verified article contents)",
   "news_kind": "headline_links_not_ai_analysis",
   "items": [
@@ -63,10 +63,10 @@
     },
     {
       "category": "semiconductor",
-      "title": "Fed Decision, Broadcom Earnings, Bitcoin's Losing Streak: 3 Charts To Watch This Week - TradingView",
-      "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxPSVU5S1NxR19zajVQSWQyYWREdWxNalZtUkE0SmhCXzlMUGJwclJmOWtuWFg1bTN2Ui1NZk8wWmtvQUMwN2NJOHhleC1Yd3IzTFQ5WUVWTGNKOHFIT21mdXdpdV9zVFlrRFJaUE1CaXBCekg5Y21GRThlVDVBN196cDdjRTJ4RndVX2h3VTRNdE9CNFhudFp6SjZwU1RVWWEyc2RjSG1pMzg3YWZQeHozQkFOODhEZzIyWHJubTJNRDIwcVMyTnRSaFFPbHpYYVEwZjNzV0pRVnRrQ1E?oc=5",
-      "source": "TradingView",
-      "published_at_utc": "2026-12-07T11:51:03+00:00"
+      "title": "Nvidia and the ripple effect in the global technology market. - Vietnam.vn",
+      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNck9MbnplZlRhSVVVdE1oUmVyOGxCa1EwendzZTNoOTIwdU9YLVkyUVhHSjNOM21mOHFLdF9qT3dsbXloeHRNRUFtcm1HX1hZSUxSNm1CRlVfSUthVjBBZ1RFZ2Q5UGtjb1l4ckNibHp1UVRxdm5zSFY1aDVwampZa1FvMU0yMHowSnp5c0swWTFIVW1G?oc=5",
+      "source": "Vietnam.vn",
+      "published_at_utc": "2026-12-08T04:23:38+00:00"
     },
     {
       "category": "semiconductor",
