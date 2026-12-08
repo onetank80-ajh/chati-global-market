@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "generated_at_utc": "2026-12-08T07:29:14.274055+00:00",
-  "generated_at_kst": "2026-12-08T16:29:14.274055+09:00",
+  "generated_at_utc": "2026-12-08T07:32:17.053402+00:00",
+  "generated_at_kst": "2026-12-08T16:32:17.053402+09:00",
   "source": "Google News public RSS (headlines/links; not verified article contents)",
   "news_kind": "headline_links_not_ai_analysis",
   "items": [
@@ -56,6 +56,13 @@
     },
     {
       "category": "semiconductor",
+      "title": "Chip stocks slide as Nvidia, AMD and Micron fall amid AI sell-off and analyst downgrades | Hindustan Times - Hindustan Times",
+      "url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxNV2RZUW1YQlRJWjdXSFM4a1ZDR0ZKQjFGZG1LM3VHVG54cFZBMmkyYXQ2YzhYX05pMkhLNW93OEN0ajFteFhpZzlsbjdVUFNTemU2MDM0S3FsanI1OThiSmJjMTkxcGtGSTBWOURsTzRsTmxpY0xKMzY2V0lwaTN3VUM3OHRWZVRRanRLZUF2cDZaQ3ZGNmlBTWV6VmZXX2lfMjhpRWVrcU9IUmtKeTFmRVJkVnZaMEJtMHBRTTUwR29jTmJLNUNwTk80d1FKYzJ4Uk9keDZ1YWpEU2RPNlBTeUhkM1lGWkFkYzhIMTJfUdIB9AFBVV95cUxQeU4ySENZbm5VaTd3M3lSU2xuVzBMNlQtbVJMMTl3cVFGa1VlWTcxSTExazlPLTBaS3hLdEMtVm5abldMeUVvTmhwZktka21LY2pBb0ZGMklSSlVmMkFEU3pCeHNBdEtydEhoekdpX2xxcFdiVVpvVThDdDh1ZldOWktxX25wb3dlVUpORW5MM0NRdFU2VWVGaUY1WU54Z1BNdjAwdlFFZ2p3MFZIa0NDUGJTMEh4YlpSOWhQalRCVXJBajNZdHBnXzVEejZSWkRDNXRYcGNjUDFfRHlCVV9uWExVbno0ZHdpRG51U0V3eEZlclBF?oc=5",
+      "source": "Hindustan Times",
+      "published_at_utc": "2026-12-07T17:13:36+00:00"
+    },
+    {
+      "category": "semiconductor",
       "title": "US Chip Stocks Fall on Nvidia Filing and Export Concerns - grafa.com",
       "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNcGxFell1dUlYR2RiVGVQdjNvbkRVTHFjVlRUX3IzWXB5c2dXZEFBUFNjSDBIWTFYVWp1MmVXSGxSdTlqQWZmY3QwZjdmRWhtOVlJanVyaXZ2eHpnMmxpWGIxYTF4bFljMjBIUGFPZTZac2NrVnZ5OHJkb05iSVZlYXVIaUgwdFliQmhuVjF2MA?oc=5",
       "source": "grafa.com",
@@ -69,13 +76,6 @@
       "published_at_utc": "2026-12-08T04:23:38+00:00"
     },
     {
-      "category": "semiconductor",
-      "title": "Nvidia Shares Fall as Delayed Financial Filing Deepens AI Market Concerns - Dawan Africa",
-      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQM21hdWk0d1RLLWg5MC1ZdUgwS3V2WDVXUXVfQkdUMzJIT1I5WE12Y1pIY0hPXzhkcmQ5bjVlenRILXRMM0Y2MkVIaXViTVdKdzdXMGoxR19vek5ZSTVHTDhJT1otdUYyMlYtUTRVUm43RnpKb1RpeE9IUDN2cGRuLWNnZURCc3FXTUJuOEhEVmRLWU0zS3VJb3ZsaDRuUFBkZzFXQzFB?oc=5",
-      "source": "Dawan Africa",
-      "published_at_utc": "2026-12-07T14:36:55+00:00"
-    },
-    {
       "category": "korea",
       "title": "Asian stocks are mixed after Nvidia and other AI stocks drag Wall St lower - Post Register",
       "url": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxPTnVxMzdpNnkxVjZ5eFh2MTdISkJDZ1NBTjZaUnNQV1MyakszTGNjcUoxNjZyMlpncV9XckU5SWE0dC0tUkdDN3F6TVMxSnB4QS1GMFQ2ajlUaXI5dWRBTVlLNVY2WjVsSkk0X1E1UDFlNkJZenQ3XzE4SWxTTFd0VXI1djJyMlRKQVVVblZVR3k0QjdSWkxoTWtNQVFIUURiOGxzZWMwZklFeDRsSi1WZmk4aXRpMzNZM0JZeUotMW52TnNrN2RoVWQyNy1jTGF6enNHellpZk5iT2FlaUNmdXc2UlZpZ0NrdzhLWUpsQVctSDls?oc=5",
@@ -84,9 +84,9 @@
     },
     {
       "category": "korea",
-      "title": "Asian stocks are mixed after Nvidia and other AI stocks drag Wall St lower - Temple Daily Telegram",
-      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPMl91NjRWSEpOcEs0YXQ4dENKSjVqSXVERG5ZZHRYbmVIZFBWTkllbUphY2pJVk82Ympsby01LWl5Z29qTFotVndwMUVERkZoZGdQbWZqN2pqajRvbnMyMWNUWTU4VWN4cVVsNUJkMFEtaDhVOTBod28xTmlaV1VNeklGeGE4WFJHRjE5ZVJDYTF4MVhCUXc?oc=5",
-      "source": "Temple Daily Telegram",
+      "title": "Asian stocks are mixed after Nvidia and other AI stocks drag Wall St lower - Madison Courier",
+      "url": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxOdWRmX21ES3dWSk1nTENObkJMZnE3WEhuekZPd29ta1lBckw2YkRzeThoVUQ1WkpoN1h0QXV6d1F0VUVXQXV4eHpjd3R2MHk4YjRSTkNOYy1pNWc0Z3pIanNvbUJLdHBVN2NidjNoZDhxSGdKOTNST3FNaE95Q2V6NWJVYkNHSTB4aXVCUkFZMFNFVkRNRG1URG11T0tERmRHMUdoZ3kwekdLaVZEOU9adGYxSEhjaU9vMEZLUEc0QnRmVkhUeGRwTlVEZ0NKbUdraUNIWlpHVnBfSzAzakdxdnk5RkxIMEVKR0ZTSlRXX3ZBeVRmSWc?oc=5",
+      "source": "Madison Courier",
       "published_at_utc": "2026-12-08T05:10:09+00:00"
     },
     {

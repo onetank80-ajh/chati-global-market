@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "generated_at_utc": "2026-12-08T07:18:35.058776+00:00",
-  "generated_at_kst": "2026-12-08T16:18:35.058776+09:00",
+  "generated_at_utc": "2026-12-08T07:32:18.190451+00:00",
+  "generated_at_kst": "2026-12-08T16:32:18.190451+09:00",
   "analysis_kind": "rule_based_headline_only_not_ai_not_forecast",
   "method": "48시간 이내 뉴스 제목만 키워드 매칭; 신선도=100-시간*2; 지수 방향 별도 표시",
   "cautions": [
@@ -22,7 +22,7 @@
     },
     {
       "indicator": "원/달러",
-      "change_percent": 0.4,
+      "change_percent": 0.34,
       "reference_direction": "주의"
     }
   ],
@@ -33,8 +33,21 @@
       "source": "Eagle-Tribune",
       "published_at_utc": "2026-12-08T05:10:09+00:00",
       "category": "korea",
-      "age_hours": 2.1,
-      "freshness_score": 96,
+      "age_hours": 2.4,
+      "freshness_score": 95,
+      "headline_tone": "부정 표현",
+      "sectors": [
+        "반도체/AI"
+      ]
+    },
+    {
+      "title": "Asian stocks are mixed after Nvidia and other AI stocks drag Wall St lower - Madison Courier",
+      "url": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxOdWRmX21ES3dWSk1nTENObkJMZnE3WEhuekZPd29ta1lBckw2YkRzeThoVUQ1WkpoN1h0QXV6d1F0VUVXQXV4eHpjd3R2MHk4YjRSTkNOYy1pNWc0Z3pIanNvbUJLdHBVN2NidjNoZDhxSGdKOTNST3FNaE95Q2V6NWJVYkNHSTB4aXVCUkFZMFNFVkRNRG1URG11T0tERmRHMUdoZ3kwekdLaVZEOU9adGYxSEhjaU9vMEZLUEc0QnRmVkhUeGRwTlVEZ0NKbUdraUNIWlpHVnBfSzAzakdxdnk5RkxIMEVKR0ZTSlRXX3ZBeVRmSWc?oc=5",
+      "source": "Madison Courier",
+      "published_at_utc": "2026-12-08T05:10:09+00:00",
+      "category": "korea",
+      "age_hours": 2.4,
+      "freshness_score": 95,
       "headline_tone": "부정 표현",
       "sectors": [
         "반도체/AI"
@@ -46,8 +59,8 @@
       "source": "Ottumwa Courier",
       "published_at_utc": "2026-12-08T05:10:09+00:00",
       "category": "korea",
-      "age_hours": 2.1,
-      "freshness_score": 96,
+      "age_hours": 2.4,
+      "freshness_score": 95,
       "headline_tone": "부정 표현",
       "sectors": [
         "반도체/AI"
@@ -59,21 +72,8 @@
       "source": "Post Register",
       "published_at_utc": "2026-12-08T05:10:09+00:00",
       "category": "korea",
-      "age_hours": 2.1,
-      "freshness_score": 96,
-      "headline_tone": "부정 표현",
-      "sectors": [
-        "반도체/AI"
-      ]
-    },
-    {
-      "title": "Asian stocks are mixed after Nvidia and other AI stocks drag Wall St lower - Temple Daily Telegram",
-      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPMl91NjRWSEpOcEs0YXQ4dENKSjVqSXVERG5ZZHRYbmVIZFBWTkllbUphY2pJVk82Ympsby01LWl5Z29qTFotVndwMUVERkZoZGdQbWZqN2pqajRvbnMyMWNUWTU4VWN4cVVsNUJkMFEtaDhVOTBod28xTmlaV1VNeklGeGE4WFJHRjE5ZVJDYTF4MVhCUXc?oc=5",
-      "source": "Temple Daily Telegram",
-      "published_at_utc": "2026-12-08T05:10:09+00:00",
-      "category": "korea",
-      "age_hours": 2.1,
-      "freshness_score": 96,
+      "age_hours": 2.4,
+      "freshness_score": 95,
       "headline_tone": "부정 표현",
       "sectors": [
         "반도체/AI"
@@ -85,7 +85,7 @@
       "source": "Vietnam.vn",
       "published_at_utc": "2026-12-08T04:23:38+00:00",
       "category": "semiconductor",
-      "age_hours": 2.9,
+      "age_hours": 3.1,
       "freshness_score": 94,
       "headline_tone": "혼재/불명",
       "sectors": [
@@ -98,7 +98,7 @@
       "source": "TradingView",
       "published_at_utc": "2026-12-08T03:59:00+00:00",
       "category": "us_market",
-      "age_hours": 3.3,
+      "age_hours": 3.6,
       "freshness_score": 93,
       "headline_tone": "부정 표현",
       "sectors": [
@@ -111,7 +111,7 @@
       "source": "Businesskorea",
       "published_at_utc": "2026-12-08T03:55:48+00:00",
       "category": "korea",
-      "age_hours": 3.4,
+      "age_hours": 3.6,
       "freshness_score": 93,
       "headline_tone": "부정 표현",
       "sectors": []
@@ -122,7 +122,7 @@
       "source": "Reuters",
       "published_at_utc": "2026-12-08T01:17:52+00:00",
       "category": "us_market",
-      "age_hours": 6.0,
+      "age_hours": 6.2,
       "freshness_score": 88,
       "headline_tone": "부정 표현",
       "sectors": [
@@ -135,7 +135,7 @@
       "source": "Yahoo Finance",
       "published_at_utc": "2026-12-07T22:20:02+00:00",
       "category": "semiconductor",
-      "age_hours": 9.0,
+      "age_hours": 9.2,
       "freshness_score": 82,
       "headline_tone": "혼재/불명",
       "sectors": [
@@ -148,7 +148,7 @@
       "source": "The Motley Fool",
       "published_at_utc": "2026-12-07T22:00:02+00:00",
       "category": "semiconductor",
-      "age_hours": 9.3,
+      "age_hours": 9.5,
       "freshness_score": 81,
       "headline_tone": "혼재/불명",
       "sectors": [
@@ -161,8 +161,21 @@
       "source": "Coinpaper",
       "published_at_utc": "2026-12-07T20:52:19+00:00",
       "category": "us_market",
-      "age_hours": 10.4,
+      "age_hours": 10.7,
       "freshness_score": 79,
+      "headline_tone": "부정 표현",
+      "sectors": [
+        "반도체/AI"
+      ]
+    },
+    {
+      "title": "Chip stocks slide as Nvidia, AMD and Micron fall amid AI sell-off and analyst downgrades | Hindustan Times - Hindustan Times",
+      "url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxNV2RZUW1YQlRJWjdXSFM4a1ZDR0ZKQjFGZG1LM3VHVG54cFZBMmkyYXQ2YzhYX05pMkhLNW93OEN0ajFteFhpZzlsbjdVUFNTemU2MDM0S3FsanI1OThiSmJjMTkxcGtGSTBWOURsTzRsTmxpY0xKMzY2V0lwaTN3VUM3OHRWZVRRanRLZUF2cDZaQ3ZGNmlBTWV6VmZXX2lfMjhpRWVrcU9IUmtKeTFmRVJkVnZaMEJtMHBRTTUwR29jTmJLNUNwTk80d1FKYzJ4Uk9keDZ1YWpEU2RPNlBTeUhkM1lGWkFkYzhIMTJfUdIB9AFBVV95cUxQeU4ySENZbm5VaTd3M3lSU2xuVzBMNlQtbVJMMTl3cVFGa1VlWTcxSTExazlPLTBaS3hLdEMtVm5abldMeUVvTmhwZktka21LY2pBb0ZGMklSSlVmMkFEU3pCeHNBdEtydEhoekdpX2xxcFdiVVpvVThDdDh1ZldOWktxX25wb3dlVUpORW5MM0NRdFU2VWVGaUY1WU54Z1BNdjAwdlFFZ2p3MFZIa0NDUGJTMEh4YlpSOWhQalRCVXJBajNZdHBnXzVEejZSWkRDNXRYcGNjUDFfRHlCVV9uWExVbno0ZHdpRG51U0V3eEZlclBF?oc=5",
+      "source": "Hindustan Times",
+      "published_at_utc": "2026-12-07T17:13:36+00:00",
+      "category": "semiconductor",
+      "age_hours": 14.3,
+      "freshness_score": 71,
       "headline_tone": "부정 표현",
       "sectors": [
         "반도체/AI"
@@ -174,8 +187,8 @@
       "source": "The Journal Record",
       "published_at_utc": "2026-12-07T16:16:36+00:00",
       "category": "us_market",
-      "age_hours": 15.0,
-      "freshness_score": 70,
+      "age_hours": 15.3,
+      "freshness_score": 69,
       "headline_tone": "부정 표현",
       "sectors": [
         "반도체/AI"
@@ -187,21 +200,8 @@
       "source": "grafa.com",
       "published_at_utc": "2026-12-07T15:51:58+00:00",
       "category": "semiconductor",
-      "age_hours": 15.4,
+      "age_hours": 15.7,
       "freshness_score": 69,
-      "headline_tone": "부정 표현",
-      "sectors": [
-        "반도체/AI"
-      ]
-    },
-    {
-      "title": "Nvidia Shares Fall as Delayed Financial Filing Deepens AI Market Concerns - Dawan Africa",
-      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQM21hdWk0d1RLLWg5MC1ZdUgwS3V2WDVXUXVfQkdUMzJIT1I5WE12Y1pIY0hPXzhkcmQ5bjVlenRILXRMM0Y2MkVIaXViTVdKdzdXMGoxR19vek5ZSTVHTDhJT1otdUYyMlYtUTRVUm43RnpKb1RpeE9IUDN2cGRuLWNnZURCc3FXTUJuOEhEVmRLWU0zS3VJb3ZsaDRuUFBkZzFXQzFB?oc=5",
-      "source": "Dawan Africa",
-      "published_at_utc": "2026-12-07T14:36:55+00:00",
-      "category": "semiconductor",
-      "age_hours": 16.7,
-      "freshness_score": 67,
       "headline_tone": "부정 표현",
       "sectors": [
         "반도체/AI"
@@ -213,8 +213,8 @@
       "source": "Benzinga",
       "published_at_utc": "2026-12-07T13:39:00+00:00",
       "category": "us_market",
-      "age_hours": 17.7,
-      "freshness_score": 65,
+      "age_hours": 17.9,
+      "freshness_score": 64,
       "headline_tone": "혼재/불명",
       "sectors": []
     }
