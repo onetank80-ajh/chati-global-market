@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "generated_at_utc": "2026-12-07T20:44:11.454519+00:00",
-  "generated_at_kst": "2026-12-08T05:44:11.454519+09:00",
+  "generated_at_utc": "2026-12-08T19:29:50.469324+00:00",
+  "generated_at_kst": "2026-12-09T04:29:50.469324+09:00",
   "data_kind": "daily_close_snapshot_not_live",
   "source": "Yahoo Finance via yfinance (unofficial, may be delayed)",
   "markets": {
@@ -9,41 +9,41 @@
       "symbol": "^KS11",
       "name": "코스피",
       "status": "ok",
-      "market_date": "2026-12-04",
-      "close": 5241.55,
-      "previous_close": 5518.27,
-      "change_percent": -5.015,
-      "volume": 261700
+      "market_date": "2026-12-07",
+      "close": 5223.94,
+      "previous_close": 5241.55,
+      "change_percent": -0.336,
+      "volume": 198700
     },
     "kosdaq": {
       "symbol": "^KQ11",
       "name": "코스닥",
       "status": "ok",
-      "market_date": "2026-12-04",
-      "close": 711.39,
-      "previous_close": 756.13,
-      "change_percent": -5.917,
-      "volume": 732000
+      "market_date": "2026-12-07",
+      "close": 707.27,
+      "previous_close": 711.39,
+      "change_percent": -0.579,
+      "volume": 664800
     },
     "samsung": {
       "symbol": "005930.KS",
       "name": "삼성전자",
       "status": "ok",
-      "market_date": "2026-12-04",
-      "close": 188800.0,
-      "previous_close": 201000.0,
-      "change_percent": -6.07,
-      "volume": 26210588
+      "market_date": "2026-12-07",
+      "close": 185500.0,
+      "previous_close": 188800.0,
+      "change_percent": -1.748,
+      "volume": 15903784
     },
     "skhynix": {
       "symbol": "000660.KS",
       "name": "SK하이닉스",
       "status": "ok",
-      "market_date": "2026-12-04",
-      "close": 1253000.0,
-      "previous_close": 1337000.0,
-      "change_percent": -6.283,
-      "volume": 5719607
+      "market_date": "2026-12-07",
+      "close": 1234000.0,
+      "previous_close": 1253000.0,
+      "change_percent": -1.516,
+      "volume": 3073966
     }
   }
 }
