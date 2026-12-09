@@ -1,14 +1,14 @@
 {
   "schema_version": 1,
-  "generated_at_kst": "2026-12-09T14:59:46.850020+09:00",
+  "generated_at_kst": "2026-12-09T15:12:53.139707+09:00",
   "analysis_kind": "rule_based_not_ai",
-  "market_snapshot_at": "2026-12-09T14:59:46.709728+09:00",
-  "news_snapshot_at": "2026-12-08T16:32:17.053402+09:00",
+  "market_snapshot_at": "2026-12-09T15:12:52.987014+09:00",
+  "news_snapshot_at": "2026-12-09T14:59:50.123894+09:00",
   "market_snapshot_age_hours": 0.0,
   "market_snapshot_fresh": true,
   "scheduled_briefing_at_kst": "2026-12-09T06:30:00+09:00",
-  "briefing_delay_minutes": 509.8,
-  "briefing_deadline_delay_minutes": 449.8,
+  "briefing_delay_minutes": 522.9,
+  "briefing_deadline_delay_minutes": 462.9,
   "briefing_late_over_10min": true,
   "briefing_deadline_at_kst": "2026-12-09T07:30:00+09:00",
   "briefing_missed_0730_deadline": true,
@@ -27,7 +27,7 @@
     },
     {
       "name": "원/달러",
-      "change_percent": 0.565,
+      "change_percent": 0.486,
       "market_date": "2026-12-09",
       "meaning": "원화 약세 방향"
     }
@@ -57,52 +57,52 @@
   ],
   "headlines": [
     {
-      "title": "Wall Street drops as AI growth worries mount, Tesla tumbles - Reuters",
-      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQSGpWN0Y1bUNFR3Y2RHEySTRFTy1JWEhVWmNXSTk2X1YtY2VXNmV5LWVMajJlNlFDQlFuQkU1Rkl1UmtEQW4zaGN0c2NDaVhHU3FfcXdhU01rSmxkQUd2ZG9xWmhhblAtWmV3c2xXczlmZ3hDQW42RWdlaW42SGVSQTRka0R6YlpQTlFKMklkV0RuM0JKMG51RHJZcXdYMGx0N3VfNFE1OUZRa3FxYkE?oc=5",
+      "title": "Wall Street indexes advance as tech rebounds, investors await Fed decision - Reuters",
+      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOX1FneVpBMk4tTDlmeVlqeWFZRkZfMFBlMnBmUFZlQkZ6cXFpQzRldDBweGVrWVlkYnF6UDA1bHJFbGdWSENkZTFyeDNrVFlqVUlfQXNYMmZwY0ZlVWtFNTYzWHpYUFo3Yy1BYkNJQ1ZpeVNXVVFuVTZXdEc3eWZ3WjV5X0xqRlZuM0FLMlNZMTZqSzVHRGFZR0Ywaw?oc=5",
       "source": "Reuters",
-      "published_at_utc": "2026-12-08T01:17:52+00:00"
+      "published_at_utc": "2026-12-09T00:30:03+00:00"
     },
     {
-      "title": "S&P 500, Nasdaq fall as AI stocks slide ahead of Fed meeting - The Journal Record",
-      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxON3NUWjBXTDBPWDlDcFRUNUtpWUh4LURtNk5tOUh3dzhJdGQtYjVIT0dqMEF5TEVQWmpnTndLbzdNdzJPSmxLZUFUZGh5WjE2c1Ryelc5encyaVRuLTNpVkhVWWU3dmVPaF9leHBSM2RIWUUwWFFMOTBvaHF6ZWZreWRiQng2RUtUNW1YUkllTkhlT1FIYktSRUM2b081MnlxY2RZbA?oc=5",
-      "source": "The Journal Record",
-      "published_at_utc": "2026-12-07T16:16:36+00:00"
+      "title": "U.S. Stocks Up Ahead of Fed Decision - WSJ",
+      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNMEczUERLZ1NUMlh5QXl6aFBkX1kteWRsaDVBc3N0QllIcENvRzFGc0VTMlhrU2taYUtvd1lzYlZZWG9nZXRZV2J0ZFBwa0tIbnFyS251MTJOeUZtQldzMmlCbnR0WUZKS3AtVkdEUnZUb1pCa2tfUjR4RmZfV0hMcVVtbWtHdw?oc=5",
+      "source": "WSJ",
+      "published_at_utc": "2026-12-08T21:46:00+00:00"
     },
     {
-      "title": "Stock Market Today: S&P 500, Nasdaq Fall as Tesla, Nvidia Sink - Coinpaper",
-      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNQmZqd3Z4dThGUDQtYmFaT3U1WkQxOVM5WnVmOTBNeTg5UHJlTXRXTmZhclFCMjUzby1mRjFrajk2RTU4RjNib29JQ08zQjhNdC1HZEVoUUd0dW42VTBkcDBqZFJacXBkZVJ4Q3J6b09UeVpjM01FRF9fazhzQ0NhdDAtTGVkV282U04ycXl2NDdLUkhNX3c?oc=5",
-      "source": "Coinpaper",
-      "published_at_utc": "2026-12-07T20:52:19+00:00"
+      "title": "S&P 500, Nasdaq edge higher as hyperscalers lead recovery ahead of Fed meeting - Kitco",
+      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPVEp3ZTJ3OWQ1N0h4V0FTcVpUMjlZaFFoQ1ZVTzZMU1ZqZHd3cUU1dDlWWmwtSDEzdWV6WHVPbVpRbkxlWXRZM0tmSzhJMTltek5ia2hnQzFVWmxlbXZVTElSTnRpb3hDQTltVmprRDBXQlE0dHE3M2daNDcxN25qdmpCY3E4Sm5SakRTY3VQZkU4NGp3LWVlTFgyaDVVNjBqalh0TG80N3dIQ1RzQ3pPRm5OVkdBYXR0Mk5WdWZR?oc=5",
+      "source": "Kitco",
+      "published_at_utc": "2026-12-08T17:01:56+00:00"
     },
     {
-      "title": "Nasdaq Futures Struggle To Rebound After Tech Rout On AI Jitters, Fed Rate Hike Concerns: TSLA, OKLO, COGT, SOXX In Focus - TradingView",
-      "url": "https://news.google.com/rss/articles/CBMiiAJBVV95cUxPUzdmdjN2UU9pZU5hRzR2eVl2ejhiUXRFWG5tNHBMT04yZXQtaXdHMjNBYk12NTVwa3dRcm52dlJXU0lFZi1OOG9wZjN1LVdGTWdJbXFrOWdXTnJCdmY0ZmthdWc1RTJVTExxSWJkcEowd2gzX2ZnQTNhc3hNM25OcEtDTGdkX1VLUng5TWh2QU9wSE5fR1dmclJPcTZoXzNmR19FS05nbmxyNXZ5WHpneE04MTdjaWowbDQ1S2JoLXJxWE5SZElCYjdDVUYyR3Y4SzRTbGptTlpOaTBMWlh6dldIUkwxQkxKZTNyOVZRYlVHN2JmR01IVjAtVHpJV0J6YngxNjFmR2k?oc=5",
-      "source": "TradingView",
-      "published_at_utc": "2026-12-08T03:59:00+00:00"
-    },
-    {
-      "title": "Stock Market Today: Dow, S&P 500, Nasdaq Futures Mixed After Trump Calls for a ‘Giant’ Fed Rate Cut — MOD - Benzinga",
-      "url": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxPZjVmdmg2UFhBelVxVUhUVWNtZnFHT1FiN2ktbVFpVXUxbHk4SVpwc2RVcmlUVTJIcDAtYlVVVnpRalhuTmVXSXpzRUxKNDk0dklfT3kzUVplWklOSmZGQ0ladE1UTGJLY1k5TW8tQ3B1VVlfV2g5b1RiUjYtaC1iWXlXeDVRcTFjM3VRSEU3QnE5a3g5SlppV3RpVEtQTWxLZ3VGSEZyTzNvdlMtUmxMVkhpclFGVnI0VG4zeTM3NE5xeGk0SFB1eTdjX0w0NTN5ZjN2V2dXNVRuT0lTVHFMWUtYenlaYXlUb2M3TkJfSWZtbjRSV0F0Sw?oc=5",
-      "source": "Benzinga",
-      "published_at_utc": "2026-12-07T13:39:00+00:00"
-    },
-    {
-      "title": "Not Nvidia. Not Broadcom. This Is the Artificial Intelligence (AI) Chip Stock Wall Street Is Underestimating for 2027. - Yahoo Finance",
-      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOc3hYbzl2NTFJRENPSlNVM3g4WDgxTEpxbXVZVjc3NHBLcDkwUWZRbENkcExtRk9sVzFIeWJqTGFyMEtkS1NRZjhCaTlYaVZWZzRUYXh0blYyS25nLXV4WW9KcWx3QWxyeVctaGtkWXZGMC1fbW51RU9maFhndVFDVGJBLXpyemtaS191Rnp1X25QdTRiTDFtX1hHVWp3YW8?oc=5",
+      "title": "Dow, S&P 500, Nasdaq Futures Slip Ahead Of Fed Rate Decision — Trump Demands ‘Lowest Interest Rate Of Any Country’ - Yahoo Finance",
+      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQOVFnS2x4UkhvMFVoM3Exc2FmS19DaURtYmc1dXdOTUU3eXczcm1pYVJVSXI0Wk53N0sweHhYWW41dUhjdmNDVGtGeS1lV0Mxc192c1VFRDlBSl9lMGZWbW9Ob2ZaWmk2Y0txVzVKX1dXTjhwd3RKWFpLMlNRWVo5ZVg1OHNILW05RE1RWEU1OFRwUUU?oc=5",
       "source": "Yahoo Finance",
-      "published_at_utc": "2026-12-07T22:20:02+00:00"
+      "published_at_utc": "2026-12-09T03:52:00+00:00"
     },
     {
-      "title": "Not Nvidia. Not Broadcom. This Is the Artificial Intelligence (AI) Chip Stock Wall Street Is Underestimating for 2027. - The Motley Fool",
-      "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxPYm5sNjFwY2VPUWRkSWZxTkM1eEFTUVVsdmNvSHd2eWlPUktQR1ZTWkQyZHdsVDYyUlVtVzk2T0M1eExlbFF4SER0UVY4VFRlNnNxQ3NRODVvdzJtWXhtUmQyOVVIMXc5OUp2YlU0S1hkaWFSTEdHVFhLZnlDMWxtVTR6VzFrTlpmak9HTFZyUXdMSXBZZVZRR3BMY0VIUDZxcHVZQ1RkQkNlcDdvUGtsMUNFckhwNGZ2TXVMLWFPT2hZMk5tQ01WMnhvU3NWd0tQV1V0UGZsUGdVWUpiWFJvX1JrSzRwRGVXaUZhcg?oc=5",
-      "source": "The Motley Fool",
-      "published_at_utc": "2026-12-07T22:00:02+00:00"
+      "title": "Nasdaq Composite (IXIC) rebounds as investors returned to large-cap AI technology stocks - Beinsure",
+      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQdnp0MUp0VzVLcHVoLV8yS0ZzTEJrczl3a2MwaGlRdVljaUttVEZ0X0p4cWRheFBncDhxXzgzYW5RU2xMS2JELXVEdEswSFdEN3E3ODdETEdrU20zLXppRDM2MWV6eTlOblVfNzlnZ2F0WDhneU54VmFtdjB3bmlYV2tYWTFPZ2hzNVJWZnQ3QWtPOVVqdTVuZElGOS01Y3c?oc=5",
+      "source": "Beinsure",
+      "published_at_utc": "2026-12-09T03:49:49+00:00"
     },
     {
-      "title": "Chip stocks slide as Nvidia, AMD and Micron fall amid AI sell-off and analyst downgrades | Hindustan Times - Hindustan Times",
-      "url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxNV2RZUW1YQlRJWjdXSFM4a1ZDR0ZKQjFGZG1LM3VHVG54cFZBMmkyYXQ2YzhYX05pMkhLNW93OEN0ajFteFhpZzlsbjdVUFNTemU2MDM0S3FsanI1OThiSmJjMTkxcGtGSTBWOURsTzRsTmxpY0xKMzY2V0lwaTN3VUM3OHRWZVRRanRLZUF2cDZaQ3ZGNmlBTWV6VmZXX2lfMjhpRWVrcU9IUmtKeTFmRVJkVnZaMEJtMHBRTTUwR29jTmJLNUNwTk80d1FKYzJ4Uk9keDZ1YWpEU2RPNlBTeUhkM1lGWkFkYzhIMTJfUdIB9AFBVV95cUxQeU4ySENZbm5VaTd3M3lSU2xuVzBMNlQtbVJMMTl3cVFGa1VlWTcxSTExazlPLTBaS3hLdEMtVm5abldMeUVvTmhwZktka21LY2pBb0ZGMklSSlVmMkFEU3pCeHNBdEtydEhoekdpX2xxcFdiVVpvVThDdDh1ZldOWktxX25wb3dlVUpORW5MM0NRdFU2VWVGaUY1WU54Z1BNdjAwdlFFZ2p3MFZIa0NDUGJTMEh4YlpSOWhQalRCVXJBajNZdHBnXzVEejZSWkRDNXRYcGNjUDFfRHlCVV9uWExVbno0ZHdpRG51U0V3eEZlclBF?oc=5",
-      "source": "Hindustan Times",
-      "published_at_utc": "2026-12-07T17:13:36+00:00"
+      "title": "Semiconductor Stocks Have Bottomed Out, and This Is the 1 to Buy Heading Into 2027, According to Select Wall Street Analysts (Hint: Not Nvidia) - Yahoo Finance",
+      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQdktjNVM0UmNYSnJSMXJnYy11ZUt0TDRUZVRlOFo5T20yejEyTUhQMFpLUnYySG5UbDNqMm1xMURjc1JWSmdGMFlmZ1VQYkQxWWRFTEhZMG9qaFlOTXJzdlU4NmUxaFJreUhFRjcyVGFON2VXc0xrcnAyMlBZT1A4ZkFmQm1XLW5QUE10RUUxNkQ0VU9MdVBLTFFNUzBEY2dOUWc?oc=5",
+      "source": "Yahoo Finance",
+      "published_at_utc": "2026-12-08T13:05:01+00:00"
+    },
+    {
+      "title": "AI Chip Stocks: Nvidia, AMD and Broadcom Attempt Recovery After Selloff - CryptoRank",
+      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNR2RNX2g3UWd1c3dsaFdOZW5DTFFrR2JKaGpTLUJyUk1IcVpxemR2R0dqY2VKSGhYME55eERLOHM4dHJwS2tQWUs4UEd4Y0J0RGN1LTkwUDBZcmI2R0FfWWpZUlU1WWo3Tk9hOFhSRUtVVzlPM3RoVTZNaG9aUFF0dl8tWFNlRUlMX3dpS25GVlFST3EzUFBpUy1GTkYtQmpfczdremxObUpGVXc?oc=5",
+      "source": "CryptoRank",
+      "published_at_utc": "2026-12-08T20:38:09+00:00"
+    },
+    {
+      "title": "Why Nvidia, AMD and Intel stocks are surging today - Invezz",
+      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNeWpCdW1uYXloOFI1X3JBczBsUjN6UExDRjhhcXVKX1RwcXNSdURVSUFqaWk5d2cycGlCeHNNR2dzZmY4MjNma0VYczJnZUVyaUlET2VwNXZtRjFUMFk5M3c2Vk5LNDh1U3dJa3lOSjdhX2tSOG14VUg1UXEteTlyd2xHS2FJb0tj?oc=5",
+      "source": "Invezz",
+      "published_at_utc": "2026-12-08T12:53:12+00:00"
     }
   ],
   "news_snapshot_fresh": true,

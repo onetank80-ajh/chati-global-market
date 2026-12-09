@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "generated_at_utc": "2026-12-09T05:59:46.709728+00:00",
-  "generated_at_kst": "2026-12-09T14:59:46.709728+09:00",
+  "generated_at_utc": "2026-12-09T06:12:52.987014+00:00",
+  "generated_at_kst": "2026-12-09T15:12:52.987014+09:00",
   "data_kind": "daily_close_snapshot_not_live",
   "source": "Yahoo Finance via yfinance (unofficial, may be delayed)",
   "markets": {
@@ -31,10 +31,10 @@
       "symbol": "KRW=X",
       "name": "USD/KRW",
       "unit": "KRW per USD",
-      "close": 1319.12,
+      "close": 1318.08,
       "previous_close": 1311.71,
-      "change": 7.41,
-      "change_percent": 0.565,
+      "change": 6.37,
+      "change_percent": 0.486,
       "market_date": "2026-12-09",
       "status": "ok"
     },
