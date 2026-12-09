@@ -1,11 +1,11 @@
 {
   "schema_version": 1,
-  "generated_at_utc": "2026-12-09T06:35:58.593754+00:00",
+  "generated_at_utc": "2026-12-09T07:47:48.470681+00:00",
   "analysis_kind": "rule_based_headlines_only_no_translation_no_ai_no_prediction",
   "headline_count_before": 15,
   "headline_count_after": 12,
   "news_snapshot_fresh": true,
-  "market_snapshot_at": "2026-12-09T15:35:58.496069+09:00",
+  "market_snapshot_at": "2026-12-09T16:10:48.056585+09:00",
   "market_signals": {
     "sp500": {
       "change_percent": 0.478,
@@ -18,7 +18,7 @@
       "status": "ok"
     },
     "usdkrw": {
-      "change_percent": 0.63,
+      "change_percent": 0.64,
       "market_date": "2026-12-09",
       "status": "ok"
     },
@@ -57,8 +57,8 @@
       "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQOVFnS2x4UkhvMFVoM3Exc2FmS19DaURtYmc1dXdOTUU3eXczcm1pYVJVSXI0Wk53N0sweHhYWW41dUhjdmNDVGtGeS1lV0Mxc192c1VFRDlBSl9lMGZWbW9Ob2ZaWmk2Y0txVzVKX1dXTjhwd3RKWFpLMlNRWVo5ZVg1OHNILW05RE1RWEU1OFRwUUU?oc=5",
       "source": "Yahoo Finance",
       "published_at_utc": "2026-12-09T03:52:00+00:00",
-      "age_hours": 2.7,
-      "relevance_score": 50,
+      "age_hours": 3.9,
+      "relevance_score": 49,
       "tags": [
         "거시경제"
       ],
@@ -70,7 +70,7 @@
       "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOX1FneVpBMk4tTDlmeVlqeWFZRkZfMFBlMnBmUFZlQkZ6cXFpQzRldDBweGVrWVlkYnF6UDA1bHJFbGdWSENkZTFyeDNrVFlqVUlfQXNYMmZwY0ZlVWtFNTYzWHpYUFo3Yy1BYkNJQ1ZpeVNXVVFuVTZXdEc3eWZ3WjV5X0xqRlZuM0FLMlNZMTZqSzVHRGFZR0Ywaw?oc=5",
       "source": "Reuters",
       "published_at_utc": "2026-12-09T00:30:03+00:00",
-      "age_hours": 6.1,
+      "age_hours": 7.3,
       "relevance_score": 48,
       "tags": [
         "거시경제"
@@ -83,8 +83,8 @@
       "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNMEczUERLZ1NUMlh5QXl6aFBkX1kteWRsaDVBc3N0QllIcENvRzFGc0VTMlhrU2taYUtvd1lzYlZZWG9nZXRZV2J0ZFBwa0tIbnFyS251MTJOeUZtQldzMmlCbnR0WUZKS3AtVkdEUnZUb1pCa2tfUjR4RmZfV0hMcVVtbWtHdw?oc=5",
       "source": "WSJ",
       "published_at_utc": "2026-12-08T21:46:00+00:00",
-      "age_hours": 8.8,
-      "relevance_score": 48,
+      "age_hours": 10.0,
+      "relevance_score": 47,
       "tags": [
         "거시경제"
       ],
@@ -96,7 +96,7 @@
       "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPVEp3ZTJ3OWQ1N0h4V0FTcVpUMjlZaFFoQ1ZVTzZMU1ZqZHd3cUU1dDlWWmwtSDEzdWV6WHVPbVpRbkxlWXRZM0tmSzhJMTltek5ia2hnQzFVWmxlbXZVTElSTnRpb3hDQTltVmprRDBXQlE0dHE3M2daNDcxN25qdmpCY3E4Sm5SakRTY3VQZkU4NGp3LWVlTFgyaDVVNjBqalh0TG80N3dIQ1RzQ3pPRm5OVkdBYXR0Mk5WdWZR?oc=5",
       "source": "Kitco",
       "published_at_utc": "2026-12-08T17:01:56+00:00",
-      "age_hours": 13.6,
+      "age_hours": 14.8,
       "relevance_score": 46,
       "tags": [
         "거시경제"
@@ -109,7 +109,7 @@
       "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOSkZFeDZNbkRCaFgzYlhoRHlKT005SElKVDlIeXh6OVppckpnVU00OUtXTlM0VHBTT0ZDbjEydUpZc3hSODhhMExvM01HdlZKLVFPWXFwNWJMaFFBVTlrYVlMM1d6aDRXV1NWMXNXTXkwYkE4OGx3OVhHYkdFa3d4aF9HQ0JFRE85MG1ybHZlX3N6MlhfZVdBVDMzU2g3ZkljVktmOHk4UHk1UzdBemJlamVHZ1VKa01CM1o1QUpyUQ?oc=5",
       "source": "The Motley Fool",
       "published_at_utc": "2026-12-09T06:07:16+00:00",
-      "age_hours": 0.5,
+      "age_hours": 1.7,
       "relevance_score": 45,
       "tags": [
         "반도체/AI"
@@ -122,7 +122,7 @@
       "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNR2RNX2g3UWd1c3dsaFdOZW5DTFFrR2JKaGpTLUJyUk1IcVpxemR2R0dqY2VKSGhYME55eERLOHM4dHJwS2tQWUs4UEd4Y0J0RGN1LTkwUDBZcmI2R0FfWWpZUlU1WWo3Tk9hOFhSRUtVVzlPM3RoVTZNaG9aUFF0dl8tWFNlRUlMX3dpS25GVlFST3EzUFBpUy1GTkYtQmpfczdremxObUpGVXc?oc=5",
       "source": "CryptoRank",
       "published_at_utc": "2026-12-08T20:38:09+00:00",
-      "age_hours": 10.0,
+      "age_hours": 11.2,
       "relevance_score": 42,
       "tags": [
         "반도체/AI"
@@ -135,8 +135,8 @@
       "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQdktjNVM0UmNYSnJSMXJnYy11ZUt0TDRUZVRlOFo5T20yejEyTUhQMFpLUnYySG5UbDNqMm1xMURjc1JWSmdGMFlmZ1VQYkQxWWRFTEhZMG9qaFlOTXJzdlU4NmUxaFJreUhFRjcyVGFON2VXc0xrcnAyMlBZT1A4ZkFmQm1XLW5QUE10RUUxNkQ0VU9MdVBLTFFNUzBEY2dOUWc?oc=5",
       "source": "Yahoo Finance",
       "published_at_utc": "2026-12-08T13:05:01+00:00",
-      "age_hours": 17.5,
-      "relevance_score": 40,
+      "age_hours": 18.7,
+      "relevance_score": 39,
       "tags": [
         "반도체/AI"
       ],
@@ -148,8 +148,8 @@
       "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNeWpCdW1uYXloOFI1X3JBczBsUjN6UExDRjhhcXVKX1RwcXNSdURVSUFqaWk5d2cycGlCeHNNR2dzZmY4MjNma0VYczJnZUVyaUlET2VwNXZtRjFUMFk5M3c2Vk5LNDh1U3dJa3lOSjdhX2tSOG14VUg1UXEteTlyd2xHS2FJb0tj?oc=5",
       "source": "Invezz",
       "published_at_utc": "2026-12-08T12:53:12+00:00",
-      "age_hours": 17.7,
-      "relevance_score": 40,
+      "age_hours": 18.9,
+      "relevance_score": 39,
       "tags": [
         "반도체/AI"
       ],
@@ -161,8 +161,8 @@
       "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOc3hYbzl2NTFJRENPSlNVM3g4WDgxTEpxbXVZVjc3NHBLcDkwUWZRbENkcExtRk9sVzFIeWJqTGFyMEtkS1NRZjhCaTlYaVZWZzRUYXh0blYyS25nLXV4WW9KcWx3QWxyeVctaGtkWXZGMC1fbW51RU9maFhndVFDVGJBLXpyemtaS191Rnp1X25QdTRiTDFtX1hHVWp3YW8?oc=5",
       "source": "Yahoo Finance",
       "published_at_utc": "2026-12-07T22:20:02+00:00",
-      "age_hours": 32.3,
-      "relevance_score": 35,
+      "age_hours": 33.5,
+      "relevance_score": 34,
       "tags": [
         "반도체/AI"
       ],
@@ -174,7 +174,7 @@
       "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQUnBnd1Q4ZmRiNkJpeXFtVDlibng1V2lLV0NTVE1qYV9fNk10WnpYR0NFT0Zja3R1QmRGczdfZTZhVUdfbjFERjhYei02RmVsdjMzVlJPcE85d1dmUHc1R19TOEczMUVGUTV4T1gwdGJ3VkxRLTVWdDNCOWZNMHdNYXRMZ0F4b1ZNcFBGTy16UXpsdDZTV0hCVlFPLWgyVHk1RndHb1FFc0dmVjU4eHFWNU5ZRnJfVlE?oc=5",
       "source": "Benzinga",
       "published_at_utc": "2026-12-09T05:58:20+00:00",
-      "age_hours": 0.6,
+      "age_hours": 1.8,
       "relevance_score": 30,
       "tags": [],
       "category": "us_market",
@@ -185,8 +185,8 @@
       "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxQSnJpQ0lmcnUtZmxQLTZtVzhMVkc5RjVPVDlSUWVHaWFuUEtSaTM1eVg4cmJ2bHhRX1hfN2lzR3hFS0dTdTZYdnpFTVZFcXN1bF95ZXBYQ2Fqc0laWjFMa3RJU0JZTmYxZURHUVlqQUdNUEo4R2hOTTFKYTdmREhRMXZKQzRkNkxaSmh0NHd4Uk9wTS1JRkM2LWtwV2tKM0E5RHBVQ1NLY3RSQXk5Sm0yWEc1d1JMSDI2VnBUT3lkV2JjTXBhX1I5eUJhenprVGpPeWFJRHBKWWJ2QjNfb3U3WFdBVml3Rjg1bFJr?oc=5",
       "source": "Post Register",
       "published_at_utc": "2026-12-09T04:34:17+00:00",
-      "age_hours": 2.0,
-      "relevance_score": 20,
+      "age_hours": 3.2,
+      "relevance_score": 19,
       "tags": [],
       "category": "korea",
       "needs_verification": true
@@ -196,8 +196,8 @@
       "url": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxQUElHZ2h2d0p0bXJzU1JESXBGWEtwZGpra2cwM1lrUEtJY19ZUlowY3dBcUp0b2NldXY5clZFZXJ3VmE3allxa0NBSW5KdXdLbGtjOGNMRHpDWmU5d05DRU9acm9lY0V5Yl9JM3lvUXJTMElaME5XTlpLZGJzTkxZdE5FZWpoRmV4UzNoNzZVNW9ZRDFuWWR0eGFnV2ZRbmE3UWhfQzUxVzV6NkNGeVZ0NW9WWTM3dWdzWWVJd05TbnhFbVBnY3htYktpcXktUGJDdDZvdjF0UTVNWENuOWRtOVNzakZfT2lIUWJTZGt6TUp4WHB2X1E?oc=5",
       "source": "morning-times.com",
       "published_at_utc": "2026-12-09T04:34:17+00:00",
-      "age_hours": 2.0,
-      "relevance_score": 20,
+      "age_hours": 3.2,
+      "relevance_score": 19,
       "tags": [],
       "category": "korea",
       "needs_verification": true
