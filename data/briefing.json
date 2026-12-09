@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "generated_at_utc": "2026-12-09T05:59:51.486593+00:00",
-  "generated_at_kst": "2026-12-09T14:59:51.486593+09:00",
+  "generated_at_utc": "2026-12-09T06:12:57.545480+00:00",
+  "generated_at_kst": "2026-12-09T15:12:57.545480+09:00",
   "analysis_kind": "rule_based_headline_only_not_ai_not_forecast",
   "method": "48시간 이내 뉴스 제목만 키워드 매칭; 신선도=100-시간*2; 지수 방향 별도 표시",
   "cautions": [
@@ -22,18 +22,42 @@
     },
     {
       "indicator": "원/달러",
-      "change_percent": 0.565,
+      "change_percent": 0.486,
       "reference_direction": "주의"
     }
   ],
   "headlines": [
     {
-      "title": "Asian stocks fall despite a rebound in technology shares on Wall Street - News4JAX",
-      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOd1huRGJIaU5uaE1PbnpqRk51ZHg2UWRNVm82LVUwQUllTlNzRkxacWtLcE5Gc0ZCeHhCWjNYbjA0X0htcFI0a3p2Y0RqQnV3S25FVlBiU0h0eXJHU0d6eFhfTXpRVUJRWTJDWF9uNVJPaFh5YUtaLS00cnNGQVBabWl3OGdTakZ5RkF6OW45MFNrcXBwX1B0eVoyTnhITVRyQmJlRmJhTjUxNHpKWHRjRGthbGpVQkhX?oc=5",
-      "source": "News4JAX",
-      "published_at_utc": "2026-12-09T04:38:45+00:00",
+      "title": "Chip Stocks Plunged in November. Is It Time to Buy Semiconductor Stocks for 2027? - The Motley Fool",
+      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOSkZFeDZNbkRCaFgzYlhoRHlKT005SElKVDlIeXh6OVppckpnVU00OUtXTlM0VHBTT0ZDbjEydUpZc3hSODhhMExvM01HdlZKLVFPWXFwNWJMaFFBVTlrYVlMM1d6aDRXV1NWMXNXTXkwYkE4OGx3OVhHYkdFa3d4aF9HQ0JFRE85MG1ybHZlX3N6MlhfZVdBVDMzU2g3ZkljVktmOHk4UHk1UzdBemJlamVHZ1VKa01CM1o1QUpyUQ?oc=5",
+      "source": "The Motley Fool",
+      "published_at_utc": "2026-12-09T06:07:16+00:00",
+      "category": "semiconductor",
+      "age_hours": 0.1,
+      "freshness_score": 100,
+      "headline_tone": "혼재/불명",
+      "sectors": [
+        "반도체/AI"
+      ]
+    },
+    {
+      "title": "Stock Market: Will S&P 500 Open Up or Down Today? - Benzinga",
+      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQUnBnd1Q4ZmRiNkJpeXFtVDlibng1V2lLV0NTVE1qYV9fNk10WnpYR0NFT0Zja3R1QmRGczdfZTZhVUdfbjFERjhYei02RmVsdjMzVlJPcE85d1dmUHc1R19TOEczMUVGUTV4T1gwdGJ3VkxRLTVWdDNCOWZNMHdNYXRMZ0F4b1ZNcFBGTy16UXpsdDZTV0hCVlFPLWgyVHk1RndHb1FFc0dmVjU4eHFWNU5ZRnJfVlE?oc=5",
+      "source": "Benzinga",
+      "published_at_utc": "2026-12-09T05:58:20+00:00",
+      "category": "us_market",
+      "age_hours": 0.2,
+      "freshness_score": 100,
+      "headline_tone": "혼재/불명",
+      "sectors": []
+    },
+    {
+      "title": "Asian stocks fall despite a rebound in technology shares on Wall Street - KSAT",
+      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPeVFIQzJfb2dmWnlNcV84cFNkWjlRVk9ZVjVrZjJlTzRMTjdDcWhJQ3VydnJ4b2l4TW9LenV0Mk95RHh5bGRhYjFhX3cyX1ZCbGJWWjUyOFREMGVrY2tYU05RRE5YdERfRDA2U0VOa2ZNY0oxUWFUazlCSExINFFhSHpnckJwU0JuaUVCS01VUWUtbkg2em5VYjFIclJOVDdKeUlxYXVhanRka2g2dkdPdHIzaFBYVkhs?oc=5",
+      "source": "KSAT",
+      "published_at_utc": "2026-12-09T04:43:33+00:00",
       "category": "korea",
-      "age_hours": 1.4,
+      "age_hours": 1.5,
       "freshness_score": 97,
       "headline_tone": "혼재/불명",
       "sectors": []
@@ -44,18 +68,18 @@
       "source": "Newsday",
       "published_at_utc": "2026-12-09T04:37:29+00:00",
       "category": "korea",
-      "age_hours": 1.4,
+      "age_hours": 1.6,
       "freshness_score": 97,
       "headline_tone": "혼재/불명",
       "sectors": []
     },
     {
-      "title": "Asian stocks fall despite a rebound in technology shares on Wall Street - Ottumwa Courier",
-      "url": "https://news.google.com/rss/articles/CBMigAJBVV95cUxNVTNrSXY2czJjTWtGX2tEZDdTeEszcklSY3lPTWFCRHc4UzJmdmdJYkVkWWs0bmVnREk3cUJTa3FoRlhGMTJSb09OU1BlWWdkYjk0Rm5Eb21veEVTdGRESEVPZHFaZmV2YXNKLXBCdkZMbk4tc1VGOG9wVVJHeVlWaVIybWpzS3IwODhIMEN2VjJwN2t1b0FPeUNsOWc4OFEwemJjOUx1S1UzemQyandMcUw0Z29lcWpMcDZLdDZNdWZreFFteG1FMHYwbTVsSjg5Y05iUDJOVWRDUl9MN3NBV1dfRXk4aW5iUHBSVFZpNXVWbGV2VzVxaVl5N2FQSTZk?oc=5",
-      "source": "Ottumwa Courier",
+      "title": "Asian stocks fall despite a rebound in technology shares on Wall Street - Post Register",
+      "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxQSnJpQ0lmcnUtZmxQLTZtVzhMVkc5RjVPVDlSUWVHaWFuUEtSaTM1eVg4cmJ2bHhRX1hfN2lzR3hFS0dTdTZYdnpFTVZFcXN1bF95ZXBYQ2Fqc0laWjFMa3RJU0JZTmYxZURHUVlqQUdNUEo4R2hOTTFKYTdmREhRMXZKQzRkNkxaSmh0NHd4Uk9wTS1JRkM2LWtwV2tKM0E5RHBVQ1NLY3RSQXk5Sm0yWEc1d1JMSDI2VnBUT3lkV2JjTXBhX1I5eUJhenprVGpPeWFJRHBKWWJ2QjNfb3U3WFdBVml3Rjg1bFJr?oc=5",
+      "source": "Post Register",
       "published_at_utc": "2026-12-09T04:34:17+00:00",
       "category": "korea",
-      "age_hours": 1.4,
+      "age_hours": 1.6,
       "freshness_score": 97,
       "headline_tone": "혼재/불명",
       "sectors": []
@@ -66,7 +90,7 @@
       "source": "The Killeen Daily Herald",
       "published_at_utc": "2026-12-09T04:34:17+00:00",
       "category": "korea",
-      "age_hours": 1.4,
+      "age_hours": 1.6,
       "freshness_score": 97,
       "headline_tone": "혼재/불명",
       "sectors": []
@@ -77,7 +101,7 @@
       "source": "morning-times.com",
       "published_at_utc": "2026-12-09T04:34:17+00:00",
       "category": "korea",
-      "age_hours": 1.4,
+      "age_hours": 1.6,
       "freshness_score": 97,
       "headline_tone": "혼재/불명",
       "sectors": []
@@ -88,23 +112,10 @@
       "source": "Yahoo Finance",
       "published_at_utc": "2026-12-09T03:52:00+00:00",
       "category": "us_market",
-      "age_hours": 2.1,
-      "freshness_score": 96,
+      "age_hours": 2.3,
+      "freshness_score": 95,
       "headline_tone": "혼재/불명",
       "sectors": []
-    },
-    {
-      "title": "Nasdaq Composite (IXIC) rebounds as investors returned to large-cap AI technology stocks - Beinsure",
-      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQdnp0MUp0VzVLcHVoLV8yS0ZzTEJrczl3a2MwaGlRdVljaUttVEZ0X0p4cWRheFBncDhxXzgzYW5RU2xMS2JELXVEdEswSFdEN3E3ODdETEdrU20zLXppRDM2MWV6eTlOblVfNzlnZ2F0WDhneU54VmFtdjB3bmlYV2tYWTFPZ2hzNVJWZnQ3QWtPOVVqdTVuZElGOS01Y3c?oc=5",
-      "source": "Beinsure",
-      "published_at_utc": "2026-12-09T03:49:49+00:00",
-      "category": "us_market",
-      "age_hours": 2.2,
-      "freshness_score": 96,
-      "headline_tone": "혼재/불명",
-      "sectors": [
-        "반도체/AI"
-      ]
     },
     {
       "title": "Wall Street indexes advance as tech rebounds, investors await Fed decision - Reuters",
@@ -112,7 +123,7 @@
       "source": "Reuters",
       "published_at_utc": "2026-12-09T00:30:03+00:00",
       "category": "us_market",
-      "age_hours": 5.5,
+      "age_hours": 5.7,
       "freshness_score": 89,
       "headline_tone": "혼재/불명",
       "sectors": []
@@ -123,8 +134,8 @@
       "source": "WSJ",
       "published_at_utc": "2026-12-08T21:46:00+00:00",
       "category": "us_market",
-      "age_hours": 8.2,
-      "freshness_score": 84,
+      "age_hours": 8.4,
+      "freshness_score": 83,
       "headline_tone": "혼재/불명",
       "sectors": []
     },
@@ -134,7 +145,7 @@
       "source": "CryptoRank",
       "published_at_utc": "2026-12-08T20:38:09+00:00",
       "category": "semiconductor",
-      "age_hours": 9.4,
+      "age_hours": 9.6,
       "freshness_score": 81,
       "headline_tone": "부정 표현",
       "sectors": [
@@ -147,7 +158,7 @@
       "source": "Kitco",
       "published_at_utc": "2026-12-08T17:01:56+00:00",
       "category": "us_market",
-      "age_hours": 13.0,
+      "age_hours": 13.2,
       "freshness_score": 74,
       "headline_tone": "긍정 표현",
       "sectors": []
@@ -158,7 +169,7 @@
       "source": "Yahoo Finance",
       "published_at_utc": "2026-12-08T13:05:01+00:00",
       "category": "semiconductor",
-      "age_hours": 16.9,
+      "age_hours": 17.1,
       "freshness_score": 66,
       "headline_tone": "혼재/불명",
       "sectors": [
@@ -171,35 +182,22 @@
       "source": "Invezz",
       "published_at_utc": "2026-12-08T12:53:12+00:00",
       "category": "semiconductor",
-      "age_hours": 17.1,
-      "freshness_score": 66,
+      "age_hours": 17.3,
+      "freshness_score": 65,
       "headline_tone": "혼재/불명",
       "sectors": [
         "반도체/AI"
       ]
     },
     {
-      "title": "Not Nvidia. Not Broadcom. This Is the Artificial Intelligence (AI) Chip Stock Wall Street Is Underestimating for 2027. - Yahoo Finance",
-      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOc3hYbzl2NTFJRENPSlNVM3g4WDgxTEpxbXVZVjc3NHBLcDkwUWZRbENkcExtRk9sVzFIeWJqTGFyMEtkS1NRZjhCaTlYaVZWZzRUYXh0blYyS25nLXV4WW9KcWx3QWxyeVctaGtkWXZGMC1fbW51RU9maFhndVFDVGJBLXpyemtaS191Rnp1X25QdTRiTDFtX1hHVWp3YW8?oc=5",
-      "source": "Yahoo Finance",
-      "published_at_utc": "2026-12-07T22:20:02+00:00",
+      "title": "Not Nvidia. Not Broadcom. This Is the Artificial Intelligence (AI) Chip Stock Wall Street Is Underestimating for 2027. - Nasdaq",
+      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQcVBCM3FwQnlTSG1Fc1dhQklfbTQyOFVoXy1sX05mTjdNQWp6NUlBVmZsVmU0YWlrWDhtUFBIazRCSndjangtWks2SlJiNkZHZ3dJenRTM2JhRWVSVkJZNVNtRXFicXFYZGRVSXJVTVFfMlJEbnRTNFk2cFR3bXFLbVhVc0h6WDB0LTZsMXczV0JXZjIwSWtPOTNwT21KUGR5OXo4MXAwc3NQTks2LVB1WUdMT3FFZTJtWklud093?oc=5",
+      "source": "Nasdaq",
+      "published_at_utc": "2026-12-07T22:20:00+00:00",
       "category": "semiconductor",
-      "age_hours": 31.7,
-      "freshness_score": 37,
+      "age_hours": 31.9,
+      "freshness_score": 36,
       "headline_tone": "혼재/불명",
-      "sectors": [
-        "반도체/AI"
-      ]
-    },
-    {
-      "title": "Nvidia Shares Fall as Delayed Financial Filing Deepens AI Market Concerns - Dawan Africa",
-      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQM21hdWk0d1RLLWg5MC1ZdUgwS3V2WDVXUXVfQkdUMzJIT1I5WE12Y1pIY0hPXzhkcmQ5bjVlenRILXRMM0Y2MkVIaXViTVdKdzdXMGoxR19vek5ZSTVHTDhJT1otdUYyMlYtUTRVUm43RnpKb1RpeE9IUDN2cGRuLWNnZURCc3FXTUJuOEhEVmRLWU0zS3VJb3ZsaDRuUFBkZzFXQzFB?oc=5",
-      "source": "Dawan Africa",
-      "published_at_utc": "2026-12-07T14:36:55+00:00",
-      "category": "semiconductor",
-      "age_hours": 39.4,
-      "freshness_score": 21,
-      "headline_tone": "부정 표현",
       "sectors": [
         "반도체/AI"
       ]

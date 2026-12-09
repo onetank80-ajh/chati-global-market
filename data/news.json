@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "generated_at_utc": "2026-12-09T05:59:50.123894+00:00",
-  "generated_at_kst": "2026-12-09T14:59:50.123894+09:00",
+  "generated_at_utc": "2026-12-09T06:12:56.248941+00:00",
+  "generated_at_kst": "2026-12-09T15:12:56.248941+09:00",
   "source": "Google News public RSS (headlines/links; not verified article contents)",
   "news_kind": "headline_links_not_ai_analysis",
   "items": [
@@ -21,6 +21,13 @@
     },
     {
       "category": "us_market",
+      "title": "Stock Market: Will S&P 500 Open Up or Down Today? - Benzinga",
+      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQUnBnd1Q4ZmRiNkJpeXFtVDlibng1V2lLV0NTVE1qYV9fNk10WnpYR0NFT0Zja3R1QmRGczdfZTZhVUdfbjFERjhYei02RmVsdjMzVlJPcE85d1dmUHc1R19TOEczMUVGUTV4T1gwdGJ3VkxRLTVWdDNCOWZNMHdNYXRMZ0F4b1ZNcFBGTy16UXpsdDZTV0hCVlFPLWgyVHk1RndHb1FFc0dmVjU4eHFWNU5ZRnJfVlE?oc=5",
+      "source": "Benzinga",
+      "published_at_utc": "2026-12-09T05:58:20+00:00"
+    },
+    {
+      "category": "us_market",
       "title": "S&P 500, Nasdaq edge higher as hyperscalers lead recovery ahead of Fed meeting - Kitco",
       "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPVEp3ZTJ3OWQ1N0h4V0FTcVpUMjlZaFFoQ1ZVTzZMU1ZqZHd3cUU1dDlWWmwtSDEzdWV6WHVPbVpRbkxlWXRZM0tmSzhJMTltek5ia2hnQzFVWmxlbXZVTElSTnRpb3hDQTltVmprRDBXQlE0dHE3M2daNDcxN25qdmpCY3E4Sm5SakRTY3VQZkU4NGp3LWVlTFgyaDVVNjBqalh0TG80N3dIQ1RzQ3pPRm5OVkdBYXR0Mk5WdWZR?oc=5",
       "source": "Kitco",
@@ -34,18 +41,18 @@
       "published_at_utc": "2026-12-09T03:52:00+00:00"
     },
     {
-      "category": "us_market",
-      "title": "Nasdaq Composite (IXIC) rebounds as investors returned to large-cap AI technology stocks - Beinsure",
-      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQdnp0MUp0VzVLcHVoLV8yS0ZzTEJrczl3a2MwaGlRdVljaUttVEZ0X0p4cWRheFBncDhxXzgzYW5RU2xMS2JELXVEdEswSFdEN3E3ODdETEdrU20zLXppRDM2MWV6eTlOblVfNzlnZ2F0WDhneU54VmFtdjB3bmlYV2tYWTFPZ2hzNVJWZnQ3QWtPOVVqdTVuZElGOS01Y3c?oc=5",
-      "source": "Beinsure",
-      "published_at_utc": "2026-12-09T03:49:49+00:00"
-    },
-    {
       "category": "semiconductor",
       "title": "Semiconductor Stocks Have Bottomed Out, and This Is the 1 to Buy Heading Into 2027, According to Select Wall Street Analysts (Hint: Not Nvidia) - Yahoo Finance",
       "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQdktjNVM0UmNYSnJSMXJnYy11ZUt0TDRUZVRlOFo5T20yejEyTUhQMFpLUnYySG5UbDNqMm1xMURjc1JWSmdGMFlmZ1VQYkQxWWRFTEhZMG9qaFlOTXJzdlU4NmUxaFJreUhFRjcyVGFON2VXc0xrcnAyMlBZT1A4ZkFmQm1XLW5QUE10RUUxNkQ0VU9MdVBLTFFNUzBEY2dOUWc?oc=5",
       "source": "Yahoo Finance",
       "published_at_utc": "2026-12-08T13:05:01+00:00"
+    },
+    {
+      "category": "semiconductor",
+      "title": "Chip Stocks Plunged in November. Is It Time to Buy Semiconductor Stocks for 2027? - The Motley Fool",
+      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOSkZFeDZNbkRCaFgzYlhoRHlKT005SElKVDlIeXh6OVppckpnVU00OUtXTlM0VHBTT0ZDbjEydUpZc3hSODhhMExvM01HdlZKLVFPWXFwNWJMaFFBVTlrYVlMM1d6aDRXV1NWMXNXTXkwYkE4OGx3OVhHYkdFa3d4aF9HQ0JFRE85MG1ybHZlX3N6MlhfZVdBVDMzU2g3ZkljVktmOHk4UHk1UzdBemJlamVHZ1VKa01CM1o1QUpyUQ?oc=5",
+      "source": "The Motley Fool",
+      "published_at_utc": "2026-12-09T06:07:16+00:00"
     },
     {
       "category": "semiconductor",
@@ -56,31 +63,24 @@
     },
     {
       "category": "semiconductor",
+      "title": "Not Nvidia. Not Broadcom. This Is the Artificial Intelligence (AI) Chip Stock Wall Street Is Underestimating for 2027. - Nasdaq",
+      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQcVBCM3FwQnlTSG1Fc1dhQklfbTQyOFVoXy1sX05mTjdNQWp6NUlBVmZsVmU0YWlrWDhtUFBIazRCSndjangtWks2SlJiNkZHZ3dJenRTM2JhRWVSVkJZNVNtRXFicXFYZGRVSXJVTVFfMlJEbnRTNFk2cFR3bXFLbVhVc0h6WDB0LTZsMXczV0JXZjIwSWtPOTNwT21KUGR5OXo4MXAwc3NQTks2LVB1WUdMT3FFZTJtWklud093?oc=5",
+      "source": "Nasdaq",
+      "published_at_utc": "2026-12-07T22:20:00+00:00"
+    },
+    {
+      "category": "semiconductor",
       "title": "Why Nvidia, AMD and Intel stocks are surging today - Invezz",
       "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNeWpCdW1uYXloOFI1X3JBczBsUjN6UExDRjhhcXVKX1RwcXNSdURVSUFqaWk5d2cycGlCeHNNR2dzZmY4MjNma0VYczJnZUVyaUlET2VwNXZtRjFUMFk5M3c2Vk5LNDh1U3dJa3lOSjdhX2tSOG14VUg1UXEteTlyd2xHS2FJb0tj?oc=5",
       "source": "Invezz",
       "published_at_utc": "2026-12-08T12:53:12+00:00"
     },
     {
-      "category": "semiconductor",
-      "title": "Not Nvidia. Not Broadcom. This Is the Artificial Intelligence (AI) Chip Stock Wall Street Is Underestimating for 2027. - Yahoo Finance",
-      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOc3hYbzl2NTFJRENPSlNVM3g4WDgxTEpxbXVZVjc3NHBLcDkwUWZRbENkcExtRk9sVzFIeWJqTGFyMEtkS1NRZjhCaTlYaVZWZzRUYXh0blYyS25nLXV4WW9KcWx3QWxyeVctaGtkWXZGMC1fbW51RU9maFhndVFDVGJBLXpyemtaS191Rnp1X25QdTRiTDFtX1hHVWp3YW8?oc=5",
-      "source": "Yahoo Finance",
-      "published_at_utc": "2026-12-07T22:20:02+00:00"
-    },
-    {
-      "category": "semiconductor",
-      "title": "Nvidia Shares Fall as Delayed Financial Filing Deepens AI Market Concerns - Dawan Africa",
-      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQM21hdWk0d1RLLWg5MC1ZdUgwS3V2WDVXUXVfQkdUMzJIT1I5WE12Y1pIY0hPXzhkcmQ5bjVlenRILXRMM0Y2MkVIaXViTVdKdzdXMGoxR19vek5ZSTVHTDhJT1otdUYyMlYtUTRVUm43RnpKb1RpeE9IUDN2cGRuLWNnZURCc3FXTUJuOEhEVmRLWU0zS3VJb3ZsaDRuUFBkZzFXQzFB?oc=5",
-      "source": "Dawan Africa",
-      "published_at_utc": "2026-12-07T14:36:55+00:00"
-    },
-    {
       "category": "korea",
-      "title": "Asian stocks fall despite a rebound in technology shares on Wall Street - News4JAX",
-      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOd1huRGJIaU5uaE1PbnpqRk51ZHg2UWRNVm82LVUwQUllTlNzRkxacWtLcE5Gc0ZCeHhCWjNYbjA0X0htcFI0a3p2Y0RqQnV3S25FVlBiU0h0eXJHU0d6eFhfTXpRVUJRWTJDWF9uNVJPaFh5YUtaLS00cnNGQVBabWl3OGdTakZ5RkF6OW45MFNrcXBwX1B0eVoyTnhITVRyQmJlRmJhTjUxNHpKWHRjRGthbGpVQkhX?oc=5",
-      "source": "News4JAX",
-      "published_at_utc": "2026-12-09T04:38:45+00:00"
+      "title": "Asian stocks fall despite a rebound in technology shares on Wall Street - Post Register",
+      "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxQSnJpQ0lmcnUtZmxQLTZtVzhMVkc5RjVPVDlSUWVHaWFuUEtSaTM1eVg4cmJ2bHhRX1hfN2lzR3hFS0dTdTZYdnpFTVZFcXN1bF95ZXBYQ2Fqc0laWjFMa3RJU0JZTmYxZURHUVlqQUdNUEo4R2hOTTFKYTdmREhRMXZKQzRkNkxaSmh0NHd4Uk9wTS1JRkM2LWtwV2tKM0E5RHBVQ1NLY3RSQXk5Sm0yWEc1d1JMSDI2VnBUT3lkV2JjTXBhX1I5eUJhenprVGpPeWFJRHBKWWJ2QjNfb3U3WFdBVml3Rjg1bFJr?oc=5",
+      "source": "Post Register",
+      "published_at_utc": "2026-12-09T04:34:17+00:00"
     },
     {
       "category": "korea",
@@ -88,6 +88,13 @@
       "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE94NGxLLTRxcVZlSXV6ajExbEo4SUd5YnViOVl2eVdJaWFJQWJfQ01XVUUybjZpVDQ5WWRyWThzOWJYQ1NuODNFcWpaZjZpNEgzNzk3U0xDREhpdXJzOWl3NXRHSUlXWTNIYXVfWGloRDBKS2xaOXAzNw?oc=5",
       "source": "Newsday",
       "published_at_utc": "2026-12-09T04:37:29+00:00"
+    },
+    {
+      "category": "korea",
+      "title": "Asian stocks fall despite a rebound in technology shares on Wall Street - KSAT",
+      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPeVFIQzJfb2dmWnlNcV84cFNkWjlRVk9ZVjVrZjJlTzRMTjdDcWhJQ3VydnJ4b2l4TW9LenV0Mk95RHh5bGRhYjFhX3cyX1ZCbGJWWjUyOFREMGVrY2tYU05RRE5YdERfRDA2U0VOa2ZNY0oxUWFUazlCSExINFFhSHpnckJwU0JuaUVCS01VUWUtbkg2em5VYjFIclJOVDdKeUlxYXVhanRka2g2dkdPdHIzaFBYVkhs?oc=5",
+      "source": "KSAT",
+      "published_at_utc": "2026-12-09T04:43:33+00:00"
     },
     {
       "category": "korea",
@@ -101,13 +108,6 @@
       "title": "Asian stocks fall despite a rebound in technology shares on Wall Street - morning-times.com",
       "url": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxQUElHZ2h2d0p0bXJzU1JESXBGWEtwZGpra2cwM1lrUEtJY19ZUlowY3dBcUp0b2NldXY5clZFZXJ3VmE3allxa0NBSW5KdXdLbGtjOGNMRHpDWmU5d05DRU9acm9lY0V5Yl9JM3lvUXJTMElaME5XTlpLZGJzTkxZdE5FZWpoRmV4UzNoNzZVNW9ZRDFuWWR0eGFnV2ZRbmE3UWhfQzUxVzV6NkNGeVZ0NW9WWTM3dWdzWWVJd05TbnhFbVBnY3htYktpcXktUGJDdDZvdjF0UTVNWENuOWRtOVNzakZfT2lIUWJTZGt6TUp4WHB2X1E?oc=5",
       "source": "morning-times.com",
-      "published_at_utc": "2026-12-09T04:34:17+00:00"
-    },
-    {
-      "category": "korea",
-      "title": "Asian stocks fall despite a rebound in technology shares on Wall Street - Ottumwa Courier",
-      "url": "https://news.google.com/rss/articles/CBMigAJBVV95cUxNVTNrSXY2czJjTWtGX2tEZDdTeEszcklSY3lPTWFCRHc4UzJmdmdJYkVkWWs0bmVnREk3cUJTa3FoRlhGMTJSb09OU1BlWWdkYjk0Rm5Eb21veEVTdGRESEVPZHFaZmV2YXNKLXBCdkZMbk4tc1VGOG9wVVJHeVlWaVIybWpzS3IwODhIMEN2VjJwN2t1b0FPeUNsOWc4OFEwemJjOUx1S1UzemQyandMcUw0Z29lcWpMcDZLdDZNdWZreFFteG1FMHYwbTVsSjg5Y05iUDJOVWRDUl9MN3NBV1dfRXk4aW5iUHBSVFZpNXVWbGV2VzVxaVl5N2FQSTZk?oc=5",
-      "source": "Ottumwa Courier",
       "published_at_utc": "2026-12-09T04:34:17+00:00"
     }
   ],
