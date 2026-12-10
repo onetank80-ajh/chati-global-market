@@ -1,14 +1,14 @@
 {
   "schema_version": 1,
-  "generated_at_kst": "2026-12-10T18:53:38.522650+09:00",
+  "generated_at_kst": "2026-12-10T18:59:06.508810+09:00",
   "analysis_kind": "rule_based_not_ai",
-  "market_snapshot_at": "2026-12-10T18:53:38.405157+09:00",
-  "news_snapshot_at": "2026-12-09T15:36:02.065049+09:00",
+  "market_snapshot_at": "2026-12-10T18:59:06.366249+09:00",
+  "news_snapshot_at": "2026-12-10T18:53:42.323948+09:00",
   "market_snapshot_age_hours": 0.0,
   "market_snapshot_fresh": true,
   "scheduled_briefing_at_kst": "2026-12-10T06:30:00+09:00",
-  "briefing_delay_minutes": 743.6,
-  "briefing_deadline_delay_minutes": 683.6,
+  "briefing_delay_minutes": 749.1,
+  "briefing_deadline_delay_minutes": 689.1,
   "briefing_late_over_10min": true,
   "briefing_deadline_at_kst": "2026-12-10T07:30:00+09:00",
   "briefing_missed_0730_deadline": true,
@@ -27,7 +27,7 @@
     },
     {
       "name": "원/달러",
-      "change_percent": 0.311,
+      "change_percent": 0.3,
       "market_date": "2026-12-10",
       "meaning": "원화 약세 방향"
     }
@@ -40,7 +40,7 @@
         "SK하이닉스"
       ],
       "view": "방향 확인 필요",
-      "basis": "필라델피아 반도체지수(최근 뉴스 근거 없음)"
+      "basis": "필라델피아 반도체지수와 최근 뉴스 제목"
     },
     {
       "name": "미국 대형주 연동",
@@ -55,10 +55,58 @@
       "basis": "원/달러 환율 변화"
     }
   ],
-  "headlines": [],
-  "news_snapshot_fresh": false,
+  "headlines": [
+    {
+      "title": "S&P 500 finishes near flat after Fed raises rates, flags more hikes - Reuters",
+      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOSTRFRWFSYVBlV1VoQndJRlUyZ3dQc1o0SzdXNWN2VDZpeUZzR3BTd3otODN3MkVzMV9pNk16b1RrSlJhQi1WdWxza29RRngzWUQ4SHlzMWxkcWhxc1E2NktETjQ0RTVqM1d4VUF1eDVmYVU5NFlnR2dZalEyQ0k5RWh5eDFjcWJ0eTVWaEZBNVQtdW1rSlpnWWxUNGc?oc=5",
+      "source": "Reuters",
+      "published_at_utc": "2026-12-10T01:16:36+00:00"
+    },
+    {
+      "title": "Stock Market: Will S&P 500 Open Up or Down Today? - State Street SPDR S&P 500 ETF Trust (ARCA:SPY) - Benzinga",
+      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNMHg3SzJ4S1pKY1dkYURKaUxZR1d2MXM0NFVBdjdxN2F3MjB2ZGVfY1JZXzdYckJfRThvVFR5Q3ZEM1RrdXZ6elZwM2NPLUJGb0FEbkZ0R2ZqWXpQTkJ6QXBrU2duT1ZYSW1CdXZvMDFpVVppV2hEZWh3UzU0bmNlTWpTTy1pS1NEMDVIU19KS2VEZ1FsdVhGWjUtTWJLbURhN1FfN0Q2M21Ldw?oc=5",
+      "source": "Benzinga",
+      "published_at_utc": "2026-12-10T06:17:45+00:00"
+    },
+    {
+      "title": "Stocks Fall as Fed Hikes and Signals More to Come: Markets Wrap - Bloomberg.com",
+      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOcVg1NDdHUlE5TlFVZ3VmbFIySHQycGUwN2ZEdlRrNEVjZEpmNUhqbFRWeUlCQWZMU3RCNC1uM0IxdTVGNzF5X1dybGJNNWhiVURDODdSMzVDbHQtSHRjczF3WG5pdkVDUGV4cUJRa05ONllLZDB3RVNOdHpSLTdLelEtN3ZyMFQ2cV84Z1VIWHo5U0JT?oc=5",
+      "source": "Bloomberg.com",
+      "published_at_utc": "2026-12-09T22:33:09+00:00"
+    },
+    {
+      "title": "Nasdaq, Dow, S&P 500 Futures Slip As Fed Delivers Rate Hike, CPI Looms — RIVN, ADBE, NOW, AVGO Stocks In Focus - TradingView",
+      "url": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxPTC15VE54UFcyWlB6cFVwbVdVWk1Zdmt4NUlyTUhWUVdpUTdYNEZiYW5PM3d5V2pVRWY5aG1GT0tfZ2NVMkZWeU9sZUg0VlF2N3lIX1I3eHVCU25pNE9iNlFHVzV1cUhacDJvZUlVNHdVcS0wNE5jYkRDVlAzakZvUHZjQ09hRE96bnBIR051cEd3V3I3eTl2VDd3YXIyNFVCOEwyYW9wdjBhOVNjekNqd0piQUd5OUo4YWdWOW0xTjZtNS1wczBRN3o1NGhyRGJCeHNuSTBmV1M4ZXhxTDk5bTc3bTdHUThIUWl3d3d0VUIwOVBa?oc=5",
+      "source": "TradingView",
+      "published_at_utc": "2026-12-10T04:24:57+00:00"
+    },
+    {
+      "title": "Stock Market Today, Dec. 9: Nasdaq Gains as Micron Soars 11% Despite Fed's Warning of More Rate Hikes - The Motley Fool",
+      "url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxNQklsSFJ2WnpMUmRqZU9GZG9yekpfb1F2MnBRMUhDaUVjSXZZNEx6eXJSS2hLLW9YY2VrblY2dnpaZVJyRXk3TTI1WjRvVVg4dl9jOVo1aUxXU040ZDdlc0g1MkQ1OTZxVkJYUE5JYlRTVk14N3dWNkNrMm9DX2V5SUV1SjZZdGtzcXU0MS1qSGNzdm5nUWpMQlBWYjhlZWdyOUY4bmVGakNNRHh4ckxNczFKeXh0RnlLcHU3N0d2cnRLTzZWMFZJa3hrQXZ4QmpYX3gyT19jRThlYi1ha1hqMm5jcjBleDd4NFVzNEtSNA?oc=5",
+      "source": "The Motley Fool",
+      "published_at_utc": "2026-12-09T21:41:02+00:00"
+    },
+    {
+      "title": "Semiconductor Stocks Have Bottomed Out, and This Is the 1 to Buy Heading Into 2027, According to Select Wall Street Analysts (Hint: Not Nvidia) - Yahoo Finance",
+      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQdktjNVM0UmNYSnJSMXJnYy11ZUt0TDRUZVRlOFo5T20yejEyTUhQMFpLUnYySG5UbDNqMm1xMURjc1JWSmdGMFlmZ1VQYkQxWWRFTEhZMG9qaFlOTXJzdlU4NmUxaFJreUhFRjcyVGFON2VXc0xrcnAyMlBZT1A4ZkFmQm1XLW5QUE10RUUxNkQ0VU9MdVBLTFFNUzBEY2dOUWc?oc=5",
+      "source": "Yahoo Finance",
+      "published_at_utc": "2026-12-08T13:05:01+00:00"
+    },
+    {
+      "title": "Chip Stocks Plunged in November. Is It Time to Buy Semiconductor Stocks for 2027? - Nasdaq",
+      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNMTFIbGhmZkxoR2IzUVNyM2JyOC14THY4aE5ZOGtVdXdHaGRyRHNOMjlvRGc4UEdEbVhLdkdtWEM5T0p3NG5mdXZTdWk1b3pmRF9oZ0dPV0h3U2c1TVduSGJiZm9RRk0xMnE1RWRoeklUWWRDNFREc05KSEJYQ011ODVaT3J1SFEtRUpCcXBJYTVrM3RzeW55S3JnVnZ0ZGM?oc=5",
+      "source": "Nasdaq",
+      "published_at_utc": "2026-12-09T06:27:00+00:00"
+    },
+    {
+      "title": "AI Chip Stocks: Nvidia, AMD and Broadcom Attempt Recovery After Selloff - CryptoRank",
+      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNR2RNX2g3UWd1c3dsaFdOZW5DTFFrR2JKaGpTLUJyUk1IcVpxemR2R0dqY2VKSGhYME55eERLOHM4dHJwS2tQWUs4UEd4Y0J0RGN1LTkwUDBZcmI2R0FfWWpZUlU1WWo3Tk9hOFhSRUtVVzlPM3RoVTZNaG9aUFF0dl8tWFNlRUlMX3dpS25GVlFST3EzUFBpUy1GTkYtQmpfczdremxObUpGVXc?oc=5",
+      "source": "CryptoRank",
+      "published_at_utc": "2026-12-08T20:38:09+00:00"
+    }
+  ],
+  "news_snapshot_fresh": true,
   "warnings": [
-    "뉴스 수집 시각이 오래되었거나 확인되지 않아 이전 헤드라인을 숨겼습니다.",
     "오전 7시 30분 브리핑 게시 목표 시각을 넘겼습니다.",
     "기존 market.json/news.json 스냅샷을 바탕으로 생성",
     "기사 본문 미검증, AI 번역·요약 아님",
