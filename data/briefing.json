@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "generated_at_utc": "2026-12-10T09:53:43.509339+00:00",
-  "generated_at_kst": "2026-12-10T18:53:43.509339+09:00",
+  "generated_at_utc": "2026-12-10T09:59:11.225872+00:00",
+  "generated_at_kst": "2026-12-10T18:59:11.225872+09:00",
   "analysis_kind": "rule_based_headline_only_not_ai_not_forecast",
   "method": "48시간 이내 뉴스 제목만 키워드 매칭; 신선도=100-시간*2; 지수 방향 별도 표시",
   "cautions": [
@@ -22,7 +22,7 @@
     },
     {
       "indicator": "원/달러",
-      "change_percent": 0.311,
+      "change_percent": 0.3,
       "reference_direction": "주의"
     }
   ],
@@ -33,7 +33,7 @@
       "source": "Benzinga",
       "published_at_utc": "2026-12-10T06:17:45+00:00",
       "category": "us_market",
-      "age_hours": 3.6,
+      "age_hours": 3.7,
       "freshness_score": 93,
       "headline_tone": "혼재/불명",
       "sectors": []
@@ -44,7 +44,7 @@
       "source": "TradingView",
       "published_at_utc": "2026-12-10T04:24:57+00:00",
       "category": "us_market",
-      "age_hours": 5.5,
+      "age_hours": 5.6,
       "freshness_score": 89,
       "headline_tone": "부정 표현",
       "sectors": []
@@ -55,7 +55,7 @@
       "source": "investingLive",
       "published_at_utc": "2026-12-10T02:51:16+00:00",
       "category": "korea",
-      "age_hours": 7.0,
+      "age_hours": 7.1,
       "freshness_score": 86,
       "headline_tone": "긍정 표현",
       "sectors": []
@@ -66,7 +66,7 @@
       "source": "Businesskorea",
       "published_at_utc": "2026-12-10T02:22:51+00:00",
       "category": "korea",
-      "age_hours": 7.5,
+      "age_hours": 7.6,
       "freshness_score": 85,
       "headline_tone": "혼재/불명",
       "sectors": []
@@ -77,7 +77,7 @@
       "source": "Reuters",
       "published_at_utc": "2026-12-10T01:16:36+00:00",
       "category": "us_market",
-      "age_hours": 8.6,
+      "age_hours": 8.7,
       "freshness_score": 83,
       "headline_tone": "혼재/불명",
       "sectors": []
@@ -88,7 +88,7 @@
       "source": "LancasterOnline",
       "published_at_utc": "2026-12-10T00:50:52+00:00",
       "category": "korea",
-      "age_hours": 9.0,
+      "age_hours": 9.1,
       "freshness_score": 82,
       "headline_tone": "부정 표현",
       "sectors": []
@@ -99,7 +99,7 @@
       "source": "Bloomberg.com",
       "published_at_utc": "2026-12-09T22:33:09+00:00",
       "category": "us_market",
-      "age_hours": 11.3,
+      "age_hours": 11.4,
       "freshness_score": 77,
       "headline_tone": "부정 표현",
       "sectors": []
@@ -110,8 +110,8 @@
       "source": "The Motley Fool",
       "published_at_utc": "2026-12-09T21:41:02+00:00",
       "category": "us_market",
-      "age_hours": 12.2,
-      "freshness_score": 76,
+      "age_hours": 12.3,
+      "freshness_score": 75,
       "headline_tone": "혼재/불명",
       "sectors": []
     },
@@ -121,19 +121,19 @@
       "source": "Idaho State Journal",
       "published_at_utc": "2026-12-09T20:34:08+00:00",
       "category": "korea",
-      "age_hours": 13.3,
+      "age_hours": 13.4,
       "freshness_score": 73,
       "headline_tone": "부정 표현",
       "sectors": []
     },
     {
-      "title": "US stocks drift as the countdown ticks toward the Federal Reserve’s announcement on interest rates - WJTV",
-      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNN2szV0xqUnV2bWNPdm1DVzdLYkN6TmJrT0VBS2JaWWtvTmg5bWdrMDZhU0lObXlzdmpSZ08tbm9OZDV2Mlp0NGxXZUpnbWl1cENVNExUeHVDSFQwNEZ2cVpRT252V2lZam12dXBjZTNSaHE0S242aFNEZEtKZW1DV1Z5RjhNbnRneTh1ejJGQUh4TktWdnM3dkJIOHd4NVV3eUJUaTdYUjQtTEdQcHV30gG0AUFVX3lxTE5keUFBUkJlbDdwd085MEF0NHZnNU5QNnM5c3ZPMUFadE8zS3d6dC02SkZLbHdxQl9wTGhfeDlXMDJjYm1OaFRzX3p1MnQ4djZoVXhSV0FuNXhrTXI3UXp3WF82cFMxSVVrX3AyWnFDbE5tQURJREc5TExjaXJnMlB0d0VHQWpaQW9kT1dVNFVpYUxFVmgxNzhkMTlKQWdHWTlPdEF5Mlp3XzlxMXJRX0w4YzA5Zw?oc=5",
-      "source": "WJTV",
-      "published_at_utc": "2026-12-09T15:27:46+00:00",
+      "title": "US stocks drift as the countdown ticks toward the Federal Reserve’s announcement on interest rates - KFOR",
+      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNam5kU2dKeEJwa04yRmVCT0I5N0tfYnhpQjA5TnQ5bTN6cVlCa1g2dzdCS0hCWVdJQTRVVG9vSTMtRG1OM3I4SW45M3oxbUZuLWo2d3Jtek92eU1GSTlhOXVkS0Z0TzBBdHRBZ1ItdF92YU42VTRUOWx3MEM0SElHeEFZQ2lickYtSnp6bXNfSWtfZFRJTWNlSTRXNVluQdIBowFBVV95cUxOZ3hNcUN3V3pVN0ZCYVZiNW1CeU5WcUI3Y3pTck5Zc0pDdkc0RlZCS09BV3F0SjFFZG1xRWVoLVFJUUdBcUdSRzQ0M2xBclBvRWtpYmR5dGllQ0phSTNHa3JhZUpRb0dWY01tdmZ4UEFRNkl3Y2JKOGp6cWpyekUzTnZpbnVyMzVXQjNEbDE0SE9HVDRSejJNUFRWNWdwbUJmNlNn?oc=5",
+      "source": "KFOR",
+      "published_at_utc": "2026-12-09T16:08:15+00:00",
       "category": "korea",
-      "age_hours": 18.4,
-      "freshness_score": 63,
+      "age_hours": 17.8,
+      "freshness_score": 64,
       "headline_tone": "혼재/불명",
       "sectors": []
     },
@@ -143,7 +143,7 @@
       "source": "BigGo Finance",
       "published_at_utc": "2026-12-09T13:05:00+00:00",
       "category": "semiconductor",
-      "age_hours": 20.8,
+      "age_hours": 20.9,
       "freshness_score": 58,
       "headline_tone": "혼재/불명",
       "sectors": [
@@ -156,7 +156,7 @@
       "source": "Nasdaq",
       "published_at_utc": "2026-12-09T06:27:00+00:00",
       "category": "semiconductor",
-      "age_hours": 27.4,
+      "age_hours": 27.5,
       "freshness_score": 45,
       "headline_tone": "혼재/불명",
       "sectors": [
@@ -169,7 +169,7 @@
       "source": "CryptoRank",
       "published_at_utc": "2026-12-08T20:38:09+00:00",
       "category": "semiconductor",
-      "age_hours": 37.3,
+      "age_hours": 37.4,
       "freshness_score": 25,
       "headline_tone": "부정 표현",
       "sectors": [
@@ -182,7 +182,7 @@
       "source": "Yahoo Finance",
       "published_at_utc": "2026-12-08T13:05:01+00:00",
       "category": "semiconductor",
-      "age_hours": 44.8,
+      "age_hours": 44.9,
       "freshness_score": 10,
       "headline_tone": "혼재/불명",
       "sectors": [
@@ -195,7 +195,7 @@
       "source": "Invezz",
       "published_at_utc": "2026-12-08T12:53:12+00:00",
       "category": "semiconductor",
-      "age_hours": 45.0,
+      "age_hours": 45.1,
       "freshness_score": 10,
       "headline_tone": "혼재/불명",
       "sectors": [

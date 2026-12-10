@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "generated_at_utc": "2026-12-10T09:53:42.323948+00:00",
-  "generated_at_kst": "2026-12-10T18:53:42.323948+09:00",
+  "generated_at_utc": "2026-12-10T09:59:09.992524+00:00",
+  "generated_at_kst": "2026-12-10T18:59:09.992524+09:00",
   "source": "Google News public RSS (headlines/links; not verified article contents)",
   "news_kind": "headline_links_not_ai_analysis",
   "items": [
@@ -91,10 +91,10 @@
     },
     {
       "category": "korea",
-      "title": "US stocks drift as the countdown ticks toward the Federal Reserve’s announcement on interest rates - WJTV",
-      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNN2szV0xqUnV2bWNPdm1DVzdLYkN6TmJrT0VBS2JaWWtvTmg5bWdrMDZhU0lObXlzdmpSZ08tbm9OZDV2Mlp0NGxXZUpnbWl1cENVNExUeHVDSFQwNEZ2cVpRT252V2lZam12dXBjZTNSaHE0S242aFNEZEtKZW1DV1Z5RjhNbnRneTh1ejJGQUh4TktWdnM3dkJIOHd4NVV3eUJUaTdYUjQtTEdQcHV30gG0AUFVX3lxTE5keUFBUkJlbDdwd085MEF0NHZnNU5QNnM5c3ZPMUFadE8zS3d6dC02SkZLbHdxQl9wTGhfeDlXMDJjYm1OaFRzX3p1MnQ4djZoVXhSV0FuNXhrTXI3UXp3WF82cFMxSVVrX3AyWnFDbE5tQURJREc5TExjaXJnMlB0d0VHQWpaQW9kT1dVNFVpYUxFVmgxNzhkMTlKQWdHWTlPdEF5Mlp3XzlxMXJRX0w4YzA5Zw?oc=5",
-      "source": "WJTV",
-      "published_at_utc": "2026-12-09T15:27:46+00:00"
+      "title": "US stocks drift as the countdown ticks toward the Federal Reserve’s announcement on interest rates - KFOR",
+      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNam5kU2dKeEJwa04yRmVCT0I5N0tfYnhpQjA5TnQ5bTN6cVlCa1g2dzdCS0hCWVdJQTRVVG9vSTMtRG1OM3I4SW45M3oxbUZuLWo2d3Jtek92eU1GSTlhOXVkS0Z0TzBBdHRBZ1ItdF92YU42VTRUOWx3MEM0SElHeEFZQ2lickYtSnp6bXNfSWtfZFRJTWNlSTRXNVluQdIBowFBVV95cUxOZ3hNcUN3V3pVN0ZCYVZiNW1CeU5WcUI3Y3pTck5Zc0pDdkc0RlZCS09BV3F0SjFFZG1xRWVoLVFJUUdBcUdSRzQ0M2xBclBvRWtpYmR5dGllQ0phSTNHa3JhZUpRb0dWY01tdmZ4UEFRNkl3Y2JKOGp6cWpyekUzTnZpbnVyMzVXQjNEbDE0SE9HVDRSejJNUFRWNWdwbUJmNlNn?oc=5",
+      "source": "KFOR",
+      "published_at_utc": "2026-12-09T16:08:15+00:00"
     },
     {
       "category": "korea",
