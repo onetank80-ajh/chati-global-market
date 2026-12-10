@@ -1,14 +1,14 @@
 {
   "schema_version": 1,
-  "generated_at_kst": "2026-12-10T18:59:06.508810+09:00",
+  "generated_at_kst": "2026-12-10T19:18:21.579156+09:00",
   "analysis_kind": "rule_based_not_ai",
-  "market_snapshot_at": "2026-12-10T18:59:06.366249+09:00",
-  "news_snapshot_at": "2026-12-10T18:53:42.323948+09:00",
+  "market_snapshot_at": "2026-12-10T19:18:21.423025+09:00",
+  "news_snapshot_at": "2026-12-10T19:15:57.958653+09:00",
   "market_snapshot_age_hours": 0.0,
   "market_snapshot_fresh": true,
   "scheduled_briefing_at_kst": "2026-12-10T06:30:00+09:00",
-  "briefing_delay_minutes": 749.1,
-  "briefing_deadline_delay_minutes": 689.1,
+  "briefing_delay_minutes": 768.4,
+  "briefing_deadline_delay_minutes": 708.4,
   "briefing_late_over_10min": true,
   "briefing_deadline_at_kst": "2026-12-10T07:30:00+09:00",
   "briefing_missed_0730_deadline": true,
@@ -27,7 +27,7 @@
     },
     {
       "name": "원/달러",
-      "change_percent": 0.3,
+      "change_percent": 0.304,
       "market_date": "2026-12-10",
       "meaning": "원화 약세 방향"
     }
@@ -63,16 +63,16 @@
       "published_at_utc": "2026-12-10T01:16:36+00:00"
     },
     {
-      "title": "Stock Market: Will S&P 500 Open Up or Down Today? - State Street SPDR S&P 500 ETF Trust (ARCA:SPY) - Benzinga",
-      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNMHg3SzJ4S1pKY1dkYURKaUxZR1d2MXM0NFVBdjdxN2F3MjB2ZGVfY1JZXzdYckJfRThvVFR5Q3ZEM1RrdXZ6elZwM2NPLUJGb0FEbkZ0R2ZqWXpQTkJ6QXBrU2duT1ZYSW1CdXZvMDFpVVppV2hEZWh3UzU0bmNlTWpTTy1pS1NEMDVIU19KS2VEZ1FsdVhGWjUtTWJLbURhN1FfN0Q2M21Ldw?oc=5",
-      "source": "Benzinga",
-      "published_at_utc": "2026-12-10T06:17:45+00:00"
-    },
-    {
       "title": "Stocks Fall as Fed Hikes and Signals More to Come: Markets Wrap - Bloomberg.com",
       "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOcVg1NDdHUlE5TlFVZ3VmbFIySHQycGUwN2ZEdlRrNEVjZEpmNUhqbFRWeUlCQWZMU3RCNC1uM0IxdTVGNzF5X1dybGJNNWhiVURDODdSMzVDbHQtSHRjczF3WG5pdkVDUGV4cUJRa05ONllLZDB3RVNOdHpSLTdLelEtN3ZyMFQ2cV84Z1VIWHo5U0JT?oc=5",
       "source": "Bloomberg.com",
       "published_at_utc": "2026-12-09T22:33:09+00:00"
+    },
+    {
+      "title": "Stock Market: Will S&P 500 Open Up or Down Today? - State Street SPDR S&P 500 ETF Trust (ARCA:SPY) - Benzinga",
+      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNMHg3SzJ4S1pKY1dkYURKaUxZR1d2MXM0NFVBdjdxN2F3MjB2ZGVfY1JZXzdYckJfRThvVFR5Q3ZEM1RrdXZ6elZwM2NPLUJGb0FEbkZ0R2ZqWXpQTkJ6QXBrU2duT1ZYSW1CdXZvMDFpVVppV2hEZWh3UzU0bmNlTWpTTy1pS1NEMDVIU19KS2VEZ1FsdVhGWjUtTWJLbURhN1FfN0Q2M21Ldw?oc=5",
+      "source": "Benzinga",
+      "published_at_utc": "2026-12-10T06:17:45+00:00"
     },
     {
       "title": "Nasdaq, Dow, S&P 500 Futures Slip As Fed Delivers Rate Hike, CPI Looms — RIVN, ADBE, NOW, AVGO Stocks In Focus - TradingView",
@@ -99,10 +99,10 @@
       "published_at_utc": "2026-12-09T06:27:00+00:00"
     },
     {
-      "title": "AI Chip Stocks: Nvidia, AMD and Broadcom Attempt Recovery After Selloff - CryptoRank",
-      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNR2RNX2g3UWd1c3dsaFdOZW5DTFFrR2JKaGpTLUJyUk1IcVpxemR2R0dqY2VKSGhYME55eERLOHM4dHJwS2tQWUs4UEd4Y0J0RGN1LTkwUDBZcmI2R0FfWWpZUlU1WWo3Tk9hOFhSRUtVVzlPM3RoVTZNaG9aUFF0dl8tWFNlRUlMX3dpS25GVlFST3EzUFBpUy1GTkYtQmpfczdremxObUpGVXc?oc=5",
-      "source": "CryptoRank",
-      "published_at_utc": "2026-12-08T20:38:09+00:00"
+      "title": "Chip Stocks Slip Before Fed Call as Nvidia Filing Clock Runs Down - BigGo Finance",
+      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE04YnZBQS1zT3dYZ2JmNVZxTlJEZXpzck5Qa1R4UklXLXV1dTJQbWhvTWl6cVptcE1oZ1BkUk9ZWEpJSXdkLTFWdkd4bzVDdjVHQVpkMWYtSnFKNVpmcHZBdnpQOVAzazJPME9Kcl9yanVya2xUQkE?oc=5",
+      "source": "BigGo Finance",
+      "published_at_utc": "2026-12-09T13:05:00+00:00"
     }
   ],
   "news_snapshot_fresh": true,
