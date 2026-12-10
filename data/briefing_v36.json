@@ -1,8 +1,8 @@
 {
   "schema_version": 1,
   "version": "3.6-preview",
-  "generated_at_kst": "2026-12-09T15:33:17.185144+09:00",
-  "data_cutoff_utc": "2026-12-09T06:33:17.185144+00:00",
+  "generated_at_kst": "2026-12-10T19:15:59.402975+09:00",
+  "data_cutoff_utc": "2026-12-10T10:15:59.402975+00:00",
   "kind": "sourced_headline_theme_watchlist_not_ai",
   "market_snapshot_age_hours": 0.3,
   "market_stale": false,
@@ -11,43 +11,43 @@
       "key": "sp500",
       "label": "S&P 500",
       "status": "ok",
-      "change_percent": 0.478,
-      "market_date": "2026-12-08"
+      "change_percent": 0.014,
+      "market_date": "2026-12-09"
     },
     {
       "key": "nasdaq",
       "label": "나스닥",
       "status": "ok",
-      "change_percent": 0.84,
-      "market_date": "2026-12-08"
+      "change_percent": 0.155,
+      "market_date": "2026-12-09"
     },
     {
       "key": "sox",
       "label": "필라델피아 반도체",
       "status": "ok",
-      "change_percent": -0.645,
-      "market_date": "2026-12-08"
+      "change_percent": 3.294,
+      "market_date": "2026-12-09"
     },
     {
       "key": "usdkrw",
       "label": "달러/원",
       "status": "ok",
-      "change_percent": 0.486,
-      "market_date": "2026-12-09"
+      "change_percent": 0.3,
+      "market_date": "2026-12-10"
     }
   ],
   "v33_scenarios": [
     {
       "market": "kospi",
-      "bias": "하락 우세",
+      "bias": "중립/혼조",
       "reason": "미국 지수·반도체·환율의 사전 정의된 가중합. 국내 실시간 수급 미포함",
-      "score": -6
+      "score": 0
     },
     {
       "market": "kosdaq",
-      "bias": "하락 우세",
+      "bias": "중립/혼조",
       "reason": "미국 지수·반도체·환율의 사전 정의된 가중합. 국내 실시간 수급 미포함",
-      "score": -6
+      "score": 0
     }
   ],
   "v33_mode": "retrospective_or_unverified",
@@ -62,20 +62,32 @@
       "verification": "SOX와 국내 외국인 수급 확인",
       "headlines": [
         {
-          "title": "Chip Stocks Plunged in November. Is It Time to Buy Semiconductor Stocks for 2027? - The Motley Fool",
-          "source": "The Motley Fool",
-          "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOSkZFeDZNbkRCaFgzYlhoRHlKT005SElKVDlIeXh6OVppckpnVU00OUtXTlM0VHBTT0ZDbjEydUpZc3hSODhhMExvM01HdlZKLVFPWXFwNWJMaFFBVTlrYVlMM1d6aDRXV1NWMXNXTXkwYkE4OGx3OVhHYkdFa3d4aF9HQ0JFRE85MG1ybHZlX3N6MlhfZVdBVDMzU2g3ZkljVktmOHk4UHk1UzdBemJlamVHZ1VKa01CM1o1QUpyUQ?oc=5",
-          "published_at_utc": "2026-12-09T06:07:16+00:00",
+          "title": "Chip Stocks Slip Before Fed Call as Nvidia Filing Clock Runs Down - BigGo Finance",
+          "source": "BigGo Finance",
+          "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE04YnZBQS1zT3dYZ2JmNVZxTlJEZXpzck5Qa1R4UklXLXV1dTJQbWhvTWl6cVptcE1oZ1BkUk9ZWEpJSXdkLTFWdkd4bzVDdjVHQVpkMWYtSnFKNVpmcHZBdnpQOVAzazJPME9Kcl9yanVya2xUQkE?oc=5",
+          "published_at_utc": "2026-12-09T13:05:00+00:00",
           "themes": [
-            "반도체/AI"
+            "반도체/AI",
+            "금리/연준"
           ],
           "kind": "headline_only_not_verified_article"
         },
         {
-          "title": "AI Chip Stocks: Nvidia, AMD and Broadcom Attempt Recovery After Selloff - CryptoRank",
-          "source": "CryptoRank",
-          "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNR2RNX2g3UWd1c3dsaFdOZW5DTFFrR2JKaGpTLUJyUk1IcVpxemR2R0dqY2VKSGhYME55eERLOHM4dHJwS2tQWUs4UEd4Y0J0RGN1LTkwUDBZcmI2R0FfWWpZUlU1WWo3Tk9hOFhSRUtVVzlPM3RoVTZNaG9aUFF0dl8tWFNlRUlMX3dpS25GVlFST3EzUFBpUy1GTkYtQmpfczdremxObUpGVXc?oc=5",
-          "published_at_utc": "2026-12-08T20:38:09+00:00",
+          "title": "Chip Stocks Plunged in November. Is It Time to Buy Semiconductor Stocks for 2027? - Nasdaq",
+          "source": "Nasdaq",
+          "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNMTFIbGhmZkxoR2IzUVNyM2JyOC14THY4aE5ZOGtVdXdHaGRyRHNOMjlvRGc4UEdEbVhLdkdtWEM5T0p3NG5mdXZTdWk1b3pmRF9oZ0dPV0h3U2c1TVduSGJiZm9RRk0xMnE1RWRoeklUWWRDNFREc05KSEJYQ011ODVaT3J1SFEtRUpCcXBJYTVrM3RzeW55S3JnVnZ0ZGM?oc=5",
+          "published_at_utc": "2026-12-09T06:27:00+00:00",
+          "themes": [
+            "반도체/AI",
+            "기술주"
+          ],
+          "kind": "headline_only_not_verified_article"
+        },
+        {
+          "title": "AI Chip Stocks: Nvidia, AMD and Broadcom Attempt Recovery After Selloff - Coinpaper",
+          "source": "Coinpaper",
+          "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPZG5LeDItNkJnVVZhaS1KSUt0UTh2Z0h0TEJ6bEJQbV9BTDNXcXlYQnNaNUpXem9QS0RsSklQSEh0bzVTeFFVMU9PbjJPVDBuRk5IZ2VNS1RtMlQ4SjJwTTFIUUlzbUcwSGVHMmctcWZoMllkX0o4TFZBUU92eUE4ejFNTUJHT3lhWTMzRnBaQ3VYY2psX2xId1JDSXRlUQ?oc=5",
+          "published_at_utc": "2026-12-08T16:02:57+00:00",
           "themes": [
             "반도체/AI"
           ],
@@ -90,23 +102,13 @@
             "반도체/AI"
           ],
           "kind": "headline_only_not_verified_article"
-        },
-        {
-          "title": "Why Nvidia, AMD and Intel stocks are surging today - Invezz",
-          "source": "Invezz",
-          "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNeWpCdW1uYXloOFI1X3JBczBsUjN6UExDRjhhcXVKX1RwcXNSdURVSUFqaWk5d2cycGlCeHNNR2dzZmY4MjNma0VYczJnZUVyaUlET2VwNXZtRjFUMFk5M3c2Vk5LNDh1U3dJa3lOSjdhX2tSOG14VUg1UXEteTlyd2xHS2FJb0tj?oc=5",
-          "published_at_utc": "2026-12-08T12:53:12+00:00",
-          "themes": [
-            "반도체/AI"
-          ],
-          "kind": "headline_only_not_verified_article"
         }
       ],
       "interpretation": "기사 제목에 주제어가 언급됨. 본문과 전문가 발언을 확인하지 않았으며 방향 예측이 아님"
     },
     {
       "theme": "금리/연준",
-      "headline_count": 4,
+      "headline_count": 9,
       "stocks_to_watch": [
         "코스피 성장주",
         "코스닥 성장주"
@@ -114,10 +116,10 @@
       "verification": "미국 10년물 국채금리와 원/달러 확인",
       "headlines": [
         {
-          "title": "Dow, S&P 500, Nasdaq Futures Slip Ahead Of Fed Rate Decision — Trump Demands ‘Lowest Interest Rate Of Any Country’ - Yahoo Finance",
-          "source": "Yahoo Finance",
-          "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQOVFnS2x4UkhvMFVoM3Exc2FmS19DaURtYmc1dXdOTUU3eXczcm1pYVJVSXI0Wk53N0sweHhYWW41dUhjdmNDVGtGeS1lV0Mxc192c1VFRDlBSl9lMGZWbW9Ob2ZaWmk2Y0txVzVKX1dXTjhwd3RKWFpLMlNRWVo5ZVg1OHNILW05RE1RWEU1OFRwUUU?oc=5",
-          "published_at_utc": "2026-12-09T03:52:00+00:00",
+          "title": "Nasdaq, Dow, S&P 500 Futures Slip As Fed Delivers Rate Hike, CPI Looms — RIVN, ADBE, NOW, AVGO Stocks In Focus - TradingView",
+          "source": "TradingView",
+          "url": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxPTC15VE54UFcyWlB6cFVwbVdVWk1Zdmt4NUlyTUhWUVdpUTdYNEZiYW5PM3d5V2pVRWY5aG1GT0tfZ2NVMkZWeU9sZUg0VlF2N3lIX1I3eHVCU25pNE9iNlFHVzV1cUhacDJvZUlVNHdVcS0wNE5jYkRDVlAzakZvUHZjQ09hRE96bnBIR051cEd3V3I3eTl2VDd3YXIyNFVCOEwyYW9wdjBhOVNjekNqd0piQUd5OUo4YWdWOW0xTjZtNS1wczBRN3o1NGhyRGJCeHNuSTBmV1M4ZXhxTDk5bTc3bTdHUThIUWl3d3d0VUIwOVBa?oc=5",
+          "published_at_utc": "2026-12-10T04:24:57+00:00",
           "themes": [
             "금리/연준",
             "기술주"
@@ -125,33 +127,34 @@
           "kind": "headline_only_not_verified_article"
         },
         {
-          "title": "Wall Street indexes advance as tech rebounds, investors await Fed decision - Reuters",
+          "title": "South Korea readies its stock market backstop as the Kospi's post-Fed rally fades - investingLive",
+          "source": "investingLive",
+          "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQSGVyNkFRTjRzejNxUkl0Vm10TW5XemRmMmw0N1drRVhGU1lKZnlORDc1MHJfeVpHbDJNdGhfSFFXUEJuYi1Uc0lidEZkMXc1cGlodElMQTBsSk9SYktIdGFGX1loQ1hEaExaNUFWRlRHN0Q0Tl9maGNMVGphZnFDazBQNlRicmpMOGdDdzVzNzlVT1RHTXp2SEs4X211TkxXM0EtUHFNQjFVR2h5VHRMeGEtcnJYSXNNYUpNN3VhNmRKOGFKcFM0?oc=5",
+          "published_at_utc": "2026-12-10T02:51:16+00:00",
+          "themes": [
+            "금리/연준",
+            "환율/한국"
+          ],
+          "kind": "headline_only_not_verified_article"
+        },
+        {
+          "title": "[Opening Market] KOSPI Surges Past 5,400 on Fed Relief - Businesskorea",
+          "source": "Businesskorea",
+          "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1BYW9Hckw1elFkRDF0TzFXXzNGZlJ6QVozVngyTDg2cW1IUldJU1hRTERHci1WUVJLMlRON000eTVYUHQtaGVUYWV5MlBudkwxeXRNYjJ2YjBIQlVSUmdnM1NJYjRhMWhaYmcwVG82X3hGVFRN?oc=5",
+          "published_at_utc": "2026-12-10T02:22:51+00:00",
+          "themes": [
+            "금리/연준",
+            "환율/한국"
+          ],
+          "kind": "headline_only_not_verified_article"
+        },
+        {
+          "title": "S&P 500 finishes near flat after Fed raises rates, flags more hikes - Reuters",
           "source": "Reuters",
-          "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOX1FneVpBMk4tTDlmeVlqeWFZRkZfMFBlMnBmUFZlQkZ6cXFpQzRldDBweGVrWVlkYnF6UDA1bHJFbGdWSENkZTFyeDNrVFlqVUlfQXNYMmZwY0ZlVWtFNTYzWHpYUFo3Yy1BYkNJQ1ZpeVNXVVFuVTZXdEc3eWZ3WjV5X0xqRlZuM0FLMlNZMTZqSzVHRGFZR0Ywaw?oc=5",
-          "published_at_utc": "2026-12-09T00:30:03+00:00",
+          "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOSTRFRWFSYVBlV1VoQndJRlUyZ3dQc1o0SzdXNWN2VDZpeUZzR3BTd3otODN3MkVzMV9pNk16b1RrSlJhQi1WdWxza29RRngzWUQ4SHlzMWxkcWhxc1E2NktETjQ0RTVqM1d4VUF1eDVmYVU5NFlnR2dZalEyQ0k5RWh5eDFjcWJ0eTVWaEZBNVQtdW1rSlpnWWxUNGc?oc=5",
+          "published_at_utc": "2026-12-10T01:16:36+00:00",
           "themes": [
             "금리/연준"
-          ],
-          "kind": "headline_only_not_verified_article"
-        },
-        {
-          "title": "U.S. Stocks Up Ahead of Fed Decision - WSJ",
-          "source": "WSJ",
-          "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNMEczUERLZ1NUMlh5QXl6aFBkX1kteWRsaDVBc3N0QllIcENvRzFGc0VTMlhrU2taYUtvd1lzYlZZWG9nZXRZV2J0ZFBwa0tIbnFyS251MTJOeUZtQldzMmlCbnR0WUZKS3AtVkdEUnZUb1pCa2tfUjR4RmZfV0hMcVVtbWtHdw?oc=5",
-          "published_at_utc": "2026-12-08T21:46:00+00:00",
-          "themes": [
-            "금리/연준"
-          ],
-          "kind": "headline_only_not_verified_article"
-        },
-        {
-          "title": "S&P 500, Nasdaq edge higher as hyperscalers lead recovery ahead of Fed meeting - Kitco",
-          "source": "Kitco",
-          "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPVEp3ZTJ3OWQ1N0h4V0FTcVpUMjlZaFFoQ1ZVTzZMU1ZqZHd3cUU1dDlWWmwtSDEzdWV6WHVPbVpRbkxlWXRZM0tmSzhJMTltek5ia2hnQzFVWmxlbXZVTElSTnRpb3hDQTltVmprRDBXQlE0dHE3M2daNDcxN25qdmpCY3E4Sm5SakRTY3VQZkU4NGp3LWVlTFgyaDVVNjBqalh0TG80N3dIQ1RzQ3pPRm5OVkdBYXR0Mk5WdWZR?oc=5",
-          "published_at_utc": "2026-12-08T17:01:56+00:00",
-          "themes": [
-            "금리/연준",
-            "기술주"
           ],
           "kind": "headline_only_not_verified_article"
         }
@@ -160,17 +163,17 @@
     },
     {
       "theme": "기술주",
-      "headline_count": 2,
+      "headline_count": 3,
       "stocks_to_watch": [
         "국내 기술주"
       ],
       "verification": "나스닥·국내 장초반 거래대금 확인",
       "headlines": [
         {
-          "title": "Dow, S&P 500, Nasdaq Futures Slip Ahead Of Fed Rate Decision — Trump Demands ‘Lowest Interest Rate Of Any Country’ - Yahoo Finance",
-          "source": "Yahoo Finance",
-          "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQOVFnS2x4UkhvMFVoM3Exc2FmS19DaURtYmc1dXdOTUU3eXczcm1pYVJVSXI0Wk53N0sweHhYWW41dUhjdmNDVGtGeS1lV0Mxc192c1VFRDlBSl9lMGZWbW9Ob2ZaWmk2Y0txVzVKX1dXTjhwd3RKWFpLMlNRWVo5ZVg1OHNILW05RE1RWEU1OFRwUUU?oc=5",
-          "published_at_utc": "2026-12-09T03:52:00+00:00",
+          "title": "Nasdaq, Dow, S&P 500 Futures Slip As Fed Delivers Rate Hike, CPI Looms — RIVN, ADBE, NOW, AVGO Stocks In Focus - TradingView",
+          "source": "TradingView",
+          "url": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxPTC15VE54UFcyWlB6cFVwbVdVWk1Zdmt4NUlyTUhWUVdpUTdYNEZiYW5PM3d5V2pVRWY5aG1GT0tfZ2NVMkZWeU9sZUg0VlF2N3lIX1I3eHVCU25pNE9iNlFHVzV1cUhacDJvZUlVNHdVcS0wNE5jYkRDVlAzakZvUHZjQ09hRE96bnBIR051cEd3V3I3eTl2VDd3YXIyNFVCOEwyYW9wdjBhOVNjekNqd0piQUd5OUo4YWdWOW0xTjZtNS1wczBRN3o1NGhyRGJCeHNuSTBmV1M4ZXhxTDk5bTc3bTdHUThIUWl3d3d0VUIwOVBa?oc=5",
+          "published_at_utc": "2026-12-10T04:24:57+00:00",
           "themes": [
             "금리/연준",
             "기술주"
@@ -178,13 +181,57 @@
           "kind": "headline_only_not_verified_article"
         },
         {
-          "title": "S&P 500, Nasdaq edge higher as hyperscalers lead recovery ahead of Fed meeting - Kitco",
-          "source": "Kitco",
-          "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPVEp3ZTJ3OWQ1N0h4V0FTcVpUMjlZaFFoQ1ZVTzZMU1ZqZHd3cUU1dDlWWmwtSDEzdWV6WHVPbVpRbkxlWXRZM0tmSzhJMTltek5ia2hnQzFVWmxlbXZVTElSTnRpb3hDQTltVmprRDBXQlE0dHE3M2daNDcxN25qdmpCY3E4Sm5SakRTY3VQZkU4NGp3LWVlTFgyaDVVNjBqalh0TG80N3dIQ1RzQ3pPRm5OVkdBYXR0Mk5WdWZR?oc=5",
-          "published_at_utc": "2026-12-08T17:01:56+00:00",
+          "title": "Stock Market Today, Dec. 9: Nasdaq Gains as Micron Soars 11% Despite Fed's Warning of More Rate Hikes - The Motley Fool",
+          "source": "The Motley Fool",
+          "url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxNQklsSFJ2WnpMUmRqZU9GZG9yekpfb1F2MnBRMUhDaUVjSXZZNEx6eXJSS2hLLW9YY2VrblY2dnpaZVJyRXk3TTI1WjRvVVg4dl9jOVo1aUxXU040ZDdlc0g1MkQ1OTZxVkJYUE5JYlRTVk14N3dWNkNrMm9DX2V5SUV1SjZZdGtzcXU0MS1qSGNzdm5nUWpMQlBWYjhlZWdyOUY4bmVGakNNRHh4ckxNczFKeXh0RnlLcHU3N0d2cnRLTzZWMFZJa3hrQXZ4QmpYX3gyT19jRThlYi1ha1hqMm5jcjBleDd4NFVzNEtSNA?oc=5",
+          "published_at_utc": "2026-12-09T21:41:02+00:00",
           "themes": [
             "금리/연준",
             "기술주"
+          ],
+          "kind": "headline_only_not_verified_article"
+        },
+        {
+          "title": "Chip Stocks Plunged in November. Is It Time to Buy Semiconductor Stocks for 2027? - Nasdaq",
+          "source": "Nasdaq",
+          "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNMTFIbGhmZkxoR2IzUVNyM2JyOC14THY4aE5ZOGtVdXdHaGRyRHNOMjlvRGc4UEdEbVhLdkdtWEM5T0p3NG5mdXZTdWk1b3pmRF9oZ0dPV0h3U2c1TVduSGJiZm9RRk0xMnE1RWRoeklUWWRDNFREc05KSEJYQ011ODVaT3J1SFEtRUpCcXBJYTVrM3RzeW55S3JnVnZ0ZGM?oc=5",
+          "published_at_utc": "2026-12-09T06:27:00+00:00",
+          "themes": [
+            "반도체/AI",
+            "기술주"
+          ],
+          "kind": "headline_only_not_verified_article"
+        }
+      ],
+      "interpretation": "기사 제목에 주제어가 언급됨. 본문과 전문가 발언을 확인하지 않았으며 방향 예측이 아님"
+    },
+    {
+      "theme": "환율/한국",
+      "headline_count": 2,
+      "stocks_to_watch": [
+        "국내 수출주"
+      ],
+      "verification": "원/달러 방향과 외국인 현물 수급 확인",
+      "headlines": [
+        {
+          "title": "South Korea readies its stock market backstop as the Kospi's post-Fed rally fades - investingLive",
+          "source": "investingLive",
+          "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQSGVyNkFRTjRzejNxUkl0Vm10TW5XemRmMmw0N1drRVhGU1lKZnlORDc1MHJfeVpHbDJNdGhfSFFXUEJuYi1Uc0lidEZkMXc1cGlodElMQTBsSk9SYktIdGFGX1loQ1hEaExaNUFWRlRHN0Q0Tl9maGNMVGphZnFDazBQNlRicmpMOGdDdzVzNzlVT1RHTXp2SEs4X211TkxXM0EtUHFNQjFVR2h5VHRMeGEtcnJYSXNNYUpNN3VhNmRKOGFKcFM0?oc=5",
+          "published_at_utc": "2026-12-10T02:51:16+00:00",
+          "themes": [
+            "금리/연준",
+            "환율/한국"
+          ],
+          "kind": "headline_only_not_verified_article"
+        },
+        {
+          "title": "[Opening Market] KOSPI Surges Past 5,400 on Fed Relief - Businesskorea",
+          "source": "Businesskorea",
+          "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1BYW9Hckw1elFkRDF0TzFXXzNGZlJ6QVozVngyTDg2cW1IUldJU1hRTERHci1WUVJLMlRON000eTVYUHQtaGVUYWV5MlBudkwxeXRNYjJ2YjBIQlVSUmdnM1NJYjRhMWhaYmcwVG82X3hGVFRN?oc=5",
+          "published_at_utc": "2026-12-10T02:22:51+00:00",
+          "themes": [
+            "금리/연준",
+            "환율/한국"
           ],
           "kind": "headline_only_not_verified_article"
         }
@@ -194,68 +241,18 @@
   ],
   "headlines": [
     {
-      "title": "Chip Stocks Plunged in November. Is It Time to Buy Semiconductor Stocks for 2027? - The Motley Fool",
-      "source": "The Motley Fool",
-      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOSkZFeDZNbkRCaFgzYlhoRHlKT005SElKVDlIeXh6OVppckpnVU00OUtXTlM0VHBTT0ZDbjEydUpZc3hSODhhMExvM01HdlZKLVFPWXFwNWJMaFFBVTlrYVlMM1d6aDRXV1NWMXNXTXkwYkE4OGx3OVhHYkdFa3d4aF9HQ0JFRE85MG1ybHZlX3N6MlhfZVdBVDMzU2g3ZkljVktmOHk4UHk1UzdBemJlamVHZ1VKa01CM1o1QUpyUQ?oc=5",
-      "published_at_utc": "2026-12-09T06:07:16+00:00",
-      "themes": [
-        "반도체/AI"
-      ],
-      "kind": "headline_only_not_verified_article"
-    },
-    {
-      "title": "Stock Market: Will S&P 500 Open Up or Down Today? - Benzinga",
+      "title": "Stock Market: Will S&P 500 Open Up or Down Today? - State Street SPDR S&P 500 ETF Trust (ARCA:SPY) - Benzinga",
       "source": "Benzinga",
-      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQUnBnd1Q4ZmRiNkJpeXFtVDlibng1V2lLV0NTVE1qYV9fNk10WnpYR0NFT0Zja3R1QmRGczdfZTZhVUdfbjFERjhYei02RmVsdjMzVlJPcE85d1dmUHc1R19TOEczMUVGUTV4T1gwdGJ3VkxRLTVWdDNCOWZNMHdNYXRMZ0F4b1ZNcFBGTy16UXpsdDZTV0hCVlFPLWgyVHk1RndHb1FFc0dmVjU4eHFWNU5ZRnJfVlE?oc=5",
-      "published_at_utc": "2026-12-09T05:58:20+00:00",
+      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNMHg3SzJ4S1pKY1dkYURKaUxZR1d2MXM0NFVBdjdxN2F3MjB2ZGVfY1JZXzdYckJfRThvVFR5Q3ZEM1RrdXZ6elZwM2NPLUJGb0FEbkZ0R2ZqWXpQTkJ6QXBrU2duT1ZYSW1CdXZvMDFpVVppV2hEZWh3UzU0bmNlTWpTTy1pS1NEMDVIU19KS2VEZ1FsdVhGWjUtTWJLbURhN1FfN0Q2M21Ldw?oc=5",
+      "published_at_utc": "2026-12-10T06:17:45+00:00",
       "themes": [],
       "kind": "headline_only_not_verified_article"
     },
     {
-      "title": "Asian stocks fall despite a rebound in technology shares on Wall Street - KSAT",
-      "source": "KSAT",
-      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPeVFIQzJfb2dmWnlNcV84cFNkWjlRVk9ZVjVrZjJlTzRMTjdDcWhJQ3VydnJ4b2l4TW9LenV0Mk95RHh5bGRhYjFhX3cyX1ZCbGJWWjUyOFREMGVrY2tYU05RRE5YdERfRDA2U0VOa2ZNY0oxUWFUazlCSExINFFhSHpnckJwU0JuaUVCS01VUWUtbkg2em5VYjFIclJOVDdKeUlxYXVhanRka2g2dkdPdHIzaFBYVkhs?oc=5",
-      "published_at_utc": "2026-12-09T04:43:33+00:00",
-      "themes": [],
-      "kind": "headline_only_not_verified_article"
-    },
-    {
-      "title": "Asian stocks fall despite a rebound in technology shares on Wall Street - Newsday",
-      "source": "Newsday",
-      "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE94NGxLLTRxcVZlSXV6ajExbEo4SUd5YnViOVl2eVdJaWFJQWJfQ01XVUUybjZpVDQ5WWRyWThzOWJYQ1NuODNFcWpaZjZpNEgzNzk3U0xDREhpdXJzOWl3NXRHSUlXWTNIYXVfWGloRDBKS2xaOXAzNw?oc=5",
-      "published_at_utc": "2026-12-09T04:37:29+00:00",
-      "themes": [],
-      "kind": "headline_only_not_verified_article"
-    },
-    {
-      "title": "Asian stocks fall despite a rebound in technology shares on Wall Street - Post Register",
-      "source": "Post Register",
-      "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxQSnJpQ0lmcnUtZmxQLTZtVzhMVkc5RjVPVDlSUWVHaWFuUEtSaTM1eVg4cmJ2bHhRX1hfN2lzR3hFS0dTdTZYdnpFTVZFcXN1bF95ZXBYQ2Fqc0laWjFMa3RJU0JZTmYxZURHUVlqQUdNUEo4R2hOTTFKYTdmREhRMXZKQzRkNkxaSmh0NHd4Uk9wTS1JRkM2LWtwV2tKM0E5RHBVQ1NLY3RSQXk5Sm0yWEc1d1JMSDI2VnBUT3lkV2JjTXBhX1I5eUJhenprVGpPeWFJRHBKWWJ2QjNfb3U3WFdBVml3Rjg1bFJr?oc=5",
-      "published_at_utc": "2026-12-09T04:34:17+00:00",
-      "themes": [],
-      "kind": "headline_only_not_verified_article"
-    },
-    {
-      "title": "Asian stocks fall despite a rebound in technology shares on Wall Street - The Killeen Daily Herald",
-      "source": "The Killeen Daily Herald",
-      "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxNam9yd1RyUERjS3hMTE5WRTdwb3ppWDdKZ0llSGpabFMzUmJSWVQybFppeEcyOTMybXJfck5zUFdPbWdpSUdVdTUyQUp1ak4yRGZ6b3ZfUjBsaEdKZzFfck5Qdjh4VlI2SkQxUVJXRGlTNW9Dcmt2Rmg0MHlZTEQ0Tzk3Z2xtUXI5Q2JZWDM1b08zUzh2ZDFOZ040ZDY5UnhoanM1N2xGaF9nemN0ancyUzVSVkh4cHQ5NlFqeUpKcUNxb2k2ZDhmUHhjY21GM2tBSHhEdW9BVTduRlk5WWdaQ3Q1cmhPNEk?oc=5",
-      "published_at_utc": "2026-12-09T04:34:17+00:00",
-      "themes": [],
-      "kind": "headline_only_not_verified_article"
-    },
-    {
-      "title": "Asian stocks fall despite a rebound in technology shares on Wall Street - morning-times.com",
-      "source": "morning-times.com",
-      "url": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxQUElHZ2h2d0p0bXJzU1JESXBGWEtwZGpra2cwM1lrUEtJY19ZUlowY3dBcUp0b2NldXY5clZFZXJ3VmE3allxa0NBSW5KdXdLbGtjOGNMRHpDWmU5d05DRU9acm9lY0V5Yl9JM3lvUXJTMElaME5XTlpLZGJzTkxZdE5FZWpoRmV4UzNoNzZVNW9ZRDFuWWR0eGFnV2ZRbmE3UWhfQzUxVzV6NkNGeVZ0NW9WWTM3dWdzWWVJd05TbnhFbVBnY3htYktpcXktUGJDdDZvdjF0UTVNWENuOWRtOVNzakZfT2lIUWJTZGt6TUp4WHB2X1E?oc=5",
-      "published_at_utc": "2026-12-09T04:34:17+00:00",
-      "themes": [],
-      "kind": "headline_only_not_verified_article"
-    },
-    {
-      "title": "Dow, S&P 500, Nasdaq Futures Slip Ahead Of Fed Rate Decision — Trump Demands ‘Lowest Interest Rate Of Any Country’ - Yahoo Finance",
-      "source": "Yahoo Finance",
-      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQOVFnS2x4UkhvMFVoM3Exc2FmS19DaURtYmc1dXdOTUU3eXczcm1pYVJVSXI0Wk53N0sweHhYWW41dUhjdmNDVGtGeS1lV0Mxc192c1VFRDlBSl9lMGZWbW9Ob2ZaWmk2Y0txVzVKX1dXTjhwd3RKWFpLMlNRWVo5ZVg1OHNILW05RE1RWEU1OFRwUUU?oc=5",
-      "published_at_utc": "2026-12-09T03:52:00+00:00",
+      "title": "Nasdaq, Dow, S&P 500 Futures Slip As Fed Delivers Rate Hike, CPI Looms — RIVN, ADBE, NOW, AVGO Stocks In Focus - TradingView",
+      "source": "TradingView",
+      "url": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxPTC15VE54UFcyWlB6cFVwbVdVWk1Zdmt4NUlyTUhWUVdpUTdYNEZiYW5PM3d5V2pVRWY5aG1GT0tfZ2NVMkZWeU9sZUg0VlF2N3lIX1I3eHVCU25pNE9iNlFHVzV1cUhacDJvZUlVNHdVcS0wNE5jYkRDVlAzakZvUHZjQ09hRE96bnBIR051cEd3V3I3eTl2VDd3YXIyNFVCOEwyYW9wdjBhOVNjekNqd0piQUd5OUo4YWdWOW0xTjZtNS1wczBRN3o1NGhyRGJCeHNuSTBmV1M4ZXhxTDk5bTc3bTdHUThIUWl3d3d0VUIwOVBa?oc=5",
+      "published_at_utc": "2026-12-10T04:24:57+00:00",
       "themes": [
         "금리/연준",
         "기술주"
@@ -263,43 +260,115 @@
       "kind": "headline_only_not_verified_article"
     },
     {
-      "title": "Wall Street indexes advance as tech rebounds, investors await Fed decision - Reuters",
+      "title": "South Korea readies its stock market backstop as the Kospi's post-Fed rally fades - investingLive",
+      "source": "investingLive",
+      "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQSGVyNkFRTjRzejNxUkl0Vm10TW5XemRmMmw0N1drRVhGU1lKZnlORDc1MHJfeVpHbDJNdGhfSFFXUEJuYi1Uc0lidEZkMXc1cGlodElMQTBsSk9SYktIdGFGX1loQ1hEaExaNUFWRlRHN0Q0Tl9maGNMVGphZnFDazBQNlRicmpMOGdDdzVzNzlVT1RHTXp2SEs4X211TkxXM0EtUHFNQjFVR2h5VHRMeGEtcnJYSXNNYUpNN3VhNmRKOGFKcFM0?oc=5",
+      "published_at_utc": "2026-12-10T02:51:16+00:00",
+      "themes": [
+        "금리/연준",
+        "환율/한국"
+      ],
+      "kind": "headline_only_not_verified_article"
+    },
+    {
+      "title": "[Opening Market] KOSPI Surges Past 5,400 on Fed Relief - Businesskorea",
+      "source": "Businesskorea",
+      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1BYW9Hckw1elFkRDF0TzFXXzNGZlJ6QVozVngyTDg2cW1IUldJU1hRTERHci1WUVJLMlRON000eTVYUHQtaGVUYWV5MlBudkwxeXRNYjJ2YjBIQlVSUmdnM1NJYjRhMWhaYmcwVG82X3hGVFRN?oc=5",
+      "published_at_utc": "2026-12-10T02:22:51+00:00",
+      "themes": [
+        "금리/연준",
+        "환율/한국"
+      ],
+      "kind": "headline_only_not_verified_article"
+    },
+    {
+      "title": "S&P 500 finishes near flat after Fed raises rates, flags more hikes - Reuters",
       "source": "Reuters",
-      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOX1FneVpBMk4tTDlmeVlqeWFZRkZfMFBlMnBmUFZlQkZ6cXFpQzRldDBweGVrWVlkYnF6UDA1bHJFbGdWSENkZTFyeDNrVFlqVUlfQXNYMmZwY0ZlVWtFNTYzWHpYUFo3Yy1BYkNJQ1ZpeVNXVVFuVTZXdEc3eWZ3WjV5X0xqRlZuM0FLMlNZMTZqSzVHRGFZR0Ywaw?oc=5",
-      "published_at_utc": "2026-12-09T00:30:03+00:00",
+      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOSTRFRWFSYVBlV1VoQndJRlUyZ3dQc1o0SzdXNWN2VDZpeUZzR3BTd3otODN3MkVzMV9pNk16b1RrSlJhQi1WdWxza29RRngzWUQ4SHlzMWxkcWhxc1E2NktETjQ0RTVqM1d4VUF1eDVmYVU5NFlnR2dZalEyQ0k5RWh5eDFjcWJ0eTVWaEZBNVQtdW1rSlpnWWxUNGc?oc=5",
+      "published_at_utc": "2026-12-10T01:16:36+00:00",
       "themes": [
         "금리/연준"
       ],
       "kind": "headline_only_not_verified_article"
     },
     {
-      "title": "U.S. Stocks Up Ahead of Fed Decision - WSJ",
-      "source": "WSJ",
-      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNMEczUERLZ1NUMlh5QXl6aFBkX1kteWRsaDVBc3N0QllIcENvRzFGc0VTMlhrU2taYUtvd1lzYlZZWG9nZXRZV2J0ZFBwa0tIbnFyS251MTJOeUZtQldzMmlCbnR0WUZKS3AtVkdEUnZUb1pCa2tfUjR4RmZfV0hMcVVtbWtHdw?oc=5",
-      "published_at_utc": "2026-12-08T21:46:00+00:00",
+      "title": "Wall Street swings sharply on worries about interest rates but ends nearly exactly where it began - LancasterOnline",
+      "source": "LancasterOnline",
+      "url": "https://news.google.com/rss/articles/CBMimwJBVV95cUxOdnN0LW9mTllCZjR3LWNOVDE1U0VNQUZOdDFWR1d5T0RpcW9FR3MxQnlhLXItWkZ4Ym9xcHJkSFZFWnI4ZGhaRVgtMkMzcS12MWRjR3htdnJJWjhGYlZnVS03WXBQUEZyd0loaVYyM1lMdFpFZGZiM1hpQUp1YVV6TmtYLVlydk1PT0czNy1IMEhIWlhPSU5Fc0JCWUZzeEY3cDRVMEFlRmxRTzBJUlF1aVNPTHMtemRHSzQ1TkNlYVEyQVRTOUVVeEdyRE42bm45V1lxRlhfRE1acGVKU2R4QlJiMVEtMVd2d0tyek9DcXlMNTh2ZVZiQWRQcDM4MXQtUHhkNG9oS28yY0lwU3ZUdnlsU3NlWGVvMmc4?oc=5",
+      "published_at_utc": "2026-12-10T00:50:52+00:00",
+      "themes": [],
+      "kind": "headline_only_not_verified_article"
+    },
+    {
+      "title": "Stocks Fall as Fed Hikes and Signals More to Come: Markets Wrap - Bloomberg.com",
+      "source": "Bloomberg.com",
+      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOcVg1NDdHUlE5TlFVZ3VmbFIySHQycGUwN2ZEdlRrNEVjZEpmNUhqbFRWeUlCQWZMU3RCNC1uM0IxdTVGNzF5X1dybGJNNWhiVURDODdSMzVDbHQtSHRjczF3WG5pdkVDUGV4cUJRa05ONllLZDB3RVNOdHpSLTdLelEtN3ZyMFQ2cV84Z1VIWHo5U0JT?oc=5",
+      "published_at_utc": "2026-12-09T22:33:09+00:00",
       "themes": [
         "금리/연준"
       ],
       "kind": "headline_only_not_verified_article"
     },
     {
-      "title": "AI Chip Stocks: Nvidia, AMD and Broadcom Attempt Recovery After Selloff - CryptoRank",
-      "source": "CryptoRank",
-      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNR2RNX2g3UWd1c3dsaFdOZW5DTFFrR2JKaGpTLUJyUk1IcVpxemR2R0dqY2VKSGhYME55eERLOHM4dHJwS2tQWUs4UEd4Y0J0RGN1LTkwUDBZcmI2R0FfWWpZUlU1WWo3Tk9hOFhSRUtVVzlPM3RoVTZNaG9aUFF0dl8tWFNlRUlMX3dpS25GVlFST3EzUFBpUy1GTkYtQmpfczdremxObUpGVXc?oc=5",
-      "published_at_utc": "2026-12-08T20:38:09+00:00",
+      "title": "Stock Market Today, Dec. 9: Nasdaq Gains as Micron Soars 11% Despite Fed's Warning of More Rate Hikes - The Motley Fool",
+      "source": "The Motley Fool",
+      "url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxNQklsSFJ2WnpMUmRqZU9GZG9yekpfb1F2MnBRMUhDaUVjSXZZNEx6eXJSS2hLLW9YY2VrblY2dnpaZVJyRXk3TTI1WjRvVVg4dl9jOVo1aUxXU040ZDdlc0g1MkQ1OTZxVkJYUE5JYlRTVk14N3dWNkNrMm9DX2V5SUV1SjZZdGtzcXU0MS1qSGNzdm5nUWpMQlBWYjhlZWdyOUY4bmVGakNNRHh4ckxNczFKeXh0RnlLcHU3N0d2cnRLTzZWMFZJa3hrQXZ4QmpYX3gyT19jRThlYi1ha1hqMm5jcjBleDd4NFVzNEtSNA?oc=5",
+      "published_at_utc": "2026-12-09T21:41:02+00:00",
+      "themes": [
+        "금리/연준",
+        "기술주"
+      ],
+      "kind": "headline_only_not_verified_article"
+    },
+    {
+      "title": "US stocks fall and bond yields swing after the Federal Reserve indicates more rate hikes are coming - Idaho State Journal",
+      "source": "Idaho State Journal",
+      "url": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxPN2pQQnRXWWpLbmE0dlNWekFfdDIzNm5FU1NobG5MLVhvUGt5SlJrUVRkazJKajBFdkNuRm04MXoyb09FZ0Q4eUI5bFNLT01NNXJZdUNhelhQZThrX2ZDZWlfSWtaemJsSFMyZUFCQ1U5SUFvM0NLeC1IU01ZTEVkR3RQQzF0RWdpNWtzTzJLc3podC11ZlZEZW1FdWgtaExhd1BtSlFMZFVua2ZwRWpjS3otNkV2TFNtdnhHSmxZSFg1VDJGZkREeXNtU0pHYVNiYk5FeDRNWkJpN3MtMlNzZTR2WUpnVVJfZUh6NzlQZ1JhUVFGN1dvZ3NqUFo?oc=5",
+      "published_at_utc": "2026-12-09T20:34:08+00:00",
+      "themes": [
+        "금리/연준"
+      ],
+      "kind": "headline_only_not_verified_article"
+    },
+    {
+      "title": "US stocks drift as the countdown ticks toward the Federal Reserve’s announcement on interest rates - KFOR",
+      "source": "KFOR",
+      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNam5kU2dKeEJwa04yRmVCT0I5N0tfYnhpQjA5TnQ5bTN6cVlCa1g2dzdCS0hCWVdJQTRVVG9vSTMtRG1OM3I4SW45M3oxbUZuLWo2d3Jtek92eU1GSTlhOXVkS0Z0TzBBdHRBZ1ItdF92YU42VTRUOWx3MEM0SElHeEFZQ2lickYtSnp6bXNfSWtfZFRJTWNlSTRXNVluQdIBowFBVV95cUxOZ3hNcUN3V3pVN0ZCYVZiNW1CeU5WcUI3Y3pTck5Zc0pDdkc0RlZCS09BV3F0SjFFZG1xRWVoLVFJUUdBcUdSRzQ0M2xBclBvRWtpYmR5dGllQ0phSTNHa3JhZUpRb0dWY01tdmZ4UEFRNkl3Y2JKOGp6cWpyekUzTnZpbnVyMzVXQjNEbDE0SE9HVDRSejJNUFRWNWdwbUJmNlNn?oc=5",
+      "published_at_utc": "2026-12-09T16:08:15+00:00",
+      "themes": [
+        "금리/연준"
+      ],
+      "kind": "headline_only_not_verified_article"
+    },
+    {
+      "title": "Chip Stocks Slip Before Fed Call as Nvidia Filing Clock Runs Down - BigGo Finance",
+      "source": "BigGo Finance",
+      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE04YnZBQS1zT3dYZ2JmNVZxTlJEZXpzck5Qa1R4UklXLXV1dTJQbWhvTWl6cVptcE1oZ1BkUk9ZWEpJSXdkLTFWdkd4bzVDdjVHQVpkMWYtSnFKNVpmcHZBdnpQOVAzazJPME9Kcl9yanVya2xUQkE?oc=5",
+      "published_at_utc": "2026-12-09T13:05:00+00:00",
+      "themes": [
+        "반도체/AI",
+        "금리/연준"
+      ],
+      "kind": "headline_only_not_verified_article"
+    },
+    {
+      "title": "Chip Stocks Plunged in November. Is It Time to Buy Semiconductor Stocks for 2027? - Nasdaq",
+      "source": "Nasdaq",
+      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNMTFIbGhmZkxoR2IzUVNyM2JyOC14THY4aE5ZOGtVdXdHaGRyRHNOMjlvRGc4UEdEbVhLdkdtWEM5T0p3NG5mdXZTdWk1b3pmRF9oZ0dPV0h3U2c1TVduSGJiZm9RRk0xMnE1RWRoeklUWWRDNFREc05KSEJYQ011ODVaT3J1SFEtRUpCcXBJYTVrM3RzeW55S3JnVnZ0ZGM?oc=5",
+      "published_at_utc": "2026-12-09T06:27:00+00:00",
+      "themes": [
+        "반도체/AI",
+        "기술주"
+      ],
+      "kind": "headline_only_not_verified_article"
+    },
+    {
+      "title": "AI Chip Stocks: Nvidia, AMD and Broadcom Attempt Recovery After Selloff - Coinpaper",
+      "source": "Coinpaper",
+      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPZG5LeDItNkJnVVZhaS1KSUt0UTh2Z0h0TEJ6bEJQbV9BTDNXcXlYQnNaNUpXem9QS0RsSklQSEh0bzVTeFFVMU9PbjJPVDBuRk5IZ2VNS1RtMlQ4SjJwTTFIUUlzbUcwSGVHMmctcWZoMllkX0o4TFZBUU92eUE4ejFNTUJHT3lhWTMzRnBaQ3VYY2psX2xId1JDSXRlUQ?oc=5",
+      "published_at_utc": "2026-12-08T16:02:57+00:00",
       "themes": [
         "반도체/AI"
-      ],
-      "kind": "headline_only_not_verified_article"
-    },
-    {
-      "title": "S&P 500, Nasdaq edge higher as hyperscalers lead recovery ahead of Fed meeting - Kitco",
-      "source": "Kitco",
-      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPVEp3ZTJ3OWQ1N0h4V0FTcVpUMjlZaFFoQ1ZVTzZMU1ZqZHd3cUU1dDlWWmwtSDEzdWV6WHVPbVpRbkxlWXRZM0tmSzhJMTltek5ia2hnQzFVWmxlbXZVTElSTnRpb3hDQTltVmprRDBXQlE0dHE3M2daNDcxN25qdmpCY3E4Sm5SakRTY3VQZkU4NGp3LWVlTFgyaDVVNjBqalh0TG80N3dIQ1RzQ3pPRm5OVkdBYXR0Mk5WdWZR?oc=5",
-      "published_at_utc": "2026-12-08T17:01:56+00:00",
-      "themes": [
-        "금리/연준",
-        "기술주"
       ],
       "kind": "headline_only_not_verified_article"
     },
@@ -318,16 +387,6 @@
       "source": "Invezz",
       "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNeWpCdW1uYXloOFI1X3JBczBsUjN6UExDRjhhcXVKX1RwcXNSdURVSUFqaWk5d2cycGlCeHNNR2dzZmY4MjNma0VYczJnZUVyaUlET2VwNXZtRjFUMFk5M3c2Vk5LNDh1U3dJa3lOSjdhX2tSOG14VUg1UXEteTlyd2xHS2FJb0tj?oc=5",
       "published_at_utc": "2026-12-08T12:53:12+00:00",
-      "themes": [
-        "반도체/AI"
-      ],
-      "kind": "headline_only_not_verified_article"
-    },
-    {
-      "title": "Not Nvidia. Not Broadcom. This Is the Artificial Intelligence (AI) Chip Stock Wall Street Is Underestimating for 2027. - Yahoo Finance",
-      "source": "Yahoo Finance",
-      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOc3hYbzl2NTFJRENPSlNVM3g4WDgxTEpxbXVZVjc3NHBLcDkwUWZRbENkcExtRk9sVzFIeWJqTGFyMEtkS1NRZjhCaTlYaVZWZzRUYXh0blYyS25nLXV4WW9KcWx3QWxyeVctaGtkWXZGMC1fbW51RU9maFhndVFDVGJBLXpyemtaS191Rnp1X25QdTRiTDFtX1hHVWp3YW8?oc=5",
-      "published_at_utc": "2026-12-07T22:20:02+00:00",
       "themes": [
         "반도체/AI"
       ],
