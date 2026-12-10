@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "generated_at_utc": "2026-12-10T10:15:57.958653+00:00",
-  "generated_at_kst": "2026-12-10T19:15:57.958653+09:00",
+  "generated_at_utc": "2026-12-10T10:18:26.119884+00:00",
+  "generated_at_kst": "2026-12-10T19:18:26.119884+09:00",
   "source": "Google News public RSS (headlines/links; not verified article contents)",
   "news_kind": "headline_links_not_ai_analysis",
   "items": [
@@ -14,13 +14,6 @@
     },
     {
       "category": "us_market",
-      "title": "Stocks Fall as Fed Hikes and Signals More to Come: Markets Wrap - Bloomberg.com",
-      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOcVg1NDdHUlE5TlFVZ3VmbFIySHQycGUwN2ZEdlRrNEVjZEpmNUhqbFRWeUlCQWZMU3RCNC1uM0IxdTVGNzF5X1dybGJNNWhiVURDODdSMzVDbHQtSHRjczF3WG5pdkVDUGV4cUJRa05ONllLZDB3RVNOdHpSLTdLelEtN3ZyMFQ2cV84Z1VIWHo5U0JT?oc=5",
-      "source": "Bloomberg.com",
-      "published_at_utc": "2026-12-09T22:33:09+00:00"
-    },
-    {
-      "category": "us_market",
       "title": "Stock Market: Will S&P 500 Open Up or Down Today? - State Street SPDR S&P 500 ETF Trust (ARCA:SPY) - Benzinga",
       "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNMHg3SzJ4S1pKY1dkYURKaUxZR1d2MXM0NFVBdjdxN2F3MjB2ZGVfY1JZXzdYckJfRThvVFR5Q3ZEM1RrdXZ6elZwM2NPLUJGb0FEbkZ0R2ZqWXpQTkJ6QXBrU2duT1ZYSW1CdXZvMDFpVVppV2hEZWh3UzU0bmNlTWpTTy1pS1NEMDVIU19KS2VEZ1FsdVhGWjUtTWJLbURhN1FfN0Q2M21Ldw?oc=5",
       "source": "Benzinga",
@@ -28,10 +21,10 @@
     },
     {
       "category": "us_market",
-      "title": "Nasdaq, Dow, S&P 500 Futures Slip As Fed Delivers Rate Hike, CPI Looms — RIVN, ADBE, NOW, AVGO Stocks In Focus - TradingView",
-      "url": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxPTC15VE54UFcyWlB6cFVwbVdVWk1Zdmt4NUlyTUhWUVdpUTdYNEZiYW5PM3d5V2pVRWY5aG1GT0tfZ2NVMkZWeU9sZUg0VlF2N3lIX1I3eHVCU25pNE9iNlFHVzV1cUhacDJvZUlVNHdVcS0wNE5jYkRDVlAzakZvUHZjQ09hRE96bnBIR051cEd3V3I3eTl2VDd3YXIyNFVCOEwyYW9wdjBhOVNjekNqd0piQUd5OUo4YWdWOW0xTjZtNS1wczBRN3o1NGhyRGJCeHNuSTBmV1M4ZXhxTDk5bTc3bTdHUThIUWl3d3d0VUIwOVBa?oc=5",
-      "source": "TradingView",
-      "published_at_utc": "2026-12-10T04:24:57+00:00"
+      "title": "Stocks Fall as Fed Hikes and Signals More to Come: Markets Wrap - Bloomberg.com",
+      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOcVg1NDdHUlE5TlFVZ3VmbFIySHQycGUwN2ZEdlRrNEVjZEpmNUhqbFRWeUlCQWZMU3RCNC1uM0IxdTVGNzF5X1dybGJNNWhiVURDODdSMzVDbHQtSHRjczF3WG5pdkVDUGV4cUJRa05ONllLZDB3RVNOdHpSLTdLelEtN3ZyMFQ2cV84Z1VIWHo5U0JT?oc=5",
+      "source": "Bloomberg.com",
+      "published_at_utc": "2026-12-09T22:33:09+00:00"
     },
     {
       "category": "us_market",
@@ -39,6 +32,13 @@
       "url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxNQklsSFJ2WnpMUmRqZU9GZG9yekpfb1F2MnBRMUhDaUVjSXZZNEx6eXJSS2hLLW9YY2VrblY2dnpaZVJyRXk3TTI1WjRvVVg4dl9jOVo1aUxXU040ZDdlc0g1MkQ1OTZxVkJYUE5JYlRTVk14N3dWNkNrMm9DX2V5SUV1SjZZdGtzcXU0MS1qSGNzdm5nUWpMQlBWYjhlZWdyOUY4bmVGakNNRHh4ckxNczFKeXh0RnlLcHU3N0d2cnRLTzZWMFZJa3hrQXZ4QmpYX3gyT19jRThlYi1ha1hqMm5jcjBleDd4NFVzNEtSNA?oc=5",
       "source": "The Motley Fool",
       "published_at_utc": "2026-12-09T21:41:02+00:00"
+    },
+    {
+      "category": "us_market",
+      "title": "Dow Slips as Microsoft Drags on Azure 'Gatekeeper' Tag; Nasdaq, S&P 500 Eke Out Gains After Fed Hike - BigGo Finance",
+      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1EcTZTLWtldW52Y2ZXdlRtTEdOeTZXal93RzlWcFZveDRZZXhlN1IwQmM2bnlBTG5JeU16anZEbGlXSDZWNnpQWUxzTjBITG1OdlhFNVo1dk1uMEpFT2lPdTdUSWFEN3ZTRFhydVlWTFJIeTRGN0E?oc=5",
+      "source": "BigGo Finance",
+      "published_at_utc": "2026-12-10T09:55:00+00:00"
     },
     {
       "category": "semiconductor",
@@ -98,17 +98,17 @@
     },
     {
       "category": "korea",
-      "title": "US stocks fall and bond yields swing after the Federal Reserve indicates more rate hikes are coming - Idaho State Journal",
-      "url": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxPN2pQQnRXWWpLbmE0dlNWekFfdDIzNm5FU1NobG5MLVhvUGt5SlJrUVRkazJKajBFdkNuRm04MXoyb09FZ0Q4eUI5bFNLT01NNXJZdUNhelhQZThrX2ZDZWlfSWtaemJsSFMyZUFCQ1U5SUFvM0NLeC1IU01ZTEVkR3RQQzF0RWdpNWtzTzJLc3podC11ZlZEZW1FdWgtaExhd1BtSlFMZFVua2ZwRWpjS3otNkV2TFNtdnhHSmxZSFg1VDJGZkREeXNtU0pHYVNiYk5FeDRNWkJpN3MtMlNzZTR2WUpnVVJfZUh6NzlQZ1JhUVFGN1dvZ3NqUFo?oc=5",
-      "source": "Idaho State Journal",
-      "published_at_utc": "2026-12-09T20:34:08+00:00"
-    },
-    {
-      "category": "korea",
       "title": "[Opening Market] KOSPI Surges Past 5,400 on Fed Relief - Businesskorea",
       "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1BYW9Hckw1elFkRDF0TzFXXzNGZlJ6QVozVngyTDg2cW1IUldJU1hRTERHci1WUVJLMlRON000eTVYUHQtaGVUYWV5MlBudkwxeXRNYjJ2YjBIQlVSUmdnM1NJYjRhMWhaYmcwVG82X3hGVFRN?oc=5",
       "source": "Businesskorea",
       "published_at_utc": "2026-12-10T02:22:51+00:00"
+    },
+    {
+      "category": "korea",
+      "title": "US stocks fall and bond yields swing after the Federal Reserve indicates more rate hikes are coming - Idaho State Journal",
+      "url": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxPN2pQQnRXWWpLbmE0dlNWekFfdDIzNm5FU1NobG5MLVhvUGt5SlJrUVRkazJKajBFdkNuRm04MXoyb09FZ0Q4eUI5bFNLT01NNXJZdUNhelhQZThrX2ZDZWlfSWtaemJsSFMyZUFCQ1U5SUFvM0NLeC1IU01ZTEVkR3RQQzF0RWdpNWtzTzJLc3podC11ZlZEZW1FdWgtaExhd1BtSlFMZFVua2ZwRWpjS3otNkV2TFNtdnhHSmxZSFg1VDJGZkREeXNtU0pHYVNiYk5FeDRNWkJpN3MtMlNzZTR2WUpnVVJfZUh6NzlQZ1JhUVFGN1dvZ3NqUFo?oc=5",
+      "source": "Idaho State Journal",
+      "published_at_utc": "2026-12-09T20:34:08+00:00"
     }
   ],
   "warnings": []

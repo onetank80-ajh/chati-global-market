@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "generated_at_utc": "2026-12-10T09:59:11.225872+00:00",
-  "generated_at_kst": "2026-12-10T18:59:11.225872+09:00",
+  "generated_at_utc": "2026-12-10T10:18:27.671585+00:00",
+  "generated_at_kst": "2026-12-10T19:18:27.671585+09:00",
   "analysis_kind": "rule_based_headline_only_not_ai_not_forecast",
   "method": "48시간 이내 뉴스 제목만 키워드 매칭; 신선도=100-시간*2; 지수 방향 별도 표시",
   "cautions": [
@@ -22,31 +22,31 @@
     },
     {
       "indicator": "원/달러",
-      "change_percent": 0.3,
+      "change_percent": 0.304,
       "reference_direction": "주의"
     }
   ],
   "headlines": [
+    {
+      "title": "Dow Slips as Microsoft Drags on Azure 'Gatekeeper' Tag; Nasdaq, S&P 500 Eke Out Gains After Fed Hike - BigGo Finance",
+      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1EcTZTLWtldW52Y2ZXdlRtTEdOeTZXal93RzlWcFZveDRZZXhlN1IwQmM2bnlBTG5JeU16anZEbGlXSDZWNnpQWUxzTjBITG1OdlhFNVo1dk1uMEpFT2lPdTdUSWFEN3ZTRFhydVlWTFJIeTRGN0E?oc=5",
+      "source": "BigGo Finance",
+      "published_at_utc": "2026-12-10T09:55:00+00:00",
+      "category": "us_market",
+      "age_hours": 0.4,
+      "freshness_score": 99,
+      "headline_tone": "혼재/불명",
+      "sectors": []
+    },
     {
       "title": "Stock Market: Will S&P 500 Open Up or Down Today? - State Street SPDR S&P 500 ETF Trust (ARCA:SPY) - Benzinga",
       "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNMHg3SzJ4S1pKY1dkYURKaUxZR1d2MXM0NFVBdjdxN2F3MjB2ZGVfY1JZXzdYckJfRThvVFR5Q3ZEM1RrdXZ6elZwM2NPLUJGb0FEbkZ0R2ZqWXpQTkJ6QXBrU2duT1ZYSW1CdXZvMDFpVVppV2hEZWh3UzU0bmNlTWpTTy1pS1NEMDVIU19KS2VEZ1FsdVhGWjUtTWJLbURhN1FfN0Q2M21Ldw?oc=5",
       "source": "Benzinga",
       "published_at_utc": "2026-12-10T06:17:45+00:00",
       "category": "us_market",
-      "age_hours": 3.7,
-      "freshness_score": 93,
+      "age_hours": 4.0,
+      "freshness_score": 92,
       "headline_tone": "혼재/불명",
-      "sectors": []
-    },
-    {
-      "title": "Nasdaq, Dow, S&P 500 Futures Slip As Fed Delivers Rate Hike, CPI Looms — RIVN, ADBE, NOW, AVGO Stocks In Focus - TradingView",
-      "url": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxPTC15VE54UFcyWlB6cFVwbVdVWk1Zdmt4NUlyTUhWUVdpUTdYNEZiYW5PM3d5V2pVRWY5aG1GT0tfZ2NVMkZWeU9sZUg0VlF2N3lIX1I3eHVCU25pNE9iNlFHVzV1cUhacDJvZUlVNHdVcS0wNE5jYkRDVlAzakZvUHZjQ09hRE96bnBIR051cEd3V3I3eTl2VDd3YXIyNFVCOEwyYW9wdjBhOVNjekNqd0piQUd5OUo4YWdWOW0xTjZtNS1wczBRN3o1NGhyRGJCeHNuSTBmV1M4ZXhxTDk5bTc3bTdHUThIUWl3d3d0VUIwOVBa?oc=5",
-      "source": "TradingView",
-      "published_at_utc": "2026-12-10T04:24:57+00:00",
-      "category": "us_market",
-      "age_hours": 5.6,
-      "freshness_score": 89,
-      "headline_tone": "부정 표현",
       "sectors": []
     },
     {
@@ -55,8 +55,8 @@
       "source": "investingLive",
       "published_at_utc": "2026-12-10T02:51:16+00:00",
       "category": "korea",
-      "age_hours": 7.1,
-      "freshness_score": 86,
+      "age_hours": 7.5,
+      "freshness_score": 85,
       "headline_tone": "긍정 표현",
       "sectors": []
     },
@@ -66,8 +66,8 @@
       "source": "Businesskorea",
       "published_at_utc": "2026-12-10T02:22:51+00:00",
       "category": "korea",
-      "age_hours": 7.6,
-      "freshness_score": 85,
+      "age_hours": 7.9,
+      "freshness_score": 84,
       "headline_tone": "혼재/불명",
       "sectors": []
     },
@@ -77,8 +77,8 @@
       "source": "Reuters",
       "published_at_utc": "2026-12-10T01:16:36+00:00",
       "category": "us_market",
-      "age_hours": 8.7,
-      "freshness_score": 83,
+      "age_hours": 9.0,
+      "freshness_score": 82,
       "headline_tone": "혼재/불명",
       "sectors": []
     },
@@ -88,8 +88,8 @@
       "source": "LancasterOnline",
       "published_at_utc": "2026-12-10T00:50:52+00:00",
       "category": "korea",
-      "age_hours": 9.1,
-      "freshness_score": 82,
+      "age_hours": 9.5,
+      "freshness_score": 81,
       "headline_tone": "부정 표현",
       "sectors": []
     },
@@ -99,8 +99,8 @@
       "source": "Bloomberg.com",
       "published_at_utc": "2026-12-09T22:33:09+00:00",
       "category": "us_market",
-      "age_hours": 11.4,
-      "freshness_score": 77,
+      "age_hours": 11.8,
+      "freshness_score": 76,
       "headline_tone": "부정 표현",
       "sectors": []
     },
@@ -110,7 +110,7 @@
       "source": "The Motley Fool",
       "published_at_utc": "2026-12-09T21:41:02+00:00",
       "category": "us_market",
-      "age_hours": 12.3,
+      "age_hours": 12.6,
       "freshness_score": 75,
       "headline_tone": "혼재/불명",
       "sectors": []
@@ -121,7 +121,7 @@
       "source": "Idaho State Journal",
       "published_at_utc": "2026-12-09T20:34:08+00:00",
       "category": "korea",
-      "age_hours": 13.4,
+      "age_hours": 13.7,
       "freshness_score": 73,
       "headline_tone": "부정 표현",
       "sectors": []
@@ -132,7 +132,7 @@
       "source": "KFOR",
       "published_at_utc": "2026-12-09T16:08:15+00:00",
       "category": "korea",
-      "age_hours": 17.8,
+      "age_hours": 18.2,
       "freshness_score": 64,
       "headline_tone": "혼재/불명",
       "sectors": []
@@ -143,7 +143,7 @@
       "source": "BigGo Finance",
       "published_at_utc": "2026-12-09T13:05:00+00:00",
       "category": "semiconductor",
-      "age_hours": 20.9,
+      "age_hours": 21.2,
       "freshness_score": 58,
       "headline_tone": "혼재/불명",
       "sectors": [
@@ -156,21 +156,21 @@
       "source": "Nasdaq",
       "published_at_utc": "2026-12-09T06:27:00+00:00",
       "category": "semiconductor",
-      "age_hours": 27.5,
-      "freshness_score": 45,
+      "age_hours": 27.9,
+      "freshness_score": 44,
       "headline_tone": "혼재/불명",
       "sectors": [
         "반도체/AI"
       ]
     },
     {
-      "title": "AI Chip Stocks: Nvidia, AMD and Broadcom Attempt Recovery After Selloff - CryptoRank",
-      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNR2RNX2g3UWd1c3dsaFdOZW5DTFFrR2JKaGpTLUJyUk1IcVpxemR2R0dqY2VKSGhYME55eERLOHM4dHJwS2tQWUs4UEd4Y0J0RGN1LTkwUDBZcmI2R0FfWWpZUlU1WWo3Tk9hOFhSRUtVVzlPM3RoVTZNaG9aUFF0dl8tWFNlRUlMX3dpS25GVlFST3EzUFBpUy1GTkYtQmpfczdremxObUpGVXc?oc=5",
-      "source": "CryptoRank",
-      "published_at_utc": "2026-12-08T20:38:09+00:00",
+      "title": "AI Chip Stocks: Nvidia, AMD and Broadcom Attempt Recovery After Selloff - Coinpaper",
+      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPZG5LeDItNkJnVVZhaS1KSUt0UTh2Z0h0TEJ6bEJQbV9BTDNXcXlYQnNaNUpXem9QS0RsSklQSEh0bzVTeFFVMU9PbjJPVDBuRk5IZ2VNS1RtMlQ4SjJwTTFIUUlzbUcwSGVHMmctcWZoMllkX0o4TFZBUU92eUE4ejFNTUJHT3lhWTMzRnBaQ3VYY2psX2xId1JDSXRlUQ?oc=5",
+      "source": "Coinpaper",
+      "published_at_utc": "2026-12-08T16:02:57+00:00",
       "category": "semiconductor",
-      "age_hours": 37.4,
-      "freshness_score": 25,
+      "age_hours": 42.3,
+      "freshness_score": 15,
       "headline_tone": "부정 표현",
       "sectors": [
         "반도체/AI"
@@ -182,7 +182,7 @@
       "source": "Yahoo Finance",
       "published_at_utc": "2026-12-08T13:05:01+00:00",
       "category": "semiconductor",
-      "age_hours": 44.9,
+      "age_hours": 45.2,
       "freshness_score": 10,
       "headline_tone": "혼재/불명",
       "sectors": [
@@ -195,8 +195,8 @@
       "source": "Invezz",
       "published_at_utc": "2026-12-08T12:53:12+00:00",
       "category": "semiconductor",
-      "age_hours": 45.1,
-      "freshness_score": 10,
+      "age_hours": 45.4,
+      "freshness_score": 9,
       "headline_tone": "혼재/불명",
       "sectors": [
         "반도체/AI"
