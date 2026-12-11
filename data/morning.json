@@ -1,14 +1,14 @@
 {
   "schema_version": 1,
-  "generated_at_kst": "2026-12-11T20:30:09.699383+09:00",
+  "generated_at_kst": "2026-12-11T21:11:08.060776+09:00",
   "analysis_kind": "rule_based_not_ai",
-  "market_snapshot_at": "2026-12-11T20:30:09.543265+09:00",
-  "news_snapshot_at": "2026-12-11T20:28:45.938461+09:00",
-  "market_snapshot_age_hours": 0.0,
+  "market_snapshot_at": "2026-12-11T20:48:09.157838+09:00",
+  "news_snapshot_at": "2026-12-11T20:30:13.192786+09:00",
+  "market_snapshot_age_hours": 0.38,
   "market_snapshot_fresh": true,
   "scheduled_briefing_at_kst": "2026-12-11T06:30:00+09:00",
-  "briefing_delay_minutes": 840.2,
-  "briefing_deadline_delay_minutes": 780.2,
+  "briefing_delay_minutes": 881.1,
+  "briefing_deadline_delay_minutes": 821.1,
   "briefing_late_over_10min": true,
   "briefing_deadline_at_kst": "2026-12-11T07:30:00+09:00",
   "briefing_missed_0730_deadline": true,
@@ -27,7 +27,7 @@
     },
     {
       "name": "원/달러",
-      "change_percent": 0.503,
+      "change_percent": 0.52,
       "market_date": "2026-12-11",
       "meaning": "원화 약세 방향"
     }
@@ -57,10 +57,10 @@
   ],
   "headlines": [
     {
-      "title": "How the Fed just crushed the stock market - Yahoo Finance",
-      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxObm5QbUVfUmJHeWo1b0JsMVdrVGVOSHNQMkF4UHhuRjlmMGZ4ZmoyZ09ubFdsdzJfd0paLVBBVHI5WWNPRk9RYTVNT2s1YVBNWUFYUXhEaHo0X1N4VFllOWZuaUtfMUhNZ3hhTXlSWnlXeVpqbnVPemhyelNCWEYycWZ3YWVNTWRpa3NRaWVTcHlfaEVWSm94VFRIWFRWTzA?oc=5",
+      "title": "US Stock Futures Fall as AI Financing Concerns Deepen, Treasury Yields Decline and Oil Prices Slide: Dow Jones, S&P, Nasdaq, Wall Street - Yahoo Finance",
+      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNY3lST2g4UXhXRF9wWF9GeWdvZ0Ytcm5QNk1qQ2pmc0xzLWw2UE55c0R3RGFSbVVVY3FwY0ROeHZlazZJclU5TmxBZDBDRkVaS2JsYTdPclJLLW1kbUdsM2xOQWFnc2h2Q0FXdjdTeFhIb2JZeE1pSU8yLURiVThWRXVGb2R3TDhsT182SWxKdlMyN1k?oc=5",
       "source": "Yahoo Finance",
-      "published_at_utc": "2026-12-10T20:29:30+00:00"
+      "published_at_utc": "2026-12-11T09:58:53+00:00"
     },
     {
       "title": "Wall St tumbles around 3% as AI fears jolt tech, more rate hikes seen - Reuters",
