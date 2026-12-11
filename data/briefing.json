@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "generated_at_utc": "2026-12-11T11:11:36.190931+00:00",
-  "generated_at_kst": "2026-12-11T20:11:36.190931+09:00",
+  "generated_at_utc": "2026-12-11T11:30:14.565006+00:00",
+  "generated_at_kst": "2026-12-11T20:30:14.565006+09:00",
   "analysis_kind": "rule_based_headline_only_not_ai_not_forecast",
   "method": "48시간 이내 뉴스 제목만 키워드 매칭; 신선도=100-시간*2; 지수 방향 별도 표시",
   "cautions": [
@@ -22,19 +22,43 @@
     },
     {
       "indicator": "원/달러",
-      "change_percent": 0.561,
+      "change_percent": 0.503,
       "reference_direction": "주의"
     }
   ],
   "headlines": [
+    {
+      "title": "Stock Market Today: Dow Jones, S&P 500 Futures Fall as Trump's Council Hails ‘Fantastic’ November Inflati - Benzinga",
+      "url": "https://news.google.com/rss/articles/CBMilgJBVV95cUxNRHMxa09neGs3LXdMcGhONEE0amhRd3VFNnVfWGpBOGE3a3lHQkhIcXhpdkFVZUNiM09sNE9qR2JNVWZsS3JSYVVvNmZBeGpTajNrY2EtcnJCdV80UHZiVGY1dC05SkJteTNfajZHNXdJWnZFcUwzN1RKZmZsY21CM1Jya3ZQSzB5VEdNVmwydEJHdVVza3NjeFZLS3JmQXNFWDlybUZGWUMtVEV0MkJ1clh4a0dfdXQybjhrblV4R1pyT09TOEJZOHZrUzBlN2xtUWdRR3NSbnVSOW1UeHBES3pnNElWRkk2SWlDZXlRLWRXMERZeGhIc3hQeWR1YnJCaENNM09reGhqRk01MXkwR01QOGNzdw?oc=5",
+      "source": "Benzinga",
+      "published_at_utc": "2026-12-11T10:15:04+00:00",
+      "category": "us_market",
+      "age_hours": 1.3,
+      "freshness_score": 97,
+      "headline_tone": "부정 표현",
+      "sectors": []
+    },
+    {
+      "title": "US Stock Futures Fall as AI Financing Concerns Deepen, Treasury Yields Decline and Oil Prices Slide: Dow Jones, S&P, Nasdaq, Wall Street - Yahoo Finance",
+      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNY3lST2g4UXhXRF9wWF9GeWdvZ0Ytcm5QNk1qQ2pmc0xzLWw2UE55c0R3RGFSbVVVY3FwY0ROeHZlazZJclU5TmxBZDBDRkVaS2JsYTdPclJLLW1kbUdsM2xOQWFnc2h2Q0FXdjdTeFhIb2JZeE1pSU8yLURiVThWRXVGb2R3TDhsT182SWxKdlMyN1k?oc=5",
+      "source": "Yahoo Finance",
+      "published_at_utc": "2026-12-11T09:58:53+00:00",
+      "category": "us_market",
+      "age_hours": 1.5,
+      "freshness_score": 97,
+      "headline_tone": "부정 표현",
+      "sectors": [
+        "반도체/AI"
+      ]
+    },
     {
       "title": "European Semiconductor Shares Decline as US Interest Rate Outlook and AI Financing Concerns Weigh on Markets - Yahoo Finance UK",
       "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQenFhMzR6M1U1RnF4bWdtSV9pTnJOUkthZ3pDekxwUEY4UFp4dWc2dkV1TGp4eGg1NmVlbHI4YlZPWGJzMzB6RGxtMUZrUWVaZzNyTE1BVEdiZS1UUDU4dDNxby1lNVM0d1R1aXJiZ0hfTEpZODhmNmpyNXlaOXhhaDZBeGZ3VUoyRGR4WTc0N2Z1RDQ?oc=5",
       "source": "Yahoo Finance UK",
       "published_at_utc": "2026-12-11T09:35:13+00:00",
       "category": "semiconductor",
-      "age_hours": 1.6,
-      "freshness_score": 97,
+      "age_hours": 1.9,
+      "freshness_score": 96,
       "headline_tone": "혼재/불명",
       "sectors": [
         "반도체/AI"
@@ -46,7 +70,7 @@
       "source": "Businesskorea",
       "published_at_utc": "2026-12-11T08:26:33+00:00",
       "category": "korea",
-      "age_hours": 2.8,
+      "age_hours": 3.1,
       "freshness_score": 94,
       "headline_tone": "혼재/불명",
       "sectors": [
@@ -59,8 +83,8 @@
       "source": "Reuters",
       "published_at_utc": "2026-12-11T00:32:15+00:00",
       "category": "us_market",
-      "age_hours": 10.7,
-      "freshness_score": 79,
+      "age_hours": 11.0,
+      "freshness_score": 78,
       "headline_tone": "혼재/불명",
       "sectors": [
         "반도체/AI"
@@ -72,7 +96,7 @@
       "source": "The Globe and Mail",
       "published_at_utc": "2026-12-10T22:15:43+00:00",
       "category": "semiconductor",
-      "age_hours": 12.9,
+      "age_hours": 13.2,
       "freshness_score": 74,
       "headline_tone": "혼재/불명",
       "sectors": [
@@ -80,14 +104,14 @@
       ]
     },
     {
-      "title": "Here’s What Wall Street Is Saying About the Stock Selloff - Bloomberg.com",
-      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQN2FoSm9hc1R3Wl9malpOcDhJdmFVbnhpd0MzWExaa0tCME1NeVVLd3hoSHlHenVyLXpERUlKZlFyQng1UWpkY2cwejBDeDRIdGd1eXBxeU1DZHlwcTc1YVNpc083aXZRS3JsbE5NMkFweUZsSFhlRU5xRk05bFI2Q2JkcHIzOTFsSGFad0lEeWZmd2V1eTFhM2RUbDBTUUhxUGJHbFJXd1BxOGF4MWtHZw?oc=5",
+      "title": "Nasdaq 100 Plunges as Angst Around CPI, Fed Path Creeps Back - Bloomberg.com",
+      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPUlJQSXFjVnBBS0xOVV82UlpnSV9Hdy1kLTJrS2VLdXV6OHVra2wxTUMzdzJESlozTkxPM1VKVEh5dmxUeXJnVjFpZHZLdEhWNUc1R0FOckFsLURCNlEwNEdPZzFQWFJrWVJZSGF0OTh3Q2JCQk1PSEcxNlp3cTF1ajFKaExZSzY2eHZTQk9MeHl4YzFuUzBYLVROOTZvTVhUbGVDNF9sSlZYNk5ySEJNUUtnWQ?oc=5",
       "source": "Bloomberg.com",
-      "published_at_utc": "2026-12-10T21:32:10+00:00",
+      "published_at_utc": "2026-12-10T21:18:42+00:00",
       "category": "us_market",
-      "age_hours": 13.7,
-      "freshness_score": 73,
-      "headline_tone": "부정 표현",
+      "age_hours": 14.2,
+      "freshness_score": 72,
+      "headline_tone": "혼재/불명",
       "sectors": []
     },
     {
@@ -96,30 +120,8 @@
       "source": "NBC News",
       "published_at_utc": "2026-12-10T21:14:36+00:00",
       "category": "us_market",
-      "age_hours": 14.0,
-      "freshness_score": 72,
-      "headline_tone": "혼재/불명",
-      "sectors": []
-    },
-    {
-      "title": "How the Fed just crushed the stock market - Yahoo Finance",
-      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxObm5QbUVfUmJHeWo1b0JsMVdrVGVOSHNQMkF4UHhuRjlmMGZ4ZmoyZ09ubFdsdzJfd0paLVBBVHI5WWNPRk9RYTVNT2s1YVBNWUFYUXhEaHo0X1N4VFllOWZuaUtfMUhNZ3hhTXlSWnlXeVpqbnVPemhyelNCWEYycWZ3YWVNTWRpa3NRaWVTcHlfaEVWSm94VFRIWFRWTzA?oc=5",
-      "source": "Yahoo Finance",
-      "published_at_utc": "2026-12-10T20:29:30+00:00",
-      "category": "us_market",
-      "age_hours": 14.7,
+      "age_hours": 14.3,
       "freshness_score": 71,
-      "headline_tone": "혼재/불명",
-      "sectors": []
-    },
-    {
-      "title": "S&P 500, Nasdaq-100 Down Over 2.5% at 1:15 p.m. ET - The Defiant",
-      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPdXRzVjg5TTF4Y25BYUJ2MG9XWmVEMllWRkxnaDJZVlBFRldHOFpBMldSbDdoNkhQQ2tNY19wazBOOWRoUWdMUHFMNEd4VU43aWVZQThwcHAtd0FtdGNKb3ZYNDlveDlsdjRPZGdPQi1XZ0dkMzN6VkRXV1lUSUlVQllHUnlFalJWTUZPYWQ1aw?oc=5",
-      "source": "The Defiant",
-      "published_at_utc": "2026-12-10T19:31:18+00:00",
-      "category": "us_market",
-      "age_hours": 15.7,
-      "freshness_score": 69,
       "headline_tone": "혼재/불명",
       "sectors": []
     },
@@ -129,7 +131,7 @@
       "source": "Seeking Alpha",
       "published_at_utc": "2026-12-10T16:49:58+00:00",
       "category": "semiconductor",
-      "age_hours": 18.4,
+      "age_hours": 18.7,
       "freshness_score": 63,
       "headline_tone": "긍정 표현",
       "sectors": [
@@ -142,7 +144,7 @@
       "source": "investingLive",
       "published_at_utc": "2026-12-10T02:51:16+00:00",
       "category": "korea",
-      "age_hours": 32.3,
+      "age_hours": 32.6,
       "freshness_score": 35,
       "headline_tone": "긍정 표현",
       "sectors": []
@@ -153,8 +155,8 @@
       "source": "Nasdaq",
       "published_at_utc": "2026-12-10T01:02:00+00:00",
       "category": "semiconductor",
-      "age_hours": 34.2,
-      "freshness_score": 32,
+      "age_hours": 34.5,
+      "freshness_score": 31,
       "headline_tone": "혼재/불명",
       "sectors": [
         "반도체/AI"
@@ -166,19 +168,19 @@
       "source": "Bozeman Daily Chronicle",
       "published_at_utc": "2026-12-09T21:23:00+00:00",
       "category": "korea",
-      "age_hours": 37.8,
+      "age_hours": 38.1,
       "freshness_score": 24,
       "headline_tone": "부정 표현",
       "sectors": []
     },
     {
-      "title": "US stocks fall after the Federal Reserve hikes interest rates and indicates more to come - Idaho State Journal",
-      "url": "https://news.google.com/rss/articles/CBMiiAJBVV95cUxQX2Z3UWFkNnlfb3VBaXF3LTBVMTZ0cHdVTFNBNjVxVkQyTW4tWlBaUWdhUXI1MFVRZThjSFd1QzRqNlhlMk9CZUFDd3BqWi1vQ2tsbHhkMGd3N0JVTTgyRU82bWNUREhNOE1UOHhKZVcza3pqQlp4YnZETFlsV3BjVmlvQTVuZnMyaUNselZON3had1VwNnZlM25WQTBSNjIzVjdNZlhkVjVMZjU5ZHFxZkJGMFVnOUs1U0VlckM5UUo0bWJwcGpwdkhKY1pBeDd4MVQyS2hwQ1k0bkdwRmlaaVZBcEl2SjRhX3hXekVYNHBSX0R6TkVaTldQYTVubDA2RHhDV3JwcXo?oc=5",
-      "source": "Idaho State Journal",
-      "published_at_utc": "2026-12-09T19:37:46+00:00",
+      "title": "Wall Street swings sharply on worries about interest rates but ends nearly exactly where it began - LancasterOnline",
+      "url": "https://news.google.com/rss/articles/CBMigAJBVV95cUxQaVdHZjhYbVJBM3h4ckJWU2Q2SVZRbjY4VHpQaFgtU2YxYU40ZFE0VWtHWHFuSEdRYWsyd2xBelp6U3E3VURKNGxEaThSV1I0UWVXenFQRmhVZHVPWUo4b0dXenk2U0RoLVdFTGc1NXJVcy1FSC03cVFUQnd0UmlCVkREVEFyWVY0UHk4T015UVRrcDZJOGhGSVdNQkNBTklVQmRBRXU1aEJTZ015YmNkUDVwRjlqYzhJNlcyMDNOS3RJLXFMbFZrMEg2VGFSYl94YjV4SDNoZEJobWRJUjZvZF9ETF9haWtJamdoajdvRDRuRDE5YXJNOGJIdGU1Sng0?oc=5",
+      "source": "LancasterOnline",
+      "published_at_utc": "2026-12-09T18:55:37+00:00",
       "category": "korea",
-      "age_hours": 39.6,
-      "freshness_score": 21,
+      "age_hours": 40.6,
+      "freshness_score": 19,
       "headline_tone": "부정 표현",
       "sectors": []
     },
@@ -188,8 +190,8 @@
       "source": "KFOR",
       "published_at_utc": "2026-12-09T16:08:15+00:00",
       "category": "korea",
-      "age_hours": 43.1,
-      "freshness_score": 14,
+      "age_hours": 43.4,
+      "freshness_score": 13,
       "headline_tone": "혼재/불명",
       "sectors": []
     }

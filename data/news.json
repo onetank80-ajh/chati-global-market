@@ -1,16 +1,16 @@
 {
   "schema_version": 1,
-  "generated_at_utc": "2026-12-11T11:28:45.938461+00:00",
-  "generated_at_kst": "2026-12-11T20:28:45.938461+09:00",
+  "generated_at_utc": "2026-12-11T11:30:13.192786+00:00",
+  "generated_at_kst": "2026-12-11T20:30:13.192786+09:00",
   "source": "Google News public RSS (headlines/links; not verified article contents)",
   "news_kind": "headline_links_not_ai_analysis",
   "items": [
     {
       "category": "us_market",
-      "title": "How the Fed just crushed the stock market - Yahoo Finance",
-      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxObm5QbUVfUmJHeWo1b0JsMVdrVGVOSHNQMkF4UHhuRjlmMGZ4ZmoyZ09ubFdsdzJfd0paLVBBVHI5WWNPRk9RYTVNT2s1YVBNWUFYUXhEaHo0X1N4VFllOWZuaUtfMUhNZ3hhTXlSWnlXeVpqbnVPemhyelNCWEYycWZ3YWVNTWRpa3NRaWVTcHlfaEVWSm94VFRIWFRWTzA?oc=5",
+      "title": "US Stock Futures Fall as AI Financing Concerns Deepen, Treasury Yields Decline and Oil Prices Slide: Dow Jones, S&P, Nasdaq, Wall Street - Yahoo Finance",
+      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNY3lST2g4UXhXRF9wWF9GeWdvZ0Ytcm5QNk1qQ2pmc0xzLWw2UE55c0R3RGFSbVVVY3FwY0ROeHZlazZJclU5TmxBZDBDRkVaS2JsYTdPclJLLW1kbUdsM2xOQWFnc2h2Q0FXdjdTeFhIb2JZeE1pSU8yLURiVThWRXVGb2R3TDhsT182SWxKdlMyN1k?oc=5",
       "source": "Yahoo Finance",
-      "published_at_utc": "2026-12-10T20:29:30+00:00"
+      "published_at_utc": "2026-12-11T09:58:53+00:00"
     },
     {
       "category": "us_market",
@@ -98,17 +98,17 @@
     },
     {
       "category": "korea",
+      "title": "Wall Street swings sharply on worries about interest rates but ends nearly exactly where it began - LancasterOnline",
+      "url": "https://news.google.com/rss/articles/CBMigAJBVV95cUxQaVdHZjhYbVJBM3h4ckJWU2Q2SVZRbjY4VHpQaFgtU2YxYU40ZFE0VWtHWHFuSEdRYWsyd2xBelp6U3E3VURKNGxEaThSV1I0UWVXenFQRmhVZHVPWUo4b0dXenk2U0RoLVdFTGc1NXJVcy1FSC03cVFUQnd0UmlCVkREVEFyWVY0UHk4T015UVRrcDZJOGhGSVdNQkNBTklVQmRBRXU1aEJTZ015YmNkUDVwRjlqYzhJNlcyMDNOS3RJLXFMbFZrMEg2VGFSYl94YjV4SDNoZEJobWRJUjZvZF9ETF9haWtJamdoajdvRDRuRDE5YXJNOGJIdGU1Sng0?oc=5",
+      "source": "LancasterOnline",
+      "published_at_utc": "2026-12-09T18:55:37+00:00"
+    },
+    {
+      "category": "korea",
       "title": "Wall Street swings sharply on worries about interest rates but ends nearly exactly where it began - Bozeman Daily Chronicle",
       "url": "https://news.google.com/rss/articles/CBMigwJBVV95cUxOeG9VU2xFcC1SVXZFRGRfdlcwTkpuVmREOG82QzZObVEycHhBMkxQcUZ4YkthMDloeS11UFh2eXAtRV9QekRyWWFBemxzYW8zSHRZSkNoWWJyVElzX1JmTUR1M2lLc21JX25wWElCRFVLOGEzd3Z3UDhZQXNhd0hEQjVqNnlVX1I4MVpwbVRTRFBGOEpONWxyU2JXWnlrb0Y4RXhLTzBNbXBMekRaVmU0WVY4cHJQZFdxcHJwblloQl9ldHl5dEkybTNtUi1HcXNSOUxQRThyN29CTHZFenNBMVBHRC03alFvTnBVZzRoT2VYaTROREExWVBzdlVyS2x2eHk0?oc=5",
       "source": "Bozeman Daily Chronicle",
       "published_at_utc": "2026-12-09T21:23:00+00:00"
-    },
-    {
-      "category": "korea",
-      "title": "US stocks fall after the Federal Reserve hikes interest rates and indicates more to come - Idaho State Journal",
-      "url": "https://news.google.com/rss/articles/CBMiiAJBVV95cUxQX2Z3UWFkNnlfb3VBaXF3LTBVMTZ0cHdVTFNBNjVxVkQyTW4tWlBaUWdhUXI1MFVRZThjSFd1QzRqNlhlMk9CZUFDd3BqWi1vQ2tsbHhkMGd3N0JVTTgyRU82bWNUREhNOE1UOHhKZVcza3pqQlp4YnZETFlsV3BjVmlvQTVuZnMyaUNselZON3had1VwNnZlM25WQTBSNjIzVjdNZlhkVjVMZjU5ZHFxZkJGMFVnOUs1U0VlckM5UUo0bWJwcGpwdkhKY1pBeDd4MVQyS2hwQ1k0bkdwRmlaaVZBcEl2SjRhX3hXekVYNHBSX0R6TkVaTldQYTVubDA2RHhDV3JwcXo?oc=5",
-      "source": "Idaho State Journal",
-      "published_at_utc": "2026-12-09T19:37:46+00:00"
     }
   ],
   "warnings": []
