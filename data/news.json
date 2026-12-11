@@ -1,79 +1,51 @@
 {
   "schema_version": 1,
-  "generated_at_utc": "2026-12-10T10:18:26.119884+00:00",
-  "generated_at_kst": "2026-12-10T19:18:26.119884+09:00",
+  "generated_at_utc": "2026-12-11T11:02:19.879726+00:00",
+  "generated_at_kst": "2026-12-11T20:02:19.879726+09:00",
   "source": "Google News public RSS (headlines/links; not verified article contents)",
   "news_kind": "headline_links_not_ai_analysis",
   "items": [
     {
-      "category": "us_market",
-      "title": "S&P 500 finishes near flat after Fed raises rates, flags more hikes - Reuters",
-      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOSTRFRWFSYVBlV1VoQndJRlUyZ3dQc1o0SzdXNWN2VDZpeUZzR3BTd3otODN3MkVzMV9pNk16b1RrSlJhQi1WdWxza29RRngzWUQ4SHlzMWxkcWhxc1E2NktETjQ0RTVqM1d4VUF1eDVmYVU5NFlnR2dZalEyQ0k5RWh5eDFjcWJ0eTVWaEZBNVQtdW1rSlpnWWxUNGc?oc=5",
+      "category": "semiconductor",
+      "title": "European Semiconductor Shares Decline as US Interest Rate Outlook and AI Financing Concerns Weigh on Markets - Yahoo Finance UK",
+      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQenFhMzR6M1U1RnF4bWdtSV9pTnJOUkthZ3pDekxwUEY4UFp4dWc2dkV1TGp4eGg1NmVlbHI4YlZPWGJzMzB6RGxtMUZrUWVaZzNyTE1BVEdiZS1UUDU4dDNxby1lNVM0d1R1aXJiZ0hfTEpZODhmNmpyNXlaOXhhaDZBeGZ3VUoyRGR4WTc0N2Z1RDQ?oc=5",
+      "source": "Yahoo Finance UK",
+      "published_at_utc": "2026-12-11T09:35:13+00:00"
+    },
+    {
+      "category": "semiconductor",
+      "title": "Wall St tumbles around 3% as AI fears jolt tech, more rate hikes seen - Reuters",
+      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNWDdDZ2hodmNZQ3dVQmVNajJUalNUekI1anpPUUJhZDg2aENDRUl6dXVZVjAwemhDT0pBVUhiU0JZQ1VTVGdyeTV3bThRbk1ZLVBPMndZM3JTUWtzUllOZWVzb091V3Vwem5sSFN0LU5oSkJFME83TGQwUElITmlWcHgyUE1DSFROZllqd1d5OFJMVnJERmtQczkwWFp5VVVqUjVYVGV3Y29yQQ?oc=5",
       "source": "Reuters",
-      "published_at_utc": "2026-12-10T01:16:36+00:00"
-    },
-    {
-      "category": "us_market",
-      "title": "Stock Market: Will S&P 500 Open Up or Down Today? - State Street SPDR S&P 500 ETF Trust (ARCA:SPY) - Benzinga",
-      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNMHg3SzJ4S1pKY1dkYURKaUxZR1d2MXM0NFVBdjdxN2F3MjB2ZGVfY1JZXzdYckJfRThvVFR5Q3ZEM1RrdXZ6elZwM2NPLUJGb0FEbkZ0R2ZqWXpQTkJ6QXBrU2duT1ZYSW1CdXZvMDFpVVppV2hEZWh3UzU0bmNlTWpTTy1pS1NEMDVIU19KS2VEZ1FsdVhGWjUtTWJLbURhN1FfN0Q2M21Ldw?oc=5",
-      "source": "Benzinga",
-      "published_at_utc": "2026-12-10T06:17:45+00:00"
-    },
-    {
-      "category": "us_market",
-      "title": "Stocks Fall as Fed Hikes and Signals More to Come: Markets Wrap - Bloomberg.com",
-      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOcVg1NDdHUlE5TlFVZ3VmbFIySHQycGUwN2ZEdlRrNEVjZEpmNUhqbFRWeUlCQWZMU3RCNC1uM0IxdTVGNzF5X1dybGJNNWhiVURDODdSMzVDbHQtSHRjczF3WG5pdkVDUGV4cUJRa05ONllLZDB3RVNOdHpSLTdLelEtN3ZyMFQ2cV84Z1VIWHo5U0JT?oc=5",
-      "source": "Bloomberg.com",
-      "published_at_utc": "2026-12-09T22:33:09+00:00"
-    },
-    {
-      "category": "us_market",
-      "title": "Stock Market Today, Dec. 9: Nasdaq Gains as Micron Soars 11% Despite Fed's Warning of More Rate Hikes - The Motley Fool",
-      "url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxNQklsSFJ2WnpMUmRqZU9GZG9yekpfb1F2MnBRMUhDaUVjSXZZNEx6eXJSS2hLLW9YY2VrblY2dnpaZVJyRXk3TTI1WjRvVVg4dl9jOVo1aUxXU040ZDdlc0g1MkQ1OTZxVkJYUE5JYlRTVk14N3dWNkNrMm9DX2V5SUV1SjZZdGtzcXU0MS1qSGNzdm5nUWpMQlBWYjhlZWdyOUY4bmVGakNNRHh4ckxNczFKeXh0RnlLcHU3N0d2cnRLTzZWMFZJa3hrQXZ4QmpYX3gyT19jRThlYi1ha1hqMm5jcjBleDd4NFVzNEtSNA?oc=5",
-      "source": "The Motley Fool",
-      "published_at_utc": "2026-12-09T21:41:02+00:00"
-    },
-    {
-      "category": "us_market",
-      "title": "Dow Slips as Microsoft Drags on Azure 'Gatekeeper' Tag; Nasdaq, S&P 500 Eke Out Gains After Fed Hike - BigGo Finance",
-      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1EcTZTLWtldW52Y2ZXdlRtTEdOeTZXal93RzlWcFZveDRZZXhlN1IwQmM2bnlBTG5JeU16anZEbGlXSDZWNnpQWUxzTjBITG1OdlhFNVo1dk1uMEpFT2lPdTdUSWFEN3ZTRFhydVlWTFJIeTRGN0E?oc=5",
-      "source": "BigGo Finance",
-      "published_at_utc": "2026-12-10T09:55:00+00:00"
+      "published_at_utc": "2026-12-11T00:32:15+00:00"
     },
     {
       "category": "semiconductor",
-      "title": "Semiconductor Stocks Have Bottomed Out, and This Is the 1 to Buy Heading Into 2027, According to Select Wall Street Analysts (Hint: Not Nvidia) - Yahoo Finance",
-      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQdktjNVM0UmNYSnJSMXJnYy11ZUt0TDRUZVRlOFo5T20yejEyTUhQMFpLUnYySG5UbDNqMm1xMURjc1JWSmdGMFlmZ1VQYkQxWWRFTEhZMG9qaFlOTXJzdlU4NmUxaFJreUhFRjcyVGFON2VXc0xrcnAyMlBZT1A4ZkFmQm1XLW5QUE10RUUxNkQ0VU9MdVBLTFFNUzBEY2dOUWc?oc=5",
-      "source": "Yahoo Finance",
-      "published_at_utc": "2026-12-08T13:05:01+00:00"
-    },
-    {
-      "category": "semiconductor",
-      "title": "Chip Stocks Plunged in November. Is It Time to Buy Semiconductor Stocks for 2027? - Nasdaq",
-      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNMTFIbGhmZkxoR2IzUVNyM2JyOC14THY4aE5ZOGtVdXdHaGRyRHNOMjlvRGc4UEdEbVhLdkdtWEM5T0p3NG5mdXZTdWk1b3pmRF9oZ0dPV0h3U2c1TVduSGJiZm9RRk0xMnE1RWRoeklUWWRDNFREc05KSEJYQ011ODVaT3J1SFEtRUpCcXBJYTVrM3RzeW55S3JnVnZ0ZGM?oc=5",
+      "title": "3 AI Stocks to Buy With $1,000 Right Now Before 2027 Arrives - Nasdaq",
+      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNck9uU2h4ZWVxRkRURm5kekFES0ZkbHRQcTFGbWVma1hVMGtsRF9SUUhxT3J4SDlGRm9IUnNUM2QxRDl0d3B2VWk2UVE2SGVIeXc1NEpuSFhMLWpNek4zcTF5TWNaTnRRMUFTWWJodEMzajdVVGNrODM2Vk9LRmFLRw?oc=5",
       "source": "Nasdaq",
-      "published_at_utc": "2026-12-09T06:27:00+00:00"
+      "published_at_utc": "2026-12-10T01:02:00+00:00"
     },
     {
       "category": "semiconductor",
-      "title": "Chip Stocks Slip Before Fed Call as Nvidia Filing Clock Runs Down - BigGo Finance",
-      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE04YnZBQS1zT3dYZ2JmNVZxTlJEZXpzck5Qa1R4UklXLXV1dTJQbWhvTWl6cVptcE1oZ1BkUk9ZWEpJSXdkLTFWdkd4bzVDdjVHQVpkMWYtSnFKNVpmcHZBdnpQOVAzazJPME9Kcl9yanVya2xUQkE?oc=5",
-      "source": "BigGo Finance",
-      "published_at_utc": "2026-12-09T13:05:00+00:00"
+      "title": "Stock Market Today, Dec. 10: Nvidia Slides on Possible Fines and Export-Control Risks in Late 10-Q - The Globe and Mail",
+      "url": "https://news.google.com/rss/articles/CBMijwJBVV95cUxPeHNaa2dBazFYa3ZfU1Y2YTZPaXNlMkZOLVhWTkpNMWdyUDNad2t5dnA4V2dBSkRmeEVkRW5JOEJnZFFCRjBZdjducWlwWkxXZ045bWNJWEFKbEJNZWdpeGViajUzUi1Ybk8xVXlaZEJONHoxUFA3ZFJFcGFRYlVGQThFUURuRWp6UFZ2ZzYtSF82Sk1TUEQwVEtmRGVIYi1kcWdZYW84VGRfX05FSEhyTTB5VHhlWkMxS3JRZUZvSlVGbUZRbi1NdWczdFdNdDhzY2FVbGRnMzhCb3VmSGxoakc1WllYQzJCdDBsWXFjQnliRnpLemdId0VQWmpaSlpJMldyMklVYjhGeW1SMFlV?oc=5",
+      "source": "The Globe and Mail",
+      "published_at_utc": "2026-12-10T22:15:43+00:00"
     },
     {
       "category": "semiconductor",
-      "title": "AI Chip Stocks: Nvidia, AMD and Broadcom Attempt Recovery After Selloff - Coinpaper",
-      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPZG5LeDItNkJnVVZhaS1KSUt0UTh2Z0h0TEJ6bEJQbV9BTDNXcXlYQnNaNUpXem9QS0RsSklQSEh0bzVTeFFVMU9PbjJPVDBuRk5IZ2VNS1RtMlQ4SjJwTTFIUUlzbUcwSGVHMmctcWZoMllkX0o4TFZBUU92eUE4ejFNTUJHT3lhWTMzRnBaQ3VYY2psX2xId1JDSXRlUQ?oc=5",
-      "source": "Coinpaper",
-      "published_at_utc": "2026-12-08T16:02:57+00:00"
+      "title": "Midday Need to Know: Broadcom rallies, Nvidia chip prices surge on China black market, & more - Seeking Alpha",
+      "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPYVBOVUVrSGotTWlJNGVudDUweElVUnJpcjNrVUIyRGpSc3I5YjlRR3RDb0NDRVZwYXZ0SzZOS1hEX0NNSy13dm5aRzNoazltcDhYVlQ5cXVsYlg4Q1Y1VS1lbWtSMzVtZk5TWlEyazA2bmNOemtIeWE5c2JiTVZvd0lmV1RHWnRHSWtZMm1MbWlqRnQ3VVp2clI1RDFqVnlzUkphelF5Z0lPbEN0NGlCU3lOODVFb3V2ZDc2TEp3RVk4TnFaODRBWW5R?oc=5",
+      "source": "Seeking Alpha",
+      "published_at_utc": "2026-12-10T16:49:58+00:00"
     },
     {
-      "category": "semiconductor",
-      "title": "Why Nvidia, AMD and Intel stocks are surging today - Invezz",
-      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNeWpCdW1uYXloOFI1X3JBczBsUjN6UExDRjhhcXVKX1RwcXNSdURVSUFqaWk5d2cycGlCeHNNR2dzZmY4MjNma0VYczJnZUVyaUlET2VwNXZtRjFUMFk5M3c2Vk5LNDh1U3dJa3lOSjdhX2tSOG14VUg1UXEteTlyd2xHS2FJb0tj?oc=5",
-      "source": "Invezz",
-      "published_at_utc": "2026-12-08T12:53:12+00:00"
+      "category": "korea",
+      "title": "[Closing Market] KOSPI Plunges to 5,000 Level on AI Debt, Fed Fears - Businesskorea",
+      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5ocUZvWUtraUwyRWNIcXhfSHlrd21XTHFoOGJjcDNCNDBVaUtBazRKRGFsYnVYYjNab21lR1dkOHl5X1hnbjM0X1ZCTVNibW5CeElXSHNQYkNEekpfSkRZTzFOZl9ac2VxSGZlQmRTOW91YlRr?oc=5",
+      "source": "Businesskorea",
+      "published_at_utc": "2026-12-11T08:26:33+00:00"
     },
     {
       "category": "korea",
@@ -84,13 +56,6 @@
     },
     {
       "category": "korea",
-      "title": "Wall Street swings sharply on worries about interest rates but ends nearly exactly where it began - LancasterOnline",
-      "url": "https://news.google.com/rss/articles/CBMimwJBVV95cUxOdnN0LW9mTllCZjR3LWNOVDE1U0VNQUZOdDFWR1d5T0RpcW9FR3MxQnlhLXItWkZ4Ym9xcHJkSFZFWnI4ZGhaRVgtMkMzcS12MWRjR3htdnJJWjhGYlZnVS03WXBQUEZyd0loaVYyM1lMdFpFZGZiM1hpQUp1YVV6TmtYLVlydk1PT0czNy1IMEhIWlhPSU5Fc0JCWUZzeEY3cDRVMEFlRmxRTzBJUlF1aVNPTHMtemRHSzQ1TkNlYVEyQVRTOUVVeEdyRE42bm45V1lxRlhfRE1acGVKU2R4QlJiMVEtMVd2d0tyek9DcXlMNTh2ZVZiQWRQcDM4MXQtUHhkNG9oS28yY0lwU3ZUdnlsU3NlWGVvMmc4?oc=5",
-      "source": "LancasterOnline",
-      "published_at_utc": "2026-12-10T00:50:52+00:00"
-    },
-    {
-      "category": "korea",
       "title": "US stocks drift as the countdown ticks toward the Federal Reserve’s announcement on interest rates - KFOR",
       "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNam5kU2dKeEJwa04yRmVCT0I5N0tfYnhpQjA5TnQ5bTN6cVlCa1g2dzdCS0hCWVdJQTRVVG9vSTMtRG1OM3I4SW45M3oxbUZuLWo2d3Jtek92eU1GSTlhOXVkS0Z0TzBBdHRBZ1ItdF92YU42VTRUOWx3MEM0SElHeEFZQ2lickYtSnp6bXNfSWtfZFRJTWNlSTRXNVluQdIBowFBVV95cUxOZ3hNcUN3V3pVN0ZCYVZiNW1CeU5WcUI3Y3pTck5Zc0pDdkc0RlZCS09BV3F0SjFFZG1xRWVoLVFJUUdBcUdSRzQ0M2xBclBvRWtpYmR5dGllQ0phSTNHa3JhZUpRb0dWY01tdmZ4UEFRNkl3Y2JKOGp6cWpyekUzTnZpbnVyMzVXQjNEbDE0SE9HVDRSejJNUFRWNWdwbUJmNlNn?oc=5",
       "source": "KFOR",
@@ -98,18 +63,20 @@
     },
     {
       "category": "korea",
-      "title": "[Opening Market] KOSPI Surges Past 5,400 on Fed Relief - Businesskorea",
-      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1BYW9Hckw1elFkRDF0TzFXXzNGZlJ6QVozVngyTDg2cW1IUldJU1hRTERHci1WUVJLMlRON000eTVYUHQtaGVUYWV5MlBudkwxeXRNYjJ2YjBIQlVSUmdnM1NJYjRhMWhaYmcwVG82X3hGVFRN?oc=5",
-      "source": "Businesskorea",
-      "published_at_utc": "2026-12-10T02:22:51+00:00"
+      "title": "Wall Street swings sharply on worries about interest rates but ends nearly exactly where it began - Bozeman Daily Chronicle",
+      "url": "https://news.google.com/rss/articles/CBMigwJBVV95cUxOeG9VU2xFcC1SVXZFRGRfdlcwTkpuVmREOG82QzZObVEycHhBMkxQcUZ4YkthMDloeS11UFh2eXAtRV9QekRyWWFBemxzYW8zSHRZSkNoWWJyVElzX1JmTUR1M2lLc21JX25wWElCRFVLOGEzd3Z3UDhZQXNhd0hEQjVqNnlVX1I4MVpwbVRTRFBGOEpONWxyU2JXWnlrb0Y4RXhLTzBNbXBMekRaVmU0WVY4cHJQZFdxcHJwblloQl9ldHl5dEkybTNtUi1HcXNSOUxQRThyN29CTHZFenNBMVBHRC03alFvTnBVZzRoT2VYaTROREExWVBzdlVyS2x2eHk0?oc=5",
+      "source": "Bozeman Daily Chronicle",
+      "published_at_utc": "2026-12-09T21:23:00+00:00"
     },
     {
       "category": "korea",
-      "title": "US stocks fall and bond yields swing after the Federal Reserve indicates more rate hikes are coming - Idaho State Journal",
-      "url": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxPN2pQQnRXWWpLbmE0dlNWekFfdDIzNm5FU1NobG5MLVhvUGt5SlJrUVRkazJKajBFdkNuRm04MXoyb09FZ0Q4eUI5bFNLT01NNXJZdUNhelhQZThrX2ZDZWlfSWtaemJsSFMyZUFCQ1U5SUFvM0NLeC1IU01ZTEVkR3RQQzF0RWdpNWtzTzJLc3podC11ZlZEZW1FdWgtaExhd1BtSlFMZFVua2ZwRWpjS3otNkV2TFNtdnhHSmxZSFg1VDJGZkREeXNtU0pHYVNiYk5FeDRNWkJpN3MtMlNzZTR2WUpnVVJfZUh6NzlQZ1JhUVFGN1dvZ3NqUFo?oc=5",
+      "title": "US stocks fall after the Federal Reserve hikes interest rates and indicates more to come - Idaho State Journal",
+      "url": "https://news.google.com/rss/articles/CBMiiAJBVV95cUxQX2Z3UWFkNnlfb3VBaXF3LTBVMTZ0cHdVTFNBNjVxVkQyTW4tWlBaUWdhUXI1MFVRZThjSFd1QzRqNlhlMk9CZUFDd3BqWi1vQ2tsbHhkMGd3N0JVTTgyRU82bWNUREhNOE1UOHhKZVcza3pqQlp4YnZETFlsV3BjVmlvQTVuZnMyaUNselZON3had1VwNnZlM25WQTBSNjIzVjdNZlhkVjVMZjU5ZHFxZkJGMFVnOUs1U0VlckM5UUo0bWJwcGpwdkhKY1pBeDd4MVQyS2hwQ1k0bkdwRmlaaVZBcEl2SjRhX3hXekVYNHBSX0R6TkVaTldQYTVubDA2RHhDV3JwcXo?oc=5",
       "source": "Idaho State Journal",
-      "published_at_utc": "2026-12-09T20:34:08+00:00"
+      "published_at_utc": "2026-12-09T19:37:46+00:00"
     }
   ],
-  "warnings": []
+  "warnings": [
+    "us_market: HTTPError: HTTP Error 429: Too Many Requests"
+  ]
 }
