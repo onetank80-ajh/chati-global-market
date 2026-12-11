@@ -1,10 +1,45 @@
 {
   "schema_version": 1,
-  "generated_at_utc": "2026-12-11T11:02:19.879726+00:00",
-  "generated_at_kst": "2026-12-11T20:02:19.879726+09:00",
+  "generated_at_utc": "2026-12-11T11:11:35.041479+00:00",
+  "generated_at_kst": "2026-12-11T20:11:35.041479+09:00",
   "source": "Google News public RSS (headlines/links; not verified article contents)",
   "news_kind": "headline_links_not_ai_analysis",
   "items": [
+    {
+      "category": "us_market",
+      "title": "How the Fed just crushed the stock market - Yahoo Finance",
+      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxObm5QbUVfUmJHeWo1b0JsMVdrVGVOSHNQMkF4UHhuRjlmMGZ4ZmoyZ09ubFdsdzJfd0paLVBBVHI5WWNPRk9RYTVNT2s1YVBNWUFYUXhEaHo0X1N4VFllOWZuaUtfMUhNZ3hhTXlSWnlXeVpqbnVPemhyelNCWEYycWZ3YWVNTWRpa3NRaWVTcHlfaEVWSm94VFRIWFRWTzA?oc=5",
+      "source": "Yahoo Finance",
+      "published_at_utc": "2026-12-10T20:29:30+00:00"
+    },
+    {
+      "category": "us_market",
+      "title": "Wall St tumbles around 3% as AI fears jolt tech, more rate hikes seen - Reuters",
+      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNWDdDZ2hodmNZQ3dVQmVNajJUalNUekI1anpPUUJhZDg2aENDRUl6dXVZVjAwemhDT0pBVUhiU0JZQ1VTVGdyeTV3bThRbk1ZLVBPMndZM3JTUWtzUllOZWVzb091V3Vwem5sSFN0LU5oSkJFME83TGQwUElITmlWcHgyUE1DSFROZllqd1d5OFJMVnJERmtQczkwWFp5VVVqUjVYVGV3Y29yQQ?oc=5",
+      "source": "Reuters",
+      "published_at_utc": "2026-12-11T00:32:15+00:00"
+    },
+    {
+      "category": "us_market",
+      "title": "Stocks tank after Fed hikes rates and signals more are on the way - NBC News",
+      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOaGZoLWpabkZKVlU1cmpIN0ZyRlczbG5uQ3lPdjdXNkVpeFZzdGQ3elFudlJEeEVaVmxEQmp2QzhzdlJQY0tNaFdFSjNCY1ZtcTVtTGt4Mk5UZ25vZ0lOVEFNZzdiYmFxeDd3MVR3NmtxTjUzVVhHQVBmTkszWHJCb2JaQXFLS1ptdFdaRV9R?oc=5",
+      "source": "NBC News",
+      "published_at_utc": "2026-12-10T21:14:36+00:00"
+    },
+    {
+      "category": "us_market",
+      "title": "Here’s What Wall Street Is Saying About the Stock Selloff - Bloomberg.com",
+      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQN2FoSm9hc1R3Wl9malpOcDhJdmFVbnhpd0MzWExaa0tCME1NeVVLd3hoSHlHenVyLXpERUlKZlFyQng1UWpkY2cwejBDeDRIdGd1eXBxeU1DZHlwcTc1YVNpc083aXZRS3JsbE5NMkFweUZsSFhlRU5xRk05bFI2Q2JkcHIzOTFsSGFad0lEeWZmd2V1eTFhM2RUbDBTUUhxUGJHbFJXd1BxOGF4MWtHZw?oc=5",
+      "source": "Bloomberg.com",
+      "published_at_utc": "2026-12-10T21:32:10+00:00"
+    },
+    {
+      "category": "us_market",
+      "title": "S&P 500, Nasdaq-100 Down Over 2.5% at 1:15 p.m. ET - The Defiant",
+      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPdXRzVjg5TTF4Y25BYUJ2MG9XWmVEMllWRkxnaDJZVlBFRldHOFpBMldSbDdoNkhQQ2tNY19wazBOOWRoUWdMUHFMNEd4VU43aWVZQThwcHAtd0FtdGNKb3ZYNDlveDlsdjRPZGdPQi1XZ0dkMzN6VkRXV1lUSUlVQllHUnlFalJWTUZPYWQ1aw?oc=5",
+      "source": "The Defiant",
+      "published_at_utc": "2026-12-10T19:31:18+00:00"
+    },
     {
       "category": "semiconductor",
       "title": "European Semiconductor Shares Decline as US Interest Rate Outlook and AI Financing Concerns Weigh on Markets - Yahoo Finance UK",
@@ -76,7 +111,5 @@
       "published_at_utc": "2026-12-09T19:37:46+00:00"
     }
   ],
-  "warnings": [
-    "us_market: HTTPError: HTTP Error 429: Too Many Requests"
-  ]
+  "warnings": []
 }

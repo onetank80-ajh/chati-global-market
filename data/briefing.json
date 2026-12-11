@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "generated_at_utc": "2026-12-11T11:02:20.876864+00:00",
-  "generated_at_kst": "2026-12-11T20:02:20.876864+09:00",
+  "generated_at_utc": "2026-12-11T11:11:36.190931+00:00",
+  "generated_at_kst": "2026-12-11T20:11:36.190931+09:00",
   "analysis_kind": "rule_based_headline_only_not_ai_not_forecast",
   "method": "48시간 이내 뉴스 제목만 키워드 매칭; 신선도=100-시간*2; 지수 방향 별도 표시",
   "cautions": [
@@ -22,7 +22,7 @@
     },
     {
       "indicator": "원/달러",
-      "change_percent": 0.553,
+      "change_percent": 0.561,
       "reference_direction": "주의"
     }
   ],
@@ -33,7 +33,7 @@
       "source": "Yahoo Finance UK",
       "published_at_utc": "2026-12-11T09:35:13+00:00",
       "category": "semiconductor",
-      "age_hours": 1.5,
+      "age_hours": 1.6,
       "freshness_score": 97,
       "headline_tone": "혼재/불명",
       "sectors": [
@@ -46,8 +46,8 @@
       "source": "Businesskorea",
       "published_at_utc": "2026-12-11T08:26:33+00:00",
       "category": "korea",
-      "age_hours": 2.6,
-      "freshness_score": 95,
+      "age_hours": 2.8,
+      "freshness_score": 94,
       "headline_tone": "혼재/불명",
       "sectors": [
         "반도체/AI"
@@ -58,8 +58,8 @@
       "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNWDdDZ2hodmNZQ3dVQmVNajJUalNUekI1anpPUUJhZDg2aENDRUl6dXVZVjAwemhDT0pBVUhiU0JZQ1VTVGdyeTV3bThRbk1ZLVBPMndZM3JTUWtzUllOZWVzb091V3Vwem5sSFN0LU5oSkJFME83TGQwUElITmlWcHgyUE1DSFROZllqd1d5OFJMVnJERmtQczkwWFp5VVVqUjVYVGV3Y29yQQ?oc=5",
       "source": "Reuters",
       "published_at_utc": "2026-12-11T00:32:15+00:00",
-      "category": "semiconductor",
-      "age_hours": 10.5,
+      "category": "us_market",
+      "age_hours": 10.7,
       "freshness_score": 79,
       "headline_tone": "혼재/불명",
       "sectors": [
@@ -72,7 +72,7 @@
       "source": "The Globe and Mail",
       "published_at_utc": "2026-12-10T22:15:43+00:00",
       "category": "semiconductor",
-      "age_hours": 12.8,
+      "age_hours": 12.9,
       "freshness_score": 74,
       "headline_tone": "혼재/불명",
       "sectors": [
@@ -80,13 +80,57 @@
       ]
     },
     {
+      "title": "Here’s What Wall Street Is Saying About the Stock Selloff - Bloomberg.com",
+      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQN2FoSm9hc1R3Wl9malpOcDhJdmFVbnhpd0MzWExaa0tCME1NeVVLd3hoSHlHenVyLXpERUlKZlFyQng1UWpkY2cwejBDeDRIdGd1eXBxeU1DZHlwcTc1YVNpc083aXZRS3JsbE5NMkFweUZsSFhlRU5xRk05bFI2Q2JkcHIzOTFsSGFad0lEeWZmd2V1eTFhM2RUbDBTUUhxUGJHbFJXd1BxOGF4MWtHZw?oc=5",
+      "source": "Bloomberg.com",
+      "published_at_utc": "2026-12-10T21:32:10+00:00",
+      "category": "us_market",
+      "age_hours": 13.7,
+      "freshness_score": 73,
+      "headline_tone": "부정 표현",
+      "sectors": []
+    },
+    {
+      "title": "Stocks tank after Fed hikes rates and signals more are on the way - NBC News",
+      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOaGZoLWpabkZKVlU1cmpIN0ZyRlczbG5uQ3lPdjdXNkVpeFZzdGQ3elFudlJEeEVaVmxEQmp2QzhzdlJQY0tNaFdFSjNCY1ZtcTVtTGt4Mk5UZ25vZ0lOVEFNZzdiYmFxeDd3MVR3NmtxTjUzVVhHQVBmTkszWHJCb2JaQXFLS1ptdFdaRV9R?oc=5",
+      "source": "NBC News",
+      "published_at_utc": "2026-12-10T21:14:36+00:00",
+      "category": "us_market",
+      "age_hours": 14.0,
+      "freshness_score": 72,
+      "headline_tone": "혼재/불명",
+      "sectors": []
+    },
+    {
+      "title": "How the Fed just crushed the stock market - Yahoo Finance",
+      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxObm5QbUVfUmJHeWo1b0JsMVdrVGVOSHNQMkF4UHhuRjlmMGZ4ZmoyZ09ubFdsdzJfd0paLVBBVHI5WWNPRk9RYTVNT2s1YVBNWUFYUXhEaHo0X1N4VFllOWZuaUtfMUhNZ3hhTXlSWnlXeVpqbnVPemhyelNCWEYycWZ3YWVNTWRpa3NRaWVTcHlfaEVWSm94VFRIWFRWTzA?oc=5",
+      "source": "Yahoo Finance",
+      "published_at_utc": "2026-12-10T20:29:30+00:00",
+      "category": "us_market",
+      "age_hours": 14.7,
+      "freshness_score": 71,
+      "headline_tone": "혼재/불명",
+      "sectors": []
+    },
+    {
+      "title": "S&P 500, Nasdaq-100 Down Over 2.5% at 1:15 p.m. ET - The Defiant",
+      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPdXRzVjg5TTF4Y25BYUJ2MG9XWmVEMllWRkxnaDJZVlBFRldHOFpBMldSbDdoNkhQQ2tNY19wazBOOWRoUWdMUHFMNEd4VU43aWVZQThwcHAtd0FtdGNKb3ZYNDlveDlsdjRPZGdPQi1XZ0dkMzN6VkRXV1lUSUlVQllHUnlFalJWTUZPYWQ1aw?oc=5",
+      "source": "The Defiant",
+      "published_at_utc": "2026-12-10T19:31:18+00:00",
+      "category": "us_market",
+      "age_hours": 15.7,
+      "freshness_score": 69,
+      "headline_tone": "혼재/불명",
+      "sectors": []
+    },
+    {
       "title": "Midday Need to Know: Broadcom rallies, Nvidia chip prices surge on China black market, & more - Seeking Alpha",
       "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPYVBOVUVrSGotTWlJNGVudDUweElVUnJpcjNrVUIyRGpSc3I5YjlRR3RDb0NDRVZwYXZ0SzZOS1hEX0NNSy13dm5aRzNoazltcDhYVlQ5cXVsYlg4Q1Y1VS1lbWtSMzVtZk5TWlEyazA2bmNOemtIeWE5c2JiTVZvd0lmV1RHWnRHSWtZMm1MbWlqRnQ3VVp2clI1RDFqVnlzUkphelF5Z0lPbEN0NGlCU3lOODVFb3V2ZDc2TEp3RVk4TnFaODRBWW5R?oc=5",
       "source": "Seeking Alpha",
       "published_at_utc": "2026-12-10T16:49:58+00:00",
       "category": "semiconductor",
-      "age_hours": 18.2,
-      "freshness_score": 64,
+      "age_hours": 18.4,
+      "freshness_score": 63,
       "headline_tone": "긍정 표현",
       "sectors": [
         "반도체/AI"
@@ -98,8 +142,8 @@
       "source": "investingLive",
       "published_at_utc": "2026-12-10T02:51:16+00:00",
       "category": "korea",
-      "age_hours": 32.2,
-      "freshness_score": 36,
+      "age_hours": 32.3,
+      "freshness_score": 35,
       "headline_tone": "긍정 표현",
       "sectors": []
     },
@@ -109,7 +153,7 @@
       "source": "Nasdaq",
       "published_at_utc": "2026-12-10T01:02:00+00:00",
       "category": "semiconductor",
-      "age_hours": 34.0,
+      "age_hours": 34.2,
       "freshness_score": 32,
       "headline_tone": "혼재/불명",
       "sectors": [
@@ -122,8 +166,8 @@
       "source": "Bozeman Daily Chronicle",
       "published_at_utc": "2026-12-09T21:23:00+00:00",
       "category": "korea",
-      "age_hours": 37.7,
-      "freshness_score": 25,
+      "age_hours": 37.8,
+      "freshness_score": 24,
       "headline_tone": "부정 표현",
       "sectors": []
     },
@@ -133,7 +177,7 @@
       "source": "Idaho State Journal",
       "published_at_utc": "2026-12-09T19:37:46+00:00",
       "category": "korea",
-      "age_hours": 39.4,
+      "age_hours": 39.6,
       "freshness_score": 21,
       "headline_tone": "부정 표현",
       "sectors": []
@@ -144,7 +188,7 @@
       "source": "KFOR",
       "published_at_utc": "2026-12-09T16:08:15+00:00",
       "category": "korea",
-      "age_hours": 42.9,
+      "age_hours": 43.1,
       "freshness_score": 14,
       "headline_tone": "혼재/불명",
       "sectors": []
