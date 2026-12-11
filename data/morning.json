@@ -1,14 +1,14 @@
 {
   "schema_version": 1,
-  "generated_at_kst": "2026-12-11T20:02:16.623685+09:00",
+  "generated_at_kst": "2026-12-11T20:11:31.554993+09:00",
   "analysis_kind": "rule_based_not_ai",
-  "market_snapshot_at": "2026-12-11T20:02:16.436411+09:00",
-  "news_snapshot_at": "2026-12-10T19:18:26.119884+09:00",
+  "market_snapshot_at": "2026-12-11T20:11:31.435046+09:00",
+  "news_snapshot_at": "2026-12-11T20:02:19.879726+09:00",
   "market_snapshot_age_hours": 0.0,
   "market_snapshot_fresh": true,
   "scheduled_briefing_at_kst": "2026-12-11T06:30:00+09:00",
-  "briefing_delay_minutes": 812.3,
-  "briefing_deadline_delay_minutes": 752.3,
+  "briefing_delay_minutes": 821.5,
+  "briefing_deadline_delay_minutes": 761.5,
   "briefing_late_over_10min": true,
   "briefing_deadline_at_kst": "2026-12-11T07:30:00+09:00",
   "briefing_missed_0730_deadline": true,
@@ -27,7 +27,7 @@
     },
     {
       "name": "원/달러",
-      "change_percent": 0.553,
+      "change_percent": 0.561,
       "market_date": "2026-12-11",
       "meaning": "원화 약세 방향"
     }
@@ -40,7 +40,7 @@
         "SK하이닉스"
       ],
       "view": "변동성 주의",
-      "basis": "필라델피아 반도체지수(최근 뉴스 근거 없음)"
+      "basis": "필라델피아 반도체지수와 최근 뉴스 제목"
     },
     {
       "name": "미국 대형주 연동",
@@ -55,10 +55,58 @@
       "basis": "원/달러 환율 변화"
     }
   ],
-  "headlines": [],
-  "news_snapshot_fresh": false,
+  "headlines": [
+    {
+      "title": "European Semiconductor Shares Decline as US Interest Rate Outlook and AI Financing Concerns Weigh on Markets - Yahoo Finance UK",
+      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQenFhMzR6M1U1RnF4bWdtSV9pTnJOUkthZ3pDekxwUEY4UFp4dWc2dkV1TGp4eGg1NmVlbHI4YlZPWGJzMzB6RGxtMUZrUWVaZzNyTE1BVEdiZS1UUDU4dDNxby1lNVM0d1R1aXJiZ0hfTEpZODhmNmpyNXlaOXhhaDZBeGZ3VUoyRGR4WTc0N2Z1RDQ?oc=5",
+      "source": "Yahoo Finance UK",
+      "published_at_utc": "2026-12-11T09:35:13+00:00"
+    },
+    {
+      "title": "Wall St tumbles around 3% as AI fears jolt tech, more rate hikes seen - Reuters",
+      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNWDdDZ2hodmNZQ3dVQmVNajJUalNUekI1anpPUUJhZDg2aENDRUl6dXVZVjAwemhDT0pBVUhiU0JZQ1VTVGdyeTV3bThRbk1ZLVBPMndZM3JTUWtzUllOZWVzb091V3Vwem5sSFN0LU5oSkJFME83TGQwUElITmlWcHgyUE1DSFROZllqd1d5OFJMVnJERmtQczkwWFp5VVVqUjVYVGV3Y29yQQ?oc=5",
+      "source": "Reuters",
+      "published_at_utc": "2026-12-11T00:32:15+00:00"
+    },
+    {
+      "title": "3 AI Stocks to Buy With $1,000 Right Now Before 2027 Arrives - Nasdaq",
+      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNck9uU2h4ZWVxRkRURm5kekFES0ZkbHRQcTFGbWVma1hVMGtsRF9SUUhxT3J4SDlGRm9IUnNUM2QxRDl0d3B2VWk2UVE2SGVIeXc1NEpuSFhMLWpNek4zcTF5TWNaTnRRMUFTWWJodEMzajdVVGNrODM2Vk9LRmFLRw?oc=5",
+      "source": "Nasdaq",
+      "published_at_utc": "2026-12-10T01:02:00+00:00"
+    },
+    {
+      "title": "Stock Market Today, Dec. 10: Nvidia Slides on Possible Fines and Export-Control Risks in Late 10-Q - The Globe and Mail",
+      "url": "https://news.google.com/rss/articles/CBMijwJBVV95cUxPeHNaa2dBazFYa3ZfU1Y2YTZPaXNlMkZOLVhWTkpNMWdyUDNad2t5dnA4V2dBSkRmeEVkRW5JOEJnZFFCRjBZdjducWlwWkxXZ045bWNJWEFKbEJNZWdpeGViajUzUi1Ybk8xVXlaZEJONHoxUFA3ZFJFcGFRYlVGQThFUURuRWp6UFZ2ZzYtSF82Sk1TUEQwVEtmRGVIYi1kcWdZYW84VGRfX05FSEhyTTB5VHhlWkMxS3JRZUZvSlVGbUZRbi1NdWczdFdNdDhzY2FVbGRnMzhCb3VmSGxoakc1WllYQzJCdDBsWXFjQnliRnpLemdId0VQWmpaSlpJMldyMklVYjhGeW1SMFlV?oc=5",
+      "source": "The Globe and Mail",
+      "published_at_utc": "2026-12-10T22:15:43+00:00"
+    },
+    {
+      "title": "Midday Need to Know: Broadcom rallies, Nvidia chip prices surge on China black market, & more - Seeking Alpha",
+      "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPYVBOVUVrSGotTWlJNGVudDUweElVUnJpcjNrVUIyRGpSc3I5YjlRR3RDb0NDRVZwYXZ0SzZOS1hEX0NNSy13dm5aRzNoazltcDhYVlQ5cXVsYlg4Q1Y1VS1lbWtSMzVtZk5TWlEyazA2bmNOemtIeWE5c2JiTVZvd0lmV1RHWnRHSWtZMm1MbWlqRnQ3VVp2clI1RDFqVnlzUkphelF5Z0lPbEN0NGlCU3lOODVFb3V2ZDc2TEp3RVk4TnFaODRBWW5R?oc=5",
+      "source": "Seeking Alpha",
+      "published_at_utc": "2026-12-10T16:49:58+00:00"
+    },
+    {
+      "title": "[Closing Market] KOSPI Plunges to 5,000 Level on AI Debt, Fed Fears - Businesskorea",
+      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5ocUZvWUtraUwyRWNIcXhfSHlrd21XTHFoOGJjcDNCNDBVaUtBazRKRGFsYnVYYjNab21lR1dkOHl5X1hnbjM0X1ZCTVNibW5CeElXSHNQYkNEekpfSkRZTzFOZl9ac2VxSGZlQmRTOW91YlRr?oc=5",
+      "source": "Businesskorea",
+      "published_at_utc": "2026-12-11T08:26:33+00:00"
+    },
+    {
+      "title": "South Korea readies its stock market backstop as the Kospi's post-Fed rally fades - investingLive",
+      "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQSGVyNkFRTjRzejNxUkl0Vm10TW5XemRmMmw0N1drRVhGU1lKZnlORDc1MHJfeVpHbDJNdGhfSFFXUEJuYi1Uc0lidEZkMXc1cGlodElMQTBsSk9SYktIdGFGX1loQ1hEaExaNUFWRlRHN0Q0Tl9maGNMVGphZnFDazBQNlRicmpMOGdDdzVzNzlVT1RHTXp2SEs4X211TkxXM0EtUHFNQjFVR2h5VHRMeGEtcnJYSXNNYUpNN3VhNmRKOGFKcFM0?oc=5",
+      "source": "investingLive",
+      "published_at_utc": "2026-12-10T02:51:16+00:00"
+    },
+    {
+      "title": "US stocks drift as the countdown ticks toward the Federal Reserve’s announcement on interest rates - KFOR",
+      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNam5kU2dKeEJwa04yRmVCT0I5N0tfYnhpQjA5TnQ5bTN6cVlCa1g2dzdCS0hCWVdJQTRVVG9vSTMtRG1OM3I4SW45M3oxbUZuLWo2d3Jtek92eU1GSTlhOXVkS0Z0TzBBdHRBZ1ItdF92YU42VTRUOWx3MEM0SElHeEFZQ2lickYtSnp6bXNfSWtfZFRJTWNlSTRXNVluQdIBowFBVV95cUxOZ3hNcUN3V3pVN0ZCYVZiNW1CeU5WcUI3Y3pTck5Zc0pDdkc0RlZCS09BV3F0SjFFZG1xRWVoLVFJUUdBcUdSRzQ0M2xBclBvRWtpYmR5dGllQ0phSTNHa3JhZUpRb0dWY01tdmZ4UEFRNkl3Y2JKOGp6cWpyekUzTnZpbnVyMzVXQjNEbDE0SE9HVDRSejJNUFRWNWdwbUJmNlNn?oc=5",
+      "source": "KFOR",
+      "published_at_utc": "2026-12-09T16:08:15+00:00"
+    }
+  ],
+  "news_snapshot_fresh": true,
   "warnings": [
-    "뉴스 수집 시각이 오래되었거나 확인되지 않아 이전 헤드라인을 숨겼습니다.",
     "오전 7시 30분 브리핑 게시 목표 시각을 넘겼습니다.",
     "기존 market.json/news.json 스냅샷을 바탕으로 생성",
     "기사 본문 미검증, AI 번역·요약 아님",
