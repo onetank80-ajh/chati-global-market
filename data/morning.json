@@ -1,14 +1,14 @@
 {
   "schema_version": 1,
-  "generated_at_kst": "2026-12-11T20:11:31.554993+09:00",
+  "generated_at_kst": "2026-12-11T20:30:09.699383+09:00",
   "analysis_kind": "rule_based_not_ai",
-  "market_snapshot_at": "2026-12-11T20:11:31.435046+09:00",
-  "news_snapshot_at": "2026-12-11T20:02:19.879726+09:00",
+  "market_snapshot_at": "2026-12-11T20:30:09.543265+09:00",
+  "news_snapshot_at": "2026-12-11T20:28:45.938461+09:00",
   "market_snapshot_age_hours": 0.0,
   "market_snapshot_fresh": true,
   "scheduled_briefing_at_kst": "2026-12-11T06:30:00+09:00",
-  "briefing_delay_minutes": 821.5,
-  "briefing_deadline_delay_minutes": 761.5,
+  "briefing_delay_minutes": 840.2,
+  "briefing_deadline_delay_minutes": 780.2,
   "briefing_late_over_10min": true,
   "briefing_deadline_at_kst": "2026-12-11T07:30:00+09:00",
   "briefing_missed_0730_deadline": true,
@@ -27,7 +27,7 @@
     },
     {
       "name": "원/달러",
-      "change_percent": 0.561,
+      "change_percent": 0.503,
       "market_date": "2026-12-11",
       "meaning": "원화 약세 방향"
     }
@@ -57,6 +57,36 @@
   ],
   "headlines": [
     {
+      "title": "How the Fed just crushed the stock market - Yahoo Finance",
+      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxObm5QbUVfUmJHeWo1b0JsMVdrVGVOSHNQMkF4UHhuRjlmMGZ4ZmoyZ09ubFdsdzJfd0paLVBBVHI5WWNPRk9RYTVNT2s1YVBNWUFYUXhEaHo0X1N4VFllOWZuaUtfMUhNZ3hhTXlSWnlXeVpqbnVPemhyelNCWEYycWZ3YWVNTWRpa3NRaWVTcHlfaEVWSm94VFRIWFRWTzA?oc=5",
+      "source": "Yahoo Finance",
+      "published_at_utc": "2026-12-10T20:29:30+00:00"
+    },
+    {
+      "title": "Wall St tumbles around 3% as AI fears jolt tech, more rate hikes seen - Reuters",
+      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNWDdDZ2hodmNZQ3dVQmVNajJUalNUekI1anpPUUJhZDg2aENDRUl6dXVZVjAwemhDT0pBVUhiU0JZQ1VTVGdyeTV3bThRbk1ZLVBPMndZM3JTUWtzUllOZWVzb091V3Vwem5sSFN0LU5oSkJFME83TGQwUElITmlWcHgyUE1DSFROZllqd1d5OFJMVnJERmtQczkwWFp5VVVqUjVYVGV3Y29yQQ?oc=5",
+      "source": "Reuters",
+      "published_at_utc": "2026-12-11T00:32:15+00:00"
+    },
+    {
+      "title": "Stocks tank after Fed hikes rates and signals more are on the way - NBC News",
+      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOaGZoLWpabkZKVlU1cmpIN0ZyRlczbG5uQ3lPdjdXNkVpeFZzdGQ3elFudlJEeEVaVmxEQmp2QzhzdlJQY0tNaFdFSjNCY1ZtcTVtTGt4Mk5UZ25vZ0lOVEFNZzdiYmFxeDd3MVR3NmtxTjUzVVhHQVBmTkszWHJCb2JaQXFLS1ptdFdaRV9R?oc=5",
+      "source": "NBC News",
+      "published_at_utc": "2026-12-10T21:14:36+00:00"
+    },
+    {
+      "title": "Stock Market Today: Dow Jones, S&P 500 Futures Fall as Trump's Council Hails ‘Fantastic’ November Inflati - Benzinga",
+      "url": "https://news.google.com/rss/articles/CBMilgJBVV95cUxNRHMxa09neGs3LXdMcGhONEE0amhRd3VFNnVfWGpBOGE3a3lHQkhIcXhpdkFVZUNiM09sNE9qR2JNVWZsS3JSYVVvNmZBeGpTajNrY2EtcnJCdV80UHZiVGY1dC05SkJteTNfajZHNXdJWnZFcUwzN1RKZmZsY21CM1Jya3ZQSzB5VEdNVmwydEJHdVVza3NjeFZLS3JmQXNFWDlybUZGWUMtVEV0MkJ1clh4a0dfdXQybjhrblV4R1pyT09TOEJZOHZrUzBlN2xtUWdRR3NSbnVSOW1UeHBES3pnNElWRkk2SWlDZXlRLWRXMERZeGhIc3hQeWR1YnJCaENNM09reGhqRk01MXkwR01QOGNzdw?oc=5",
+      "source": "Benzinga",
+      "published_at_utc": "2026-12-11T10:15:04+00:00"
+    },
+    {
+      "title": "Nasdaq 100 Plunges as Angst Around CPI, Fed Path Creeps Back - Bloomberg.com",
+      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPUlJQSXFjVnBBS0xOVV82UlpnSV9Hdy1kLTJrS2VLdXV6OHVra2wxTUMzdzJESlozTkxPM1VKVEh5dmxUeXJnVjFpZHZLdEhWNUc1R0FOckFsLURCNlEwNEdPZzFQWFJrWVJZSGF0OTh3Q2JCQk1PSEcxNlp3cTF1ajFKaExZSzY2eHZTQk9MeHl4YzFuUzBYLVROOTZvTVhUbGVDNF9sSlZYNk5ySEJNUUtnWQ?oc=5",
+      "source": "Bloomberg.com",
+      "published_at_utc": "2026-12-10T21:18:42+00:00"
+    },
+    {
       "title": "European Semiconductor Shares Decline as US Interest Rate Outlook and AI Financing Concerns Weigh on Markets - Yahoo Finance UK",
       "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQenFhMzR6M1U1RnF4bWdtSV9pTnJOUkthZ3pDekxwUEY4UFp4dWc2dkV1TGp4eGg1NmVlbHI4YlZPWGJzMzB6RGxtMUZrUWVaZzNyTE1BVEdiZS1UUDU4dDNxby1lNVM0d1R1aXJiZ0hfTEpZODhmNmpyNXlaOXhhaDZBeGZ3VUoyRGR4WTc0N2Z1RDQ?oc=5",
       "source": "Yahoo Finance UK",
@@ -73,36 +103,6 @@
       "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNck9uU2h4ZWVxRkRURm5kekFES0ZkbHRQcTFGbWVma1hVMGtsRF9SUUhxT3J4SDlGRm9IUnNUM2QxRDl0d3B2VWk2UVE2SGVIeXc1NEpuSFhMLWpNek4zcTF5TWNaTnRRMUFTWWJodEMzajdVVGNrODM2Vk9LRmFLRw?oc=5",
       "source": "Nasdaq",
       "published_at_utc": "2026-12-10T01:02:00+00:00"
-    },
-    {
-      "title": "Stock Market Today, Dec. 10: Nvidia Slides on Possible Fines and Export-Control Risks in Late 10-Q - The Globe and Mail",
-      "url": "https://news.google.com/rss/articles/CBMijwJBVV95cUxPeHNaa2dBazFYa3ZfU1Y2YTZPaXNlMkZOLVhWTkpNMWdyUDNad2t5dnA4V2dBSkRmeEVkRW5JOEJnZFFCRjBZdjducWlwWkxXZ045bWNJWEFKbEJNZWdpeGViajUzUi1Ybk8xVXlaZEJONHoxUFA3ZFJFcGFRYlVGQThFUURuRWp6UFZ2ZzYtSF82Sk1TUEQwVEtmRGVIYi1kcWdZYW84VGRfX05FSEhyTTB5VHhlWkMxS3JRZUZvSlVGbUZRbi1NdWczdFdNdDhzY2FVbGRnMzhCb3VmSGxoakc1WllYQzJCdDBsWXFjQnliRnpLemdId0VQWmpaSlpJMldyMklVYjhGeW1SMFlV?oc=5",
-      "source": "The Globe and Mail",
-      "published_at_utc": "2026-12-10T22:15:43+00:00"
-    },
-    {
-      "title": "Midday Need to Know: Broadcom rallies, Nvidia chip prices surge on China black market, & more - Seeking Alpha",
-      "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPYVBOVUVrSGotTWlJNGVudDUweElVUnJpcjNrVUIyRGpSc3I5YjlRR3RDb0NDRVZwYXZ0SzZOS1hEX0NNSy13dm5aRzNoazltcDhYVlQ5cXVsYlg4Q1Y1VS1lbWtSMzVtZk5TWlEyazA2bmNOemtIeWE5c2JiTVZvd0lmV1RHWnRHSWtZMm1MbWlqRnQ3VVp2clI1RDFqVnlzUkphelF5Z0lPbEN0NGlCU3lOODVFb3V2ZDc2TEp3RVk4TnFaODRBWW5R?oc=5",
-      "source": "Seeking Alpha",
-      "published_at_utc": "2026-12-10T16:49:58+00:00"
-    },
-    {
-      "title": "[Closing Market] KOSPI Plunges to 5,000 Level on AI Debt, Fed Fears - Businesskorea",
-      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5ocUZvWUtraUwyRWNIcXhfSHlrd21XTHFoOGJjcDNCNDBVaUtBazRKRGFsYnVYYjNab21lR1dkOHl5X1hnbjM0X1ZCTVNibW5CeElXSHNQYkNEekpfSkRZTzFOZl9ac2VxSGZlQmRTOW91YlRr?oc=5",
-      "source": "Businesskorea",
-      "published_at_utc": "2026-12-11T08:26:33+00:00"
-    },
-    {
-      "title": "South Korea readies its stock market backstop as the Kospi's post-Fed rally fades - investingLive",
-      "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQSGVyNkFRTjRzejNxUkl0Vm10TW5XemRmMmw0N1drRVhGU1lKZnlORDc1MHJfeVpHbDJNdGhfSFFXUEJuYi1Uc0lidEZkMXc1cGlodElMQTBsSk9SYktIdGFGX1loQ1hEaExaNUFWRlRHN0Q0Tl9maGNMVGphZnFDazBQNlRicmpMOGdDdzVzNzlVT1RHTXp2SEs4X211TkxXM0EtUHFNQjFVR2h5VHRMeGEtcnJYSXNNYUpNN3VhNmRKOGFKcFM0?oc=5",
-      "source": "investingLive",
-      "published_at_utc": "2026-12-10T02:51:16+00:00"
-    },
-    {
-      "title": "US stocks drift as the countdown ticks toward the Federal Reserve’s announcement on interest rates - KFOR",
-      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNam5kU2dKeEJwa04yRmVCT0I5N0tfYnhpQjA5TnQ5bTN6cVlCa1g2dzdCS0hCWVdJQTRVVG9vSTMtRG1OM3I4SW45M3oxbUZuLWo2d3Jtek92eU1GSTlhOXVkS0Z0TzBBdHRBZ1ItdF92YU42VTRUOWx3MEM0SElHeEFZQ2lickYtSnp6bXNfSWtfZFRJTWNlSTRXNVluQdIBowFBVV95cUxOZ3hNcUN3V3pVN0ZCYVZiNW1CeU5WcUI3Y3pTck5Zc0pDdkc0RlZCS09BV3F0SjFFZG1xRWVoLVFJUUdBcUdSRzQ0M2xBclBvRWtpYmR5dGllQ0phSTNHa3JhZUpRb0dWY01tdmZ4UEFRNkl3Y2JKOGp6cWpyekUzTnZpbnVyMzVXQjNEbDE0SE9HVDRSejJNUFRWNWdwbUJmNlNn?oc=5",
-      "source": "KFOR",
-      "published_at_utc": "2026-12-09T16:08:15+00:00"
     }
   ],
   "news_snapshot_fresh": true,
