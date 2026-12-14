@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "generated_at_utc": "2026-12-14T09:43:03.007440+00:00",
-  "generated_at_kst": "2026-12-14T18:43:03.007440+09:00",
+  "generated_at_utc": "2026-12-14T09:57:00.265030+00:00",
+  "generated_at_kst": "2026-12-14T18:57:00.265030+09:00",
   "analysis_kind": "rule_based_headline_only_not_ai_not_forecast",
   "method": "48시간 이내 뉴스 제목만 키워드 매칭; 신선도=100-시간*2; 지수 방향 별도 표시",
   "cautions": [
@@ -22,7 +22,7 @@
     },
     {
       "indicator": "원/달러",
-      "change_percent": 0.067,
+      "change_percent": 0.03,
       "reference_direction": "주의"
     }
   ],
@@ -33,8 +33,8 @@
       "source": "kaohoon international",
       "published_at_utc": "2026-12-14T09:33:52+00:00",
       "category": "us_market",
-      "age_hours": 0.2,
-      "freshness_score": 100,
+      "age_hours": 0.4,
+      "freshness_score": 99,
       "headline_tone": "혼재/불명",
       "sectors": []
     },
@@ -44,21 +44,21 @@
       "source": "CW39 Houston",
       "published_at_utc": "2026-12-14T09:30:30+00:00",
       "category": "korea",
-      "age_hours": 0.2,
-      "freshness_score": 100,
+      "age_hours": 0.4,
+      "freshness_score": 99,
       "headline_tone": "긍정 표현",
       "sectors": [
         "반도체/AI"
       ]
     },
     {
-      "title": "World shares mostly gain after AI stocks steady on Wall Street - Ottumwa Courier",
-      "url": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxNVFMtZUFYQ2ZiRll5cWE5UlNLYWZVT2dKVkZkQkI5SEtTSU5abERVcDRDbkpHWHkyUmx6QnFrNkJZN3JLWEY0U1M1MDM1WkVUa1Y1S0pJOVRPLUR6WS1GSjhtNTJiSDV1TzVMZEZqVjV3YlZSVDN3NVRHVF90SmFQQlRDamg5VHZ2cmJCTmhwcEQxS0NPbkJFMUxWdElGdk92MmRjY2dVWUVCbm0ycU5VN0pKMThxVmdjSnlsSGNZUkJfQ3I3aFM4cGR2OVFrVjNScmtCTnVjR2hyZlJ3U0tJdDFQRm1BYmFNZEhEaTVaZ2d1NHNX?oc=5",
-      "source": "Ottumwa Courier",
+      "title": "World shares mostly gain after AI stocks steady on Wall Street - Post Register",
+      "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxNdGYxcjBSQ1Q5UWR5cjM2TkNlanI2RnBjRWRMWEhTOHoxUllNTndyV3BUcjZTV1V0dEZlZFQzT3RoWVhROWctQXM2ZTJ0Tk9xenBHQ2FBbDFnSXVqWk4zcm5IazMzeldxbnVVZlY0T182cW5mRWFpRVE5QnAyT3diRkJuN1NUM05VVWw2V0RyX3BlOE12b1hjcnlfVVdkY3FYQ2NGQVk0dE5QcVptM21XbVZSZ05NYTR4OVJkS2w2V2o2aV9vci1WaUNmOHJUeVJjWjd2V0FDSE45ZGVmQU9MbGFhMkc?oc=5",
+      "source": "Post Register",
       "published_at_utc": "2026-12-14T09:30:30+00:00",
       "category": "korea",
-      "age_hours": 0.2,
-      "freshness_score": 100,
+      "age_hours": 0.4,
+      "freshness_score": 99,
       "headline_tone": "긍정 표현",
       "sectors": [
         "반도체/AI"
@@ -70,8 +70,8 @@
       "source": "News4JAX",
       "published_at_utc": "2026-12-14T09:04:48+00:00",
       "category": "korea",
-      "age_hours": 0.6,
-      "freshness_score": 99,
+      "age_hours": 0.9,
+      "freshness_score": 98,
       "headline_tone": "혼재/불명",
       "sectors": []
     },
@@ -81,20 +81,20 @@
       "source": "The Tech Buzz",
       "published_at_utc": "2026-12-14T07:32:10+00:00",
       "category": "semiconductor",
-      "age_hours": 2.2,
-      "freshness_score": 96,
+      "age_hours": 2.4,
+      "freshness_score": 95,
       "headline_tone": "혼재/불명",
       "sectors": [
         "반도체/AI"
       ]
     },
     {
-      "title": "Asian shares mostly gain after Wall Street halts a global sell-off - ClickOnDetroit | WDIV Local 4",
-      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNMjlMZkNueVZ5VXJTTG9XY1h1NWwtcWpHTE1MNlBscVA4Yk9RZEh0cHMxMnlsZXhhVUpHZkV2VDI1cWszaUU0TWVsYUc2SE1nX09PSWFKRTdHVHo5NjBtWlNCWVF2aUtQdldwS2ZhMHZVZDN1bDJUNFYwOFJkS1ViX0JUYnF3bTRBUUNJRXQ5dUVsdXhsY3F6LV9yRXFob19RcldCMFdjRU10Qzk0anJ0aGZWSGpITFpscFE?oc=5",
-      "source": "ClickOnDetroit | WDIV Local 4",
-      "published_at_utc": "2026-12-14T04:24:13+00:00",
+      "title": "Asian shares mostly gain after Wall Street halts a global sell-off - Post Register",
+      "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxOLW1CQi1qZ0RtR2NCRVlMbkQ0dW95eXFfV3htb1lSQm9nVlktTUVRZl92MnJQSzA4akIzdFJmc2Ntc09GT2dWZ2xNZ3Q4TlhKTjdxUmpNMW0wOU9FVnZ0eWZXcnRqbGI4dFVkajR6c1hqWUFFOFZCS1RQWVBPOEhHOWYtUG5uYUN1NzZ1X19lVzRqR0U0U3V5aEFPb2VBSlhQRjZhX2ZZdVRGcEEtVVJUNU1RNk03MWJTQ1BLc0h6RFp1ZVVZazdYNHUyb2k0Z3pnZjNid0MycVRnOXBoSWxsNDNKWHl5eC1aR2c?oc=5",
+      "source": "Post Register",
+      "published_at_utc": "2026-12-14T04:19:06+00:00",
       "category": "korea",
-      "age_hours": 5.3,
+      "age_hours": 5.6,
       "freshness_score": 89,
       "headline_tone": "혼재/불명",
       "sectors": []
@@ -105,8 +105,8 @@
       "source": "Yahoo Finance",
       "published_at_utc": "2026-12-14T03:10:00+00:00",
       "category": "semiconductor",
-      "age_hours": 6.6,
-      "freshness_score": 87,
+      "age_hours": 6.8,
+      "freshness_score": 86,
       "headline_tone": "혼재/불명",
       "sectors": [
         "반도체/AI"
@@ -118,8 +118,8 @@
       "source": "Yahoo Finance",
       "published_at_utc": "2026-12-14T01:40:00+00:00",
       "category": "us_market",
-      "age_hours": 8.1,
-      "freshness_score": 84,
+      "age_hours": 8.3,
+      "freshness_score": 83,
       "headline_tone": "긍정 표현",
       "sectors": []
     },
@@ -129,8 +129,8 @@
       "source": "Hindustan Times",
       "published_at_utc": "2026-12-13T16:29:21+00:00",
       "category": "us_market",
-      "age_hours": 17.2,
-      "freshness_score": 66,
+      "age_hours": 17.5,
+      "freshness_score": 65,
       "headline_tone": "혼재/불명",
       "sectors": []
     },
@@ -140,8 +140,8 @@
       "source": "The Motley Fool",
       "published_at_utc": "2026-12-13T16:06:02+00:00",
       "category": "us_market",
-      "age_hours": 17.6,
-      "freshness_score": 65,
+      "age_hours": 17.8,
+      "freshness_score": 64,
       "headline_tone": "혼재/불명",
       "sectors": []
     },
@@ -151,8 +151,8 @@
       "source": "The Defiant",
       "published_at_utc": "2026-12-13T10:04:52+00:00",
       "category": "us_market",
-      "age_hours": 23.6,
-      "freshness_score": 53,
+      "age_hours": 23.9,
+      "freshness_score": 52,
       "headline_tone": "혼재/불명",
       "sectors": []
     },
@@ -162,8 +162,8 @@
       "source": "Tekedia",
       "published_at_utc": "2026-12-13T09:31:10+00:00",
       "category": "korea",
-      "age_hours": 24.2,
-      "freshness_score": 52,
+      "age_hours": 24.4,
+      "freshness_score": 51,
       "headline_tone": "부정 표현",
       "sectors": []
     },
@@ -173,8 +173,8 @@
       "source": "Nasdaq",
       "published_at_utc": "2026-12-12T21:35:00+00:00",
       "category": "semiconductor",
-      "age_hours": 36.1,
-      "freshness_score": 28,
+      "age_hours": 36.4,
+      "freshness_score": 27,
       "headline_tone": "혼재/불명",
       "sectors": [
         "반도체/AI"
@@ -186,7 +186,7 @@
       "source": "The Motley Fool",
       "published_at_utc": "2026-12-12T21:15:46+00:00",
       "category": "semiconductor",
-      "age_hours": 36.5,
+      "age_hours": 36.7,
       "freshness_score": 27,
       "headline_tone": "혼재/불명",
       "sectors": [
@@ -199,8 +199,8 @@
       "source": "Nasdaq",
       "published_at_utc": "2026-12-12T18:59:00+00:00",
       "category": "semiconductor",
-      "age_hours": 38.7,
-      "freshness_score": 23,
+      "age_hours": 39.0,
+      "freshness_score": 22,
       "headline_tone": "혼재/불명",
       "sectors": [
         "반도체/AI"
