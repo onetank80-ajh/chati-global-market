@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "generated_at_utc": "2026-12-14T09:43:01.550436+00:00",
-  "generated_at_kst": "2026-12-14T18:43:01.550436+09:00",
+  "generated_at_utc": "2026-12-14T09:55:44.783378+00:00",
+  "generated_at_kst": "2026-12-14T18:55:44.783378+09:00",
   "source": "Google News public RSS (headlines/links; not verified article contents)",
   "news_kind": "headline_links_not_ai_analysis",
   "items": [
@@ -84,6 +84,13 @@
     },
     {
       "category": "korea",
+      "title": "World shares mostly gain after AI stocks steady on Wall Street - Post Register",
+      "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxNdGYxcjBSQ1Q5UWR5cjM2TkNlanI2RnBjRWRMWEhTOHoxUllNTndyV3BUcjZTV1V0dEZlZFQzT3RoWVhROWctQXM2ZTJ0Tk9xenBHQ2FBbDFnSXVqWk4zcm5IazMzeldxbnVVZlY0T182cW5mRWFpRVE5QnAyT3diRkJuN1NUM05VVWw2V0RyX3BlOE12b1hjcnlfVVdkY3FYQ2NGQVk0dE5QcVptM21XbVZSZ05NYTR4OVJkS2w2V2o2aV9vci1WaUNmOHJUeVJjWjd2V0FDSE45ZGVmQU9MbGFhMkc?oc=5",
+      "source": "Post Register",
+      "published_at_utc": "2026-12-14T09:30:30+00:00"
+    },
+    {
+      "category": "korea",
       "title": "World shares mostly gain after AI stocks steady on Wall Street - CW39 Houston",
       "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNbGF1d3REb1FvaXRreVlFRE5rUUt2NnBwc2tEUWEwOE02dlVmV2lucU5DZFhPTUdlemxNNjZFRmxjVzVyRlhxV1V2OE5Dc3hCemtPNVNkT3dydlNMTHk4VkNzQWJxdmJZY2NYZ1ltWmJtVGYzTVZRSEpCMUhRUk5BVEZNQVFvMjlhb0pyNE5IMV9vcXNnQURnTFB6Y2N0SUNZOEtYeERQblJnVzZYUnRQeVJXc9IBuAFBVV95cUxQNDNsbkZWaXlOaE5SQTdIeVdzUU1XcTAyVG5mYzRBVlRpcmNqN1lsRUxxc2VGdlVwRmxxNVEtM3Ewa0tiYW9qNjl6Ti1UZFpKbENBZzhHcUhkc2FfMnJlN3MtR1NtR0xiYm5vSThMbGREOGk5SFRjRFR0VFBmYW5SVWFDS3hPWUpBd1dQV2EyZE83Zkc5akpLa2VhTFcyY3U3djA0UXpYTXdNckVpUGo3N183RzBvX1po?oc=5",
       "source": "CW39 Houston",
@@ -91,24 +98,17 @@
     },
     {
       "category": "korea",
+      "title": "Asian shares mostly gain after Wall Street halts a global sell-off - Post Register",
+      "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxOLW1CQi1qZ0RtR2NCRVlMbkQ0dW95eXFfV3htb1lSQm9nVlktTUVRZl92MnJQSzA4akIzdFJmc2Ntc09GT2dWZ2xNZ3Q4TlhKTjdxUmpNMW0wOU9FVnZ0eWZXcnRqbGI4dFVkajR6c1hqWUFFOFZCS1RQWVBPOEhHOWYtUG5uYUN1NzZ1X19lVzRqR0U0U3V5aEFPb2VBSlhQRjZhX2ZZdVRGcEEtVVJUNU1RNk03MWJTQ1BLc0h6RFp1ZVVZazdYNHUyb2k0Z3pnZjNid0MycVRnOXBoSWxsNDNKWHl5eC1aR2c?oc=5",
+      "source": "Post Register",
+      "published_at_utc": "2026-12-14T04:19:06+00:00"
+    },
+    {
+      "category": "korea",
       "title": "Why South Korea’s KOSPI Market Experienced a Sudden 4.5% Plunge - Tekedia",
       "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNeHdMTy1IVFNyQTNMZmxjRWpUVXl5T3I1NGwtLVgtcmJCdGpPcTh2ZlR3a21odnl4bGRqSmx5SEgwaGZXbmxZblg2QnFCRHEtY3dHaUJiekpNY3pEYkhtMXhZQjJ1eklSOWNROVRzdmRiTmF3Nkl6Z1Z6cEN5cE5yZDdRVUUtQ3lJYUxrNWJoUQ?oc=5",
       "source": "Tekedia",
       "published_at_utc": "2026-12-13T09:31:10+00:00"
-    },
-    {
-      "category": "korea",
-      "title": "Asian shares mostly gain after Wall Street halts a global sell-off - ClickOnDetroit | WDIV Local 4",
-      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNMjlMZkNueVZ5VXJTTG9XY1h1NWwtcWpHTE1MNlBscVA4Yk9RZEh0cHMxMnlsZXhhVUpHZkV2VDI1cWszaUU0TWVsYUc2SE1nX09PSWFKRTdHVHo5NjBtWlNCWVF2aUtQdldwS2ZhMHZVZDN1bDJUNFYwOFJkS1ViX0JUYnF3bTRBUUNJRXQ5dUVsdXhsY3F6LV9yRXFob19RcldCMFdjRU10Qzk0anJ0aGZWSGpITFpscFE?oc=5",
-      "source": "ClickOnDetroit | WDIV Local 4",
-      "published_at_utc": "2026-12-14T04:24:13+00:00"
-    },
-    {
-      "category": "korea",
-      "title": "World shares mostly gain after AI stocks steady on Wall Street - Ottumwa Courier",
-      "url": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxNVFMtZUFYQ2ZiRll5cWE5UlNLYWZVT2dKVkZkQkI5SEtTSU5abERVcDRDbkpHWHkyUmx6QnFrNkJZN3JLWEY0U1M1MDM1WkVUa1Y1S0pJOVRPLUR6WS1GSjhtNTJiSDV1TzVMZEZqVjV3YlZSVDN3NVRHVF90SmFQQlRDamg5VHZ2cmJCTmhwcEQxS0NPbkJFMUxWdElGdk92MmRjY2dVWUVCbm0ycU5VN0pKMThxVmdjSnlsSGNZUkJfQ3I3aFM4cGR2OVFrVjNScmtCTnVjR2hyZlJ3U0tJdDFQRm1BYmFNZEhEaTVaZ2d1NHNX?oc=5",
-      "source": "Ottumwa Courier",
-      "published_at_utc": "2026-12-14T09:30:30+00:00"
     }
   ],
   "warnings": []
