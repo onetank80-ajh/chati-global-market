@@ -1,11 +1,11 @@
 {
   "schema_version": 1,
-  "generated_at_utc": "2026-12-14T09:42:58.415056+00:00",
+  "generated_at_utc": "2026-12-14T09:56:55.180832+00:00",
   "analysis_kind": "rule_based_headlines_only_no_translation_no_ai_no_prediction",
   "headline_count_before": 15,
-  "headline_count_after": 11,
+  "headline_count_after": 12,
   "news_snapshot_fresh": true,
-  "market_snapshot_at": "2026-12-14T18:42:58.334309+09:00",
+  "market_snapshot_at": "2026-12-14T18:56:55.065235+09:00",
   "market_signals": {
     "sp500": {
       "change_percent": 0.278,
@@ -18,7 +18,7 @@
       "status": "ok"
     },
     "usdkrw": {
-      "change_percent": 0.067,
+      "change_percent": 0.03,
       "market_date": "2026-12-14",
       "status": "ok"
     },
@@ -53,24 +53,11 @@
   ],
   "top_headlines": [
     {
-      "title": "US markets focus on PPI data, Micron and Oracle earnings amid rate hike expectations - China Labour Bulletin",
-      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNZ2pRYmdYcFd4UDdXUkpMWDRHQzRvbzV4a3ZhYWtaVEc0MTNULW1yemN4VW5aTGxBTzVWbndBMnFHbzFmb3lpaDdiVGczZmNwZTRyMGNIM19POVNLV2xiOVR4Y2pFeU5IdnZ1WkdVWmltOUprYTN4MUxieWhtdHMzSlIySEJhYjBIb3gwZ2pxTmNvWlp2OFBJRjlrd3B3Ym8?oc=5",
-      "source": "China Labour Bulletin",
-      "published_at_utc": "2026-12-13T22:15:44+00:00",
-      "age_hours": 11.5,
-      "relevance_score": 47,
-      "tags": [
-        "거시경제"
-      ],
-      "category": "us_market",
-      "needs_verification": true
-    },
-    {
       "title": "Why South Korea’s KOSPI Market Experienced a Sudden 4.5% Plunge - Tekedia",
       "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNeHdMTy1IVFNyQTNMZmxjRWpUVXl5T3I1NGwtLVgtcmJCdGpPcTh2ZlR3a21odnl4bGRqSmx5SEgwaGZXbmxZblg2QnFCRHEtY3dHaUJiekpNY3pEYkhtMXhZQjJ1eklSOWNROVRzdmRiTmF3Nkl6Z1Z6cEN5cE5yZDdRVUUtQ3lJYUxrNWJoUQ?oc=5",
       "source": "Tekedia",
       "published_at_utc": "2026-12-13T09:31:10+00:00",
-      "age_hours": 24.2,
+      "age_hours": 24.4,
       "relevance_score": 47,
       "tags": [
         "한국시장 직접언급"
@@ -83,7 +70,7 @@
       "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPcmU0RjVnUGtOai1OZTJYNU5hTkJTT1lZTnNhRWdJeGhmQWNES2NnTWhCVTFadHRrVmh0aUQ0TUZab1AwckhUWDd5cUZORy1vOGE4eVhYejF3YS1vbHhYamYwM1prRUJQMXVLcU5fd0tTUnI1YVBqWjhyQmlLRnA4WU9scUN0Z3RkRnRRam1BYmhrTzkw?oc=5",
       "source": "The Tech Buzz",
       "published_at_utc": "2026-12-14T07:32:10+00:00",
-      "age_hours": 2.2,
+      "age_hours": 2.4,
       "relevance_score": 45,
       "tags": [
         "반도체/AI"
@@ -96,7 +83,7 @@
       "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPVXRQRWE2SlhkNjJvMFlsWjZQZEoxVENsM0Fsb3ZGVHJLUUtSM1VOVFlubUdrVFk4VE4wQ2w0cXlyMEpqQWUxSlBxeldPcm1CMGlpdkgwSEdQVm1oNmlycllYTHRobjg5SmE2VllxS0cwSE5yM3paNmhnUXh2LXNabmRXQWRBOWRBTE9nY1VBa2R5ZzFZNU41OWpaU3diV3hGeE9fcWtCSXI?oc=5",
       "source": "Yahoo Finance",
       "published_at_utc": "2026-12-14T03:10:00+00:00",
-      "age_hours": 6.5,
+      "age_hours": 6.8,
       "relevance_score": 43,
       "tags": [
         "반도체/AI"
@@ -109,7 +96,7 @@
       "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQdTg5ajlKWENZWDVqbVBWemlONGZ3QVQ4di1sa3AxWVFJaTZIbEtSY1QtYTRaakc3R2dVMGVYVEFQOHNVOTNtRVBvRTJmeERlbC1uRUM4WUgxVDdrYk10UUstcURzSmRJemJPSTJZU1ZSdDhFMFNSeG8zS3NoSXhIb2dJdUVhTWNTUFNvdXd5YzBFNlB6aTNWVzNJakphaTI1MjJFcjNVQUpEb2ZtRmlQTlc0bXZwX2VTUFRv?oc=5",
       "source": "Nasdaq",
       "published_at_utc": "2026-12-12T21:35:00+00:00",
-      "age_hours": 36.1,
+      "age_hours": 36.4,
       "relevance_score": 33,
       "tags": [
         "반도체/AI"
@@ -122,7 +109,7 @@
       "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOTWpibXQ0bWlYQ3ZIWjhhNG81Y3g4eC1aWnU3NmFqOUJSN2dnaVg1MjZ1Vzh0Y2JVSWJaRFpwemdRWXd5RXV4dEZEZUtRUURHQWgyVktLMjZadFQtUkJxUGpHcmZzZlV0QmxOQ0pvSExnOWZWYTU0YlYweGxkTFNNRU9GTXRxWkp0TVFDd1hES2N3aFViODAybkZ3?oc=5",
       "source": "Nasdaq",
       "published_at_utc": "2026-12-12T18:59:00+00:00",
-      "age_hours": 38.7,
+      "age_hours": 39.0,
       "relevance_score": 33,
       "tags": [
         "반도체/AI"
@@ -131,11 +118,22 @@
       "needs_verification": true
     },
     {
+      "title": "US Futures Rise as Wall Street Looks to Recover From AI-Led Selloff - kaohoon international",
+      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE8zcWp5MTNVbGx3MkNlVmRzVG5WZkdnLU9XVjRuNVI4Yjh3QzFTZmRJd0tuOWFKZW5xVXB3cDR0azBEdXBzOG9Jb1dzc1FhYThHMlJjTDFVclhZS2tsenhDUg?oc=5",
+      "source": "kaohoon international",
+      "published_at_utc": "2026-12-14T09:33:52+00:00",
+      "age_hours": 0.4,
+      "relevance_score": 30,
+      "tags": [],
+      "category": "us_market",
+      "needs_verification": true
+    },
+    {
       "title": "U.S. stock futures rise as Wall St nurses weekly losses on AI, rate jitters - Yahoo Finance",
       "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNMEV1dEZNclZtbnpRemVNNlJlZDBpWTZsa3pCWlhVckpSVWJnTU1TM0d6VXA2U3FPaTZLTG5GNkl4c1pBQXdkLW5wbUlTMFdSaE4zVDdhak5YMVRMV29ac2QybmV6VW9zVHdBZVR4bks1VkgyUTRSbTEyYldwYTRMZjFEOUZha3pPYnpybzY1NkVYQmdo?oc=5",
       "source": "Yahoo Finance",
       "published_at_utc": "2026-12-14T01:40:00+00:00",
-      "age_hours": 8.0,
+      "age_hours": 8.3,
       "relevance_score": 28,
       "tags": [],
       "category": "us_market",
@@ -146,7 +144,7 @@
       "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxQYm9taU4yUFNlOVk2TmFodUxwOEN3QlRnVEdISHAxM3dRTlBrVUVkSVVNc2cxaTBzOGF1VDRrZ2tWd0VMVGtTZG9XTkFPNVRKenNlQ1RjSGRNOTV3a0docWl0aEczRHU4Wjdua3NLNzFsOXY4VE1MVTlBZzFGdDJlNU81SG9kZ2NScV8xbU1jWklnUlZqZ1h5aXdQREhwM2xrdEZIVEdzdmpmQXVJVHpwcVd3OVlCWGxwNjAxUEx4TkZ3RngyOGlTNXBnMm5QbHIzVjA1bGtRUU0wYm54Tk9laERob9IB6AFBVV95cUxOcDVYVm5WUlJtMVlqOFY1b0xSbWR2anlCZDh2b2NfOUFPRklVbjN2ZnZ1TXliUk1tb1NvbFNXUldfY0FtRWpYS2YzTEJOLTFSRGlxSWUtZWVoTDFCTFpkWnFnQm5QRHZ4bjZ0cXJGWUNXcUtmSFc1YTBrQzZCNnhhY2lwMlg3Wm1KdTE3cEhvZ2JrLVlrYnNTOWpjY2RZVVotRXVrUXVMbktXMS03Y1RCbGdPQzd0dzBUVEhrSW9ITGg3eVFfZTV3UGNBZGFHUWZvenZPeHlJNjdNSk9rODZTQllWYTk1R09N?oc=5",
       "source": "Hindustan Times",
       "published_at_utc": "2026-12-13T16:29:21+00:00",
-      "age_hours": 17.2,
+      "age_hours": 17.5,
       "relevance_score": 25,
       "tags": [],
       "category": "us_market",
@@ -157,7 +155,7 @@
       "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxORXhjLVA5aVQ4UkdWLUtHRFJYbkVvUXlSMmkzT09waHVIbHlrTnBmcVFSdXpEVktpcnI1QVRqYThMYkFyODdHZU14OW9ENGx3THJ3QUxBampmZ2Y5Nl95X3M4ZEwxLXEyc19yOHd3OWlUdFlrbUFucEtVMlVLNW1jT0JFZTVIdXRBY0JSSnR0UWFpQ3RES09yUVdabnB2bEFER2xkOWM0NFFDaWxxTXBHcTRYMERLUlhYLTVnV2xkRHNzaHZiaktmYm9EX3BCQThuMzA2bk84RU9hVkx1?oc=5",
       "source": "The Motley Fool",
       "published_at_utc": "2026-12-13T16:06:02+00:00",
-      "age_hours": 17.6,
+      "age_hours": 17.8,
       "relevance_score": 25,
       "tags": [],
       "category": "us_market",
@@ -168,10 +166,21 @@
       "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPdXRzVjg5TTF4Y25BYUJ2MG9XWmVEMllWRkxnaDJZVlBFRldHOFpBMldSbDdoNkhQQ2tNY19wazBOOWRoUWdMUHFMNEd4VU43aWVZQThwcHAtd0FtdGNKb3ZYNDlveDlsdjRPZGdPQi1XZ0dkMzN6VkRXV1lUSUlVQllHUnlFalJWTUZPYWQ1aw?oc=5",
       "source": "The Defiant",
       "published_at_utc": "2026-12-13T10:04:52+00:00",
-      "age_hours": 23.6,
+      "age_hours": 23.9,
       "relevance_score": 23,
       "tags": [],
       "category": "us_market",
+      "needs_verification": true
+    },
+    {
+      "title": "World shares mostly gain after AI stocks steady on Wall Street - Post Register",
+      "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxNdGYxcjBSQ1Q5UWR5cjM2TkNlanI2RnBjRWRMWEhTOHoxUllNTndyV3BUcjZTV1V0dEZlZFQzT3RoWVhROWctQXM2ZTJ0Tk9xenBHQ2FBbDFnSXVqWk4zcm5IazMzeldxbnVVZlY0T182cW5mRWFpRVE5QnAyT3diRkJuN1NUM05VVWw2V0RyX3BlOE12b1hjcnlfVVdkY3FYQ2NGQVk0dE5QcVptM21XbVZSZ05NYTR4OVJkS2w2V2o2aV9vci1WaUNmOHJUeVJjWjd2V0FDSE45ZGVmQU9MbGFhMkc?oc=5",
+      "source": "Post Register",
+      "published_at_utc": "2026-12-14T09:30:30+00:00",
+      "age_hours": 0.4,
+      "relevance_score": 20,
+      "tags": [],
+      "category": "korea",
       "needs_verification": true
     },
     {
@@ -179,7 +188,7 @@
       "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNaVhSdThPN1Z1NkRnQVlYR2F0V3dNUU5lNEVqdjhzc3NRZ1VHRVQ2bzRrc0FINVdrNUJ2LWJnNi1pb19pMmstbkJFZXFwYU9ieTV4ZzZxNFlPSmQyemg4ekNsYXdaY3JweDl3cmZEVFlwLUh1blIzNk1pLVNPbnJrY2g3TFltbWdWd0t1MmJyeTNXaW90dnRSVlhvZzlud0JFV3l6NU9xRHk1dEZKNmRwV2Jn?oc=5",
       "source": "News4JAX",
       "published_at_utc": "2026-12-14T09:04:48+00:00",
-      "age_hours": 0.6,
+      "age_hours": 0.9,
       "relevance_score": 20,
       "tags": [],
       "category": "korea",

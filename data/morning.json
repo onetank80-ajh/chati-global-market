@@ -1,14 +1,14 @@
 {
   "schema_version": 1,
-  "generated_at_kst": "2026-12-14T18:42:58.441380+09:00",
+  "generated_at_kst": "2026-12-14T18:56:55.223058+09:00",
   "analysis_kind": "rule_based_not_ai",
-  "market_snapshot_at": "2026-12-14T18:42:58.334309+09:00",
-  "news_snapshot_at": "2026-12-14T18:37:52.158966+09:00",
+  "market_snapshot_at": "2026-12-14T18:56:55.065235+09:00",
+  "news_snapshot_at": "2026-12-14T18:55:44.783378+09:00",
   "market_snapshot_age_hours": 0.0,
   "market_snapshot_fresh": true,
   "scheduled_briefing_at_kst": "2026-12-14T06:30:00+09:00",
-  "briefing_delay_minutes": 733.0,
-  "briefing_deadline_delay_minutes": 673.0,
+  "briefing_delay_minutes": 746.9,
+  "briefing_deadline_delay_minutes": 686.9,
   "briefing_late_over_10min": true,
   "briefing_deadline_at_kst": "2026-12-14T07:30:00+09:00",
   "briefing_missed_0730_deadline": true,
@@ -27,7 +27,7 @@
     },
     {
       "name": "원/달러",
-      "change_percent": 0.067,
+      "change_percent": 0.03,
       "market_date": "2026-12-14",
       "meaning": "원화 약세 방향"
     }
@@ -63,6 +63,12 @@
       "published_at_utc": "2026-12-14T01:40:00+00:00"
     },
     {
+      "title": "US Futures Rise as Wall Street Looks to Recover From AI-Led Selloff - kaohoon international",
+      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE8zcWp5MTNVbGx3MkNlVmRzVG5WZkdnLU9XVjRuNVI4Yjh3QzFTZmRJd0tuOWFKZW5xVXB3cDR0azBEdXBzOG9Jb1dzc1FhYThHMlJjTDFVclhZS2tsenhDUg?oc=5",
+      "source": "kaohoon international",
+      "published_at_utc": "2026-12-14T09:33:52+00:00"
+    },
+    {
       "title": "S&P 500, Nasdaq-100 Down Over 2.5% at 1:15 p.m. ET - The Defiant",
       "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPdXRzVjg5TTF4Y25BYUJ2MG9XWmVEMllWRkxnaDJZVlBFRldHOFpBMldSbDdoNkhQQ2tNY19wazBOOWRoUWdMUHFMNEd4VU43aWVZQThwcHAtd0FtdGNKb3ZYNDlveDlsdjRPZGdPQi1XZ0dkMzN6VkRXV1lUSUlVQllHUnlFalJWTUZPYWQ1aw?oc=5",
       "source": "The Defiant",
@@ -79,12 +85,6 @@
       "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxORXhjLVA5aVQ4UkdWLUtHRFJYbkVvUXlSMmkzT09waHVIbHlrTnBmcVFSdXpEVktpcnI1QVRqYThMYkFyODdHZU14OW9ENGx3THJ3QUxBampmZ2Y5Nl95X3M4ZEwxLXEyc19yOHd3OWlUdFlrbUFucEtVMlVLNW1jT0JFZTVIdXRBY0JSSnR0UWFpQ3RES09yUVdabnB2bEFER2xkOWM0NFFDaWxxTXBHcTRYMERLUlhYLTVnV2xkRHNzaHZiaktmYm9EX3BCQThuMzA2bk84RU9hVkx1?oc=5",
       "source": "The Motley Fool",
       "published_at_utc": "2026-12-13T16:06:02+00:00"
-    },
-    {
-      "title": "US markets focus on PPI data, Micron and Oracle earnings amid rate hike expectations - China Labour Bulletin",
-      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNZ2pRYmdYcFd4UDdXUkpMWDRHQzRvbzV4a3ZhYWtaVEc0MTNULW1yemN4VW5aTGxBTzVWbndBMnFHbzFmb3lpaDdiVGczZmNwZTRyMGNIM19POVNLV2xiOVR4Y2pFeU5IdnZ1WkdVWmltOUprYTN4MUxieWhtdHMzSlIySEJhYjBIb3gwZ2pxTmNvWlp2OFBJRjlrd3B3Ym8?oc=5",
-      "source": "China Labour Bulletin",
-      "published_at_utc": "2026-12-13T22:15:44+00:00"
     },
     {
       "title": "Nvidia Stock Watchlist for AI Infrastructure Beyond the Sell Off - Yahoo Finance",
