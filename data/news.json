@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "generated_at_utc": "2026-12-14T09:37:52.158966+00:00",
-  "generated_at_kst": "2026-12-14T18:37:52.158966+09:00",
+  "generated_at_utc": "2026-12-14T09:43:01.550436+00:00",
+  "generated_at_kst": "2026-12-14T18:43:01.550436+09:00",
   "source": "Google News public RSS (headlines/links; not verified article contents)",
   "news_kind": "headline_links_not_ai_analysis",
   "items": [
@@ -11,6 +11,13 @@
       "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNMEV1dEZNclZtbnpRemVNNlJlZDBpWTZsa3pCWlhVckpSVWJnTU1TM0d6VXA2U3FPaTZLTG5GNkl4c1pBQXdkLW5wbUlTMFdSaE4zVDdhak5YMVRMV29ac2QybmV6VW9zVHdBZVR4bks1VkgyUTRSbTEyYldwYTRMZjFEOUZha3pPYnpybzY1NkVYQmdo?oc=5",
       "source": "Yahoo Finance",
       "published_at_utc": "2026-12-14T01:40:00+00:00"
+    },
+    {
+      "category": "us_market",
+      "title": "US Futures Rise as Wall Street Looks to Recover From AI-Led Selloff - kaohoon international",
+      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE8zcWp5MTNVbGx3MkNlVmRzVG5WZkdnLU9XVjRuNVI4Yjh3QzFTZmRJd0tuOWFKZW5xVXB3cDR0azBEdXBzOG9Jb1dzc1FhYThHMlJjTDFVclhZS2tsenhDUg?oc=5",
+      "source": "kaohoon international",
+      "published_at_utc": "2026-12-14T09:33:52+00:00"
     },
     {
       "category": "us_market",
@@ -32,13 +39,6 @@
       "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxORXhjLVA5aVQ4UkdWLUtHRFJYbkVvUXlSMmkzT09waHVIbHlrTnBmcVFSdXpEVktpcnI1QVRqYThMYkFyODdHZU14OW9ENGx3THJ3QUxBampmZ2Y5Nl95X3M4ZEwxLXEyc19yOHd3OWlUdFlrbUFucEtVMlVLNW1jT0JFZTVIdXRBY0JSSnR0UWFpQ3RES09yUVdabnB2bEFER2xkOWM0NFFDaWxxTXBHcTRYMERLUlhYLTVnV2xkRHNzaHZiaktmYm9EX3BCQThuMzA2bk84RU9hVkx1?oc=5",
       "source": "The Motley Fool",
       "published_at_utc": "2026-12-13T16:06:02+00:00"
-    },
-    {
-      "category": "us_market",
-      "title": "US markets focus on PPI data, Micron and Oracle earnings amid rate hike expectations - China Labour Bulletin",
-      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNZ2pRYmdYcFd4UDdXUkpMWDRHQzRvbzV4a3ZhYWtaVEc0MTNULW1yemN4VW5aTGxBTzVWbndBMnFHbzFmb3lpaDdiVGczZmNwZTRyMGNIM19POVNLV2xiOVR4Y2pFeU5IdnZ1WkdVWmltOUprYTN4MUxieWhtdHMzSlIySEJhYjBIb3gwZ2pxTmNvWlp2OFBJRjlrd3B3Ym8?oc=5",
-      "source": "China Labour Bulletin",
-      "published_at_utc": "2026-12-13T22:15:44+00:00"
     },
     {
       "category": "semiconductor",
@@ -84,10 +84,10 @@
     },
     {
       "category": "korea",
-      "title": "Asian shares mostly gain after Wall Street halts a global sell-off - Post Register",
-      "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxOLW1CQi1qZ0RtR2NCRVlMbkQ0dW95eXFfV3htb1lSQm9nVlktTUVRZl92MnJQSzA4akIzdFJmc2Ntc09GT2dWZ2xNZ3Q4TlhKTjdxUmpNMW0wOU9FVnZ0eWZXcnRqbGI4dFVkajR6c1hqWUFFOFZCS1RQWVBPOEhHOWYtUG5uYUN1NzZ1X19lVzRqR0U0U3V5aEFPb2VBSlhQRjZhX2ZZdVRGcEEtVVJUNU1RNk03MWJTQ1BLc0h6RFp1ZVVZazdYNHUyb2k0Z3pnZjNid0MycVRnOXBoSWxsNDNKWHl5eC1aR2c?oc=5",
-      "source": "Post Register",
-      "published_at_utc": "2026-12-14T04:19:06+00:00"
+      "title": "World shares mostly gain after AI stocks steady on Wall Street - CW39 Houston",
+      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNbGF1d3REb1FvaXRreVlFRE5rUUt2NnBwc2tEUWEwOE02dlVmV2lucU5DZFhPTUdlemxNNjZFRmxjVzVyRlhxV1V2OE5Dc3hCemtPNVNkT3dydlNMTHk4VkNzQWJxdmJZY2NYZ1ltWmJtVGYzTVZRSEpCMUhRUk5BVEZNQVFvMjlhb0pyNE5IMV9vcXNnQURnTFB6Y2N0SUNZOEtYeERQblJnVzZYUnRQeVJXc9IBuAFBVV95cUxQNDNsbkZWaXlOaE5SQTdIeVdzUU1XcTAyVG5mYzRBVlRpcmNqN1lsRUxxc2VGdlVwRmxxNVEtM3Ewa0tiYW9qNjl6Ti1UZFpKbENBZzhHcUhkc2FfMnJlN3MtR1NtR0xiYm5vSThMbGREOGk5SFRjRFR0VFBmYW5SVWFDS3hPWUpBd1dQV2EyZE83Zkc5akpLa2VhTFcyY3U3djA0UXpYTXdNckVpUGo3N183RzBvX1po?oc=5",
+      "source": "CW39 Houston",
+      "published_at_utc": "2026-12-14T09:30:30+00:00"
     },
     {
       "category": "korea",
@@ -98,17 +98,17 @@
     },
     {
       "category": "korea",
-      "title": "Asian shares mostly gain after Wall Street halts a global sell-off - WNCT",
-      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNX2lrNjVyWWpacnV3akotVFcwaU15UGx4OGxUbFVpc2xkUVpldkZMR1FCZUp1bXZZSWo3OFBoVUtpclU2VVUzYkFWUm96bWdEdHVsM015S1pWX0ZEdWJQd2JsNW5WTkdHUndXM3FyTTFPLURLNFpBVU5Zai04TDhLQXpubEU3ak80ZTM3SHd4bHlMUFBSUG1Cb3JCWm10MVhRZ2hMaWlTR2NvaWlyNkhEanR6RU5sSW9f0gG-AUFVX3lxTE40cno5X05QUFFDdUVJUWJ5dzROdHctSXhTUjMwbEVnREl0UEhtRkl4UnBSZ2Z6empWVUNpcUtaYS1FaEdaNERENHNxVXo5bHk3SXdZekdZMGdqZDI0d0RzUmdzLWRPZk5YRFBRcVNmam1mb1ctcnMxR0VMRU02VW01QVBJbFkzNkZMVUY3RlVlelBOZnNvamdlTXVPMl9aS0p1N0pULVljbWpJMlhBMlp5aFF1TkQ4a2U5cEt5VHc?oc=5",
-      "source": "WNCT",
-      "published_at_utc": "2026-12-14T09:30:30+00:00"
+      "title": "Asian shares mostly gain after Wall Street halts a global sell-off - ClickOnDetroit | WDIV Local 4",
+      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNMjlMZkNueVZ5VXJTTG9XY1h1NWwtcWpHTE1MNlBscVA4Yk9RZEh0cHMxMnlsZXhhVUpHZkV2VDI1cWszaUU0TWVsYUc2SE1nX09PSWFKRTdHVHo5NjBtWlNCWVF2aUtQdldwS2ZhMHZVZDN1bDJUNFYwOFJkS1ViX0JUYnF3bTRBUUNJRXQ5dUVsdXhsY3F6LV9yRXFob19RcldCMFdjRU10Qzk0anJ0aGZWSGpITFpscFE?oc=5",
+      "source": "ClickOnDetroit | WDIV Local 4",
+      "published_at_utc": "2026-12-14T04:24:13+00:00"
     },
     {
       "category": "korea",
-      "title": "Asian shares mostly gain after Wall Street halts a global sell-off - Alton Telegraph",
-      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNSU1LWUFkeG0wY052aHZ1bHl0ZEJxNzI5UUsxdWRyT3JUQ2lLalY3Q1hYU1Izdm1BUkFBaURrRm1KWHgyU0szdVJqWlVVNGFCbnBoRHNFbmREOXdIUkV0WnFRMjZhenIxTWM5XzNNMmg1dDNHTFlIZzgxR3JCelpEa1lUUHV2M0I2RHIzWWdEQVdOVTlnbW1RTGVMSS1nZndlakNDMDR0YlNFaUEtS0E?oc=5",
-      "source": "Alton Telegraph",
-      "published_at_utc": "2026-12-14T04:25:08+00:00"
+      "title": "World shares mostly gain after AI stocks steady on Wall Street - Ottumwa Courier",
+      "url": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxNVFMtZUFYQ2ZiRll5cWE5UlNLYWZVT2dKVkZkQkI5SEtTSU5abERVcDRDbkpHWHkyUmx6QnFrNkJZN3JLWEY0U1M1MDM1WkVUa1Y1S0pJOVRPLUR6WS1GSjhtNTJiSDV1TzVMZEZqVjV3YlZSVDN3NVRHVF90SmFQQlRDamg5VHZ2cmJCTmhwcEQxS0NPbkJFMUxWdElGdk92MmRjY2dVWUVCbm0ycU5VN0pKMThxVmdjSnlsSGNZUkJfQ3I3aFM4cGR2OVFrVjNScmtCTnVjR2hyZlJ3U0tJdDFQRm1BYmFNZEhEaTVaZ2d1NHNX?oc=5",
+      "source": "Ottumwa Courier",
+      "published_at_utc": "2026-12-14T09:30:30+00:00"
     }
   ],
   "warnings": []
