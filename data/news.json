@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "generated_at_utc": "2026-12-15T15:35:14.829690+00:00",
-  "generated_at_kst": "2026-12-16T00:35:14.829690+09:00",
+  "generated_at_utc": "2026-12-15T15:47:09.374673+00:00",
+  "generated_at_kst": "2026-12-16T00:47:09.374673+09:00",
   "source": "Google News public RSS (headlines/links; not verified article contents)",
   "news_kind": "headline_links_not_ai_analysis",
   "items": [
@@ -14,17 +14,10 @@
     },
     {
       "category": "us_market",
-      "title": "U.S. Stocks Up Ahead of Fed Decision - WSJ",
-      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNMEczUERLZ1NUMlh5QXl6aFBkX1kteWRsaDVBc3N0QllIcENvRzFGc0VTMlhrU2taYUtvd1lzYlZZWG9nZXRZV2J0ZFBwa0tIbnFyS251MTJOeUZtQldzMmlCbnR0WUZKS3AtVkdEUnZUb1pCa2tfUjR4RmZfV0hMcVVtbWtHdw?oc=5",
-      "source": "WSJ",
-      "published_at_utc": "2026-12-14T20:01:28+00:00"
-    },
-    {
-      "category": "us_market",
-      "title": "Why is the US stock market rising today? Dow Jones, S&P 500 and Nasdaq all in green as Oracle jumps 7% while Nvidia and Intel stocks fall after Monday's selloff - The Economic Times",
-      "url": "https://news.google.com/rss/articles/CBMivwJBVV95cUxOTVZTY3g5bTBiR2dEQ2NfUkRwX2JER1VOeEt5R1Baa3FHOW5JYkxxaXJHdTl2bFJWSzZYM1FDSnJfdjFBcjhmdmVaMk9vLW5jU0VWS1V0RzU1X0N3UEw1VUdxb1FpRkltT3RGblV3Y18taUx3aDBKbVZ3bWtGcTN2ZjRudDg3ZVlsemt5RzRwdDBJX25VblFMU2N2NkJ0MVB3M3Bfa3RxTWhJaXhQc1p3VHFWdm0wVHJseVI3cWhzaEdrTWZQaUc4bEVEMXFqOVB1TjdxNUFDcVpETzNRWlVSRmMzWThmTFdOQnFVT2pyLTRkRzlaVnUwS1g0WjNpV0E1ekptelFoZmEya0xQM0tKenQ3c3M2R1pMSXNtWUstTmVuQ1VFY2JmR0dwQkRDdU1sSkllRklWVlgwNG5aQTdj?oc=5",
-      "source": "The Economic Times",
-      "published_at_utc": "2026-12-15T14:48:07+00:00"
+      "title": "US Stock Markets Today: Dow Jones, S&P 500, Nasdaq futures jump over 1% as investors await wholesale inflation data - Livemint",
+      "url": "https://news.google.com/rss/articles/CBMijgJBVV95cUxQd3h5R2pIM1JiYl9CVG9LbkhDdlYyTWZoZGNTenU5dUxTSGxGRlVvc3E2OTVqdUswMVZaUnhaTTk4MExIX1VOMDFURElBR2gydUNNa1pJeHF5OXpCbzRJNVlRYzlta0w0VE9ERVNYODJnNm1EVlo4S2tHeDJEaGhWV0Y5QjYxZFZ4Z2p5VTg4NDhINHFYSldQZmtMYVRXX1ZnV0d0aGJWMzRReWNwSkt3eWI0cGw1ZTVrVnZ5MXlXZzk0VnR3T01DOFlOQXA4QnlqQW91N0VwODJvSzJDS1NMVVFKa0U3V2lmZEVfa2lXMUpwVlFLalg4cmlveUlLNkI0RlJDbi1CU0lIU1hHMmfSAZMCQVVfeXFMT0wxT1JOcFdoOWhESndMekFKZFJGWlk3U2t1Ny1qRzhZVjkyX0xMUzBDNjV2TjBhbjM5SzNOMi1FaThmTUVmMDZqRFF0WkRiaVJ3NVFZOXE2YURMTG9NdFJ2UmtYTGItYmEwRHBvamluSXEtbG1RVU1EOWZzZTFUa3lGeFlYbjladnJuNTJnSEkza1k0ZWxjakxleHZEWTdUanh2ZVNJRjFTZm85N2k2Q3poLTJFZEZzazJiaGVIWllhQ3BrUDlqRmxuNlFtQ0ZxRFVNQzRpS0ljVzllcWUxd2k1ODhjQjNZeW1jTEN2T2lFTndWSHhpWTJuQ1RZanRyWnhOTDlaVVN2WDBOSXlWU05QbmM?oc=5",
+      "source": "Livemint",
+      "published_at_utc": "2026-12-15T11:12:32+00:00"
     },
     {
       "category": "us_market",
@@ -32,6 +25,13 @@
       "url": "https://news.google.com/rss/articles/CBMimAJBVV95cUxOMUZmeUgzcFNFZ2xjZjBGQWdiTERRVEEtMEpiSnl2b3BwY3dFOURNaTdPR1RTZDB2N3dZTE5CU1R5MFBUNVFvU2llRXExbUFEVTBxV2E5djI0R3JIeEVWZjFVY19Ma29LbndkVXdLT1Y2LUZKUmFnTjVqYUJJWVVmTmhvODZrcTh6R0JuZzRRNnNvMlNQb1NzSk91TXgwZ3dHSktucktSOEZqR2hDWkt1ZUQzc0ZpcmpveDJTQk8xVmgtY2g2OUloRGt6a3JBUnN0NU8tWnBsZERDcEJTN3Z0d0p6LVlUU3NNUWJOTnR6eTF5Y2JKeXk3Y01BWUhnRFF2Z0J3Rzg1eUFpMFdUSkVKUUdVLU5tZzlF?oc=5",
       "source": "Benzinga",
       "published_at_utc": "2026-12-15T10:01:35+00:00"
+    },
+    {
+      "category": "us_market",
+      "title": "US Stock Market Today: Nasdaq Spikes 1% On Tech Rebound; S&P 500, Dow In Green On In-Line Inflation Print - NDTV Profit",
+      "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxQNzVSb255ZjVubERHNzJjWXVHQUY4cGxiYlJMOE5QekIzS09uZ1lIRS1LUEVVWFhOMjY5UmhnSGNHcmVneGMyMjQ4REl5TmZFZ2gzT0ViX2Jwbk94UnVyMDdoOGhoX1RiY3VIWW9YYWZrNFdPdDd2d2JneXF4Yjdyd3pFN19Cb0RKcGdKWGJMcjFqbUJBMWJWUF9rX3EyX1VUN0pqRUIxb3lOTUFMdWVGSTNJWkctNjhKVFNwcWpSOGdrM2Q5TjMtMVBwek5PWXJlR0tDMHhhUjJHcUVTaGfSAeYBQVVfeXFMTTUtdE5xeUxsYUtzYjNxYV9Tdy1YR3YxUk1Wak51VUVhazdTd0N5V1VnYm82c1JLR3BMOFlvWk14SUpyZGpQY2VfSmlJU0wwVzJab3dpdmpvdVpnUnJMbVFWYTlrWVdfbHpfY1c4YW9QTXBzNHBWODRLcWdoblBWS2tCZ1FndXdJS0k2OGxPa3hOWkQ5bmFDbXA0cklCOUtWTEhocmkwSDVQVHpybGlUVFRjNnhTOUZWUC1wYlJBY3hENjhkaWF3cnB0d1VJdElpc1dTZm9fM0ktTlc4dTBUcEVmY3RUQVE?oc=5",
+      "source": "NDTV Profit",
+      "published_at_utc": "2026-12-15T14:37:25+00:00"
     },
     {
       "category": "us_market",
@@ -91,17 +91,17 @@
     },
     {
       "category": "korea",
-      "title": "World shares mostly gain after AI stocks steady on Wall Street - WSYR",
-      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPVzQzZ1BJbDktakhrMGR4TURzN3JyeXlmLUJyUE1jalRDSTM4OVR3enBhWHIyZFdGRVhOMU12a0liSjk4NjhaM01YcXRseld2MFJFZk8zZW5kNTcybU9HRzF6X3ltcXUwclZDcUNtWVMxblR1ckRWM01jbzJwT3pncUNCdFl4MEtnbUU1MU9nWVNJa21fRGdPbkg0bUE1T1FaNWd4UmdrWmtmOXVvZzhJQWd1cGFKYmdmemNQbi1R0gHDAUFVX3lxTE9wM1FPdk42aUNqR1dtXzhNRk0xelk2Wlp6UUFZc0ZBMDRxUnl4Z2EyV2lRSTRreFZmbTdVV09EYjVuSXd5SGdvUFR3RWVpTl8wUVJ4bkhmWGhtQ1lTejVLUGNkRUJoaEZ4VXA2NXVOTm05dkNtVnYwaUhITTVmOTZKdWhKLWVDR1NEUFFibUJWQmhGNmpuMTM1Q0dPbENaYzk4M1NRdWZmRU5DQU5zWERNWkZJS1c0YUE1T3p0MHhjZVVoWQ?oc=5",
-      "source": "WSYR",
-      "published_at_utc": "2026-12-14T07:39:22+00:00"
-    },
-    {
-      "category": "korea",
       "title": "US stocks remain relatively steady following last week's sell-off - Post Register",
       "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxNdGYxcjBSQ1Q5UWR5cjM2TkNlanI2RnBjRWRMWEhTOHoxUllNTndyV3BUcjZTV1V0dEZlZFQzT3RoWVhROWctQXM2ZTJ0Tk9xenBHQ2FBbDFnSXVqWk4zcm5IazMzeldxbnVVZlY0T182cW5mRWFpRVE5QnAyT3diRkJuN1NUM05VVWw2V0RyX3BlOE12b1hjcnlfVVdkY3FYQ2NGQVk0dE5QcVptM21XbVZSZ05NYTR4OVJkS2w2V2o2aV9vci1WaUNmOHJUeVJjWjd2V0FDSE45ZGVmQU9MbGFhMkc?oc=5",
       "source": "Post Register",
       "published_at_utc": "2026-12-14T16:50:23+00:00"
+    },
+    {
+      "category": "korea",
+      "title": "World shares mostly gain after AI stocks steady on Wall Street - WSYR",
+      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPVzQzZ1BJbDktakhrMGR4TURzN3JyeXlmLUJyUE1jalRDSTM4OVR3enBhWHIyZFdGRVhOMU12a0liSjk4NjhaM01YcXRseld2MFJFZk8zZW5kNTcybU9HRzF6X3ltcXUwclZDcUNtWVMxblR1ckRWM01jbzJwT3pncUNCdFl4MEtnbUU1MU9nWVNJa21fRGdPbkg0bUE1T1FaNWd4UmdrWmtmOXVvZzhJQWd1cGFKYmdmemNQbi1R0gHDAUFVX3lxTE9wM1FPdk42aUNqR1dtXzhNRk0xelk2Wlp6UUFZc0ZBMDRxUnl4Z2EyV2lRSTRreFZmbTdVV09EYjVuSXd5SGdvUFR3RWVpTl8wUVJ4bkhmWGhtQ1lTejVLUGNkRUJoaEZ4VXA2NXVOTm05dkNtVnYwaUhITTVmOTZKdWhKLWVDR1NEUFFibUJWQmhGNmpuMTM1Q0dPbENaYzk4M1NRdWZmRU5DQU5zWERNWkZJS1c0YUE1T3p0MHhjZVVoWQ?oc=5",
+      "source": "WSYR",
+      "published_at_utc": "2026-12-14T07:39:22+00:00"
     },
     {
       "category": "korea",

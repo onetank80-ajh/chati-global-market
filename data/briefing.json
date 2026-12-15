@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "generated_at_utc": "2026-12-15T15:35:16.122024+00:00",
-  "generated_at_kst": "2026-12-16T00:35:16.122024+09:00",
+  "generated_at_utc": "2026-12-15T15:47:10.671768+00:00",
+  "generated_at_kst": "2026-12-16T00:47:10.671768+09:00",
   "analysis_kind": "rule_based_headline_only_not_ai_not_forecast",
   "method": "48시간 이내 뉴스 제목만 키워드 매칭; 신선도=100-시간*2; 지수 방향 별도 표시",
   "cautions": [
@@ -12,33 +12,31 @@
   "market_signals": [
     {
       "indicator": "미국 대형주",
-      "change_percent": -0.379,
+      "change_percent": -0.431,
       "reference_direction": "주의"
     },
     {
       "indicator": "반도체",
-      "change_percent": 0.548,
+      "change_percent": 0.595,
       "reference_direction": "우호적"
     },
     {
       "indicator": "원/달러",
-      "change_percent": 1.307,
+      "change_percent": 1.297,
       "reference_direction": "주의"
     }
   ],
   "headlines": [
     {
-      "title": "Why is the US stock market rising today? Dow Jones, S&P 500 and Nasdaq all in green as Oracle jumps 7% while Nvidia and Intel stocks fall after Monday's selloff - The Economic Times",
-      "url": "https://news.google.com/rss/articles/CBMivwJBVV95cUxOTVZTY3g5bTBiR2dEQ2NfUkRwX2JER1VOeEt5R1Baa3FHOW5JYkxxaXJHdTl2bFJWSzZYM1FDSnJfdjFBcjhmdmVaMk9vLW5jU0VWS1V0RzU1X0N3UEw1VUdxb1FpRkltT3RGblV3Y18taUx3aDBKbVZ3bWtGcTN2ZjRudDg3ZVlsemt5RzRwdDBJX25VblFMU2N2NkJ0MVB3M3Bfa3RxTWhJaXhQc1p3VHFWdm0wVHJseVI3cWhzaEdrTWZQaUc4bEVEMXFqOVB1TjdxNUFDcVpETzNRWlVSRmMzWThmTFdOQnFVT2pyLTRkRzlaVnUwS1g0WjNpV0E1ekptelFoZmEya0xQM0tKenQ3c3M2R1pMSXNtWUstTmVuQ1VFY2JmR0dwQkRDdU1sSkllRklWVlgwNG5aQTdj?oc=5",
-      "source": "The Economic Times",
-      "published_at_utc": "2026-12-15T14:48:07+00:00",
+      "title": "US Stock Market Today: Nasdaq Spikes 1% On Tech Rebound; S&P 500, Dow In Green On In-Line Inflation Print - NDTV Profit",
+      "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxQNzVSb255ZjVubERHNzJjWXVHQUY4cGxiYlJMOE5QekIzS09uZ1lIRS1LUEVVWFhOMjY5UmhnSGNHcmVneGMyMjQ4REl5TmZFZ2gzT0ViX2Jwbk94UnVyMDdoOGhoX1RiY3VIWW9YYWZrNFdPdDd2d2JneXF4Yjdyd3pFN19Cb0RKcGdKWGJMcjFqbUJBMWJWUF9rX3EyX1VUN0pqRUIxb3lOTUFMdWVGSTNJWkctNjhKVFNwcWpSOGdrM2Q5TjMtMVBwek5PWXJlR0tDMHhhUjJHcUVTaGfSAeYBQVVfeXFMTTUtdE5xeUxsYUtzYjNxYV9Tdy1YR3YxUk1Wak51VUVhazdTd0N5V1VnYm82c1JLR3BMOFlvWk14SUpyZGpQY2VfSmlJU0wwVzJab3dpdmpvdVpnUnJMbVFWYTlrWVdfbHpfY1c4YW9QTXBzNHBWODRLcWdoblBWS2tCZ1FndXdJS0k2OGxPa3hOWkQ5bmFDbXA0cklCOUtWTEhocmkwSDVQVHpybGlUVFRjNnhTOUZWUC1wYlJBY3hENjhkaWF3cnB0d1VJdElpc1dTZm9fM0ktTlc4dTBUcEVmY3RUQVE?oc=5",
+      "source": "NDTV Profit",
+      "published_at_utc": "2026-12-15T14:37:25+00:00",
       "category": "us_market",
-      "age_hours": 0.8,
+      "age_hours": 1.2,
       "freshness_score": 98,
-      "headline_tone": "부정 표현",
-      "sectors": [
-        "반도체/AI"
-      ]
+      "headline_tone": "혼재/불명",
+      "sectors": []
     },
     {
       "title": "Nvidia Is Dragging the S&P 500 Lower: Is the AI Rally Finally Breaking? - TradingView",
@@ -46,8 +44,8 @@
       "source": "TradingView",
       "published_at_utc": "2026-12-15T12:58:03+00:00",
       "category": "semiconductor",
-      "age_hours": 2.6,
-      "freshness_score": 95,
+      "age_hours": 2.8,
+      "freshness_score": 94,
       "headline_tone": "혼재/불명",
       "sectors": [
         "반도체/AI"
@@ -59,9 +57,20 @@
       "source": "Investment Week",
       "published_at_utc": "2026-12-15T11:50:41+00:00",
       "category": "us_market",
-      "age_hours": 3.7,
-      "freshness_score": 93,
+      "age_hours": 3.9,
+      "freshness_score": 92,
       "headline_tone": "긍정 표현",
+      "sectors": []
+    },
+    {
+      "title": "US Stock Markets Today: Dow Jones, S&P 500, Nasdaq futures jump over 1% as investors await wholesale inflation data - Livemint",
+      "url": "https://news.google.com/rss/articles/CBMijgJBVV95cUxQd3h5R2pIM1JiYl9CVG9LbkhDdlYyTWZoZGNTenU5dUxTSGxGRlVvc3E2OTVqdUswMVZaUnhaTTk4MExIX1VOMDFURElBR2gydUNNa1pJeHF5OXpCbzRJNVlRYzlta0w0VE9ERVNYODJnNm1EVlo4S2tHeDJEaGhWV0Y5QjYxZFZ4Z2p5VTg4NDhINHFYSldQZmtMYVRXX1ZnV0d0aGJWMzRReWNwSkt3eWI0cGw1ZTVrVnZ5MXlXZzk0VnR3T01DOFlOQXA4QnlqQW91N0VwODJvSzJDS1NMVVFKa0U3V2lmZEVfa2lXMUpwVlFLalg4cmlveUlLNkI0RlJDbi1CU0lIU1hHMmfSAZMCQVVfeXFMT0wxT1JOcFdoOWhESndMekFKZFJGWlk3U2t1Ny1qRzhZVjkyX0xMUzBDNjV2TjBhbjM5SzNOMi1FaThmTUVmMDZqRFF0WkRiaVJ3NVFZOXE2YURMTG9NdFJ2UmtYTGItYmEwRHBvamluSXEtbG1RVU1EOWZzZTFUa3lGeFlYbjladnJuNTJnSEkza1k0ZWxjakxleHZEWTdUanh2ZVNJRjFTZm85N2k2Q3poLTJFZEZzazJiaGVIWllhQ3BrUDlqRmxuNlFtQ0ZxRFVNQzRpS0ljVzllcWUxd2k1ODhjQjNZeW1jTEN2T2lFTndWSHhpWTJuQ1RZanRyWnhOTDlaVVN2WDBOSXlWU05QbmM?oc=5",
+      "source": "Livemint",
+      "published_at_utc": "2026-12-15T11:12:32+00:00",
+      "category": "us_market",
+      "age_hours": 4.6,
+      "freshness_score": 91,
+      "headline_tone": "부정 표현",
       "sectors": []
     },
     {
@@ -70,8 +79,8 @@
       "source": "Benzinga",
       "published_at_utc": "2026-12-15T10:01:35+00:00",
       "category": "us_market",
-      "age_hours": 5.6,
-      "freshness_score": 89,
+      "age_hours": 5.8,
+      "freshness_score": 88,
       "headline_tone": "긍정 표현",
       "sectors": []
     },
@@ -81,8 +90,8 @@
       "source": "The Motley Fool",
       "published_at_utc": "2026-12-15T09:02:02+00:00",
       "category": "semiconductor",
-      "age_hours": 6.6,
-      "freshness_score": 87,
+      "age_hours": 6.8,
+      "freshness_score": 86,
       "headline_tone": "혼재/불명",
       "sectors": [
         "반도체/AI"
@@ -94,8 +103,8 @@
       "source": "Businesskorea",
       "published_at_utc": "2026-12-15T08:30:48+00:00",
       "category": "korea",
-      "age_hours": 7.1,
-      "freshness_score": 86,
+      "age_hours": 7.3,
+      "freshness_score": 85,
       "headline_tone": "부정 표현",
       "sectors": []
     },
@@ -105,7 +114,7 @@
       "source": "Idaho State Journal",
       "published_at_utc": "2026-12-14T21:05:38+00:00",
       "category": "korea",
-      "age_hours": 18.5,
+      "age_hours": 18.7,
       "freshness_score": 63,
       "headline_tone": "혼재/불명",
       "sectors": []
@@ -116,34 +125,12 @@
       "source": "24/7 Wall St.",
       "published_at_utc": "2026-12-14T19:57:00+00:00",
       "category": "semiconductor",
-      "age_hours": 19.6,
-      "freshness_score": 61,
+      "age_hours": 19.8,
+      "freshness_score": 60,
       "headline_tone": "긍정 표현",
       "sectors": [
         "반도체/AI"
       ]
-    },
-    {
-      "title": "U.S. Stocks Up Ahead of Fed Decision - WSJ",
-      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNMEczUERLZ1NUMlh5QXl6aFBkX1kteWRsaDVBc3N0QllIcENvRzFGc0VTMlhrU2taYUtvd1lzYlZZWG9nZXRZV2J0ZFBwa0tIbnFyS251MTJOeUZtQldzMmlCbnR0WUZKS3AtVkdEUnZUb1pCa2tfUjR4RmZfV0hMcVVtbWtHdw?oc=5",
-      "source": "WSJ",
-      "published_at_utc": "2026-12-14T20:01:28+00:00",
-      "category": "us_market",
-      "age_hours": 19.6,
-      "freshness_score": 61,
-      "headline_tone": "혼재/불명",
-      "sectors": []
-    },
-    {
-      "title": "US stocks remain relatively steady following last week's sell-off - Post Register",
-      "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxNdGYxcjBSQ1Q5UWR5cjM2TkNlanI2RnBjRWRMWEhTOHoxUllNTndyV3BUcjZTV1V0dEZlZFQzT3RoWVhROWctQXM2ZTJ0Tk9xenBHQ2FBbDFnSXVqWk4zcm5IazMzeldxbnVVZlY0T182cW5mRWFpRVE5QnAyT3diRkJuN1NUM05VVWw2V0RyX3BlOE12b1hjcnlfVVdkY3FYQ2NGQVk0dE5QcVptM21XbVZSZ05NYTR4OVJkS2w2V2o2aV9vci1WaUNmOHJUeVJjWjd2V0FDSE45ZGVmQU9MbGFhMkc?oc=5",
-      "source": "Post Register",
-      "published_at_utc": "2026-12-14T16:50:23+00:00",
-      "category": "korea",
-      "age_hours": 22.7,
-      "freshness_score": 55,
-      "headline_tone": "부정 표현",
-      "sectors": []
     },
     {
       "title": "Chip Stocks Have Lost More Than A Third Of Their Value Since June. Could A Nvidia Forecast Cut Be The Turning Point? - International Business Times",
@@ -151,7 +138,7 @@
       "source": "International Business Times",
       "published_at_utc": "2026-12-14T16:33:17+00:00",
       "category": "semiconductor",
-      "age_hours": 23.0,
+      "age_hours": 23.2,
       "freshness_score": 54,
       "headline_tone": "혼재/불명",
       "sectors": [
@@ -159,12 +146,23 @@
       ]
     },
     {
+      "title": "US stocks remain relatively steady following last week's sell-off - Post Register",
+      "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxNdGYxcjBSQ1Q5UWR5cjM2TkNlanI2RnBjRWRMWEhTOHoxUllNTndyV3BUcjZTV1V0dEZlZFQzT3RoWVhROWctQXM2ZTJ0Tk9xenBHQ2FBbDFnSXVqWk4zcm5IazMzeldxbnVVZlY0T182cW5mRWFpRVE5QnAyT3diRkJuN1NUM05VVWw2V0RyX3BlOE12b1hjcnlfVVdkY3FYQ2NGQVk0dE5QcVptM21XbVZSZ05NYTR4OVJkS2w2V2o2aV9vci1WaUNmOHJUeVJjWjd2V0FDSE45ZGVmQU9MbGFhMkc?oc=5",
+      "source": "Post Register",
+      "published_at_utc": "2026-12-14T16:50:23+00:00",
+      "category": "korea",
+      "age_hours": 22.9,
+      "freshness_score": 54,
+      "headline_tone": "부정 표현",
+      "sectors": []
+    },
+    {
       "title": "Nvidia vs. AMD: Which Is the Better AI Chip Stock to Own for 2027? - Yahoo Finance",
       "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPRXhmd3R0NDUxQnJTT0lsRFM2d08wcjNaSmdkUWJ3TmVSMjVTSWtoUnNrSG9HS2pjdjVQR1hBV1V4Ujh1VndWUGZOR2UtLW1peDNpTHd3b3QyNm5vU2V5Z0MtalQyMVdiSUI0WjVibkZVUTFRVjRzMUV6RndOc0gyYjNnYThlMEF0X3d6WS1yT3g?oc=5",
       "source": "Yahoo Finance",
       "published_at_utc": "2026-12-14T13:05:02+00:00",
       "category": "semiconductor",
-      "age_hours": 26.5,
+      "age_hours": 26.7,
       "freshness_score": 47,
       "headline_tone": "혼재/불명",
       "sectors": [
@@ -177,7 +175,7 @@
       "source": "Nasdaq",
       "published_at_utc": "2026-12-14T10:20:00+00:00",
       "category": "us_market",
-      "age_hours": 29.3,
+      "age_hours": 29.5,
       "freshness_score": 41,
       "headline_tone": "혼재/불명",
       "sectors": []
@@ -188,8 +186,8 @@
       "source": "FOX4KC.com",
       "published_at_utc": "2026-12-14T09:30:30+00:00",
       "category": "korea",
-      "age_hours": 30.1,
-      "freshness_score": 40,
+      "age_hours": 30.3,
+      "freshness_score": 39,
       "headline_tone": "긍정 표현",
       "sectors": [
         "반도체/AI"
@@ -201,7 +199,7 @@
       "source": "WSYR",
       "published_at_utc": "2026-12-14T07:39:22+00:00",
       "category": "korea",
-      "age_hours": 31.9,
+      "age_hours": 32.1,
       "freshness_score": 36,
       "headline_tone": "긍정 표현",
       "sectors": [
