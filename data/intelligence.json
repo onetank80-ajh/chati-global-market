@@ -1,29 +1,29 @@
 {
   "schema_version": 1,
-  "generated_at_utc": "2026-12-15T15:47:06.082875+00:00",
+  "generated_at_utc": "2026-12-15T15:58:46.966514+00:00",
   "analysis_kind": "rule_based_headlines_only_no_translation_no_ai_no_prediction",
   "headline_count_before": 15,
   "headline_count_after": 14,
   "news_snapshot_fresh": true,
-  "market_snapshot_at": "2026-12-16T00:47:05.974659+09:00",
+  "market_snapshot_at": "2026-12-16T00:58:46.854499+09:00",
   "market_signals": {
     "sp500": {
-      "change_percent": -0.431,
+      "change_percent": -0.525,
       "market_date": "2026-12-15",
       "status": "ok"
     },
     "sox": {
-      "change_percent": 0.595,
+      "change_percent": 0.693,
       "market_date": "2026-12-15",
       "status": "ok"
     },
     "usdkrw": {
-      "change_percent": 1.297,
+      "change_percent": 1.247,
       "market_date": "2026-12-15",
       "status": "ok"
     },
     "nasdaq": {
-      "change_percent": -0.006,
+      "change_percent": -0.054,
       "market_date": "2026-12-15",
       "status": "ok"
     }
@@ -53,24 +53,11 @@
   ],
   "top_headlines": [
     {
-      "title": "Why is the US stock market rising today? Dow Jones, S&P 500 and Nasdaq all in green as Oracle jumps 7% while Nvidia and Intel stocks fall after Monday's selloff - The Economic Times",
-      "url": "https://news.google.com/rss/articles/CBMivwJBVV95cUxOTVZTY3g5bTBiR2dEQ2NfUkRwX2JER1VOeEt5R1Baa3FHOW5JYkxxaXJHdTl2bFJWSzZYM1FDSnJfdjFBcjhmdmVaMk9vLW5jU0VWS1V0RzU1X0N3UEw1VUdxb1FpRkltT3RGblV3Y18taUx3aDBKbVZ3bWtGcTN2ZjRudDg3ZVlsemt5RzRwdDBJX25VblFMU2N2NkJ0MVB3M3Bfa3RxTWhJaXhQc1p3VHFWdm0wVHJseVI3cWhzaEdrTWZQaUc4bEVEMXFqOVB1TjdxNUFDcVpETzNRWlVSRmMzWThmTFdOQnFVT2pyLTRkRzlaVnUwS1g0WjNpV0E1ekptelFoZmEya0xQM0tKenQ3c3M2R1pMSXNtWUstTmVuQ1VFY2JmR0dwQkRDdU1sSkllRklWVlgwNG5aQTdj?oc=5",
-      "source": "The Economic Times",
-      "published_at_utc": "2026-12-15T14:48:07+00:00",
-      "age_hours": 1.0,
-      "relevance_score": 55,
-      "tags": [
-        "반도체/AI"
-      ],
-      "category": "us_market",
-      "needs_verification": true
-    },
-    {
       "title": "[Closing Market] KOSPI Barely Holds 5,000 After Brief Slide to 4,900 Level on Foreign Sell-off - Businesskorea",
       "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBYc0VCT0VKS2dZOEFOMzMtZG1qbk1jX0pxRnRpZ2puZEtRNTVCWWVkUGs0WGJ4YUVySHNDai1OTFg3OXlmNXhuVjVRejlzRk1nV2Q2WUlzemZoakl4RnZMa0xnZlYxUHBPVUZvU1hQQTFNeEhE?oc=5",
       "source": "Businesskorea",
       "published_at_utc": "2026-12-15T08:30:48+00:00",
-      "age_hours": 7.3,
+      "age_hours": 7.5,
       "relevance_score": 53,
       "tags": [
         "한국시장 직접언급"
@@ -79,25 +66,12 @@
       "needs_verification": true
     },
     {
-      "title": "Nvidia Is Dragging the S&P 500 Lower: Is the AI Rally Finally Breaking? - TradingView",
-      "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPR3ROeUxxOFoxRWs3ZjljeTVVeDYyUncySmxiVHdhSXFyckdxQ3B0Z21XZGNUYkhuNUxXNGZXRWNIYlNoeHM5dWJEZnBxZnpaYTRXdGhmRTdRbXl3cDhnM19aMW92eUx1LWU1T1RULUtjamxNelJUTndvRXo0cE5vZ1dMU3RSNE5OYnJVV1EtbUFGbVFJWjBwVnN3X1NiQ2tSNllyZXE3TFFRX2JPem5GVWZpRy1FVG1ZVTNTUkhoWEQ5NndYZzJTaw?oc=5",
-      "source": "TradingView",
-      "published_at_utc": "2026-12-15T12:58:03+00:00",
-      "age_hours": 2.8,
-      "relevance_score": 45,
-      "tags": [
-        "반도체/AI"
-      ],
-      "category": "semiconductor",
-      "needs_verification": true
-    },
-    {
-      "title": "U.S. Stocks Up Ahead of Fed Decision - WSJ",
-      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNMEczUERLZ1NUMlh5QXl6aFBkX1kteWRsaDVBc3N0QllIcENvRzFGc0VTMlhrU2taYUtvd1lzYlZZWG9nZXRZV2J0ZFBwa0tIbnFyS251MTJOeUZtQldzMmlCbnR0WUZKS3AtVkdEUnZUb1pCa2tfUjR4RmZfV0hMcVVtbWtHdw?oc=5",
-      "source": "WSJ",
-      "published_at_utc": "2026-12-14T20:01:28+00:00",
-      "age_hours": 19.8,
-      "relevance_score": 44,
+      "title": "US Stock Market Today: Nasdaq Spikes 1% On Tech Rebound; S&P 500, Dow In Green On In-Line Inflation Print - NDTV Profit",
+      "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxQNzVSb255ZjVubERHNzJjWXVHQUY4cGxiYlJMOE5QekIzS09uZ1lIRS1LUEVVWFhOMjY5UmhnSGNHcmVneGMyMjQ4REl5TmZFZ2gzT0ViX2Jwbk94UnVyMDdoOGhoX1RiY3VIWW9YYWZrNFdPdDd2d2JneXF4Yjdyd3pFN19Cb0RKcGdKWGJMcjFqbUJBMWJWUF9rX3EyX1VUN0pqRUIxb3lOTUFMdWVGSTNJWkctNjhKVFNwcWpSOGdrM2Q5TjMtMVBwek5PWXJlR0tDMHhhUjJHcUVTaGfSAeYBQVVfeXFMTTUtdE5xeUxsYUtzYjNxYV9Tdy1YR3YxUk1Wak51VUVhazdTd0N5V1VnYm82c1JLR3BMOFlvWk14SUpyZGpQY2VfSmlJU0wwVzJab3dpdmpvdVpnUnJMbVFWYTlrWVdfbHpfY1c4YW9QTXBzNHBWODRLcWdoblBWS2tCZ1FndXdJS0k2OGxPa3hOWkQ5bmFDbXA0cklCOUtWTEhocmkwSDVQVHpybGlUVFRjNnhTOUZWUC1wYlJBY3hENjhkaWF3cnB0d1VJdElpc1dTZm9fM0ktTlc4dTBUcEVmY3RUQVE?oc=5",
+      "source": "NDTV Profit",
+      "published_at_utc": "2026-12-15T14:37:25+00:00",
+      "age_hours": 1.4,
+      "relevance_score": 50,
       "tags": [
         "거시경제"
       ],
@@ -105,11 +79,24 @@
       "needs_verification": true
     },
     {
+      "title": "Nvidia Is Dragging the S&P 500 Lower: Is the AI Rally Finally Breaking? - TradingView",
+      "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPR3ROeUxxOFoxRWs3ZjljeTVVeDYyUncySmxiVHdhSXFyckdxQ3B0Z21XZGNUYkhuNUxXNGZXRWNIYlNoeHM5dWJEZnBxZnpaYTRXdGhmRTdRbXl3cDhnM19aMW92eUx1LWU1T1RULUtjamxNelJUTndvRXo0cE5vZ1dMU3RSNE5OYnJVV1EtbUFGbVFJWjBwVnN3X1NiQ2tSNllyZXE3TFFRX2JPem5GVWZpRy1FVG1ZVTNTUkhoWEQ5NndYZzJTaw?oc=5",
+      "source": "TradingView",
+      "published_at_utc": "2026-12-15T12:58:03+00:00",
+      "age_hours": 3.0,
+      "relevance_score": 44,
+      "tags": [
+        "반도체/AI"
+      ],
+      "category": "semiconductor",
+      "needs_verification": true
+    },
+    {
       "title": "Broadcom Has Just Piled More Misery on Nvidia Stock Investors - The Motley Fool",
       "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNMFdSZkluUmt5U3hKM04xZXNmSk5NVVVyd19ScnJqY0NIemNFMzJYNmxDTEQyaUdrZDJ2NnBEWEZTNS1sUjFmX1VRMGZtVlpYdWZ4aV94ZUliOWJrSWtXaWJOMk1WN0tkemJkd1BRclViWWxERklUeUI2NHJVaWxBdlpzSWtjUFRmWEZJNHZSdGZvWjUxdXdTOUl3dzFuVTBacTYxZFc5dw?oc=5",
       "source": "The Motley Fool",
       "published_at_utc": "2026-12-15T09:02:02+00:00",
-      "age_hours": 6.8,
+      "age_hours": 6.9,
       "relevance_score": 43,
       "tags": [
         "반도체/AI"
@@ -122,7 +109,7 @@
       "url": "https://news.google.com/rss/articles/CBMiiAJBVV95cUxQT0szcWRzNU9GNnAtNUlvdC1QZHpoQjh2a3FTZHZKOGk5OC04N042aXk0bzRUQkFxMGQtSzdBVnZnX1ZfUkRHd3JMZjVjbkRtZWNlSTJ5dThfUS1XaV9OSUI0ZTNraU5WakdibXFrSVBWQ0Fqa1NjY1JNaGw1MURab184R0pmTDNDOFlEZm1iS2pxQjFqdmFmb1pua3M1eThncmV0SXpfdmZVVHFVVElieldPWlRYOWhLY1YyNnpmUTgzS0NweVF3Z0F4RGpWZHh5cUNJbVhTLWlxN09IZkxxUHNwSmYwa0VhLWdjMlBTaEc3cmhUN043SDJVQUtkbnhrZHhSVlFzWWk?oc=5",
       "source": "24/7 Wall St.",
       "published_at_utc": "2026-12-14T19:57:00+00:00",
-      "age_hours": 19.8,
+      "age_hours": 20.0,
       "relevance_score": 39,
       "tags": [
         "반도체/AI"
@@ -135,7 +122,7 @@
       "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQSzY4OGJSY1lvSmZ5RWQwT0w3THJwVy1iSUtib1R6R0RCRTdOdU5EdDBHaXhRQ2ZlUjNadkVTOHJMSzNROXJvc09lTkkxTmQ1b1FHZU5oci1RWFlWY1ZFSUUxeXlHWmxGcFFQMURoWEhDWHFWbVVneDMwS29xNXo3WlpnY05sSE4xaXRxZ0JB?oc=5",
       "source": "International Business Times",
       "published_at_utc": "2026-12-14T16:33:17+00:00",
-      "age_hours": 23.2,
+      "age_hours": 23.4,
       "relevance_score": 38,
       "tags": [
         "반도체/AI"
@@ -148,7 +135,7 @@
       "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPRXhmd3R0NDUxQnJTT0lsRFM2d08wcjNaSmdkUWJ3TmVSMjVTSWtoUnNrSG9HS2pjdjVQR1hBV1V4Ujh1VndWUGZOR2UtLW1peDNpTHd3b3QyNm5vU2V5Z0MtalQyMVdiSUI0WjVibkZVUTFRVjRzMUV6RndOc0gyYjNnYThlMEF0X3d6WS1yT3g?oc=5",
       "source": "Yahoo Finance",
       "published_at_utc": "2026-12-14T13:05:02+00:00",
-      "age_hours": 26.7,
+      "age_hours": 26.9,
       "relevance_score": 37,
       "tags": [
         "반도체/AI"
@@ -157,11 +144,22 @@
       "needs_verification": true
     },
     {
+      "title": "US Stock Market Today: Dow Jones Futures Rise 1.4%, Nasdaq and S&P 500 Futures Rally Ahead of US PPI Data - Kotak Neo",
+      "url": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxNbTV5cVdZenJvQ2loNURnY2JFbDBwdHNGYWlRbjdyeHpCUUZzMWFkazNPTDlxNi0ta3ZtMTRkNmJzLXNVeTdyRW1OQVUzcDNhQXZKajdPMWtyRkhhdUk3M09KamxadVg0ZmI2ZGdKeGlIbGx3dnFLV0dHVHk5V0k1eWwyUFlPLU0yQkdHZklXT05sR3luc3JrY3hra3FHU1oxdGV0aFVrTnlCNEZjXzlfTTVRZ0ZjV19RY09MWm51djFTYzhad2VHV1dzTXlNZThRTE9vT25JdWhIU1hZQTBtME03YW9mYk1UWDVnekg5WDB4dw?oc=5",
+      "source": "Kotak Neo",
+      "published_at_utc": "2026-12-15T12:07:55+00:00",
+      "age_hours": 3.8,
+      "relevance_score": 29,
+      "tags": [],
+      "category": "us_market",
+      "needs_verification": true
+    },
+    {
       "title": "Market Movers blog: Nasdaq and S&P 500 tick up on tech rebound - Investment Week",
       "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE5mZHNUUnlOeExDV2hSRjhxWEs0blpwaGhqUzIzQ054d1JaTnNIcGZWbkhtTDVwZFdwUXM5ekRkX2Z5UFJEWW5uMGtRSzVnd2NwZDFRUWZnYm9JWHFlTUptZzJGSHdKOS1oTEJxOUk0bFRWdw?oc=5",
       "source": "Investment Week",
       "published_at_utc": "2026-12-15T11:50:41+00:00",
-      "age_hours": 3.9,
+      "age_hours": 4.1,
       "relevance_score": 29,
       "tags": [],
       "category": "us_market",
@@ -172,7 +170,7 @@
       "url": "https://news.google.com/rss/articles/CBMimAJBVV95cUxOMUZmeUgzcFNFZ2xjZjBGQWdiTERRVEEtMEpiSnl2b3BwY3dFOURNaTdPR1RTZDB2N3dZTE5CU1R5MFBUNVFvU2llRXExbUFEVTBxV2E5djI0R3JIeEVWZjFVY19Ma29LbndkVXdLT1Y2LUZKUmFnTjVqYUJJWVVmTmhvODZrcTh6R0JuZzRRNnNvMlNQb1NzSk91TXgwZ3dHSktucktSOEZqR2hDWkt1ZUQzc0ZpcmpveDJTQk8xVmgtY2g2OUloRGt6a3JBUnN0NU8tWnBsZERDcEJTN3Z0d0p6LVlUU3NNUWJOTnR6eTF5Y2JKeXk3Y01BWUhnRFF2Z0J3Rzg1eUFpMFdUSkVKUUdVLU5tZzlF?oc=5",
       "source": "Benzinga",
       "published_at_utc": "2026-12-15T10:01:35+00:00",
-      "age_hours": 5.8,
+      "age_hours": 6.0,
       "relevance_score": 29,
       "tags": [],
       "category": "us_market",
@@ -183,7 +181,7 @@
       "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNZEJfWndFVElNOVg0VWRGaWhqd2VRMGlFUWt3bXlxVldJaFFkdWVWZloycjdsSk9QWHRTZ1drbnpvcmgxcVIxVnZxUVcwMUhDUzZ4Smh4cENNU0tSM2RoemllYVlBNnR4bDNSVllqMHYtazVvNkViV3VIc0Q3bUxnWjNHbmZyeWhKSWZ6YmZkeEhUcHVBbXZIcFQzSTNWX3hkOVItXzc4QnVBaHpGcFlsNmlzZ1RPbm1zMDlB?oc=5",
       "source": "Nasdaq",
       "published_at_utc": "2026-12-14T10:20:00+00:00",
-      "age_hours": 29.5,
+      "age_hours": 29.6,
       "relevance_score": 21,
       "tags": [],
       "category": "us_market",
@@ -194,7 +192,7 @@
       "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxQWnlDRzRDbVRVQ1d1Y0k5U092Z25iMnhVTk9rTXZrbGhhWjg2OVNmUzJMci1BaXVqdFpXREhtSTRwa1k3Ums2dWxVTU1DcHlOMGdlODgzOGJMUWkwcXoxQXBQZXFkdURrUHNWcmsyVVI4U2RMSXNrSk0tREd2OXZZTWV0UWVsMGhjMEh5dnNtc19JcWpGUUVzREh0Rkg1NmJlZ0Q3cnRaOUVDSTJMQllDS3czcGVPWE0xMkxUWWY0SDdHNFNjY0ZCUFBUZEE1NnNXZTI3ci1VS0Y1QQ?oc=5",
       "source": "Idaho State Journal",
       "published_at_utc": "2026-12-14T21:05:38+00:00",
-      "age_hours": 18.7,
+      "age_hours": 18.9,
       "relevance_score": 14,
       "tags": [],
       "category": "korea",
