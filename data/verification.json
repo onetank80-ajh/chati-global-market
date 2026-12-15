@@ -712,6 +712,6 @@
       "status": "pending"
     }
   ],
-  "generated_at_kst": "2026-12-16T00:35:36.706569+09:00",
+  "generated_at_kst": "2026-12-16T02:05:40.047741+09:00",
   "method": "S&P500 ±0.3%, SOX ±0.5%, USDKRW ±0.3%; sum >=2 up, <=-2 down, else flat. Flat actual ±0.1%."
 }
