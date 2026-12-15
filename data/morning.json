@@ -1,33 +1,33 @@
 {
   "schema_version": 1,
-  "generated_at_kst": "2026-12-16T00:58:47.007033+09:00",
+  "generated_at_kst": "2026-12-16T01:54:19.048486+09:00",
   "analysis_kind": "rule_based_not_ai",
-  "market_snapshot_at": "2026-12-16T00:58:46.854499+09:00",
-  "news_snapshot_at": "2026-12-16T00:58:10.005058+09:00",
-  "market_snapshot_age_hours": 0.0,
+  "market_snapshot_at": "2026-12-16T01:15:18.349355+09:00",
+  "news_snapshot_at": "2026-12-16T00:58:50.696814+09:00",
+  "market_snapshot_age_hours": 0.65,
   "market_snapshot_fresh": true,
   "scheduled_briefing_at_kst": "2026-12-16T06:30:00+09:00",
-  "briefing_delay_minutes": -331.2,
-  "briefing_deadline_delay_minutes": -391.2,
+  "briefing_delay_minutes": -275.7,
+  "briefing_deadline_delay_minutes": -335.7,
   "briefing_late_over_10min": false,
   "briefing_deadline_at_kst": "2026-12-16T07:30:00+09:00",
   "briefing_missed_0730_deadline": false,
   "indicators": [
     {
       "name": "미국 대형주",
-      "change_percent": -0.525,
+      "change_percent": -0.379,
       "market_date": "2026-12-15",
       "meaning": "하락"
     },
     {
       "name": "반도체",
-      "change_percent": 0.693,
+      "change_percent": 1.077,
       "market_date": "2026-12-15",
       "meaning": "상승"
     },
     {
       "name": "원/달러",
-      "change_percent": 1.247,
+      "change_percent": 1.282,
       "market_date": "2026-12-15",
       "meaning": "원화 약세 방향"
     }
@@ -63,12 +63,6 @@
       "published_at_utc": "2026-12-14T10:20:00+00:00"
     },
     {
-      "title": "US Stock Market Today: Dow Jones Futures Rise 1.4%, Nasdaq and S&P 500 Futures Rally Ahead of US PPI Data - Kotak Neo",
-      "url": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxNbTV5cVdZenJvQ2loNURnY2JFbDBwdHNGYWlRbjdyeHpCUUZzMWFkazNPTDlxNi0ta3ZtMTRkNmJzLXNVeTdyRW1OQVUzcDNhQXZKajdPMWtyRkhhdUk3M09KamxadVg0ZmI2ZGdKeGlIbGx3dnFLV0dHVHk5V0k1eWwyUFlPLU0yQkdHZklXT05sR3luc3JrY3hra3FHU1oxdGV0aFVrTnlCNEZjXzlfTTVRZ0ZjV19RY09MWm51djFTYzhad2VHV1dzTXlNZThRTE9vT25JdWhIU1hZQTBtME03YW9mYk1UWDVnekg5WDB4dw?oc=5",
-      "source": "Kotak Neo",
-      "published_at_utc": "2026-12-15T12:07:55+00:00"
-    },
-    {
       "title": "Stock Market Today: Dow Jones, S&P 500 Futures Rise as Trump Mulls Sending American Crude to China for Re - Benzinga",
       "url": "https://news.google.com/rss/articles/CBMimAJBVV95cUxOMUZmeUgzcFNFZ2xjZjBGQWdiTERRVEEtMEpiSnl2b3BwY3dFOURNaTdPR1RTZDB2N3dZTE5CU1R5MFBUNVFvU2llRXExbUFEVTBxV2E5djI0R3JIeEVWZjFVY19Ma29LbndkVXdLT1Y2LUZKUmFnTjVqYUJJWVVmTmhvODZrcTh6R0JuZzRRNnNvMlNQb1NzSk91TXgwZ3dHSktucktSOEZqR2hDWkt1ZUQzc0ZpcmpveDJTQk8xVmgtY2g2OUloRGt6a3JBUnN0NU8tWnBsZERDcEJTN3Z0d0p6LVlUU3NNUWJOTnR6eTF5Y2JKeXk3Y01BWUhnRFF2Z0J3Rzg1eUFpMFdUSkVKUUdVLU5tZzlF?oc=5",
       "source": "Benzinga",
@@ -85,6 +79,12 @@
       "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxQNzVSb255ZjVubERHNzJjWXVHQUY4cGxiYlJMOE5QekIzS09uZ1lIRS1LUEVVWFhOMjY5UmhnSGNHcmVneGMyMjQ4REl5TmZFZ2gzT0ViX2Jwbk94UnVyMDdoOGhoX1RiY3VIWW9YYWZrNFdPdDd2d2JneXF4Yjdyd3pFN19Cb0RKcGdKWGJMcjFqbUJBMWJWUF9rX3EyX1VUN0pqRUIxb3lOTUFMdWVGSTNJWkctNjhKVFNwcWpSOGdrM2Q5TjMtMVBwek5PWXJlR0tDMHhhUjJHcUVTaGfSAeYBQVVfeXFMTTUtdE5xeUxsYUtzYjNxYV9Tdy1YR3YxUk1Wak51VUVhazdTd0N5V1VnYm82c1JLR3BMOFlvWk14SUpyZGpQY2VfSmlJU0wwVzJab3dpdmpvdVpnUnJMbVFWYTlrWVdfbHpfY1c4YW9QTXBzNHBWODRLcWdoblBWS2tCZ1FndXdJS0k2OGxPa3hOWkQ5bmFDbXA0cklCOUtWTEhocmkwSDVQVHpybGlUVFRjNnhTOUZWUC1wYlJBY3hENjhkaWF3cnB0d1VJdElpc1dTZm9fM0ktTlc4dTBUcEVmY3RUQVE?oc=5",
       "source": "NDTV Profit",
       "published_at_utc": "2026-12-15T14:37:25+00:00"
+    },
+    {
+      "title": "Stock Market Today, S&P 500 Falls 1.2% to Close Below 7,000 - Gotrade",
+      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOX1BJQWRNcDZqb0pvc09TMmI2dTFoNDZiYVVCekxmUldvME5aQ3pDQmJXYXlCaEZhN3dBQTRFeWwteEY0Z1NjbU1vYVBhcV9iRHYzQ0JET1FIOGVqdmJZdkpzQ0lKSFlyQTlsMWNKcF9WT3NyT2dkUTVTRWVQSm00TEdLWkI?oc=5",
+      "source": "Gotrade",
+      "published_at_utc": "2026-12-15T07:32:00+00:00"
     },
     {
       "title": "Nvidia Is Dragging the S&P 500 Lower: Is the AI Rally Finally Breaking? - TradingView",
