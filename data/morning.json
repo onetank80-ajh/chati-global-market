@@ -1,33 +1,33 @@
 {
   "schema_version": 1,
-  "generated_at_kst": "2026-12-16T00:35:11.595608+09:00",
+  "generated_at_kst": "2026-12-16T00:47:06.124842+09:00",
   "analysis_kind": "rule_based_not_ai",
-  "market_snapshot_at": "2026-12-16T00:35:11.454116+09:00",
-  "news_snapshot_at": "2026-12-14T18:56:58.875809+09:00",
+  "market_snapshot_at": "2026-12-16T00:47:05.974659+09:00",
+  "news_snapshot_at": "2026-12-16T00:35:14.829690+09:00",
   "market_snapshot_age_hours": 0.0,
   "market_snapshot_fresh": true,
   "scheduled_briefing_at_kst": "2026-12-16T06:30:00+09:00",
-  "briefing_delay_minutes": -354.8,
-  "briefing_deadline_delay_minutes": -414.8,
+  "briefing_delay_minutes": -342.9,
+  "briefing_deadline_delay_minutes": -402.9,
   "briefing_late_over_10min": false,
   "briefing_deadline_at_kst": "2026-12-16T07:30:00+09:00",
   "briefing_missed_0730_deadline": false,
   "indicators": [
     {
       "name": "미국 대형주",
-      "change_percent": -0.379,
+      "change_percent": -0.431,
       "market_date": "2026-12-15",
       "meaning": "하락"
     },
     {
       "name": "반도체",
-      "change_percent": 0.548,
+      "change_percent": 0.595,
       "market_date": "2026-12-15",
       "meaning": "상승"
     },
     {
       "name": "원/달러",
-      "change_percent": 1.307,
+      "change_percent": 1.297,
       "market_date": "2026-12-15",
       "meaning": "원화 약세 방향"
     }
@@ -40,7 +40,7 @@
         "SK하이닉스"
       ],
       "view": "방향 확인 필요",
-      "basis": "필라델피아 반도체지수(최근 뉴스 근거 없음)"
+      "basis": "필라델피아 반도체지수와 최근 뉴스 제목"
     },
     {
       "name": "미국 대형주 연동",
@@ -55,10 +55,58 @@
       "basis": "원/달러 환율 변화"
     }
   ],
-  "headlines": [],
-  "news_snapshot_fresh": false,
+  "headlines": [
+    {
+      "title": "The Stock Market Is Entering a Historically Bullish Year: What 70 Years of Data Say Will Happen in 2027 - Nasdaq",
+      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNZEJfWndFVElNOVg0VWRGaWhqd2VRMGlFUWt3bXlxVldJaFFkdWVWZloycjdsSk9QWHRTZ1drbnpvcmgxcVIxVnZxUVcwMUhDUzZ4Smh4cENNU0tSM2RoemllYVlBNnR4bDNSVllqMHYtazVvNkViV3VIc0Q3bUxnWjNHbmZyeWhKSWZ6YmZkeEhUcHVBbXZIcFQzSTNWX3hkOVItXzc4QnVBaHpGcFlsNmlzZ1RPbm1zMDlB?oc=5",
+      "source": "Nasdaq",
+      "published_at_utc": "2026-12-14T10:20:00+00:00"
+    },
+    {
+      "title": "U.S. Stocks Up Ahead of Fed Decision - WSJ",
+      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNMEczUERLZ1NUMlh5QXl6aFBkX1kteWRsaDVBc3N0QllIcENvRzFGc0VTMlhrU2taYUtvd1lzYlZZWG9nZXRZV2J0ZFBwa0tIbnFyS251MTJOeUZtQldzMmlCbnR0WUZKS3AtVkdEUnZUb1pCa2tfUjR4RmZfV0hMcVVtbWtHdw?oc=5",
+      "source": "WSJ",
+      "published_at_utc": "2026-12-14T20:01:28+00:00"
+    },
+    {
+      "title": "Why is the US stock market rising today? Dow Jones, S&P 500 and Nasdaq all in green as Oracle jumps 7% while Nvidia and Intel stocks fall after Monday's selloff - The Economic Times",
+      "url": "https://news.google.com/rss/articles/CBMivwJBVV95cUxOTVZTY3g5bTBiR2dEQ2NfUkRwX2JER1VOeEt5R1Baa3FHOW5JYkxxaXJHdTl2bFJWSzZYM1FDSnJfdjFBcjhmdmVaMk9vLW5jU0VWS1V0RzU1X0N3UEw1VUdxb1FpRkltT3RGblV3Y18taUx3aDBKbVZ3bWtGcTN2ZjRudDg3ZVlsemt5RzRwdDBJX25VblFMU2N2NkJ0MVB3M3Bfa3RxTWhJaXhQc1p3VHFWdm0wVHJseVI3cWhzaEdrTWZQaUc4bEVEMXFqOVB1TjdxNUFDcVpETzNRWlVSRmMzWThmTFdOQnFVT2pyLTRkRzlaVnUwS1g0WjNpV0E1ekptelFoZmEya0xQM0tKenQ3c3M2R1pMSXNtWUstTmVuQ1VFY2JmR0dwQkRDdU1sSkllRklWVlgwNG5aQTdj?oc=5",
+      "source": "The Economic Times",
+      "published_at_utc": "2026-12-15T14:48:07+00:00"
+    },
+    {
+      "title": "Stock Market Today: Dow Jones, S&P 500 Futures Rise as Trump Mulls Sending American Crude to China for Re - Benzinga",
+      "url": "https://news.google.com/rss/articles/CBMimAJBVV95cUxOMUZmeUgzcFNFZ2xjZjBGQWdiTERRVEEtMEpiSnl2b3BwY3dFOURNaTdPR1RTZDB2N3dZTE5CU1R5MFBUNVFvU2llRXExbUFEVTBxV2E5djI0R3JIeEVWZjFVY19Ma29LbndkVXdLT1Y2LUZKUmFnTjVqYUJJWVVmTmhvODZrcTh6R0JuZzRRNnNvMlNQb1NzSk91TXgwZ3dHSktucktSOEZqR2hDWkt1ZUQzc0ZpcmpveDJTQk8xVmgtY2g2OUloRGt6a3JBUnN0NU8tWnBsZERDcEJTN3Z0d0p6LVlUU3NNUWJOTnR6eTF5Y2JKeXk3Y01BWUhnRFF2Z0J3Rzg1eUFpMFdUSkVKUUdVLU5tZzlF?oc=5",
+      "source": "Benzinga",
+      "published_at_utc": "2026-12-15T10:01:35+00:00"
+    },
+    {
+      "title": "Market Movers blog: Nasdaq and S&P 500 tick up on tech rebound - Investment Week",
+      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE5mZHNUUnlOeExDV2hSRjhxWEs0blpwaGhqUzIzQ054d1JaTnNIcGZWbkhtTDVwZFdwUXM5ekRkX2Z5UFJEWW5uMGtRSzVnd2NwZDFRUWZnYm9JWHFlTUptZzJGSHdKOS1oTEJxOUk0bFRWdw?oc=5",
+      "source": "Investment Week",
+      "published_at_utc": "2026-12-15T11:50:41+00:00"
+    },
+    {
+      "title": "Nvidia Is Dragging the S&P 500 Lower: Is the AI Rally Finally Breaking? - TradingView",
+      "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPR3ROeUxxOFoxRWs3ZjljeTVVeDYyUncySmxiVHdhSXFyckdxQ3B0Z21XZGNUYkhuNUxXNGZXRWNIYlNoeHM5dWJEZnBxZnpaYTRXdGhmRTdRbXl3cDhnM19aMW92eUx1LWU1T1RULUtjamxNelJUTndvRXo0cE5vZ1dMU3RSNE5OYnJVV1EtbUFGbVFJWjBwVnN3X1NiQ2tSNllyZXE3TFFRX2JPem5GVWZpRy1FVG1ZVTNTUkhoWEQ5NndYZzJTaw?oc=5",
+      "source": "TradingView",
+      "published_at_utc": "2026-12-15T12:58:03+00:00"
+    },
+    {
+      "title": "Broadcom Has Just Piled More Misery on Nvidia Stock Investors - The Motley Fool",
+      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNMFdSZkluUmt5U3hKM04xZXNmSk5NVVVyd19ScnJqY0NIemNFMzJYNmxDTEQyaUdrZDJ2NnBEWEZTNS1sUjFmX1VRMGZtVlpYdWZ4aV94ZUliOWJrSWtXaWJOMk1WN0tkemJkd1BRclViWWxERklUeUI2NHJVaWxBdlpzSWtjUFRmWEZJNHZSdGZvWjUxdXdTOUl3dzFuVTBacTYxZFc5dw?oc=5",
+      "source": "The Motley Fool",
+      "published_at_utc": "2026-12-15T09:02:02+00:00"
+    },
+    {
+      "title": "Nvidia vs. AMD: Which Is the Better AI Chip Stock to Own for 2027? - Yahoo Finance",
+      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPRXhmd3R0NDUxQnJTT0lsRFM2d08wcjNaSmdkUWJ3TmVSMjVTSWtoUnNrSG9HS2pjdjVQR1hBV1V4Ujh1VndWUGZOR2UtLW1peDNpTHd3b3QyNm5vU2V5Z0MtalQyMVdiSUI0WjVibkZVUTFRVjRzMUV6RndOc0gyYjNnYThlMEF0X3d6WS1yT3g?oc=5",
+      "source": "Yahoo Finance",
+      "published_at_utc": "2026-12-14T13:05:02+00:00"
+    }
+  ],
+  "news_snapshot_fresh": true,
   "warnings": [
-    "뉴스 수집 시각이 오래되었거나 확인되지 않아 이전 헤드라인을 숨겼습니다.",
     "기존 market.json/news.json 스냅샷을 바탕으로 생성",
     "기사 본문 미검증, AI 번역·요약 아님",
     "한국 증시 주가 예측 또는 매매 신호 아님"
