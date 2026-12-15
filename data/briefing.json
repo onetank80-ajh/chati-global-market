@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "generated_at_utc": "2026-12-15T15:47:10.671768+00:00",
-  "generated_at_kst": "2026-12-16T00:47:10.671768+09:00",
+  "generated_at_utc": "2026-12-15T15:58:52.157487+00:00",
+  "generated_at_kst": "2026-12-16T00:58:52.157487+09:00",
   "analysis_kind": "rule_based_headline_only_not_ai_not_forecast",
   "method": "48시간 이내 뉴스 제목만 키워드 매칭; 신선도=100-시간*2; 지수 방향 별도 표시",
   "cautions": [
@@ -12,17 +12,17 @@
   "market_signals": [
     {
       "indicator": "미국 대형주",
-      "change_percent": -0.431,
+      "change_percent": -0.525,
       "reference_direction": "주의"
     },
     {
       "indicator": "반도체",
-      "change_percent": 0.595,
+      "change_percent": 0.693,
       "reference_direction": "우호적"
     },
     {
       "indicator": "원/달러",
-      "change_percent": 1.297,
+      "change_percent": 1.247,
       "reference_direction": "주의"
     }
   ],
@@ -33,8 +33,8 @@
       "source": "NDTV Profit",
       "published_at_utc": "2026-12-15T14:37:25+00:00",
       "category": "us_market",
-      "age_hours": 1.2,
-      "freshness_score": 98,
+      "age_hours": 1.4,
+      "freshness_score": 97,
       "headline_tone": "혼재/불명",
       "sectors": []
     },
@@ -44,7 +44,7 @@
       "source": "TradingView",
       "published_at_utc": "2026-12-15T12:58:03+00:00",
       "category": "semiconductor",
-      "age_hours": 2.8,
+      "age_hours": 3.0,
       "freshness_score": 94,
       "headline_tone": "혼재/불명",
       "sectors": [
@@ -57,20 +57,9 @@
       "source": "Investment Week",
       "published_at_utc": "2026-12-15T11:50:41+00:00",
       "category": "us_market",
-      "age_hours": 3.9,
+      "age_hours": 4.1,
       "freshness_score": 92,
       "headline_tone": "긍정 표현",
-      "sectors": []
-    },
-    {
-      "title": "US Stock Markets Today: Dow Jones, S&P 500, Nasdaq futures jump over 1% as investors await wholesale inflation data - Livemint",
-      "url": "https://news.google.com/rss/articles/CBMijgJBVV95cUxQd3h5R2pIM1JiYl9CVG9LbkhDdlYyTWZoZGNTenU5dUxTSGxGRlVvc3E2OTVqdUswMVZaUnhaTTk4MExIX1VOMDFURElBR2gydUNNa1pJeHF5OXpCbzRJNVlRYzlta0w0VE9ERVNYODJnNm1EVlo4S2tHeDJEaGhWV0Y5QjYxZFZ4Z2p5VTg4NDhINHFYSldQZmtMYVRXX1ZnV0d0aGJWMzRReWNwSkt3eWI0cGw1ZTVrVnZ5MXlXZzk0VnR3T01DOFlOQXA4QnlqQW91N0VwODJvSzJDS1NMVVFKa0U3V2lmZEVfa2lXMUpwVlFLalg4cmlveUlLNkI0RlJDbi1CU0lIU1hHMmfSAZMCQVVfeXFMT0wxT1JOcFdoOWhESndMekFKZFJGWlk3U2t1Ny1qRzhZVjkyX0xMUzBDNjV2TjBhbjM5SzNOMi1FaThmTUVmMDZqRFF0WkRiaVJ3NVFZOXE2YURMTG9NdFJ2UmtYTGItYmEwRHBvamluSXEtbG1RVU1EOWZzZTFUa3lGeFlYbjladnJuNTJnSEkza1k0ZWxjakxleHZEWTdUanh2ZVNJRjFTZm85N2k2Q3poLTJFZEZzazJiaGVIWllhQ3BrUDlqRmxuNlFtQ0ZxRFVNQzRpS0ljVzllcWUxd2k1ODhjQjNZeW1jTEN2T2lFTndWSHhpWTJuQ1RZanRyWnhOTDlaVVN2WDBOSXlWU05QbmM?oc=5",
-      "source": "Livemint",
-      "published_at_utc": "2026-12-15T11:12:32+00:00",
-      "category": "us_market",
-      "age_hours": 4.6,
-      "freshness_score": 91,
-      "headline_tone": "부정 표현",
       "sectors": []
     },
     {
@@ -79,7 +68,7 @@
       "source": "Benzinga",
       "published_at_utc": "2026-12-15T10:01:35+00:00",
       "category": "us_market",
-      "age_hours": 5.8,
+      "age_hours": 6.0,
       "freshness_score": 88,
       "headline_tone": "긍정 표현",
       "sectors": []
@@ -90,7 +79,7 @@
       "source": "The Motley Fool",
       "published_at_utc": "2026-12-15T09:02:02+00:00",
       "category": "semiconductor",
-      "age_hours": 6.8,
+      "age_hours": 6.9,
       "freshness_score": 86,
       "headline_tone": "혼재/불명",
       "sectors": [
@@ -103,9 +92,20 @@
       "source": "Businesskorea",
       "published_at_utc": "2026-12-15T08:30:48+00:00",
       "category": "korea",
-      "age_hours": 7.3,
+      "age_hours": 7.5,
       "freshness_score": 85,
       "headline_tone": "부정 표현",
+      "sectors": []
+    },
+    {
+      "title": "Stock Market Today, S&P 500 Falls 1.2% to Close Below 7,000 - Gotrade",
+      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOX1BJQWRNcDZqb0pvc09TMmI2dTFoNDZiYVVCekxmUldvME5aQ3pDQmJXYXlCaEZhN3dBQTRFeWwteEY0Z1NjbU1vYVBhcV9iRHYzQ0JET1FIOGVqdmJZdkpzQ0lKSFlyQTlsMWNKcF9WT3NyT2dkUTVTRWVQSm00TEdLWkI?oc=5",
+      "source": "Gotrade",
+      "published_at_utc": "2026-12-15T07:32:00+00:00",
+      "category": "us_market",
+      "age_hours": 8.4,
+      "freshness_score": 83,
+      "headline_tone": "혼재/불명",
       "sectors": []
     },
     {
@@ -114,8 +114,8 @@
       "source": "Idaho State Journal",
       "published_at_utc": "2026-12-14T21:05:38+00:00",
       "category": "korea",
-      "age_hours": 18.7,
-      "freshness_score": 63,
+      "age_hours": 18.9,
+      "freshness_score": 62,
       "headline_tone": "혼재/불명",
       "sectors": []
     },
@@ -125,22 +125,9 @@
       "source": "24/7 Wall St.",
       "published_at_utc": "2026-12-14T19:57:00+00:00",
       "category": "semiconductor",
-      "age_hours": 19.8,
+      "age_hours": 20.0,
       "freshness_score": 60,
       "headline_tone": "긍정 표현",
-      "sectors": [
-        "반도체/AI"
-      ]
-    },
-    {
-      "title": "Chip Stocks Have Lost More Than A Third Of Their Value Since June. Could A Nvidia Forecast Cut Be The Turning Point? - International Business Times",
-      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQSzY4OGJSY1lvSmZ5RWQwT0w3THJwVy1iSUtib1R6R0RCRTdOdU5EdDBHaXhRQ2ZlUjNadkVTOHJMSzNROXJvc09lTkkxTmQ1b1FHZU5oci1RWFlWY1ZFSUUxeXlHWmxGcFFQMURoWEhDWHFWbVVneDMwS29xNXo3WlpnY05sSE4xaXRxZ0JB?oc=5",
-      "source": "International Business Times",
-      "published_at_utc": "2026-12-14T16:33:17+00:00",
-      "category": "semiconductor",
-      "age_hours": 23.2,
-      "freshness_score": 54,
-      "headline_tone": "혼재/불명",
       "sectors": [
         "반도체/AI"
       ]
@@ -151,10 +138,23 @@
       "source": "Post Register",
       "published_at_utc": "2026-12-14T16:50:23+00:00",
       "category": "korea",
-      "age_hours": 22.9,
+      "age_hours": 23.1,
       "freshness_score": 54,
       "headline_tone": "부정 표현",
       "sectors": []
+    },
+    {
+      "title": "Chip Stocks Have Lost More Than A Third Of Their Value Since June. Could A Nvidia Forecast Cut Be The Turning Point? - International Business Times",
+      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQSzY4OGJSY1lvSmZ5RWQwT0w3THJwVy1iSUtib1R6R0RCRTdOdU5EdDBHaXhRQ2ZlUjNadkVTOHJMSzNROXJvc09lTkkxTmQ1b1FHZU5oci1RWFlWY1ZFSUUxeXlHWmxGcFFQMURoWEhDWHFWbVVneDMwS29xNXo3WlpnY05sSE4xaXRxZ0JB?oc=5",
+      "source": "International Business Times",
+      "published_at_utc": "2026-12-14T16:33:17+00:00",
+      "category": "semiconductor",
+      "age_hours": 23.4,
+      "freshness_score": 53,
+      "headline_tone": "혼재/불명",
+      "sectors": [
+        "반도체/AI"
+      ]
     },
     {
       "title": "Nvidia vs. AMD: Which Is the Better AI Chip Stock to Own for 2027? - Yahoo Finance",
@@ -162,8 +162,8 @@
       "source": "Yahoo Finance",
       "published_at_utc": "2026-12-14T13:05:02+00:00",
       "category": "semiconductor",
-      "age_hours": 26.7,
-      "freshness_score": 47,
+      "age_hours": 26.9,
+      "freshness_score": 46,
       "headline_tone": "혼재/불명",
       "sectors": [
         "반도체/AI"
@@ -175,7 +175,7 @@
       "source": "Nasdaq",
       "published_at_utc": "2026-12-14T10:20:00+00:00",
       "category": "us_market",
-      "age_hours": 29.5,
+      "age_hours": 29.6,
       "freshness_score": 41,
       "headline_tone": "혼재/불명",
       "sectors": []
@@ -186,7 +186,7 @@
       "source": "FOX4KC.com",
       "published_at_utc": "2026-12-14T09:30:30+00:00",
       "category": "korea",
-      "age_hours": 30.3,
+      "age_hours": 30.5,
       "freshness_score": 39,
       "headline_tone": "긍정 표현",
       "sectors": [
@@ -199,8 +199,8 @@
       "source": "WSYR",
       "published_at_utc": "2026-12-14T07:39:22+00:00",
       "category": "korea",
-      "age_hours": 32.1,
-      "freshness_score": 36,
+      "age_hours": 32.3,
+      "freshness_score": 35,
       "headline_tone": "긍정 표현",
       "sectors": [
         "반도체/AI"

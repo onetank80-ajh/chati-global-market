@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "generated_at_utc": "2026-12-15T15:58:10.005058+00:00",
-  "generated_at_kst": "2026-12-16T00:58:10.005058+09:00",
+  "generated_at_utc": "2026-12-15T15:58:50.696814+00:00",
+  "generated_at_kst": "2026-12-16T00:58:50.696814+09:00",
   "source": "Google News public RSS (headlines/links; not verified article contents)",
   "news_kind": "headline_links_not_ai_analysis",
   "items": [
@@ -11,13 +11,6 @@
       "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNZEJfWndFVElNOVg0VWRGaWhqd2VRMGlFUWt3bXlxVldJaFFkdWVWZloycjdsSk9QWHRTZ1drbnpvcmgxcVIxVnZxUVcwMUhDUzZ4Smh4cENNU0tSM2RoemllYVlBNnR4bDNSVllqMHYtazVvNkViV3VIc0Q3bUxnWjNHbmZyeWhKSWZ6YmZkeEhUcHVBbXZIcFQzSTNWX3hkOVItXzc4QnVBaHpGcFlsNmlzZ1RPbm1zMDlB?oc=5",
       "source": "Nasdaq",
       "published_at_utc": "2026-12-14T10:20:00+00:00"
-    },
-    {
-      "category": "us_market",
-      "title": "US Stock Market Today: Dow Jones Futures Rise 1.4%, Nasdaq and S&P 500 Futures Rally Ahead of US PPI Data - Kotak Neo",
-      "url": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxNbTV5cVdZenJvQ2loNURnY2JFbDBwdHNGYWlRbjdyeHpCUUZzMWFkazNPTDlxNi0ta3ZtMTRkNmJzLXNVeTdyRW1OQVUzcDNhQXZKajdPMWtyRkhhdUk3M09KamxadVg0ZmI2ZGdKeGlIbGx3dnFLV0dHVHk5V0k1eWwyUFlPLU0yQkdHZklXT05sR3luc3JrY3hra3FHU1oxdGV0aFVrTnlCNEZjXzlfTTVRZ0ZjV19RY09MWm51djFTYzhad2VHV1dzTXlNZThRTE9vT25JdWhIU1hZQTBtME03YW9mYk1UWDVnekg5WDB4dw?oc=5",
-      "source": "Kotak Neo",
-      "published_at_utc": "2026-12-15T12:07:55+00:00"
     },
     {
       "category": "us_market",
@@ -39,6 +32,13 @@
       "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxQNzVSb255ZjVubERHNzJjWXVHQUY4cGxiYlJMOE5QekIzS09uZ1lIRS1LUEVVWFhOMjY5UmhnSGNHcmVneGMyMjQ4REl5TmZFZ2gzT0ViX2Jwbk94UnVyMDdoOGhoX1RiY3VIWW9YYWZrNFdPdDd2d2JneXF4Yjdyd3pFN19Cb0RKcGdKWGJMcjFqbUJBMWJWUF9rX3EyX1VUN0pqRUIxb3lOTUFMdWVGSTNJWkctNjhKVFNwcWpSOGdrM2Q5TjMtMVBwek5PWXJlR0tDMHhhUjJHcUVTaGfSAeYBQVVfeXFMTTUtdE5xeUxsYUtzYjNxYV9Tdy1YR3YxUk1Wak51VUVhazdTd0N5V1VnYm82c1JLR3BMOFlvWk14SUpyZGpQY2VfSmlJU0wwVzJab3dpdmpvdVpnUnJMbVFWYTlrWVdfbHpfY1c4YW9QTXBzNHBWODRLcWdoblBWS2tCZ1FndXdJS0k2OGxPa3hOWkQ5bmFDbXA0cklCOUtWTEhocmkwSDVQVHpybGlUVFRjNnhTOUZWUC1wYlJBY3hENjhkaWF3cnB0d1VJdElpc1dTZm9fM0ktTlc4dTBUcEVmY3RUQVE?oc=5",
       "source": "NDTV Profit",
       "published_at_utc": "2026-12-15T14:37:25+00:00"
+    },
+    {
+      "category": "us_market",
+      "title": "Stock Market Today, S&P 500 Falls 1.2% to Close Below 7,000 - Gotrade",
+      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOX1BJQWRNcDZqb0pvc09TMmI2dTFoNDZiYVVCekxmUldvME5aQ3pDQmJXYXlCaEZhN3dBQTRFeWwteEY0Z1NjbU1vYVBhcV9iRHYzQ0JET1FIOGVqdmJZdkpzQ0lKSFlyQTlsMWNKcF9WT3NyT2dkUTVTRWVQSm00TEdLWkI?oc=5",
+      "source": "Gotrade",
+      "published_at_utc": "2026-12-15T07:32:00+00:00"
     },
     {
       "category": "semiconductor",
@@ -91,17 +91,17 @@
     },
     {
       "category": "korea",
-      "title": "US stocks remain relatively steady following last week's sell-off - Post Register",
-      "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxNdGYxcjBSQ1Q5UWR5cjM2TkNlanI2RnBjRWRMWEhTOHoxUllNTndyV3BUcjZTV1V0dEZlZFQzT3RoWVhROWctQXM2ZTJ0Tk9xenBHQ2FBbDFnSXVqWk4zcm5IazMzeldxbnVVZlY0T182cW5mRWFpRVE5QnAyT3diRkJuN1NUM05VVWw2V0RyX3BlOE12b1hjcnlfVVdkY3FYQ2NGQVk0dE5QcVptM21XbVZSZ05NYTR4OVJkS2w2V2o2aV9vci1WaUNmOHJUeVJjWjd2V0FDSE45ZGVmQU9MbGFhMkc?oc=5",
-      "source": "Post Register",
-      "published_at_utc": "2026-12-14T16:50:23+00:00"
-    },
-    {
-      "category": "korea",
       "title": "World shares mostly gain after AI stocks steady on Wall Street - WSYR",
       "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPVzQzZ1BJbDktakhrMGR4TURzN3JyeXlmLUJyUE1jalRDSTM4OVR3enBhWHIyZFdGRVhOMU12a0liSjk4NjhaM01YcXRseld2MFJFZk8zZW5kNTcybU9HRzF6X3ltcXUwclZDcUNtWVMxblR1ckRWM01jbzJwT3pncUNCdFl4MEtnbUU1MU9nWVNJa21fRGdPbkg0bUE1T1FaNWd4UmdrWmtmOXVvZzhJQWd1cGFKYmdmemNQbi1R0gHDAUFVX3lxTE9wM1FPdk42aUNqR1dtXzhNRk0xelk2Wlp6UUFZc0ZBMDRxUnl4Z2EyV2lRSTRreFZmbTdVV09EYjVuSXd5SGdvUFR3RWVpTl8wUVJ4bkhmWGhtQ1lTejVLUGNkRUJoaEZ4VXA2NXVOTm05dkNtVnYwaUhITTVmOTZKdWhKLWVDR1NEUFFibUJWQmhGNmpuMTM1Q0dPbENaYzk4M1NRdWZmRU5DQU5zWERNWkZJS1c0YUE1T3p0MHhjZVVoWQ?oc=5",
       "source": "WSYR",
       "published_at_utc": "2026-12-14T07:39:22+00:00"
+    },
+    {
+      "category": "korea",
+      "title": "US stocks remain relatively steady following last week's sell-off - Post Register",
+      "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxNdGYxcjBSQ1Q5UWR5cjM2TkNlanI2RnBjRWRMWEhTOHoxUllNTndyV3BUcjZTV1V0dEZlZFQzT3RoWVhROWctQXM2ZTJ0Tk9xenBHQ2FBbDFnSXVqWk4zcm5IazMzeldxbnVVZlY0T182cW5mRWFpRVE5QnAyT3diRkJuN1NUM05VVWw2V0RyX3BlOE12b1hjcnlfVVdkY3FYQ2NGQVk0dE5QcVptM21XbVZSZ05NYTR4OVJkS2w2V2o2aV9vci1WaUNmOHJUeVJjWjd2V0FDSE45ZGVmQU9MbGFhMkc?oc=5",
+      "source": "Post Register",
+      "published_at_utc": "2026-12-14T16:50:23+00:00"
     },
     {
       "category": "korea",
