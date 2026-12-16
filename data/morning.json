@@ -1,14 +1,14 @@
 {
   "schema_version": 1,
-  "generated_at_kst": "2026-12-16T18:38:25.353049+09:00",
+  "generated_at_kst": "2026-12-16T18:45:54.300366+09:00",
   "analysis_kind": "rule_based_not_ai",
-  "market_snapshot_at": "2026-12-16T18:38:25.151524+09:00",
-  "news_snapshot_at": "2026-12-16T18:34:36.215547+09:00",
+  "market_snapshot_at": "2026-12-16T18:45:54.129672+09:00",
+  "news_snapshot_at": "2026-12-16T18:44:19.271672+09:00",
   "market_snapshot_age_hours": 0.0,
   "market_snapshot_fresh": true,
   "scheduled_briefing_at_kst": "2026-12-16T06:30:00+09:00",
-  "briefing_delay_minutes": 728.4,
-  "briefing_deadline_delay_minutes": 668.4,
+  "briefing_delay_minutes": 735.9,
+  "briefing_deadline_delay_minutes": 675.9,
   "briefing_late_over_10min": true,
   "briefing_deadline_at_kst": "2026-12-16T07:30:00+09:00",
   "briefing_missed_0730_deadline": true,
@@ -27,7 +27,7 @@
     },
     {
       "name": "원/달러",
-      "change_percent": 2.538,
+      "change_percent": 2.584,
       "market_date": "2026-12-16",
       "meaning": "원화 약세 방향"
     }
