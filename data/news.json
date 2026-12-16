@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "generated_at_utc": "2026-12-16T09:44:19.271672+00:00",
-  "generated_at_kst": "2026-12-16T18:44:19.271672+09:00",
+  "generated_at_utc": "2026-12-16T09:45:57.766196+00:00",
+  "generated_at_kst": "2026-12-16T18:45:57.766196+09:00",
   "source": "Google News public RSS (headlines/links; not verified article contents)",
   "news_kind": "headline_links_not_ai_analysis",
   "items": [
@@ -21,6 +21,13 @@
     },
     {
       "category": "us_market",
+      "title": "US Stock Market Today: Dow Jones Futures Rise 1.4%, Nasdaq and S&P 500 Futures Rally Ahead of US PPI Data - Kotak Neo",
+      "url": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxNbTV5cVdZenJvQ2loNURnY2JFbDBwdHNGYWlRbjdyeHpCUUZzMWFkazNPTDlxNi0ta3ZtMTRkNmJzLXNVeTdyRW1OQVUzcDNhQXZKajdPMWtyRkhhdUk3M09KamxadVg0ZmI2ZGdKeGlIbGx3dnFLV0dHVHk5V0k1eWwyUFlPLU0yQkdHZklXT05sR3luc3JrY3hra3FHU1oxdGV0aFVrTnlCNEZjXzlfTTVRZ0ZjV19RY09MWm51djFTYzhad2VHV1dzTXlNZThRTE9vT25JdWhIU1hZQTBtME03YW9mYk1UWDVnekg5WDB4dw?oc=5",
+      "source": "Kotak Neo",
+      "published_at_utc": "2026-12-15T12:07:55+00:00"
+    },
+    {
+      "category": "us_market",
       "title": "Morgan Stanley (still) says buy the dip, JPMorgan cuts its target: one Fed, two S&P 500 views - investingLive",
       "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOSG1SSWNjZUhMclZXbEtOc3hSWjZNWnpydndxRTZBbUZvSnRtZE85S1d4am4wNHZVY2k5X0J5N04ybGVaaUZQd1MyWGZHczhiWWhSWFcwaTdQdU9ZSTZUOFJvcFFuNHYtQlFiU0haSTl5WjJUTnRCTFdHNmVvS2FqNnRUTXdPZnc2Z3BfWmVENmNiQzE3SU5nNzdNYW9kdXFYZDVvM1BQNTJxTE9FYUpwSER3aVFCY252cUM4b21MSWN0QmhKcGpNbA?oc=5",
       "source": "investingLive",
@@ -28,17 +35,10 @@
     },
     {
       "category": "us_market",
-      "title": "US Stock Market Faces the Prospect of 4.5% Fed Interest Rates in January - Coinpaper",
-      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQTVpwSVZFMlR1UVZUUWtGa1piQXlubnc1UXl4VlZlU1NlY3c3TTdoR3RvYzNmMFY5QnFlRDY4SEtMNXFVT0twZ3pnVUNHLU8tWkxvV3owVGlHSTFsRXVlOHhkVFZ4RG9OU1JKa084a3BoUWFIdHJmb1JINm5Ma1JXWTJMQkJFMFF6eWdsMDE4Nlk2TDU5NEE0MnhISnNwMGE5?oc=5",
-      "source": "Coinpaper",
-      "published_at_utc": "2026-12-15T16:26:10+00:00"
-    },
-    {
-      "category": "us_market",
-      "title": "US Stock Market Today: Dow Jones Futures Rise 1.4%, Nasdaq and S&P 500 Futures Rally Ahead of US PPI Data - Kotak Neo",
-      "url": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxNbTV5cVdZenJvQ2loNURnY2JFbDBwdHNGYWlRbjdyeHpCUUZzMWFkazNPTDlxNi0ta3ZtMTRkNmJzLXNVeTdyRW1OQVUzcDNhQXZKajdPMWtyRkhhdUk3M09KamxadVg0ZmI2ZGdKeGlIbGx3dnFLV0dHVHk5V0k1eWwyUFlPLU0yQkdHZklXT05sR3luc3JrY3hra3FHU1oxdGV0aFVrTnlCNEZjXzlfTTVRZ0ZjV19RY09MWm51djFTYzhad2VHV1dzTXlNZThRTE9vT25JdWhIU1hZQTBtME03YW9mYk1UWDVnekg5WDB4dw?oc=5",
-      "source": "Kotak Neo",
-      "published_at_utc": "2026-12-15T12:07:55+00:00"
+      "title": "US Futures Rise After Oracle Beat, Bitcoin Falls: Markets Wrap - Bloomberg.com",
+      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOOEVNcDZxRU5hQnFRMHBiWUI4Q0poQThjNW45UVV2UWJGX2hNTnNSQXpXMHFyT3Q4bHBVRndWTHJnTDhPNkVSazlXQXJrYmVYeWlpeTVGNTU1WWhEaXB5SUVLMk5HMnh3SjlkMkxaNmttM09KSlVNd1BCNzBPdmVxYVBzRzRUTEhITWRiRGpmVnFjWkRT?oc=5",
+      "source": "Bloomberg.com",
+      "published_at_utc": "2026-12-14T22:19:53+00:00"
     },
     {
       "category": "semiconductor",
@@ -74,42 +74,9 @@
       "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPeEc4T1pVZWxZU3FHXzFRNEI2bW10ODRBNjFCWmxkdzEzVDdjVDhmU2NPX2xOVDNJMTZqTU4yZmFobktaWjYydHJuUU1iTk1YSGduRmtEaGJ4aDlHRXdBdkU2RXRlaGtIdmhfcDlkT3R5RkNkaGdVbWhBRXY0ZlZHUkV2RQ?oc=5",
       "source": "24/7 Wall St.",
       "published_at_utc": "2026-12-15T14:37:00+00:00"
-    },
-    {
-      "category": "korea",
-      "title": "Asian stocks are mixed after losses in major technology stocks deepen on Wall St - Bozeman Daily Chronicle",
-      "url": "https://news.google.com/rss/articles/CBMijwJBVV95cUxQV1hWWGFnVGFZN0RnMzFLTklXZE9WNnpuc2FDWDRoNFp2QVdPNDkyZm9RYmRBb2J3bUlLRVB0UXNnYi1xcE5NZHE3Z21KQy1DeHJTRkotNHo5RGtPb1B6ZWZCRE0xQjN3MVFCcjdvUXZHZ0RzSzlvaXc4emFreW9WSWNWNUh6SEU1bG80d2lnclJEc0dxVzhUakJoV0FUM25FdW5Sang2Qm1Hc1VPdER6aUJIWmJmUUVETnhFUFlKdXVBV3FtM3JVV19fZTU5cUQ0WE1neHZ5NHpEamZJeGdkQXgwbktOYlNFNU1RRHpVX0lnQTU5d0R0TWs1VVlUZWpScEQ4TFdJVTBTa3NXWGdj?oc=5",
-      "source": "Bozeman Daily Chronicle",
-      "published_at_utc": "2026-12-16T04:28:01+00:00"
-    },
-    {
-      "category": "korea",
-      "title": "Asian stocks are mixed after losses in major technology stocks deepen on Wall St - Post Register",
-      "url": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxNWGJObUt1dWZkOG5rQXg5VmJuY1NMQ3BEZGd0ZWtWcUhuTjR1dDhlcDJXYnpkM0I4eU1IV1BGeGtCeWNNMHE3cDl0eGRNUURNdVk3ZUhqSy1Nbm95aEtHT1NpeWNPTWgyVE1VcTAyNDBsbkFHdnFCbm1NdnZoekVTa0pNQjRRRG9Cam9QMW12WmdZRVFCc2NOSWxxcFBxQWxiTjF6di1jS0Y5WmFQR0piRVBNS1lmbTIwV19DWWlaU1d4Yms0SlM4SzRaMjdSM09JczV2RU5FY3FFeWJ1T0hFcHlPRk1SNWdDT3JSNnlDb0ZQN0xtQWkxdzFhVUg?oc=5",
-      "source": "Post Register",
-      "published_at_utc": "2026-12-16T07:23:50+00:00"
-    },
-    {
-      "category": "korea",
-      "title": "South Korea’s KOSPI rebounds as chip stocks recover, won weakens - The Economic Times",
-      "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQd1pHeTBsei1VeDdEYUpEQUpoN3dpdjlMSm9QTGlDTUNhMWstN2cyTzdIcl9kcmlfSW51MVdvcXNFbVpRM0VNS0pYa2dWSm9ndFY3YlYwYS14NzNUZmxQRF83ZFE1M2VrdHdlMTV2RGhNdVhXWnpLUDJHeG5kYmlZN05KUW1zbngycTNfa09BaDRuYl9tdjBEcEtWWEhKLXY1RWU1cVlTNDAtLVh6UmUwVG9aXzhyVEFPbGtkNjNaeHRxeEs1Vy1DRG52NjVOVlBQakFvazBR0gHbAUFVX3lxTE1JazdQTzROTmZBblZrQ2o0SXlEWkVkTFZfelpSVGM5UUdqSXN1X0ZrOGZ4R1ZaMm54bjdXemtpV0VQZzZRNjJ4ajBBMTNJZTc1enNMSHJRbFZYcXpoYmhpTm4yaEcxQVZ5WmJ3dEJsLWdjX2JBcmRJNW1KN0NhMzZaVnFzWHFFTFhmcG5PWUFxUzY2WGZkYnBvTFB1VTF2VXY5M21oZWZSdmVXYkhTUXdNQ3ZlZUh1dkJvU3ZZZVlJcGVvenNmdVpUUE83c0FxRERPeU1nREdMVDEycw?oc=5",
-      "source": "The Economic Times",
-      "published_at_utc": "2026-12-16T04:20:31+00:00"
-    },
-    {
-      "category": "korea",
-      "title": "[Opening Market] KOSPI Sinks Below 4,900 on U.S. Inflation Shock - Businesskorea",
-      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE00VFktM01yZHNCZEpfVVVadEx4N2Z5eHBjaVJuSmtSemFtVGN3VUp5TlVScWNUSEVnMjhTQkVpTzZUb2Zta0hXckR3MG5DcXo0T21zc2M4djM5REw3WWs3TXN6alZIM1YzX2J4MlVWa2ZzNTlh?oc=5",
-      "source": "Businesskorea",
-      "published_at_utc": "2026-12-16T02:57:52+00:00"
-    },
-    {
-      "category": "korea",
-      "title": "Won Falls 27.7 Won in Two Days on Strong Dollar, Stock Slump - 매일경제",
-      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5jMDc5UDEySDNwNUg5cnBBSVJOQVU5SS1UNVNxdHBGR29uNU50LXZEaUlWcHcwdHVodWdCa3BiR0ZnRUl5TzFYU25LNHcxUlNDX2c?oc=5",
-      "source": "매일경제",
-      "published_at_utc": "2026-12-16T07:07:40+00:00"
     }
   ],
-  "warnings": []
+  "warnings": [
+    "korea: HTTPError: HTTP Error 429: Too Many Requests"
+  ]
 }
