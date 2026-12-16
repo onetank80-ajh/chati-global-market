@@ -1,14 +1,14 @@
 {
   "schema_version": 1,
-  "generated_at_kst": "2026-12-16T18:45:54.300366+09:00",
+  "generated_at_kst": "2026-12-16T19:14:31.508160+09:00",
   "analysis_kind": "rule_based_not_ai",
-  "market_snapshot_at": "2026-12-16T18:45:54.129672+09:00",
-  "news_snapshot_at": "2026-12-16T18:44:19.271672+09:00",
-  "market_snapshot_age_hours": 0.0,
+  "market_snapshot_at": "2026-12-16T18:58:04.798338+09:00",
+  "news_snapshot_at": "2026-12-16T18:45:57.766196+09:00",
+  "market_snapshot_age_hours": 0.27,
   "market_snapshot_fresh": true,
   "scheduled_briefing_at_kst": "2026-12-16T06:30:00+09:00",
-  "briefing_delay_minutes": 735.9,
-  "briefing_deadline_delay_minutes": 675.9,
+  "briefing_delay_minutes": 764.5,
+  "briefing_deadline_delay_minutes": 704.5,
   "briefing_late_over_10min": true,
   "briefing_deadline_at_kst": "2026-12-16T07:30:00+09:00",
   "briefing_missed_0730_deadline": true,
@@ -27,7 +27,7 @@
     },
     {
       "name": "원/달러",
-      "change_percent": 2.584,
+      "change_percent": 2.52,
       "market_date": "2026-12-16",
       "meaning": "원화 약세 방향"
     }
@@ -69,22 +69,22 @@
       "published_at_utc": "2026-12-14T10:20:00+00:00"
     },
     {
+      "title": "US Stock Market Today: Dow Jones Futures Rise 1.4%, Nasdaq and S&P 500 Futures Rally Ahead of US PPI Data - Kotak Neo",
+      "url": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxNbTV5cVdZenJvQ2loNURnY2JFbDBwdHNGYWlRbjdyeHpCUUZzMWFkazNPTDlxNi0ta3ZtMTRkNmJzLXNVeTdyRW1OQVUzcDNhQXZKajdPMWtyRkhhdUk3M09KamxadVg0ZmI2ZGdKeGlIbGx3dnFLV0dHVHk5V0k1eWwyUFlPLU0yQkdHZklXT05sR3luc3JrY3hra3FHU1oxdGV0aFVrTnlCNEZjXzlfTTVRZ0ZjV19RY09MWm51djFTYzhad2VHV1dzTXlNZThRTE9vT25JdWhIU1hZQTBtME03YW9mYk1UWDVnekg5WDB4dw?oc=5",
+      "source": "Kotak Neo",
+      "published_at_utc": "2026-12-15T12:07:55+00:00"
+    },
+    {
       "title": "Morgan Stanley (still) says buy the dip, JPMorgan cuts its target: one Fed, two S&P 500 views - investingLive",
       "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOSG1SSWNjZUhMclZXbEtOc3hSWjZNWnpydndxRTZBbUZvSnRtZE85S1d4am4wNHZVY2k5X0J5N04ybGVaaUZQd1MyWGZHczhiWWhSWFcwaTdQdU9ZSTZUOFJvcFFuNHYtQlFiU0haSTl5WjJUTnRCTFdHNmVvS2FqNnRUTXdPZnc2Z3BfWmVENmNiQzE3SU5nNzdNYW9kdXFYZDVvM1BQNTJxTE9FYUpwSER3aVFCY252cUM4b21MSWN0QmhKcGpNbA?oc=5",
       "source": "investingLive",
       "published_at_utc": "2026-12-15T21:57:05+00:00"
     },
     {
-      "title": "US Stock Market Faces the Prospect of 4.5% Fed Interest Rates in January - Coinpaper",
-      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQTVpwSVZFMlR1UVZUUWtGa1piQXlubnc1UXl4VlZlU1NlY3c3TTdoR3RvYzNmMFY5QnFlRDY4SEtMNXFVT0twZ3pnVUNHLU8tWkxvV3owVGlHSTFsRXVlOHhkVFZ4RG9OU1JKa084a3BoUWFIdHJmb1JINm5Ma1JXWTJMQkJFMFF6eWdsMDE4Nlk2TDU5NEE0MnhISnNwMGE5?oc=5",
-      "source": "Coinpaper",
-      "published_at_utc": "2026-12-15T16:26:10+00:00"
-    },
-    {
-      "title": "US Stock Market Today: Dow Jones Futures Rise 1.4%, Nasdaq and S&P 500 Futures Rally Ahead of US PPI Data - Kotak Neo",
-      "url": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxNbTV5cVdZenJvQ2loNURnY2JFbDBwdHNGYWlRbjdyeHpCUUZzMWFkazNPTDlxNi0ta3ZtMTRkNmJzLXNVeTdyRW1OQVUzcDNhQXZKajdPMWtyRkhhdUk3M09KamxadVg0ZmI2ZGdKeGlIbGx3dnFLV0dHVHk5V0k1eWwyUFlPLU0yQkdHZklXT05sR3luc3JrY3hra3FHU1oxdGV0aFVrTnlCNEZjXzlfTTVRZ0ZjV19RY09MWm51djFTYzhad2VHV1dzTXlNZThRTE9vT25JdWhIU1hZQTBtME03YW9mYk1UWDVnekg5WDB4dw?oc=5",
-      "source": "Kotak Neo",
-      "published_at_utc": "2026-12-15T12:07:55+00:00"
+      "title": "US Futures Rise After Oracle Beat, Bitcoin Falls: Markets Wrap - Bloomberg.com",
+      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOOEVNcDZxRU5hQnFRMHBiWUI4Q0poQThjNW45UVV2UWJGX2hNTnNSQXpXMHFyT3Q4bHBVRndWTHJnTDhPNkVSazlXQXJrYmVYeWlpeTVGNTU1WWhEaXB5SUVLMk5HMnh3SjlkMkxaNmttM09KSlVNd1BCNzBPdmVxYVBzRzRUTEhITWRiRGpmVnFjWkRT?oc=5",
+      "source": "Bloomberg.com",
+      "published_at_utc": "2026-12-14T22:19:53+00:00"
     },
     {
       "title": "Stock Market Today, Dec. 15: Why Nvidia Stock Plunged Today as AMD and Broadcom Bucked the Semiconductor Sell-Off - Nasdaq",

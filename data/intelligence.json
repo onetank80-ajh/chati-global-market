@@ -1,11 +1,11 @@
 {
   "schema_version": 1,
-  "generated_at_utc": "2026-12-16T09:45:54.263451+00:00",
+  "generated_at_utc": "2026-12-16T10:14:31.477454+00:00",
   "analysis_kind": "rule_based_headlines_only_no_translation_no_ai_no_prediction",
-  "headline_count_before": 15,
-  "headline_count_after": 14,
+  "headline_count_before": 10,
+  "headline_count_after": 10,
   "news_snapshot_fresh": true,
-  "market_snapshot_at": "2026-12-16T18:45:54.129672+09:00",
+  "market_snapshot_at": "2026-12-16T18:58:04.798338+09:00",
   "market_signals": {
     "sp500": {
       "change_percent": -1.155,
@@ -18,7 +18,7 @@
       "status": "ok"
     },
     "usdkrw": {
-      "change_percent": 2.584,
+      "change_percent": 2.52,
       "market_date": "2026-12-16",
       "status": "ok"
     },
@@ -53,40 +53,12 @@
   ],
   "top_headlines": [
     {
-      "title": "South Korea’s KOSPI rebounds as chip stocks recover, won weakens - The Economic Times",
-      "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQd1pHeTBsei1VeDdEYUpEQUpoN3dpdjlMSm9QTGlDTUNhMWstN2cyTzdIcl9kcmlfSW51MVdvcXNFbVpRM0VNS0pYa2dWSm9ndFY3YlYwYS14NzNUZmxQRF83ZFE1M2VrdHdlMTV2RGhNdVhXWnpLUDJHeG5kYmlZN05KUW1zbngycTNfa09BaDRuYl9tdjBEcEtWWEhKLXY1RWU1cVlTNDAtLVh6UmUwVG9aXzhyVEFPbGtkNjNaeHRxeEs1Vy1DRG52NjVOVlBQakFvazBR0gHbAUFVX3lxTE1JazdQTzROTmZBblZrQ2o0SXlEWkVkTFZfelpSVGM5UUdqSXN1X0ZrOGZ4R1ZaMm54bjdXemtpV0VQZzZRNjJ4ajBBMTNJZTc1enNMSHJRbFZYcXpoYmhpTm4yaEcxQVZ5WmJ3dEJsLWdjX2JBcmRJNW1KN0NhMzZaVnFzWHFFTFhmcG5PWUFxUzY2WGZkYnBvTFB1VTF2VXY5M21oZWZSdmVXYkhTUXdNQ3ZlZUh1dkJvU3ZZZVlJcGVvenNmdVpUUE83c0FxRERPeU1nREdMVDEycw?oc=5",
-      "source": "The Economic Times",
-      "published_at_utc": "2026-12-16T04:20:31+00:00",
-      "age_hours": 5.4,
-      "relevance_score": 79,
-      "tags": [
-        "한국시장 직접언급",
-        "반도체/AI"
-      ],
-      "category": "korea",
-      "needs_verification": true
-    },
-    {
-      "title": "[Opening Market] KOSPI Sinks Below 4,900 on U.S. Inflation Shock - Businesskorea",
-      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE00VFktM01yZHNCZEpfVVVadEx4N2Z5eHBjaVJuSmtSemFtVGN3VUp5TlVScWNUSEVnMjhTQkVpTzZUb2Zta0hXckR3MG5DcXo0T21zc2M4djM5REw3WWs3TXN6alZIM1YzX2J4MlVWa2ZzNTlh?oc=5",
-      "source": "Businesskorea",
-      "published_at_utc": "2026-12-16T02:57:52+00:00",
-      "age_hours": 6.8,
-      "relevance_score": 73,
-      "tags": [
-        "한국시장 직접언급",
-        "거시경제"
-      ],
-      "category": "korea",
-      "needs_verification": true
-    },
-    {
       "title": "The Federal Reserve Keeps Hiking Interest Rates: Will It Crash the Stock Market? - The Motley Fool",
       "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNREljX28yQmFUMDB1Nm9ydzZ6QmF5enVTcExKeS1mWjM5ZTRETmlSX3RZUDNkRlBmSEFVN3ZxR2llbHZ1SkZnRExvX2lXQms4Wi1pSkFVSW5xWkpZVnZvV1BLQ29VUW1wUEl5MG1mX2xMcWNVUHctdS05eGxRWVE0R05RNXQ1TDl2LU9PZ3BqZmlWR3ZzVU5zTXBtcGRHZ3pucnl4Z3EwSXRjb3RHLXBrS2NfV0tvaG94ZW9ZWUpn?oc=5",
       "source": "The Motley Fool",
       "published_at_utc": "2026-12-16T01:00:00+00:00",
-      "age_hours": 8.8,
-      "relevance_score": 48,
+      "age_hours": 9.2,
+      "relevance_score": 47,
       "tags": [
         "거시경제"
       ],
@@ -98,21 +70,8 @@
       "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOSG1SSWNjZUhMclZXbEtOc3hSWjZNWnpydndxRTZBbUZvSnRtZE85S1d4am4wNHZVY2k5X0J5N04ybGVaaUZQd1MyWGZHczhiWWhSWFcwaTdQdU9ZSTZUOFJvcFFuNHYtQlFiU0haSTl5WjJUTnRCTFdHNmVvS2FqNnRUTXdPZnc2Z3BfWmVENmNiQzE3SU5nNzdNYW9kdXFYZDVvM1BQNTJxTE9FYUpwSER3aVFCY252cUM4b21MSWN0QmhKcGpNbA?oc=5",
       "source": "investingLive",
       "published_at_utc": "2026-12-15T21:57:05+00:00",
-      "age_hours": 11.8,
-      "relevance_score": 47,
-      "tags": [
-        "거시경제"
-      ],
-      "category": "us_market",
-      "needs_verification": true
-    },
-    {
-      "title": "US Stock Market Faces the Prospect of 4.5% Fed Interest Rates in January - Coinpaper",
-      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQTVpwSVZFMlR1UVZUUWtGa1piQXlubnc1UXl4VlZlU1NlY3c3TTdoR3RvYzNmMFY5QnFlRDY4SEtMNXFVT0twZ3pnVUNHLU8tWkxvV3owVGlHSTFsRXVlOHhkVFZ4RG9OU1JKa084a3BoUWFIdHJmb1JINm5Ma1JXWTJMQkJFMFF6eWdsMDE4Nlk2TDU5NEE0MnhISnNwMGE5?oc=5",
-      "source": "Coinpaper",
-      "published_at_utc": "2026-12-15T16:26:10+00:00",
-      "age_hours": 17.3,
-      "relevance_score": 45,
+      "age_hours": 12.3,
+      "relevance_score": 46,
       "tags": [
         "거시경제"
       ],
@@ -124,8 +83,8 @@
       "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5fZjJWNTQ4QTBWZ1BFN3NVa0xYMEYxRUtGam4wU19xZ2Jidmdsa2J6a1otd3QtbHBLNzZ0cms3RXJCcE5QckZYZEhXTmJwNFlqa1BUY0NORDB0NkVETFpaRC1hMEh0WGtkZXMzeGI5bWdxM2xaRnc?oc=5",
       "source": "BigGo Finance",
       "published_at_utc": "2026-12-16T04:05:00+00:00",
-      "age_hours": 5.7,
-      "relevance_score": 44,
+      "age_hours": 6.2,
+      "relevance_score": 43,
       "tags": [
         "반도체/AI"
       ],
@@ -137,8 +96,8 @@
       "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPZG1nNV9VTjlsSmRISF9hREF2X3FrUmxGVUQ2T2UySGpqVlFWUWRzNS1UX19pRjRVR2gtRGo4ZHJ1VUVIYTBKOGw3U0tBY0Q5QUdMZnE4UWVXQ1FiY280ZkZ5TUxMZ3FFT3YyczJaanp4U1M5bU0tc0w0X1VZU2RWZFBUWjFQMXNUUEZYRGJybEFoX0haVEJZNHB0NHRZQmpCVmx0MnNNOC1ZcVhNRkhlOENB?oc=5",
       "source": "Nasdaq",
       "published_at_utc": "2026-12-15T22:11:00+00:00",
-      "age_hours": 11.6,
-      "relevance_score": 42,
+      "age_hours": 12.1,
+      "relevance_score": 41,
       "tags": [
         "반도체/AI"
       ],
@@ -150,7 +109,7 @@
       "url": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxNX1dEcl92R2JfZlV1Z0tjanV2Q3NSN1BXb3lIdlFGbXJzamF4QmVyVUhQb0Q4NWRnZmZ5SWk4Rk4yai1QaWxNWVdRVUJGdGhoYnQ1WEp3TXFFZnd2c2x1QXVqQTBFbUloZFY2WnVqRTRlWEVWUVgzUW54RGxjNUJvS1ZJay14WlNTTW44LUwxSXBNUDlJQUc3dXBsZHRqOHdCN0hfc2o5YzV5VmF5QkJHWFZCeHdCY1AtaDZFdUprandxbnFjclpReF95SmhsNVRqbmF4TUFRS29leHVFRkc4ZFZmNXV5RWZ2WG5RUzgycXBIZms2dzRJb25vWVlydw?oc=5",
       "source": "The Motley Fool",
       "published_at_utc": "2026-12-15T18:15:01+00:00",
-      "age_hours": 15.5,
+      "age_hours": 16.0,
       "relevance_score": 40,
       "tags": [
         "반도체/AI"
@@ -163,7 +122,7 @@
       "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPeEc4T1pVZWxZU3FHXzFRNEI2bW10ODRBNjFCWmxkdzEzVDdjVDhmU2NPX2xOVDNJMTZqTU4yZmFobktaWjYydHJuUU1iTk1YSGduRmtEaGJ4aDlHRXdBdkU2RXRlaGtIdmhfcDlkT3R5RkNkaGdVbWhBRXY0ZlZHUkV2RQ?oc=5",
       "source": "24/7 Wall St.",
       "published_at_utc": "2026-12-15T14:37:00+00:00",
-      "age_hours": 19.1,
+      "age_hours": 19.6,
       "relevance_score": 39,
       "tags": [
         "반도체/AI"
@@ -176,8 +135,8 @@
       "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPR3ROeUxxOFoxRWs3ZjljeTVVeDYyUncySmxiVHdhSXFyckdxQ3B0Z21XZGNUYkhuNUxXNGZXRWNIYlNoeHM5dWJEZnBxZnpaYTRXdGhmRTdRbXl3cDhnM19aMW92eUx1LWU1T1RULUtjamxNelJUTndvRXo0cE5vZ1dMU3RSNE5OYnJVV1EtbUFGbVFJWjBwVnN3X1NiQ2tSNllyZXE3TFFRX2JPem5GVWZpRy1FVG1ZVTNTUkhoWEQ5NndYZzJTaw?oc=5",
       "source": "TradingView",
       "published_at_utc": "2026-12-15T12:58:03+00:00",
-      "age_hours": 20.8,
-      "relevance_score": 39,
+      "age_hours": 21.3,
+      "relevance_score": 38,
       "tags": [
         "반도체/AI"
       ],
@@ -189,21 +148,32 @@
       "url": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxNbTV5cVdZenJvQ2loNURnY2JFbDBwdHNGYWlRbjdyeHpCUUZzMWFkazNPTDlxNi0ta3ZtMTRkNmJzLXNVeTdyRW1OQVUzcDNhQXZKajdPMWtyRkhhdUk3M09KamxadVg0ZmI2ZGdKeGlIbGx3dnFLV0dHVHk5V0k1eWwyUFlPLU0yQkdHZklXT05sR3luc3JrY3hra3FHU1oxdGV0aFVrTnlCNEZjXzlfTTVRZ0ZjV19RY09MWm51djFTYzhad2VHV1dzTXlNZThRTE9vT25JdWhIU1hZQTBtME03YW9mYk1UWDVnekg5WDB4dw?oc=5",
       "source": "Kotak Neo",
       "published_at_utc": "2026-12-15T12:07:55+00:00",
-      "age_hours": 21.6,
+      "age_hours": 22.1,
       "relevance_score": 23,
       "tags": [],
       "category": "us_market",
       "needs_verification": true
     },
     {
-      "title": "Won Falls 27.7 Won in Two Days on Strong Dollar, Stock Slump - 매일경제",
-      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5jMDc5UDEySDNwNUg5cnBBSVJOQVU5SS1UNVNxdHBGR29uNU50LXZEaUlWcHcwdHVodWdCa3BiR0ZnRUl5TzFYU25LNHcxUlNDX2c?oc=5",
-      "source": "매일경제",
-      "published_at_utc": "2026-12-16T07:07:40+00:00",
-      "age_hours": 2.6,
-      "relevance_score": 20,
+      "title": "US Futures Rise After Oracle Beat, Bitcoin Falls: Markets Wrap - Bloomberg.com",
+      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOOEVNcDZxRU5hQnFRMHBiWUI4Q0poQThjNW45UVV2UWJGX2hNTnNSQXpXMHFyT3Q4bHBVRndWTHJnTDhPNkVSazlXQXJrYmVYeWlpeTVGNTU1WWhEaXB5SUVLMk5HMnh3SjlkMkxaNmttM09KSlVNd1BCNzBPdmVxYVBzRzRUTEhITWRiRGpmVnFjWkRT?oc=5",
+      "source": "Bloomberg.com",
+      "published_at_utc": "2026-12-14T22:19:53+00:00",
+      "age_hours": 35.9,
+      "relevance_score": 19,
       "tags": [],
-      "category": "korea",
+      "category": "us_market",
+      "needs_verification": true
+    },
+    {
+      "title": "The Stock Market Is Entering a Historically Bullish Year: What 70 Years of Data Say Will Happen in 2027 - Nasdaq",
+      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNZEJfWndFVElNOVg0VWRGaWhqd2VRMGlFUWt3bXlxVldJaFFkdWVWZloycjdsSk9QWHRTZ1drbnpvcmgxcVIxVnZxUVcwMUhDUzZ4Smh4cENNU0tSM2RoemllYVlBNnR4bDNSVllqMHYtazVvNkViV3VIc0Q3bUxnWjNHbmZyeWhKSWZ6YmZkeEhUcHVBbXZIcFQzSTNWX3hkOVItXzc4QnVBaHpGcFlsNmlzZ1RPbm1zMDlB?oc=5",
+      "source": "Nasdaq",
+      "published_at_utc": "2026-12-14T10:20:00+00:00",
+      "age_hours": 47.9,
+      "relevance_score": 15,
+      "tags": [],
+      "category": "us_market",
       "needs_verification": true
     }
   ],
