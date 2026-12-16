@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "generated_at_utc": "2026-12-16T09:34:37.448330+00:00",
-  "generated_at_kst": "2026-12-16T18:34:37.448330+09:00",
+  "generated_at_utc": "2026-12-16T09:38:29.760073+00:00",
+  "generated_at_kst": "2026-12-16T18:38:29.760073+09:00",
   "analysis_kind": "rule_based_headline_only_not_ai_not_forecast",
   "method": "48시간 이내 뉴스 제목만 키워드 매칭; 신선도=100-시간*2; 지수 방향 별도 표시",
   "cautions": [
@@ -22,7 +22,7 @@
     },
     {
       "indicator": "원/달러",
-      "change_percent": 2.564,
+      "change_percent": 2.538,
       "reference_direction": "주의"
     }
   ],
@@ -44,7 +44,7 @@
       "source": "매일경제",
       "published_at_utc": "2026-12-16T07:07:40+00:00",
       "category": "korea",
-      "age_hours": 2.4,
+      "age_hours": 2.5,
       "freshness_score": 95,
       "headline_tone": "부정 표현",
       "sectors": []
@@ -55,23 +55,10 @@
       "source": "Cecil Daily",
       "published_at_utc": "2026-12-16T04:28:01+00:00",
       "category": "korea",
-      "age_hours": 5.1,
-      "freshness_score": 90,
-      "headline_tone": "혼재/불명",
-      "sectors": []
-    },
-    {
-      "title": "South Korea’s KOSPI rebounds as chip stocks recover, won weakens - The Economic Times",
-      "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQd1pHeTBsei1VeDdEYUpEQUpoN3dpdjlMSm9QTGlDTUNhMWstN2cyTzdIcl9kcmlfSW51MVdvcXNFbVpRM0VNS0pYa2dWSm9ndFY3YlYwYS14NzNUZmxQRF83ZFE1M2VrdHdlMTV2RGhNdVhXWnpLUDJHeG5kYmlZN05KUW1zbngycTNfa09BaDRuYl9tdjBEcEtWWEhKLXY1RWU1cVlTNDAtLVh6UmUwVG9aXzhyVEFPbGtkNjNaeHRxeEs1Vy1DRG52NjVOVlBQakFvazBR0gHbAUFVX3lxTE1JazdQTzROTmZBblZrQ2o0SXlEWkVkTFZfelpSVGM5UUdqSXN1X0ZrOGZ4R1ZaMm54bjdXemtpV0VQZzZRNjJ4ajBBMTNJZTc1enNMSHJRbFZYcXpoYmhpTm4yaEcxQVZ5WmJ3dEJsLWdjX2JBcmRJNW1KN0NhMzZaVnFzWHFFTFhmcG5PWUFxUzY2WGZkYnBvTFB1VTF2VXY5M21oZWZSdmVXYkhTUXdNQ3ZlZUh1dkJvU3ZZZVlJcGVvenNmdVpUUE83c0FxRERPeU1nREdMVDEycw?oc=5",
-      "source": "The Economic Times",
-      "published_at_utc": "2026-12-16T04:20:31+00:00",
-      "category": "korea",
       "age_hours": 5.2,
       "freshness_score": 90,
       "headline_tone": "혼재/불명",
-      "sectors": [
-        "반도체/AI"
-      ]
+      "sectors": []
     },
     {
       "title": "Bank of America's 2027 Semiconductor Outlook: Five Top Picks Named, Nvidia Surprisingly Absent - BigGo Finance",
@@ -79,7 +66,20 @@
       "source": "BigGo Finance",
       "published_at_utc": "2026-12-16T04:05:00+00:00",
       "category": "semiconductor",
-      "age_hours": 5.5,
+      "age_hours": 5.6,
+      "freshness_score": 89,
+      "headline_tone": "혼재/불명",
+      "sectors": [
+        "반도체/AI"
+      ]
+    },
+    {
+      "title": "South Korea’s KOSPI rebounds as chip stocks recover, won weakens - The Economic Times",
+      "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQd1pHeTBsei1VeDdEYUpEQUpoN3dpdjlMSm9QTGlDTUNhMWstN2cyTzdIcl9kcmlfSW51MVdvcXNFbVpRM0VNS0pYa2dWSm9ndFY3YlYwYS14NzNUZmxQRF83ZFE1M2VrdHdlMTV2RGhNdVhXWnpLUDJHeG5kYmlZN05KUW1zbngycTNfa09BaDRuYl9tdjBEcEtWWEhKLXY1RWU1cVlTNDAtLVh6UmUwVG9aXzhyVEFPbGtkNjNaeHRxeEs1Vy1DRG52NjVOVlBQakFvazBR0gHbAUFVX3lxTE1JazdQTzROTmZBblZrQ2o0SXlEWkVkTFZfelpSVGM5UUdqSXN1X0ZrOGZ4R1ZaMm54bjdXemtpV0VQZzZRNjJ4ajBBMTNJZTc1enNMSHJRbFZYcXpoYmhpTm4yaEcxQVZ5WmJ3dEJsLWdjX2JBcmRJNW1KN0NhMzZaVnFzWHFFTFhmcG5PWUFxUzY2WGZkYnBvTFB1VTF2VXY5M21oZWZSdmVXYkhTUXdNQ3ZlZUh1dkJvU3ZZZVlJcGVvenNmdVpUUE83c0FxRERPeU1nREdMVDEycw?oc=5",
+      "source": "The Economic Times",
+      "published_at_utc": "2026-12-16T04:20:31+00:00",
+      "category": "korea",
+      "age_hours": 5.3,
       "freshness_score": 89,
       "headline_tone": "혼재/불명",
       "sectors": [
@@ -92,7 +92,7 @@
       "source": "Businesskorea",
       "published_at_utc": "2026-12-16T02:57:52+00:00",
       "category": "korea",
-      "age_hours": 6.6,
+      "age_hours": 6.7,
       "freshness_score": 87,
       "headline_tone": "부정 표현",
       "sectors": []
@@ -114,7 +114,7 @@
       "source": "investingLive",
       "published_at_utc": "2026-12-15T21:57:05+00:00",
       "category": "us_market",
-      "age_hours": 11.6,
+      "age_hours": 11.7,
       "freshness_score": 77,
       "headline_tone": "혼재/불명",
       "sectors": []
@@ -125,7 +125,7 @@
       "source": "Nasdaq",
       "published_at_utc": "2026-12-15T22:11:00+00:00",
       "category": "semiconductor",
-      "age_hours": 11.4,
+      "age_hours": 11.5,
       "freshness_score": 77,
       "headline_tone": "부정 표현",
       "sectors": [
@@ -138,7 +138,7 @@
       "source": "The Motley Fool",
       "published_at_utc": "2026-12-15T18:15:01+00:00",
       "category": "semiconductor",
-      "age_hours": 15.3,
+      "age_hours": 15.4,
       "freshness_score": 69,
       "headline_tone": "혼재/불명",
       "sectors": [
@@ -151,7 +151,7 @@
       "source": "Coinpaper",
       "published_at_utc": "2026-12-15T16:26:10+00:00",
       "category": "us_market",
-      "age_hours": 17.1,
+      "age_hours": 17.2,
       "freshness_score": 66,
       "headline_tone": "혼재/불명",
       "sectors": []
@@ -175,7 +175,7 @@
       "source": "TradingView",
       "published_at_utc": "2026-12-15T12:58:03+00:00",
       "category": "semiconductor",
-      "age_hours": 20.6,
+      "age_hours": 20.7,
       "freshness_score": 59,
       "headline_tone": "혼재/불명",
       "sectors": [
@@ -188,7 +188,7 @@
       "source": "Kotak Neo",
       "published_at_utc": "2026-12-15T12:07:55+00:00",
       "category": "us_market",
-      "age_hours": 21.4,
+      "age_hours": 21.5,
       "freshness_score": 57,
       "headline_tone": "긍정 표현",
       "sectors": []
@@ -199,8 +199,8 @@
       "source": "Nasdaq",
       "published_at_utc": "2026-12-14T10:20:00+00:00",
       "category": "us_market",
-      "age_hours": 47.2,
-      "freshness_score": 6,
+      "age_hours": 47.3,
+      "freshness_score": 5,
       "headline_tone": "혼재/불명",
       "sectors": []
     }
