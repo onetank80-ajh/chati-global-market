@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "generated_at_utc": "2026-12-16T09:38:28.582699+00:00",
-  "generated_at_kst": "2026-12-16T18:38:28.582699+09:00",
+  "generated_at_utc": "2026-12-16T09:44:19.271672+00:00",
+  "generated_at_kst": "2026-12-16T18:44:19.271672+09:00",
   "source": "Google News public RSS (headlines/links; not verified article contents)",
   "news_kind": "headline_links_not_ai_analysis",
   "items": [
@@ -77,17 +77,17 @@
     },
     {
       "category": "korea",
+      "title": "Asian stocks are mixed after losses in major technology stocks deepen on Wall St - Bozeman Daily Chronicle",
+      "url": "https://news.google.com/rss/articles/CBMijwJBVV95cUxQV1hWWGFnVGFZN0RnMzFLTklXZE9WNnpuc2FDWDRoNFp2QVdPNDkyZm9RYmRBb2J3bUlLRVB0UXNnYi1xcE5NZHE3Z21KQy1DeHJTRkotNHo5RGtPb1B6ZWZCRE0xQjN3MVFCcjdvUXZHZ0RzSzlvaXc4emFreW9WSWNWNUh6SEU1bG80d2lnclJEc0dxVzhUakJoV0FUM25FdW5Sang2Qm1Hc1VPdER6aUJIWmJmUUVETnhFUFlKdXVBV3FtM3JVV19fZTU5cUQ0WE1neHZ5NHpEamZJeGdkQXgwbktOYlNFNU1RRHpVX0lnQTU5d0R0TWs1VVlUZWpScEQ4TFdJVTBTa3NXWGdj?oc=5",
+      "source": "Bozeman Daily Chronicle",
+      "published_at_utc": "2026-12-16T04:28:01+00:00"
+    },
+    {
+      "category": "korea",
       "title": "Asian stocks are mixed after losses in major technology stocks deepen on Wall St - Post Register",
       "url": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxNWGJObUt1dWZkOG5rQXg5VmJuY1NMQ3BEZGd0ZWtWcUhuTjR1dDhlcDJXYnpkM0I4eU1IV1BGeGtCeWNNMHE3cDl0eGRNUURNdVk3ZUhqSy1Nbm95aEtHT1NpeWNPTWgyVE1VcTAyNDBsbkFHdnFCbm1NdnZoekVTa0pNQjRRRG9Cam9QMW12WmdZRVFCc2NOSWxxcFBxQWxiTjF6di1jS0Y5WmFQR0piRVBNS1lmbTIwV19DWWlaU1d4Yms0SlM4SzRaMjdSM09JczV2RU5FY3FFeWJ1T0hFcHlPRk1SNWdDT3JSNnlDb0ZQN0xtQWkxdzFhVUg?oc=5",
       "source": "Post Register",
       "published_at_utc": "2026-12-16T07:23:50+00:00"
-    },
-    {
-      "category": "korea",
-      "title": "Asian stocks are mixed after losses in major technology stocks deepen on Wall St - Cecil Daily",
-      "url": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxNUExKaXNaTWxhOV9OZi10NElKMzZWelBRMFcwOEpnTi1qalh4Tnl6R285a2l4N1Z5RUdlWi1sak13eV9LNTJ2ZVd3TnZYYllLVXpQV0tEWUtCc05BNVFSQ2JfWEtFWFVLUWZ3a2RtS2YwUU9hZEh1MmExOUR2QUZ6cXdlNHB0NmJza1Q2NU5vU3o1T1dFNlAzR2paVmtYZ2xRcFdONktlRkdNYnFaVmN6bWdnLWIwMUQ0aG1kc0VTcmhIQXZiZ3B2clZQVGYzMzhiNkt3cHhnQ1NKZ1JlczJYOUdPdjIxSnFDcS1odFNqQmtoeGU0cXJOWkVB?oc=5",
-      "source": "Cecil Daily",
-      "published_at_utc": "2026-12-16T04:28:01+00:00"
     },
     {
       "category": "korea",
