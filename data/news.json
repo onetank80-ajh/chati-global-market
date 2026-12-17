@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "generated_at_utc": "2026-12-17T01:52:30.317406+00:00",
-  "generated_at_kst": "2026-12-17T10:52:30.317406+09:00",
+  "generated_at_utc": "2026-12-17T01:56:42.301038+00:00",
+  "generated_at_kst": "2026-12-17T10:56:42.301038+09:00",
   "source": "Google News public RSS (headlines/links; not verified article contents)",
   "news_kind": "headline_links_not_ai_analysis",
   "items": [
@@ -56,17 +56,17 @@
     },
     {
       "category": "semiconductor",
-      "title": "Stock Market Today, Dec. 16: Nvidia Rises After Beijing Readout on Expanded Chip Exports - Nasdaq",
-      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQUnZsZmVkb3RSNXZuNFdNQkVXbDdzV0h0dEpDbXNTVkVhR0NSQW40eXctS0wwUm51a1plckJCVlQyOGVSUzhFVWhGNzdtaWJSRlFrMlMwMW5zajZyLVBMZ2xQaVpVam9fUWVBaHhmeUlyc0JVX0E2cFp1d3BSaC1md1NWT2FSZENCM3BwcFFwdHNJZmNzTmJjc19Ld0g0X0NVbm55RWoxTXdmT21VaU9TQ0tSNVg?oc=5",
-      "source": "Nasdaq",
-      "published_at_utc": "2026-12-16T22:16:00+00:00"
-    },
-    {
-      "category": "semiconductor",
       "title": "Nasdaq, S&P surge 1% as semiconductor stocks lift US markets - The Economic Times",
       "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxQdDYyY3NaeUlRLXZoMnNiWm1ER2NjQ0pwSmVXVGdOT0ZoajBVald2Y2M3bS0tWkN5MXJWZDhlSGxpOFF3QzVZMnpZUGJ5M2N5VTVuN09DWGxid3pqbWhYWDIyLXRpTDFleTdRTlFjM04wSDhLQS1XbzBuNkxLZ1k4ZUd5VEpua2UyZjctUUlwNmRaS1gtZHVDLUNUZGNuUDJsRWpncU04aXZwd3Z3YngzR2M5aHE5TXVtVjBaQjE4UG8tMHRDWXNLRzZHdW01bHdTR3Q2ZlNkdGFCQjRyaVhXY9IB5gFBVV95cUxOdjNoVkd5X3RfelBfb05qeDNHdzlZZmRJQTdFZlM0OXRnSHhzS1kzRkJ5bXU1Mkl0VjJKeHY1eGl6OGNXM3N4eVVQQ2VMQnhHMWgxeUo2QkFUb2lKcF94OWhhTzZuX3RjRUJrU1VqUWtnbUNrSFZtZGNBTnJ3MjBOTnFRZW9hUWFCTGl2ZzFVd05oaWtFUGN4SmV6dGg0dnBlaDR5TEJkQUJQcFBKQkdCSDF5cjFxWVk0SDhTcTZvNldQOENoQXVNcUViYlNsOC1vME9mQ2tnNjhFcFZwZVNPS255TmZMQQ?oc=5",
       "source": "The Economic Times",
       "published_at_utc": "2026-12-16T21:19:23+00:00"
+    },
+    {
+      "category": "semiconductor",
+      "title": "Stock Market Today, Dec. 16: Nvidia Rises After Beijing Readout on Expanded Chip Exports - Nasdaq",
+      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQUnZsZmVkb3RSNXZuNFdNQkVXbDdzV0h0dEpDbXNTVkVhR0NSQW40eXctS0wwUm51a1plckJCVlQyOGVSUzhFVWhGNzdtaWJSRlFrMlMwMW5zajZyLVBMZ2xQaVpVam9fUWVBaHhmeUlyc0JVX0E2cFp1d3BSaC1md1NWT2FSZENCM3BwcFFwdHNJZmNzTmJjc19Ld0g0X0NVbm55RWoxTXdmT21VaU9TQ0tSNVg?oc=5",
+      "source": "Nasdaq",
+      "published_at_utc": "2026-12-16T22:16:00+00:00"
     },
     {
       "category": "semiconductor",
@@ -78,7 +78,7 @@
     {
       "category": "korea",
       "title": "US stocks rise toward their biggest gain since the day after Thanksgiving as tech leads the way - Idaho State Journal",
-      "url": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxON185bmhoRG10ZWZvSVFjaGtLdml0WUxvLUtheE5RNWlOQUJqYUI0UUVNVFJwZXAtaWpLT0g2c0w5VGNDWjR5MHg3YXQtdkJSN2NnUm5aUHVWMjNKNnlNa3ZsMmZMOTVRT0FKR2psSnlERTBWNHg1OVQybGRUbE1lRV9GWWM0SUQyVFFYWWpwcGxOS01BanhtOFB4YzJOMmpxbmROazd5aExmb2xSdDVTSkJ1T1ZXYmNUYW1IZjZhU1JWVmRFQ1BpakVQMEhrZGdRdmRDZ0k4dkwxUV8tMjh0MEdPbHpqOFkzLUxVYVRiUmllUQ?oc=5",
+      "url": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxOZGx0Y0NfNjl5VjNvb1JROFA0aW1lTUhQa0w1LWNtSmkxQm1pd0M3ZkZvMzhyV1FaV3d6UHV1c1JxUXRTUEQ0QzV1SHh2eVMxb3R0c09zZmZ0aVo1S0oyVEpMYWJ1VmtfNmRId183bDhqdFVOVVpaRWdsTjZlTEZLb1NaTDNIRHhrME5wMU9Pc3FFTjkxNzRoTVhoeUtES0MxcW1FZzlwR3BGUjh3SlFyMG9telE4QjQ5NlZZTXpWeDZodm1CX05iaFRLWC1ScGlCU2UwMUVQMWdZd3pTVW4xbi0yU2FZRXhyNW9vREUxN3BXZ2c?oc=5",
       "source": "Idaho State Journal",
       "published_at_utc": "2026-12-16T19:56:10+00:00"
     },
@@ -91,10 +91,10 @@
     },
     {
       "category": "korea",
-      "title": "Nvidia leads Wall Street higher, even as most of the US stock market falls - Post Register",
-      "url": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxQX0xwdmhGRDBHV1ExX0tBYWZiX0RiSVQwTmFDRm5xSFVxaF92YTRpc2hTRlNmTm5QZVRRNTMwZTVGSjUtdzBMMEJGNmhyLVdCMGNxNnIyMTJyMXFneUtxRUdSeXM2Rlp1U0l1UUpuc2FKZTMtZF8wVkdaeTBybXk0OVVPTHFiR0J0TXZRaEZOd2h0RGd1SllaXzZEam5aLXoxeXVaNWdNNVJzZHRGQlYtNEVlTE9fLTVRVjJGY2FOc1FVakVROEc5bjh0UUNSQUdfRFpvSFRSQTgwNXZnVTNmVnhGci1icHphdlF6Si0wX2FyRWM?oc=5",
+      "title": "Wall Street gains ground as influential tech stocks lead the market past a turbulent start - Post Register",
+      "url": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxPZlprNDRDZl9MbVhaMnBmdW1wdkVydVYyckRyVEpMa0ZYYmdieDZGVS1nTVVnZVJDcmFzNTM0cERPbmNrZno0MHFfZDJJQXdXOTlydGh2WkRabWlRTEF2aTRJTG54ekN4ZnpoRTZWZ2t0UUdweklCbW1hRUMzamxESGpJRThPdWZuMFlfTk82QUt0QlpHaTJvNElwd1RqLTRfZnFNRUlSZTJqTjdMaUhFZlh0TVVvcS1DVFhsNlhLSzljMlVOMGNGaWEzOHhZYnNaWGFoTVFpUjQ2ZzYwazhLVlYtM3VoNVJNVHhNTWJhX3BrVXMxeXc?oc=5",
       "source": "Post Register",
-      "published_at_utc": "2026-12-16T15:35:16+00:00"
+      "published_at_utc": "2026-12-16T18:34:32+00:00"
     },
     {
       "category": "korea",

@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "generated_at_utc": "2026-12-17T01:52:31.601034+00:00",
-  "generated_at_kst": "2026-12-17T10:52:31.601034+09:00",
+  "generated_at_utc": "2026-12-17T01:56:43.678801+00:00",
+  "generated_at_kst": "2026-12-17T10:56:43.678801+09:00",
   "analysis_kind": "rule_based_headline_only_not_ai_not_forecast",
   "method": "48시간 이내 뉴스 제목만 키워드 매칭; 신선도=100-시간*2; 지수 방향 별도 표시",
   "cautions": [
@@ -22,7 +22,7 @@
     },
     {
       "indicator": "원/달러",
-      "change_percent": 0.838,
+      "change_percent": 0.797,
       "reference_direction": "주의"
     }
   ],
@@ -46,7 +46,7 @@
       "source": "TradingView",
       "published_at_utc": "2026-12-17T00:34:00+00:00",
       "category": "us_market",
-      "age_hours": 1.3,
+      "age_hours": 1.4,
       "freshness_score": 97,
       "headline_tone": "긍정 표현",
       "sectors": [
@@ -59,7 +59,7 @@
       "source": "Reuters",
       "published_at_utc": "2026-12-17T00:14:49+00:00",
       "category": "us_market",
-      "age_hours": 1.6,
+      "age_hours": 1.7,
       "freshness_score": 97,
       "headline_tone": "긍정 표현",
       "sectors": []
@@ -83,7 +83,7 @@
       "source": "Nasdaq",
       "published_at_utc": "2026-12-16T22:16:00+00:00",
       "category": "semiconductor",
-      "age_hours": 3.6,
+      "age_hours": 3.7,
       "freshness_score": 93,
       "headline_tone": "혼재/불명",
       "sectors": [
@@ -120,7 +120,7 @@
       "source": "Yahoo Finance",
       "published_at_utc": "2026-12-16T21:05:16+00:00",
       "category": "semiconductor",
-      "age_hours": 4.8,
+      "age_hours": 4.9,
       "freshness_score": 90,
       "headline_tone": "긍정 표현",
       "sectors": [
@@ -133,7 +133,7 @@
       "source": "The Herald Journal",
       "published_at_utc": "2026-12-16T21:03:57+00:00",
       "category": "korea",
-      "age_hours": 4.8,
+      "age_hours": 4.9,
       "freshness_score": 90,
       "headline_tone": "혼재/불명",
       "sectors": [
@@ -142,27 +142,25 @@
     },
     {
       "title": "US stocks rise toward their biggest gain since the day after Thanksgiving as tech leads the way - Idaho State Journal",
-      "url": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxON185bmhoRG10ZWZvSVFjaGtLdml0WUxvLUtheE5RNWlOQUJqYUI0UUVNVFJwZXAtaWpLT0g2c0w5VGNDWjR5MHg3YXQtdkJSN2NnUm5aUHVWMjNKNnlNa3ZsMmZMOTVRT0FKR2psSnlERTBWNHg1OVQybGRUbE1lRV9GWWM0SUQyVFFYWWpwcGxOS01BanhtOFB4YzJOMmpxbmROazd5aExmb2xSdDVTSkJ1T1ZXYmNUYW1IZjZhU1JWVmRFQ1BpakVQMEhrZGdRdmRDZ0k4dkwxUV8tMjh0MEdPbHpqOFkzLUxVYVRiUmllUQ?oc=5",
+      "url": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxOZGx0Y0NfNjl5VjNvb1JROFA0aW1lTUhQa0w1LWNtSmkxQm1pd0M3ZkZvMzhyV1FaV3d6UHV1c1JxUXRTUEQ0QzV1SHh2eVMxb3R0c09zZmZ0aVo1S0oyVEpMYWJ1VmtfNmRId183bDhqdFVOVVpaRWdsTjZlTEZLb1NaTDNIRHhrME5wMU9Pc3FFTjkxNzRoTVhoeUtES0MxcW1FZzlwR3BGUjh3SlFyMG9telE4QjQ5NlZZTXpWeDZodm1CX05iaFRLWC1ScGlCU2UwMUVQMWdZd3pTVW4xbi0yU2FZRXhyNW9vREUxN3BXZ2c?oc=5",
       "source": "Idaho State Journal",
       "published_at_utc": "2026-12-16T19:56:10+00:00",
       "category": "korea",
-      "age_hours": 5.9,
+      "age_hours": 6.0,
       "freshness_score": 88,
       "headline_tone": "긍정 표현",
       "sectors": []
     },
     {
-      "title": "Nvidia leads Wall Street higher, even as most of the US stock market falls - Post Register",
-      "url": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxQX0xwdmhGRDBHV1ExX0tBYWZiX0RiSVQwTmFDRm5xSFVxaF92YTRpc2hTRlNmTm5QZVRRNTMwZTVGSjUtdzBMMEJGNmhyLVdCMGNxNnIyMTJyMXFneUtxRUdSeXM2Rlp1U0l1UUpuc2FKZTMtZF8wVkdaeTBybXk0OVVPTHFiR0J0TXZRaEZOd2h0RGd1SllaXzZEam5aLXoxeXVaNWdNNVJzZHRGQlYtNEVlTE9fLTVRVjJGY2FOc1FVakVROEc5bjh0UUNSQUdfRFpvSFRSQTgwNXZnVTNmVnhGci1icHphdlF6Si0wX2FyRWM?oc=5",
+      "title": "Wall Street gains ground as influential tech stocks lead the market past a turbulent start - Post Register",
+      "url": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxPZlprNDRDZl9MbVhaMnBmdW1wdkVydVYyckRyVEpMa0ZYYmdieDZGVS1nTVVnZVJDcmFzNTM0cERPbmNrZno0MHFfZDJJQXdXOTlydGh2WkRabWlRTEF2aTRJTG54ekN4ZnpoRTZWZ2t0UUdweklCbW1hRUMzamxESGpJRThPdWZuMFlfTk82QUt0QlpHaTJvNElwd1RqLTRfZnFNRUlSZTJqTjdMaUhFZlh0TVVvcS1DVFhsNlhLSzljMlVOMGNGaWEzOHhZYnNaWGFoTVFpUjQ2ZzYwazhLVlYtM3VoNVJNVHhNTWJhX3BrVXMxeXc?oc=5",
       "source": "Post Register",
-      "published_at_utc": "2026-12-16T15:35:16+00:00",
+      "published_at_utc": "2026-12-16T18:34:32+00:00",
       "category": "korea",
-      "age_hours": 10.3,
-      "freshness_score": 79,
-      "headline_tone": "긍정 표현",
-      "sectors": [
-        "반도체/AI"
-      ]
+      "age_hours": 7.4,
+      "freshness_score": 85,
+      "headline_tone": "혼재/불명",
+      "sectors": []
     },
     {
       "title": "China, US agree to cooperate in semiconductor sector, Xinhua reports; chip stocks rally (NVDA) - Seeking Alpha",
@@ -170,7 +168,7 @@
       "source": "Seeking Alpha",
       "published_at_utc": "2026-12-16T15:02:55+00:00",
       "category": "semiconductor",
-      "age_hours": 10.8,
+      "age_hours": 10.9,
       "freshness_score": 78,
       "headline_tone": "긍정 표현",
       "sectors": [
@@ -207,7 +205,7 @@
       "source": "Businesskorea",
       "published_at_utc": "2026-12-16T10:16:19+00:00",
       "category": "korea",
-      "age_hours": 15.6,
+      "age_hours": 15.7,
       "freshness_score": 69,
       "headline_tone": "긍정 표현",
       "sectors": [
