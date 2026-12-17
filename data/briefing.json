@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "generated_at_utc": "2026-12-17T01:56:43.678801+00:00",
-  "generated_at_kst": "2026-12-17T10:56:43.678801+09:00",
+  "generated_at_utc": "2026-12-17T02:12:57.964440+00:00",
+  "generated_at_kst": "2026-12-17T11:12:57.964440+09:00",
   "analysis_kind": "rule_based_headline_only_not_ai_not_forecast",
   "method": "48시간 이내 뉴스 제목만 키워드 매칭; 신선도=100-시간*2; 지수 방향 별도 표시",
   "cautions": [
@@ -22,7 +22,7 @@
     },
     {
       "indicator": "원/달러",
-      "change_percent": 0.797,
+      "change_percent": 0.656,
       "reference_direction": "주의"
     }
   ],
@@ -33,7 +33,7 @@
       "source": "深潮TechFlow",
       "published_at_utc": "2026-12-17T01:29:55+00:00",
       "category": "semiconductor",
-      "age_hours": 0.4,
+      "age_hours": 0.7,
       "freshness_score": 99,
       "headline_tone": "긍정 표현",
       "sectors": [
@@ -46,7 +46,7 @@
       "source": "TradingView",
       "published_at_utc": "2026-12-17T00:34:00+00:00",
       "category": "us_market",
-      "age_hours": 1.4,
+      "age_hours": 1.6,
       "freshness_score": 97,
       "headline_tone": "긍정 표현",
       "sectors": [
@@ -59,8 +59,8 @@
       "source": "Reuters",
       "published_at_utc": "2026-12-17T00:14:49+00:00",
       "category": "us_market",
-      "age_hours": 1.7,
-      "freshness_score": 97,
+      "age_hours": 2.0,
+      "freshness_score": 96,
       "headline_tone": "긍정 표현",
       "sectors": []
     },
@@ -70,22 +70,9 @@
       "source": "Beinsure",
       "published_at_utc": "2026-12-16T23:48:15+00:00",
       "category": "us_market",
-      "age_hours": 2.1,
-      "freshness_score": 96,
+      "age_hours": 2.4,
+      "freshness_score": 95,
       "headline_tone": "긍정 표현",
-      "sectors": [
-        "반도체/AI"
-      ]
-    },
-    {
-      "title": "Stock Market Today, Dec. 16: Nvidia Rises After Beijing Readout on Expanded Chip Exports - Nasdaq",
-      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQUnZsZmVkb3RSNXZuNFdNQkVXbDdzV0h0dEpDbXNTVkVhR0NSQW40eXctS0wwUm51a1plckJCVlQyOGVSUzhFVWhGNzdtaWJSRlFrMlMwMW5zajZyLVBMZ2xQaVpVam9fUWVBaHhmeUlyc0JVX0E2cFp1d3BSaC1md1NWT2FSZENCM3BwcFFwdHNJZmNzTmJjc19Ld0g0X0NVbm55RWoxTXdmT21VaU9TQ0tSNVg?oc=5",
-      "source": "Nasdaq",
-      "published_at_utc": "2026-12-16T22:16:00+00:00",
-      "category": "semiconductor",
-      "age_hours": 3.7,
-      "freshness_score": 93,
-      "headline_tone": "혼재/불명",
       "sectors": [
         "반도체/AI"
       ]
@@ -96,8 +83,21 @@
       "source": "The Economic Times",
       "published_at_utc": "2026-12-16T21:19:23+00:00",
       "category": "semiconductor",
-      "age_hours": 4.6,
-      "freshness_score": 91,
+      "age_hours": 4.9,
+      "freshness_score": 90,
+      "headline_tone": "긍정 표현",
+      "sectors": [
+        "반도체/AI"
+      ]
+    },
+    {
+      "title": "Nvidia leads semiconductor stocks higher after China says Trump vowed to 'cooperate' in chip sector - Yahoo Finance",
+      "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQNGVScm9UUmp0RV8xd2N0eV9ieGJvc0NLQU9fdXVqZmlQMnpvbS1Hbnp0R2VURFVqa3gzTm1KNlVXRk5zNG01SnFzTHBobnZ5U3NMdXhLRmc4ZG1qbHRmOTNiUm5JTzhOTElqZWhwNGh3c3lhSkNKXzRwZTFFbzBsS3BFd2d3VXcwNkcwSkJDdG1JX3pDMklpYUZ3T2FDNUYtMURjbk5KTXM2bTFsN0Z3cnVjYTJ4WlRjTmxVVlVQSG0teHlvWTBvMzcwYzJISEt2STZybQ?oc=5",
+      "source": "Yahoo Finance",
+      "published_at_utc": "2026-12-16T21:05:16+00:00",
+      "category": "semiconductor",
+      "age_hours": 5.1,
+      "freshness_score": 90,
       "headline_tone": "긍정 표현",
       "sectors": [
         "반도체/AI"
@@ -109,23 +109,10 @@
       "source": "Yahoo Finance",
       "published_at_utc": "2026-12-16T21:24:23+00:00",
       "category": "us_market",
-      "age_hours": 4.5,
-      "freshness_score": 91,
-      "headline_tone": "긍정 표현",
-      "sectors": []
-    },
-    {
-      "title": "Nvidia leads semiconductor stocks higher after China says Trump vowed to 'cooperate' in chip sector - Yahoo Finance",
-      "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQNGVScm9UUmp0RV8xd2N0eV9ieGJvc0NLQU9fdXVqZmlQMnpvbS1Hbnp0R2VURFVqa3gzTm1KNlVXRk5zNG01SnFzTHBobnZ5U3NMdXhLRmc4ZG1qbHRmOTNiUm5JTzhOTElqZWhwNGh3c3lhSkNKXzRwZTFFbzBsS3BFd2d3VXcwNkcwSkJDdG1JX3pDMklpYUZ3T2FDNUYtMURjbk5KTXM2bTFsN0Z3cnVjYTJ4WlRjTmxVVlVQSG0teHlvWTBvMzcwYzJISEt2STZybQ?oc=5",
-      "source": "Yahoo Finance",
-      "published_at_utc": "2026-12-16T21:05:16+00:00",
-      "category": "semiconductor",
-      "age_hours": 4.9,
+      "age_hours": 4.8,
       "freshness_score": 90,
       "headline_tone": "긍정 표현",
-      "sectors": [
-        "반도체/AI"
-      ]
+      "sectors": []
     },
     {
       "title": "Wall Street rallies to its best day in weeks as AI chip stocks lead the way - The Herald Journal",
@@ -133,7 +120,7 @@
       "source": "The Herald Journal",
       "published_at_utc": "2026-12-16T21:03:57+00:00",
       "category": "korea",
-      "age_hours": 4.9,
+      "age_hours": 5.2,
       "freshness_score": 90,
       "headline_tone": "혼재/불명",
       "sectors": [
@@ -142,25 +129,38 @@
     },
     {
       "title": "US stocks rise toward their biggest gain since the day after Thanksgiving as tech leads the way - Idaho State Journal",
-      "url": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxOZGx0Y0NfNjl5VjNvb1JROFA0aW1lTUhQa0w1LWNtSmkxQm1pd0M3ZkZvMzhyV1FaV3d6UHV1c1JxUXRTUEQ0QzV1SHh2eVMxb3R0c09zZmZ0aVo1S0oyVEpMYWJ1VmtfNmRId183bDhqdFVOVVpaRWdsTjZlTEZLb1NaTDNIRHhrME5wMU9Pc3FFTjkxNzRoTVhoeUtES0MxcW1FZzlwR3BGUjh3SlFyMG9telE4QjQ5NlZZTXpWeDZodm1CX05iaFRLWC1ScGlCU2UwMUVQMWdZd3pTVW4xbi0yU2FZRXhyNW9vREUxN3BXZ2c?oc=5",
+      "url": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxON185bmhoRG10ZWZvSVFjaGtLdml0WUxvLUtheE5RNWlOQUJqYUI0UUVNVFJwZXAtaWpLT0g2c0w5VGNDWjR5MHg3YXQtdkJSN2NnUm5aUHVWMjNKNnlNa3ZsMmZMOTVRT0FKR2psSnlERTBWNHg1OVQybGRUbE1lRV9GWWM0SUQyVFFYWWpwcGxOS01BanhtOFB4YzJOMmpxbmROazd5aExmb2xSdDVTSkJ1T1ZXYmNUYW1IZjZhU1JWVmRFQ1BpakVQMEhrZGdRdmRDZ0k4dkwxUV8tMjh0MEdPbHpqOFkzLUxVYVRiUmllUQ?oc=5",
       "source": "Idaho State Journal",
       "published_at_utc": "2026-12-16T19:56:10+00:00",
       "category": "korea",
-      "age_hours": 6.0,
-      "freshness_score": 88,
+      "age_hours": 6.3,
+      "freshness_score": 87,
       "headline_tone": "긍정 표현",
       "sectors": []
     },
     {
-      "title": "Wall Street gains ground as influential tech stocks lead the market past a turbulent start - Post Register",
-      "url": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxPZlprNDRDZl9MbVhaMnBmdW1wdkVydVYyckRyVEpMa0ZYYmdieDZGVS1nTVVnZVJDcmFzNTM0cERPbmNrZno0MHFfZDJJQXdXOTlydGh2WkRabWlRTEF2aTRJTG54ekN4ZnpoRTZWZ2t0UUdweklCbW1hRUMzamxESGpJRThPdWZuMFlfTk82QUt0QlpHaTJvNElwd1RqLTRfZnFNRUlSZTJqTjdMaUhFZlh0TVVvcS1DVFhsNlhLSzljMlVOMGNGaWEzOHhZYnNaWGFoTVFpUjQ2ZzYwazhLVlYtM3VoNVJNVHhNTWJhX3BrVXMxeXc?oc=5",
-      "source": "Post Register",
-      "published_at_utc": "2026-12-16T18:34:32+00:00",
+      "title": "Wall Street wobbles in mixed trading a day after the Dow lost all of its gain for 2026 - reflector.com",
+      "url": "https://news.google.com/rss/articles/CBMiggJBVV95cUxOV2g1OFpUOXNrSFlLZUhNN0o0b0ZWcnNveUI0TUdYMmlSbXdtWXlpc0lJMUtSUjE0RTNsNnQ2UW5idTJDVVdpSWgwcUtOcmN6QTliQm1PaDV6WmJ2eHMtLUE5LXdtS3p0dXktT1lLMUktWVd2Yml3QVdKU0ZUUVZxcXVVNzUxYnJrQzcyNVdvMENLWEpYWDZCc1QwbHg4RmdTX3NYSEhSaDUxZU8wWWQzQWVCUy1xYXNmdkd4cmZQYnR3THNWWVAzMzh6Sm9RRG11d2dULVdzUVlKOVJVd3F1UkduVHVyY09DTTF6ZURtamZvazNweENaQnprUGo1UEtmZ0E?oc=5",
+      "source": "reflector.com",
+      "published_at_utc": "2026-12-16T17:18:57+00:00",
       "category": "korea",
-      "age_hours": 7.4,
-      "freshness_score": 85,
-      "headline_tone": "혼재/불명",
+      "age_hours": 8.9,
+      "freshness_score": 82,
+      "headline_tone": "긍정 표현",
       "sectors": []
+    },
+    {
+      "title": "Nvidia leads Wall Street higher, even as most of the US stock market falls - Post Register",
+      "url": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxQX0xwdmhGRDBHV1ExX0tBYWZiX0RiSVQwTmFDRm5xSFVxaF92YTRpc2hTRlNmTm5QZVRRNTMwZTVGSjUtdzBMMEJGNmhyLVdCMGNxNnIyMTJyMXFneUtxRUdSeXM2Rlp1U0l1UUpuc2FKZTMtZF8wVkdaeTBybXk0OVVPTHFiR0J0TXZRaEZOd2h0RGd1SllaXzZEam5aLXoxeXVaNWdNNVJzZHRGQlYtNEVlTE9fLTVRVjJGY2FOc1FVakVROEc5bjh0UUNSQUdfRFpvSFRSQTgwNXZnVTNmVnhGci1icHphdlF6Si0wX2FyRWM?oc=5",
+      "source": "Post Register",
+      "published_at_utc": "2026-12-16T15:35:16+00:00",
+      "category": "korea",
+      "age_hours": 10.6,
+      "freshness_score": 79,
+      "headline_tone": "긍정 표현",
+      "sectors": [
+        "반도체/AI"
+      ]
     },
     {
       "title": "China, US agree to cooperate in semiconductor sector, Xinhua reports; chip stocks rally (NVDA) - Seeking Alpha",
@@ -168,20 +168,7 @@
       "source": "Seeking Alpha",
       "published_at_utc": "2026-12-16T15:02:55+00:00",
       "category": "semiconductor",
-      "age_hours": 10.9,
-      "freshness_score": 78,
-      "headline_tone": "긍정 표현",
-      "sectors": [
-        "반도체/AI"
-      ]
-    },
-    {
-      "title": "Nvidia leads Wall Street higher, even though most of the US stock market is falling - reflector.com",
-      "url": "https://news.google.com/rss/articles/CBMigAJBVV95cUxOOTNnTXVEYmwwU3plaTA0S1NNWTkwbEx3YWNZV0cxU0NIWl9lLVBQSk9QZmxhWTJ4TXhZZXZXaWx3OGdGcXl6ZF9BZFplYmQ5OHV3MlRQdTZtYV90eW1LOFJodTBGaUFHcm9uM21RcXBzNjEwSFlvX1haaXllN291bzUyWE1KaVVURXNyVmplVC1VTl9acnZ3UXRIUnZiRnQwNldwZ0JnWG1mSXVGTFdSenNYNXZLdEtIS25lYWpGTXZwbG8tNDF5eUxfUEdwSjhFNWV4OC1ONmJuRDJ5b2REc0xiSWczYXFrOS1pdzFoejVTalhNa0puM3lTcUxHMVBY?oc=5",
-      "source": "reflector.com",
-      "published_at_utc": "2026-12-16T14:47:59+00:00",
-      "category": "korea",
-      "age_hours": 11.1,
+      "age_hours": 11.2,
       "freshness_score": 78,
       "headline_tone": "긍정 표현",
       "sectors": [
@@ -194,8 +181,8 @@
       "source": "Benzinga",
       "published_at_utc": "2026-12-16T13:55:00+00:00",
       "category": "us_market",
-      "age_hours": 12.0,
-      "freshness_score": 76,
+      "age_hours": 12.3,
+      "freshness_score": 75,
       "headline_tone": "혼재/불명",
       "sectors": []
     },
@@ -205,8 +192,8 @@
       "source": "Businesskorea",
       "published_at_utc": "2026-12-16T10:16:19+00:00",
       "category": "korea",
-      "age_hours": 15.7,
-      "freshness_score": 69,
+      "age_hours": 15.9,
+      "freshness_score": 68,
       "headline_tone": "긍정 표현",
       "sectors": [
         "반도체/AI"
