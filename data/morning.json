@@ -1,14 +1,14 @@
 {
   "schema_version": 1,
-  "generated_at_kst": "2026-12-17T10:56:38.388198+09:00",
+  "generated_at_kst": "2026-12-17T11:12:52.956428+09:00",
   "analysis_kind": "rule_based_not_ai",
-  "market_snapshot_at": "2026-12-17T10:56:38.243406+09:00",
-  "news_snapshot_at": "2026-12-17T10:52:30.317406+09:00",
+  "market_snapshot_at": "2026-12-17T11:12:52.799592+09:00",
+  "news_snapshot_at": "2026-12-17T11:08:08.301064+09:00",
   "market_snapshot_age_hours": 0.0,
   "market_snapshot_fresh": true,
   "scheduled_briefing_at_kst": "2026-12-17T06:30:00+09:00",
-  "briefing_delay_minutes": 266.6,
-  "briefing_deadline_delay_minutes": 206.6,
+  "briefing_delay_minutes": 282.9,
+  "briefing_deadline_delay_minutes": 222.9,
   "briefing_late_over_10min": true,
   "briefing_deadline_at_kst": "2026-12-17T07:30:00+09:00",
   "briefing_missed_0730_deadline": true,
@@ -27,7 +27,7 @@
     },
     {
       "name": "원/달러",
-      "change_percent": 0.797,
+      "change_percent": 0.656,
       "market_date": "2026-12-17",
       "meaning": "원화 약세 방향"
     }
@@ -99,10 +99,10 @@
       "published_at_utc": "2026-12-16T15:02:55+00:00"
     },
     {
-      "title": "Stock Market Today, Dec. 16: Nvidia Rises After Beijing Readout on Expanded Chip Exports - Nasdaq",
-      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQUnZsZmVkb3RSNXZuNFdNQkVXbDdzV0h0dEpDbXNTVkVhR0NSQW40eXctS0wwUm51a1plckJCVlQyOGVSUzhFVWhGNzdtaWJSRlFrMlMwMW5zajZyLVBMZ2xQaVpVam9fUWVBaHhmeUlyc0JVX0E2cFp1d3BSaC1md1NWT2FSZENCM3BwcFFwdHNJZmNzTmJjc19Ld0g0X0NVbm55RWoxTXdmT21VaU9TQ0tSNVg?oc=5",
-      "source": "Nasdaq",
-      "published_at_utc": "2026-12-16T22:16:00+00:00"
+      "title": "Nasdaq, S&P surge 1% as semiconductor stocks lift US markets - The Economic Times",
+      "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxQdDYyY3NaeUlRLXZoMnNiWm1ER2NjQ0pwSmVXVGdOT0ZoajBVald2Y2M3bS0tWkN5MXJWZDhlSGxpOFF3QzVZMnpZUGJ5M2N5VTVuN09DWGxid3pqbWhYWDIyLXRpTDFleTdRTlFjM04wSDhLQS1XbzBuNkxLZ1k4ZUd5VEpua2UyZjctUUlwNmRaS1gtZHVDLUNUZGNuUDJsRWpncU04aXZwd3Z3YngzR2M5aHE5TXVtVjBaQjE4UG8tMHRDWXNLRzZHdW01bHdTR3Q2ZlNkdGFCQjRyaVhXY9IB5gFBVV95cUxOdjNoVkd5X3RfelBfb05qeDNHdzlZZmRJQTdFZlM0OXRnSHhzS1kzRkJ5bXU1Mkl0VjJKeHY1eGl6OGNXM3N4eVVQQ2VMQnhHMWgxeUo2QkFUb2lKcF94OWhhTzZuX3RjRUJrU1VqUWtnbUNrSFZtZGNBTnJ3MjBOTnFRZW9hUWFCTGl2ZzFVd05oaWtFUGN4SmV6dGg0dnBlaDR5TEJkQUJQcFBKQkdCSDF5cjFxWVk0SDhTcTZvNldQOENoQXVNcUViYlNsOC1vME9mQ2tnNjhFcFZwZVNPS255TmZMQQ?oc=5",
+      "source": "The Economic Times",
+      "published_at_utc": "2026-12-16T21:19:23+00:00"
     }
   ],
   "news_snapshot_fresh": true,
