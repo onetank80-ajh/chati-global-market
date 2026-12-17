@@ -1,30 +1,30 @@
 {
   "schema_version": 1,
-  "generated_at_utc": "2026-12-16T10:14:31.477454+00:00",
+  "generated_at_utc": "2026-12-17T01:52:27.032245+00:00",
   "analysis_kind": "rule_based_headlines_only_no_translation_no_ai_no_prediction",
   "headline_count_before": 10,
-  "headline_count_after": 10,
+  "headline_count_after": 8,
   "news_snapshot_fresh": true,
-  "market_snapshot_at": "2026-12-16T18:58:04.798338+09:00",
+  "market_snapshot_at": "2026-12-17T10:52:26.920268+09:00",
   "market_signals": {
     "sp500": {
-      "change_percent": -1.155,
-      "market_date": "2026-12-14",
-      "status": "ok"
-    },
-    "sox": {
-      "change_percent": -3.073,
-      "market_date": "2026-12-14",
-      "status": "ok"
-    },
-    "usdkrw": {
-      "change_percent": 2.52,
+      "change_percent": 1.17,
       "market_date": "2026-12-16",
       "status": "ok"
     },
+    "sox": {
+      "change_percent": 5.992,
+      "market_date": "2026-12-16",
+      "status": "ok"
+    },
+    "usdkrw": {
+      "change_percent": 0.838,
+      "market_date": "2026-12-17",
+      "status": "ok"
+    },
     "nasdaq": {
-      "change_percent": -1.184,
-      "market_date": "2026-12-14",
+      "change_percent": 1.48,
+      "market_date": "2026-12-16",
       "status": "ok"
     }
   },
@@ -35,13 +35,13 @@
         "삼성전자",
         "SK하이닉스"
       ],
-      "view": "변동성 주의",
+      "view": "방향 확인 필요",
       "basis": "필라델피아 반도체지수와 최근 뉴스 제목"
     },
     {
       "name": "미국 대형주 연동",
       "related_stocks": [],
-      "view": "방향 확인 필요",
+      "view": "우호적 참고",
       "basis": "S&P500 종가 방향"
     },
     {
@@ -57,8 +57,8 @@
       "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNREljX28yQmFUMDB1Nm9ydzZ6QmF5enVTcExKeS1mWjM5ZTRETmlSX3RZUDNkRlBmSEFVN3ZxR2llbHZ1SkZnRExvX2lXQms4Wi1pSkFVSW5xWkpZVnZvV1BLQ29VUW1wUEl5MG1mX2xMcWNVUHctdS05eGxRWVE0R05RNXQ1TDl2LU9PZ3BqZmlWR3ZzVU5zTXBtcGRHZ3pucnl4Z3EwSXRjb3RHLXBrS2NfV0tvaG94ZW9ZWUpn?oc=5",
       "source": "The Motley Fool",
       "published_at_utc": "2026-12-16T01:00:00+00:00",
-      "age_hours": 9.2,
-      "relevance_score": 47,
+      "age_hours": 24.9,
+      "relevance_score": 42,
       "tags": [
         "거시경제"
       ],
@@ -70,8 +70,8 @@
       "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOSG1SSWNjZUhMclZXbEtOc3hSWjZNWnpydndxRTZBbUZvSnRtZE85S1d4am4wNHZVY2k5X0J5N04ybGVaaUZQd1MyWGZHczhiWWhSWFcwaTdQdU9ZSTZUOFJvcFFuNHYtQlFiU0haSTl5WjJUTnRCTFdHNmVvS2FqNnRUTXdPZnc2Z3BfWmVENmNiQzE3SU5nNzdNYW9kdXFYZDVvM1BQNTJxTE9FYUpwSER3aVFCY252cUM4b21MSWN0QmhKcGpNbA?oc=5",
       "source": "investingLive",
       "published_at_utc": "2026-12-15T21:57:05+00:00",
-      "age_hours": 12.3,
-      "relevance_score": 46,
+      "age_hours": 27.9,
+      "relevance_score": 41,
       "tags": [
         "거시경제"
       ],
@@ -83,8 +83,8 @@
       "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5fZjJWNTQ4QTBWZ1BFN3NVa0xYMEYxRUtGam4wU19xZ2Jidmdsa2J6a1otd3QtbHBLNzZ0cms3RXJCcE5QckZYZEhXTmJwNFlqa1BUY0NORDB0NkVETFpaRC1hMEh0WGtkZXMzeGI5bWdxM2xaRnc?oc=5",
       "source": "BigGo Finance",
       "published_at_utc": "2026-12-16T04:05:00+00:00",
-      "age_hours": 6.2,
-      "relevance_score": 43,
+      "age_hours": 21.8,
+      "relevance_score": 38,
       "tags": [
         "반도체/AI"
       ],
@@ -96,8 +96,8 @@
       "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPZG1nNV9VTjlsSmRISF9hREF2X3FrUmxGVUQ2T2UySGpqVlFWUWRzNS1UX19pRjRVR2gtRGo4ZHJ1VUVIYTBKOGw3U0tBY0Q5QUdMZnE4UWVXQ1FiY280ZkZ5TUxMZ3FFT3YyczJaanp4U1M5bU0tc0w0X1VZU2RWZFBUWjFQMXNUUEZYRGJybEFoX0haVEJZNHB0NHRZQmpCVmx0MnNNOC1ZcVhNRkhlOENB?oc=5",
       "source": "Nasdaq",
       "published_at_utc": "2026-12-15T22:11:00+00:00",
-      "age_hours": 12.1,
-      "relevance_score": 41,
+      "age_hours": 27.7,
+      "relevance_score": 36,
       "tags": [
         "반도체/AI"
       ],
@@ -109,8 +109,8 @@
       "url": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxNX1dEcl92R2JfZlV1Z0tjanV2Q3NSN1BXb3lIdlFGbXJzamF4QmVyVUhQb0Q4NWRnZmZ5SWk4Rk4yai1QaWxNWVdRVUJGdGhoYnQ1WEp3TXFFZnd2c2x1QXVqQTBFbUloZFY2WnVqRTRlWEVWUVgzUW54RGxjNUJvS1ZJay14WlNTTW44LUwxSXBNUDlJQUc3dXBsZHRqOHdCN0hfc2o5YzV5VmF5QkJHWFZCeHdCY1AtaDZFdUprandxbnFjclpReF95SmhsNVRqbmF4TUFRS29leHVFRkc4ZFZmNXV5RWZ2WG5RUzgycXBIZms2dzRJb25vWVlydw?oc=5",
       "source": "The Motley Fool",
       "published_at_utc": "2026-12-15T18:15:01+00:00",
-      "age_hours": 16.0,
-      "relevance_score": 40,
+      "age_hours": 31.6,
+      "relevance_score": 35,
       "tags": [
         "반도체/AI"
       ],
@@ -122,8 +122,8 @@
       "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPeEc4T1pVZWxZU3FHXzFRNEI2bW10ODRBNjFCWmxkdzEzVDdjVDhmU2NPX2xOVDNJMTZqTU4yZmFobktaWjYydHJuUU1iTk1YSGduRmtEaGJ4aDlHRXdBdkU2RXRlaGtIdmhfcDlkT3R5RkNkaGdVbWhBRXY0ZlZHUkV2RQ?oc=5",
       "source": "24/7 Wall St.",
       "published_at_utc": "2026-12-15T14:37:00+00:00",
-      "age_hours": 19.6,
-      "relevance_score": 39,
+      "age_hours": 35.3,
+      "relevance_score": 34,
       "tags": [
         "반도체/AI"
       ],
@@ -135,8 +135,8 @@
       "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPR3ROeUxxOFoxRWs3ZjljeTVVeDYyUncySmxiVHdhSXFyckdxQ3B0Z21XZGNUYkhuNUxXNGZXRWNIYlNoeHM5dWJEZnBxZnpaYTRXdGhmRTdRbXl3cDhnM19aMW92eUx1LWU1T1RULUtjamxNelJUTndvRXo0cE5vZ1dMU3RSNE5OYnJVV1EtbUFGbVFJWjBwVnN3X1NiQ2tSNllyZXE3TFFRX2JPem5GVWZpRy1FVG1ZVTNTUkhoWEQ5NndYZzJTaw?oc=5",
       "source": "TradingView",
       "published_at_utc": "2026-12-15T12:58:03+00:00",
-      "age_hours": 21.3,
-      "relevance_score": 38,
+      "age_hours": 36.9,
+      "relevance_score": 33,
       "tags": [
         "반도체/AI"
       ],
@@ -148,30 +148,8 @@
       "url": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxNbTV5cVdZenJvQ2loNURnY2JFbDBwdHNGYWlRbjdyeHpCUUZzMWFkazNPTDlxNi0ta3ZtMTRkNmJzLXNVeTdyRW1OQVUzcDNhQXZKajdPMWtyRkhhdUk3M09KamxadVg0ZmI2ZGdKeGlIbGx3dnFLV0dHVHk5V0k1eWwyUFlPLU0yQkdHZklXT05sR3luc3JrY3hra3FHU1oxdGV0aFVrTnlCNEZjXzlfTTVRZ0ZjV19RY09MWm51djFTYzhad2VHV1dzTXlNZThRTE9vT25JdWhIU1hZQTBtME03YW9mYk1UWDVnekg5WDB4dw?oc=5",
       "source": "Kotak Neo",
       "published_at_utc": "2026-12-15T12:07:55+00:00",
-      "age_hours": 22.1,
-      "relevance_score": 23,
-      "tags": [],
-      "category": "us_market",
-      "needs_verification": true
-    },
-    {
-      "title": "US Futures Rise After Oracle Beat, Bitcoin Falls: Markets Wrap - Bloomberg.com",
-      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOOEVNcDZxRU5hQnFRMHBiWUI4Q0poQThjNW45UVV2UWJGX2hNTnNSQXpXMHFyT3Q4bHBVRndWTHJnTDhPNkVSazlXQXJrYmVYeWlpeTVGNTU1WWhEaXB5SUVLMk5HMnh3SjlkMkxaNmttM09KSlVNd1BCNzBPdmVxYVBzRzRUTEhITWRiRGpmVnFjWkRT?oc=5",
-      "source": "Bloomberg.com",
-      "published_at_utc": "2026-12-14T22:19:53+00:00",
-      "age_hours": 35.9,
-      "relevance_score": 19,
-      "tags": [],
-      "category": "us_market",
-      "needs_verification": true
-    },
-    {
-      "title": "The Stock Market Is Entering a Historically Bullish Year: What 70 Years of Data Say Will Happen in 2027 - Nasdaq",
-      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNZEJfWndFVElNOVg0VWRGaWhqd2VRMGlFUWt3bXlxVldJaFFkdWVWZloycjdsSk9QWHRTZ1drbnpvcmgxcVIxVnZxUVcwMUhDUzZ4Smh4cENNU0tSM2RoemllYVlBNnR4bDNSVllqMHYtazVvNkViV3VIc0Q3bUxnWjNHbmZyeWhKSWZ6YmZkeEhUcHVBbXZIcFQzSTNWX3hkOVItXzc4QnVBaHpGcFlsNmlzZ1RPbm1zMDlB?oc=5",
-      "source": "Nasdaq",
-      "published_at_utc": "2026-12-14T10:20:00+00:00",
-      "age_hours": 47.9,
-      "relevance_score": 15,
+      "age_hours": 37.7,
+      "relevance_score": 18,
       "tags": [],
       "category": "us_market",
       "needs_verification": true
