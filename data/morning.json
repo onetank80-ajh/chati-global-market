@@ -1,14 +1,14 @@
 {
   "schema_version": 1,
-  "generated_at_kst": "2026-12-17T10:52:27.069025+09:00",
+  "generated_at_kst": "2026-12-17T10:56:38.388198+09:00",
   "analysis_kind": "rule_based_not_ai",
-  "market_snapshot_at": "2026-12-17T10:52:26.920268+09:00",
-  "news_snapshot_at": "2026-12-16T18:45:57.766196+09:00",
+  "market_snapshot_at": "2026-12-17T10:56:38.243406+09:00",
+  "news_snapshot_at": "2026-12-17T10:52:30.317406+09:00",
   "market_snapshot_age_hours": 0.0,
   "market_snapshot_fresh": true,
   "scheduled_briefing_at_kst": "2026-12-17T06:30:00+09:00",
-  "briefing_delay_minutes": 262.5,
-  "briefing_deadline_delay_minutes": 202.5,
+  "briefing_delay_minutes": 266.6,
+  "briefing_deadline_delay_minutes": 206.6,
   "briefing_late_over_10min": true,
   "briefing_deadline_at_kst": "2026-12-17T07:30:00+09:00",
   "briefing_missed_0730_deadline": true,
@@ -27,7 +27,7 @@
     },
     {
       "name": "원/달러",
-      "change_percent": 0.838,
+      "change_percent": 0.797,
       "market_date": "2026-12-17",
       "meaning": "원화 약세 방향"
     }
@@ -57,52 +57,52 @@
   ],
   "headlines": [
     {
-      "title": "The Federal Reserve Keeps Hiking Interest Rates: Will It Crash the Stock Market? - The Motley Fool",
-      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNREljX28yQmFUMDB1Nm9ydzZ6QmF5enVTcExKeS1mWjM5ZTRETmlSX3RZUDNkRlBmSEFVN3ZxR2llbHZ1SkZnRExvX2lXQms4Wi1pSkFVSW5xWkpZVnZvV1BLQ29VUW1wUEl5MG1mX2xMcWNVUHctdS05eGxRWVE0R05RNXQ1TDl2LU9PZ3BqZmlWR3ZzVU5zTXBtcGRHZ3pucnl4Z3EwSXRjb3RHLXBrS2NfV0tvaG94ZW9ZWUpn?oc=5",
-      "source": "The Motley Fool",
-      "published_at_utc": "2026-12-16T01:00:00+00:00"
+      "title": "US stocks rally, powered by tech shares - Reuters",
+      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxObWJZSE1KUmZuVF9nclFsaDZkZHFESThiVjg5VXBseHIyVmVSTlFUd1ZSRHZ1V0RZaTYzRzFyYldxMEJiX1NjZE9RRXk3SFY3YmE4MUwtSGZfdVk5TmYxaG1qQ0VFNEJ4Y3FjMDlNNnRGNExFT1pFQWRqYkR1dGJZVVBMUl9ja3NyOVBvTy1IYVUzdVlFLVd0aA?oc=5",
+      "source": "Reuters",
+      "published_at_utc": "2026-12-17T00:14:49+00:00"
     },
     {
-      "title": "US Stock Market Today: Dow Jones Futures Rise 1.4%, Nasdaq and S&P 500 Futures Rally Ahead of US PPI Data - Kotak Neo",
-      "url": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxNbTV5cVdZenJvQ2loNURnY2JFbDBwdHNGYWlRbjdyeHpCUUZzMWFkazNPTDlxNi0ta3ZtMTRkNmJzLXNVeTdyRW1OQVUzcDNhQXZKajdPMWtyRkhhdUk3M09KamxadVg0ZmI2ZGdKeGlIbGx3dnFLV0dHVHk5V0k1eWwyUFlPLU0yQkdHZklXT05sR3luc3JrY3hra3FHU1oxdGV0aFVrTnlCNEZjXzlfTTVRZ0ZjV19RY09MWm51djFTYzhad2VHV1dzTXlNZThRTE9vT25JdWhIU1hZQTBtME03YW9mYk1UWDVnekg5WDB4dw?oc=5",
-      "source": "Kotak Neo",
-      "published_at_utc": "2026-12-15T12:07:55+00:00"
+      "title": "US stocks rally, powered by tech shares - Yahoo Finance",
+      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOaEQzR19LWDJER3ljZUV5MG1lYnZxOHRFZDZhaUQtRGJyVDlncDIxeWVFZWhLX29xTTdUUy1KdUFuLW9oQndCSjJqRm55NmtST1lzVm5ZUUgxM1Vxb3Y1R29ONlRaWDlLMzVTTVduOGZ3OHRtbUNULXdJVVFRUmFMSFRNaGdJRGxPcVBNb09KOGRzYTA?oc=5",
+      "source": "Yahoo Finance",
+      "published_at_utc": "2026-12-16T21:24:23+00:00"
     },
     {
-      "title": "Morgan Stanley (still) says buy the dip, JPMorgan cuts its target: one Fed, two S&P 500 views - investingLive",
-      "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOSG1SSWNjZUhMclZXbEtOc3hSWjZNWnpydndxRTZBbUZvSnRtZE85S1d4am4wNHZVY2k5X0J5N04ybGVaaUZQd1MyWGZHczhiWWhSWFcwaTdQdU9ZSTZUOFJvcFFuNHYtQlFiU0haSTl5WjJUTnRCTFdHNmVvS2FqNnRUTXdPZnc2Z3BfWmVENmNiQzE3SU5nNzdNYW9kdXFYZDVvM1BQNTJxTE9FYUpwSER3aVFCY252cUM4b21MSWN0QmhKcGpNbA?oc=5",
-      "source": "investingLive",
-      "published_at_utc": "2026-12-15T21:57:05+00:00"
+      "title": "Nasdaq Composite (IXIC) today: Chip stocks rally as Fed rate risks persist - Beinsure",
+      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPY3h5dUFGUVE0V1RkT0NiMmdTN1kydHJMRFhfLXlNeHdKb1pxNG5Rc283X3dfN2ZGanBHQUR0WkcxVHl0akp3ZjdPbW9xVHhkRkN5NUhOTGhhTlJEbU1jekFTVGlvbS1MMGFBSGdpaEp2dFRyazRHSHpEUGtVSFJpWkxlNGpucE9CZDVwR0hhUHh2WEk0SndZX3VVdlZmUHM?oc=5",
+      "source": "Beinsure",
+      "published_at_utc": "2026-12-16T23:48:15+00:00"
     },
     {
-      "title": "Stock Market Today, Dec. 15: Why Nvidia Stock Plunged Today as AMD and Broadcom Bucked the Semiconductor Sell-Off - Nasdaq",
-      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPZG1nNV9VTjlsSmRISF9hREF2X3FrUmxGVUQ2T2UySGpqVlFWUWRzNS1UX19pRjRVR2gtRGo4ZHJ1VUVIYTBKOGw3U0tBY0Q5QUdMZnE4UWVXQ1FiY280ZkZ5TUxMZ3FFT3YyczJaanp4U1M5bU0tc0w0X1VZU2RWZFBUWjFQMXNUUEZYRGJybEFoX0haVEJZNHB0NHRZQmpCVmx0MnNNOC1ZcVhNRkhlOENB?oc=5",
-      "source": "Nasdaq",
-      "published_at_utc": "2026-12-15T22:11:00+00:00"
-    },
-    {
-      "title": "Not Nvidia. Not Broadcom. If I Could Buy and Hold Only 1 Artificial Intelligence (AI) Chip Stock Through 2030, It Would Be This One. - The Motley Fool",
-      "url": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxNX1dEcl92R2JfZlV1Z0tjanV2Q3NSN1BXb3lIdlFGbXJzamF4QmVyVUhQb0Q4NWRnZmZ5SWk4Rk4yai1QaWxNWVdRVUJGdGhoYnQ1WEp3TXFFZnd2c2x1QXVqQTBFbUloZFY2WnVqRTRlWEVWUVgzUW54RGxjNUJvS1ZJay14WlNTTW44LUwxSXBNUDlJQUc3dXBsZHRqOHdCN0hfc2o5YzV5VmF5QkJHWFZCeHdCY1AtaDZFdUprandxbnFjclpReF95SmhsNVRqbmF4TUFRS29leHVFRkc4ZFZmNXV5RWZ2WG5RUzgycXBIZms2dzRJb25vWVlydw?oc=5",
-      "source": "The Motley Fool",
-      "published_at_utc": "2026-12-15T18:15:01+00:00"
-    },
-    {
-      "title": "Nvidia Is Dragging the S&P 500 Lower: Is the AI Rally Finally Breaking? - TradingView",
-      "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPR3ROeUxxOFoxRWs3ZjljeTVVeDYyUncySmxiVHdhSXFyckdxQ3B0Z21XZGNUYkhuNUxXNGZXRWNIYlNoeHM5dWJEZnBxZnpaYTRXdGhmRTdRbXl3cDhnM19aMW92eUx1LWU1T1RULUtjamxNelJUTndvRXo0cE5vZ1dMU3RSNE5OYnJVV1EtbUFGbVFJWjBwVnN3X1NiQ2tSNllyZXE3TFFRX2JPem5GVWZpRy1FVG1ZVTNTUkhoWEQ5NndYZzJTaw?oc=5",
+      "title": "S&P 500, Nasdaq Futures Gain Amid Uptick In Chipmaker Stocks — META, ANT, NVDA, AVGO In Focus - TradingView",
+      "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxNYW9sT2o3Rm1xdXdVWlJuczdQRmI4dS1yejR4RkV2UzlmcENiUnhmUG5EejkzWXZLMXZia21weTNja0FUOG9hd1BMUTR2U3NfT2dLbDRwOXFSZFMyNWFOVHJrODBaanAtX3lGUEZleUF3ZjczMWo2WG5JbzhvNFNZYUdUMFpOT29KbVZral93amFlbmZ4ajk2dXZTX216am9ZbnBjOU5VOWptclpXdlliYklmMmJFQ3ByaHhCNTF4UEtCenpmRlhRaVBRU2VSU2lmTXo1WDJxVTFIWi0yMlFWdXVB?oc=5",
       "source": "TradingView",
-      "published_at_utc": "2026-12-15T12:58:03+00:00"
+      "published_at_utc": "2026-12-17T00:34:00+00:00"
     },
     {
-      "title": "Bank of America's 2027 Semiconductor Outlook: Five Top Picks Named, Nvidia Surprisingly Absent - BigGo Finance",
-      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5fZjJWNTQ4QTBWZ1BFN3NVa0xYMEYxRUtGam4wU19xZ2Jidmdsa2J6a1otd3QtbHBLNzZ0cms3RXJCcE5QckZYZEhXTmJwNFlqa1BUY0NORDB0NkVETFpaRC1hMEh0WGtkZXMzeGI5bWdxM2xaRnc?oc=5",
-      "source": "BigGo Finance",
-      "published_at_utc": "2026-12-16T04:05:00+00:00"
+      "title": "Stock Market Today: Dow Jones, S&P 500, Nasdaq 100 Trade Mixed as Trump Backs Jensen Huang Amid China Chi - Benzinga",
+      "url": "https://news.google.com/rss/articles/CBMiigJBVV95cUxOZFlYYUIxbzh1RHhWQVdDaEZ3Wk40eXBzY2RBdDYzNGFMN2c5UGtmb1hmbWFXU1pXa0N6SUtxQ3dRbDJ3TnpydmhXS2stbDlweE1vWS14VW1DMEZacG5LdmpUNjNuT2lJak5JMDctOXlWN0tHcXJBUWZ1X09OT3Vwb3ZqcUdFbkRQMFJBVFZwMk9GQ21HbkpKcUx5T3o0ekRmRWVYa09tQ2k5bUhnU2VSNmY3ZUJFaFpBbHdleFB5YkN4ZExPRlBoNGtuaWF4YXFjd3U2RFZEUkJJcFIxcTJVLTJFOTYtazlzMUlVR1lCelRrdUZyQkN3ZUNiMThyb2VpTGV0dWxpbzJOdw?oc=5",
+      "source": "Benzinga",
+      "published_at_utc": "2026-12-16T13:55:00+00:00"
     },
     {
-      "title": "I’m 70 Years Old And Buying Nvidia - 24/7 Wall St.",
-      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPeEc4T1pVZWxZU3FHXzFRNEI2bW10ODRBNjFCWmxkdzEzVDdjVDhmU2NPX2xOVDNJMTZqTU4yZmFobktaWjYydHJuUU1iTk1YSGduRmtEaGJ4aDlHRXdBdkU2RXRlaGtIdmhfcDlkT3R5RkNkaGdVbWhBRXY0ZlZHUkV2RQ?oc=5",
-      "source": "24/7 Wall St.",
-      "published_at_utc": "2026-12-15T14:37:00+00:00"
+      "title": "Nvidia leads semiconductor stocks higher after China says Trump vowed to 'cooperate' in chip sector - Yahoo Finance",
+      "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQNGVScm9UUmp0RV8xd2N0eV9ieGJvc0NLQU9fdXVqZmlQMnpvbS1Hbnp0R2VURFVqa3gzTm1KNlVXRk5zNG01SnFzTHBobnZ5U3NMdXhLRmc4ZG1qbHRmOTNiUm5JTzhOTElqZWhwNGh3c3lhSkNKXzRwZTFFbzBsS3BFd2d3VXcwNkcwSkJDdG1JX3pDMklpYUZ3T2FDNUYtMURjbk5KTXM2bTFsN0Z3cnVjYTJ4WlRjTmxVVlVQSG0teHlvWTBvMzcwYzJISEt2STZybQ?oc=5",
+      "source": "Yahoo Finance",
+      "published_at_utc": "2026-12-16T21:05:16+00:00"
+    },
+    {
+      "title": "China, US agree to cooperate in semiconductor sector, Xinhua reports; chip stocks rally (NVDA) - Seeking Alpha",
+      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQaWFvbU5QRmNLaENjLWw1ZFdNb1VFRHhDb0w0TVJHLWUyZElxV3RyTGpWRXdwUklLRzR3U01IZ1dnMWpkcmFJZ0Z5MmRxeWlBZk9SSWw3M3A3RHJXNTF4SnFyX0RNZlo4b2ZXLXJjczBYdWhMby16Wnh2ODZUZGx6X0ExV1BQbXdOVmRHem5HdW5PenpfQ1hFN1hHVW8zZkJ6RXBwSVE4MzYwdC1FY2VuRFZWMHVEUXBUX3J5d1dxNA?oc=5",
+      "source": "Seeking Alpha",
+      "published_at_utc": "2026-12-16T15:02:55+00:00"
+    },
+    {
+      "title": "Stock Market Today, Dec. 16: Nvidia Rises After Beijing Readout on Expanded Chip Exports - Nasdaq",
+      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQUnZsZmVkb3RSNXZuNFdNQkVXbDdzV0h0dEpDbXNTVkVhR0NSQW40eXctS0wwUm51a1plckJCVlQyOGVSUzhFVWhGNzdtaWJSRlFrMlMwMW5zajZyLVBMZ2xQaVpVam9fUWVBaHhmeUlyc0JVX0E2cFp1d3BSaC1md1NWT2FSZENCM3BwcFFwdHNJZmNzTmJjc19Ld0g0X0NVbm55RWoxTXdmT21VaU9TQ0tSNVg?oc=5",
+      "source": "Nasdaq",
+      "published_at_utc": "2026-12-16T22:16:00+00:00"
     }
   ],
   "news_snapshot_fresh": true,
