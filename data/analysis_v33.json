@@ -1,19 +1,19 @@
 {
   "schema_version": 1,
   "version": "3.3-experimental",
-  "generated_at_kst": "2026-12-18T02:17:54.411401+09:00",
+  "generated_at_kst": "2026-12-18T10:48:11.921043+09:00",
   "analysis_kind": "explainable_rules_not_ai_not_backtested",
   "analysis_mode": "retrospective_or_unverified",
   "eligible_for_prediction_record": false,
-  "snapshot_age_hours": 14.45,
-  "market_snapshot_at": "2026-12-17T02:50:51.995581+00:00",
+  "snapshot_age_hours": 0.0,
+  "market_snapshot_at": "2026-12-18T01:48:11.826452+00:00",
   "coverage": 1.0,
   "factors": [
     {
       "key": "sp500",
       "name": "S&P500",
-      "market_date": "2026-12-16",
-      "change_percent": 1.17,
+      "market_date": "2026-12-17",
+      "change_percent": 3.191,
       "signal": 1,
       "weight": 2,
       "source": "Yahoo Finance via yfinance (unofficial, may be delayed)"
@@ -21,8 +21,8 @@
     {
       "key": "nasdaq",
       "name": "나스닥",
-      "market_date": "2026-12-16",
-      "change_percent": 1.48,
+      "market_date": "2026-12-17",
+      "change_percent": 4.144,
       "signal": 1,
       "weight": 1,
       "source": "Yahoo Finance via yfinance (unofficial, may be delayed)"
@@ -30,8 +30,8 @@
     {
       "key": "sox",
       "name": "반도체 SOX",
-      "market_date": "2026-12-16",
-      "change_percent": 5.992,
+      "market_date": "2026-12-17",
+      "change_percent": 8.646,
       "signal": 1,
       "weight": 2,
       "source": "Yahoo Finance via yfinance (unofficial, may be delayed)"
@@ -39,9 +39,9 @@
     {
       "key": "usdkrw",
       "name": "달러/원",
-      "market_date": "2026-12-17",
-      "change_percent": 0.427,
-      "signal": -1,
+      "market_date": "2026-12-18",
+      "change_percent": -0.903,
+      "signal": 1,
       "weight": 1,
       "source": "Yahoo Finance via yfinance (unofficial, may be delayed)"
     }
@@ -50,14 +50,14 @@
     {
       "market": "kospi",
       "bias": "상승 우세",
-      "score": 4,
+      "score": 6,
       "max_abs_score": 6,
       "reason": "미국 지수·반도체·환율의 사전 정의된 가중합. 국내 실시간 수급 미포함"
     },
     {
       "market": "kosdaq",
       "bias": "상승 우세",
-      "score": 4,
+      "score": 6,
       "max_abs_score": 6,
       "reason": "미국 지수·반도체·환율의 사전 정의된 가중합. 국내 실시간 수급 미포함"
     }
