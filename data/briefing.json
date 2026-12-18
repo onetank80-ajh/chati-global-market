@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "generated_at_utc": "2026-12-18T00:54:18.819236+00:00",
-  "generated_at_kst": "2026-12-18T09:54:18.819236+09:00",
+  "generated_at_utc": "2026-12-18T01:01:51.960225+00:00",
+  "generated_at_kst": "2026-12-18T10:01:51.960225+09:00",
   "analysis_kind": "rule_based_headline_only_not_ai_not_forecast",
   "method": "48시간 이내 뉴스 제목만 키워드 매칭; 신선도=100-시간*2; 지수 방향 별도 표시",
   "cautions": [
@@ -22,7 +22,7 @@
     },
     {
       "indicator": "원/달러",
-      "change_percent": -1.14,
+      "change_percent": -1.073,
       "reference_direction": "우호적"
     }
   ],
@@ -33,8 +33,8 @@
       "source": "Reuters",
       "published_at_utc": "2026-12-17T21:44:20+00:00",
       "category": "us_market",
-      "age_hours": 3.2,
-      "freshness_score": 94,
+      "age_hours": 3.3,
+      "freshness_score": 93,
       "headline_tone": "긍정 표현",
       "sectors": []
     },
@@ -44,7 +44,7 @@
       "source": "Bloomberg.com",
       "published_at_utc": "2026-12-17T21:35:51+00:00",
       "category": "us_market",
-      "age_hours": 3.3,
+      "age_hours": 3.4,
       "freshness_score": 93,
       "headline_tone": "혼재/불명",
       "sectors": [
@@ -57,7 +57,7 @@
       "source": "Yahoo Finance",
       "published_at_utc": "2026-12-17T21:07:03+00:00",
       "category": "semiconductor",
-      "age_hours": 3.8,
+      "age_hours": 3.9,
       "freshness_score": 92,
       "headline_tone": "긍정 표현",
       "sectors": [
@@ -70,7 +70,7 @@
       "source": "CryptoRank",
       "published_at_utc": "2026-12-17T20:55:35+00:00",
       "category": "us_market",
-      "age_hours": 4.0,
+      "age_hours": 4.1,
       "freshness_score": 92,
       "headline_tone": "긍정 표현",
       "sectors": []
@@ -81,7 +81,7 @@
       "source": "Coinpaper",
       "published_at_utc": "2026-12-17T15:27:53+00:00",
       "category": "us_market",
-      "age_hours": 9.4,
+      "age_hours": 9.6,
       "freshness_score": 81,
       "headline_tone": "긍정 표현",
       "sectors": []
@@ -92,7 +92,7 @@
       "source": "Kotak Neo",
       "published_at_utc": "2026-12-17T15:36:42+00:00",
       "category": "semiconductor",
-      "age_hours": 9.3,
+      "age_hours": 9.4,
       "freshness_score": 81,
       "headline_tone": "긍정 표현",
       "sectors": [
@@ -105,7 +105,7 @@
       "source": "The Economic Times",
       "published_at_utc": "2026-12-17T15:38:45+00:00",
       "category": "semiconductor",
-      "age_hours": 9.3,
+      "age_hours": 9.4,
       "freshness_score": 81,
       "headline_tone": "긍정 표현",
       "sectors": [
@@ -118,7 +118,7 @@
       "source": "Yahoo Finance",
       "published_at_utc": "2026-12-17T13:36:46+00:00",
       "category": "semiconductor",
-      "age_hours": 11.3,
+      "age_hours": 11.4,
       "freshness_score": 77,
       "headline_tone": "긍정 표현",
       "sectors": [
@@ -131,69 +131,12 @@
       "source": "Benzinga",
       "published_at_utc": "2026-12-17T13:37:00+00:00",
       "category": "us_market",
-      "age_hours": 11.3,
+      "age_hours": 11.4,
       "freshness_score": 77,
       "headline_tone": "긍정 표현",
       "sectors": [
         "반도체/AI"
       ]
-    },
-    {
-      "title": "“Why Is the KOSPI Up Today?” ... Good News That Outweighed Even 10 Straight Days of Foreign Selling - 매일경제",
-      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFBzMlNpd1ZlQWtLcENoUGZuYUVHbEhnMkFFa2pBRElPZzhyb2twZkN5UWR1a1ZqcG16eTZ3Nmg5cGtobGg5aU9Ob0gyWHEydE0?oc=5",
-      "source": "매일경제",
-      "published_at_utc": "2026-12-17T13:26:35+00:00",
-      "category": "korea",
-      "age_hours": 11.5,
-      "freshness_score": 77,
-      "headline_tone": "혼재/불명",
-      "sectors": []
-    },
-    {
-      "title": "[Closing Market] KOSPI Jumps 2.26% Past 5,150 on AI Chip Rally Amid Won Sliding to 1,344 Per Dollar - Businesskorea",
-      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1OVjg5RFhDSnJvSHhnZ3lVQl9icWZHSFBWQkd4a1d5dm1ZY1dSSFQyX05kREgxZ3h0d0pZLUhpV2VOZzktWTJFdmtTUnk0OWhYSFZOM1NZVTdERzZnaWhmNEZnM2UwWXhmRS1UaWpldVJwMHF5?oc=5",
-      "source": "Businesskorea",
-      "published_at_utc": "2026-12-17T08:30:48+00:00",
-      "category": "korea",
-      "age_hours": 16.4,
-      "freshness_score": 67,
-      "headline_tone": "긍정 표현",
-      "sectors": [
-        "반도체/AI"
-      ]
-    },
-    {
-      "title": "US stocks rise toward their biggest gain since the day after Thanksgiving as tech leads the way - Idaho State Journal",
-      "url": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxOZGx0Y0NfNjl5VjNvb1JROFA0aW1lTUhQa0w1LWNtSmkxQm1pd0M3ZkZvMzhyV1FaV3d6UHV1c1JxUXRTUEQ0QzV1SHh2eVMxb3R0c09zZmZ0aVo1S0oyVEpMYWJ1VmtfNmRId183bDhqdFVOVVpaRWdsTjZlTEZLb1NaTDNIRHhrME5wMU9Pc3FFTjkxNzRoTVhoeUtES0MxcW1FZzlwR3BGUjh3SlFyMG9telE4QjQ5NlZZTXpWeDZodm1CX05iaFRLWC1ScGlCU2UwMUVQMWdZd3pTVW4xbi0yU2FZRXhyNW9vREUxN3BXZ2c?oc=5",
-      "source": "Idaho State Journal",
-      "published_at_utc": "2026-12-16T19:56:10+00:00",
-      "category": "korea",
-      "age_hours": 29.0,
-      "freshness_score": 42,
-      "headline_tone": "긍정 표현",
-      "sectors": []
-    },
-    {
-      "title": "Wall Street wobbles in mixed trading a day after the Dow lost all of its gain for 2026 - The Herald Journal",
-      "url": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxPczNXTTJQNVZvM1FLWWtiYmZiNjJieGE1UklPalZKbmpSRkp4ZlZ6Y0Y5YTlCZVdpQWRVM2NkbU1KZFd0Rlp6WFQ4UDkyMHdLYjNiay1IU3JSTC1XczA2SDB4S2dDVlZoY0RpT2cxNGxadVdmakxmV2NMdHdyaEpacjdPVWpBQnd6ZkdubDAzN2dlMjVxaWlnNWJ2QVJMSUhrbGwwMGJpbHhReW5mWXVfU2haczRKNnB5bXprdGhVMTVxbFk3LVJJbjk0ZVV1Um1uRG95djdjNC1ITS1DRnllbnZmcVRYeWk0ZkhmXzh0cHRpcDczYnZQa1hvTQ?oc=5",
-      "source": "The Herald Journal",
-      "published_at_utc": "2026-12-16T17:18:57+00:00",
-      "category": "korea",
-      "age_hours": 31.6,
-      "freshness_score": 37,
-      "headline_tone": "긍정 표현",
-      "sectors": []
-    },
-    {
-      "title": "Asian stocks are mixed after losses in major technology stocks deepen on Wall St - Bozeman Daily Chronicle",
-      "url": "https://news.google.com/rss/articles/CBMijwJBVV95cUxQV1hWWGFnVGFZN0RnMzFLTklXZE9WNnpuc2FDWDRoNFp2QVdPNDkyZm9RYmRBb2J3bUlLRVB0UXNnYi1xcE5NZHE3Z21KQy1DeHJTRkotNHo5RGtPb1B6ZWZCRE0xQjN3MVFCcjdvUXZHZ0RzSzlvaXc4emFreW9WSWNWNUh6SEU1bG80d2lnclJEc0dxVzhUakJoV0FUM25FdW5Sang2Qm1Hc1VPdER6aUJIWmJmUUVETnhFUFlKdXVBV3FtM3JVV19fZTU5cUQ0WE1neHZ5NHpEamZJeGdkQXgwbktOYlNFNU1RRHpVX0lnQTU5d0R0TWs1VVlUZWpScEQ4TFdJVTBTa3NXWGdj?oc=5",
-      "source": "Bozeman Daily Chronicle",
-      "published_at_utc": "2026-12-16T04:28:01+00:00",
-      "category": "korea",
-      "age_hours": 44.4,
-      "freshness_score": 11,
-      "headline_tone": "혼재/불명",
-      "sectors": []
     }
   ]
 }
