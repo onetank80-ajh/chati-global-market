@@ -1,14 +1,14 @@
 {
   "schema_version": 1,
-  "generated_at_kst": "2026-12-21T10:05:19.837986+09:00",
+  "generated_at_kst": "2026-12-21T11:25:52.316522+09:00",
   "analysis_kind": "rule_based_not_ai",
-  "market_snapshot_at": "2026-12-21T10:05:19.655950+09:00",
-  "news_snapshot_at": "2026-12-21T10:01:51.833476+09:00",
-  "market_snapshot_age_hours": 0.0,
+  "market_snapshot_at": "2026-12-21T10:34:00.059586+09:00",
+  "news_snapshot_at": "2026-12-21T10:05:22.911297+09:00",
+  "market_snapshot_age_hours": 0.86,
   "market_snapshot_fresh": true,
   "scheduled_briefing_at_kst": "2026-12-21T06:30:00+09:00",
-  "briefing_delay_minutes": 215.3,
-  "briefing_deadline_delay_minutes": 155.3,
+  "briefing_delay_minutes": 295.9,
+  "briefing_deadline_delay_minutes": 235.9,
   "briefing_late_over_10min": true,
   "briefing_deadline_at_kst": "2026-12-21T07:30:00+09:00",
   "briefing_missed_0730_deadline": true,
@@ -27,7 +27,7 @@
     },
     {
       "name": "원/달러",
-      "change_percent": 0.18,
+      "change_percent": 0.178,
       "market_date": "2026-12-21",
       "meaning": "원화 약세 방향"
     }
@@ -81,16 +81,10 @@
       "published_at_utc": "2026-12-20T05:15:00+00:00"
     },
     {
-      "title": "Wall Street Futures Flat as AI Spending Doubts and Fed Rate Path Weigh on Holiday Week - finance.biggo.com",
-      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5GWmgxSjFyd0d6ZjRPUGFJY3BpOXFvY2FtYnpNOFphTW1pc1g2Q1lvVHZpSGFrZTJ4TFBQemdvYmJRN3NsTmc0X0RwaVZaaGdrVjczRWMzc0xnNGFnTS1ITU1TSTNOWFJVN0lPMzZfZWlZRGl1VEE?oc=5",
-      "source": "finance.biggo.com",
-      "published_at_utc": "2026-12-21T00:24:51+00:00"
-    },
-    {
-      "title": "META_TITLE_QUOTE - Yahoo Finance",
-      "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFBpVTJIYnhWcW1kNFFKTHNoajhPeE9zSW9lTElhZkZvcEo3MExtQnpIZjBRek95cWJ0XzRKMzBtMHh0Ty1SYVRESUxfRTJ4Zw?oc=5",
-      "source": "Yahoo Finance",
-      "published_at_utc": "2026-12-20T04:05:00+00:00"
+      "title": "Biweekly Investment Insights: A Look Back and a Look Ahead - Nasdaq",
+      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNRjBRTWNCXzdwbXdCTGZBNGxvTUY4TWtVaXA2U202RTdqZkZ6cnBzbTNxTnk4Vm1hdmluMExzRkM5UUtuR01TVk1POTNJX3FKUlVsV29NRExKZV9saVpKM1pjN3BYbXpfZDl5Z1dzXzFPN2VTVVo0aklqbGdHRU9JMnlOQVFJTE16NmJNTjF3bkRKcHp0eWVSMkZrMk9RbDd2eXJNM0JMbw?oc=5",
+      "source": "Nasdaq",
+      "published_at_utc": "2026-12-19T16:03:07+00:00"
     },
     {
       "title": "My 3 Favorite AI Semiconductor Stocks for 2027 - Nasdaq",
@@ -103,6 +97,12 @@
       "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNR0dJSkZOMnlpR1VxdTRvbHUxbnFiY3ZPZkdwN1RYR3Q0b09xRTJoZWFfM0YzbUVORXJfV1NFdm5PZ0hTOTdHTHU3QWt5SlBxYlY0aVdTbVU1bExCN2ZlbDBKR0VFU2NkMWQ4SU9NWWxMNDNmMGRnZ1VoUE1raUpOVkZ5eGxRWUlyM3RkelhUQWZtMUE4WG1haEhyLTFveVhqWXAyOUxwZGk4Vmdx?oc=5",
       "source": "Seeking Alpha",
       "published_at_utc": "2026-12-20T14:33:56+00:00"
+    },
+    {
+      "title": "Semiconductor Stocks Are Historically Cheap. Here Are the Top 5 to Buy for 2027, According to Select Wall Street Analysts. - The Motley Fool",
+      "url": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxOajVtbDEzeFpHeHlSekZibW9ZUkFpeThOTXFqc2haTlVudW5VdGdYQlZjNUF4aVdtWmNTSlZtTGtzWGNuSlZLdGRDVFRwdWdZSnpFVFlnQ0ZscHZ0OWV5Vmp0OFJ1UzliWHNWLWpFZmFpaDJMbDFTTHU3a05DYndyTkgwaERJWVZiVnpCd25Wd0tGQVNYZ0xPdTgwRHVqWVhjMklHMHJIMGoxcGxoZk5SbnlCSmtDS3lEZzhHMTZWYnFJX1dVSDlaSFl6WlhFUXFmcUNJZXpYMDdDLVczcm5SYkgwTVUwaWh0LWdUWERNY2R6b2ls?oc=5",
+      "source": "The Motley Fool",
+      "published_at_utc": "2026-12-19T23:30:01+00:00"
     }
   ],
   "news_snapshot_fresh": true,
