@@ -1,30 +1,30 @@
 {
   "schema_version": 1,
-  "generated_at_utc": "2026-12-18T02:34:26.992429+00:00",
+  "generated_at_utc": "2026-12-21T00:36:17.776599+00:00",
   "analysis_kind": "rule_based_headlines_only_no_translation_no_ai_no_prediction",
   "headline_count_before": 15,
-  "headline_count_after": 13,
-  "news_snapshot_fresh": true,
-  "market_snapshot_at": "2026-12-18T10:48:11.826452+09:00",
+  "headline_count_after": 0,
+  "news_snapshot_fresh": false,
+  "market_snapshot_at": "2026-12-21T09:36:17.663123+09:00",
   "market_signals": {
     "sp500": {
-      "change_percent": 3.191,
-      "market_date": "2026-12-17",
-      "status": "ok"
-    },
-    "sox": {
-      "change_percent": 8.646,
-      "market_date": "2026-12-17",
-      "status": "ok"
-    },
-    "usdkrw": {
-      "change_percent": -0.903,
+      "change_percent": 1.455,
       "market_date": "2026-12-18",
       "status": "ok"
     },
+    "sox": {
+      "change_percent": 0.141,
+      "market_date": "2026-12-18",
+      "status": "ok"
+    },
+    "usdkrw": {
+      "change_percent": -0.001,
+      "market_date": "2026-12-21",
+      "status": "ok"
+    },
     "nasdaq": {
-      "change_percent": 4.144,
-      "market_date": "2026-12-17",
+      "change_percent": 1.916,
+      "market_date": "2026-12-18",
       "status": "ok"
     }
   },
@@ -36,7 +36,7 @@
         "SK하이닉스"
       ],
       "view": "방향 확인 필요",
-      "basis": "필라델피아 반도체지수와 최근 뉴스 제목"
+      "basis": "필라델피아 반도체지수(최근 뉴스 근거 없음)"
     },
     {
       "name": "미국 대형주 연동",
@@ -51,154 +51,9 @@
       "basis": "원/달러 환율 변화"
     }
   ],
-  "top_headlines": [
-    {
-      "title": "[Closing Market] KOSPI Jumps 2.26% Past 5,150 on AI Chip Rally Amid Won Sliding to 1,344 Per Dollar - Businesskorea",
-      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1OVjg5RFhDSnJvSHhnZ3lVQl9icWZHSFBWQkd4a1d5dm1ZY1dSSFQyX05kREgxZ3h0d0pZLUhpV2VOZzktWTJFdmtTUnk0OWhYSFZOM1NZVTdERzZnaWhmNEZnM2UwWXhmRS1UaWpldVJwMHF5?oc=5",
-      "source": "Businesskorea",
-      "published_at_utc": "2026-12-17T08:30:48+00:00",
-      "age_hours": 18.1,
-      "relevance_score": 74,
-      "tags": [
-        "한국시장 직접언급",
-        "반도체/AI"
-      ],
-      "category": "korea",
-      "needs_verification": true
-    },
-    {
-      "title": "“Why Is the KOSPI Up Today?” ... Good News That Outweighed Even 10 Straight Days of Foreign Selling - 매일경제",
-      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFBzMlNpd1ZlQWtLcENoUGZuYUVHbEhnMkFFa2pBRElPZzhyb2twZkN5UWR1a1ZqcG16eTZ3Nmg5cGtobGg5aU9Ob0gyWHEydE0?oc=5",
-      "source": "매일경제",
-      "published_at_utc": "2026-12-17T13:26:35+00:00",
-      "age_hours": 13.1,
-      "relevance_score": 51,
-      "tags": [
-        "한국시장 직접언급"
-      ],
-      "category": "korea",
-      "needs_verification": true
-    },
-    {
-      "title": "Nvidia stock jumps nearly 12% on cloud business model report as AI trade rally reignites - Yahoo Finance",
-      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNZkRwcE5LRWRpRkdPYm5WaTB1eFpzbm5VTWljV0x1N29heVVTcnBxdm5leXFqbDI0eThkSkVJWnpEdnVQb1hPOGhycEtFTV9hYU5EVUJOdWhQZnRFeUlPM3VJTmFzTkw3aDJRVF9ObFhEdlhpMXJ1MXlUbFhrSFNqZHNTSEZFVXNyMENmb0h2TUgyeFloMGF4VHB1M0ZWWmE3WFpOa1cycnZqaG9PWDRtdVN0NkNTdWJkZmxJZVBpb3hxZw?oc=5",
-      "source": "Yahoo Finance",
-      "published_at_utc": "2026-12-17T21:07:03+00:00",
-      "age_hours": 5.5,
-      "relevance_score": 44,
-      "tags": [
-        "반도체/AI"
-      ],
-      "category": "semiconductor",
-      "needs_verification": true
-    },
-    {
-      "title": "US chip stocks surge today as Nvidia, AMD and Micron rally. Why Bank of America warns of another 15% drop - The Economic Times",
-      "url": "https://news.google.com/rss/articles/CBMilgJBVV95cUxOS25XMGgxRDFhdERLX0RmRlYzTnRvS1o0OVIyVVlaVGF3MDBWbGlWUWlTLUw2SWhPSll3bnc4WU1QMHdZSlRtaWtVSEg0ZllBaGxEeFhNUUVKYllXYTlEYlpZQWFUNUN0MWlXUkdhTTMtQW01RFg0dGdTeHBEZVBhZkZsRDRTTjdiQ3pBZXp4RmxhSGdnT3M4MVRWZmFWN0RuWXpDQ0ZOYUhqQXluOUE0MWpqN2Rid0lXQ3NXSjQwM1ZIVDE0d0VNQnFPQ2tHTkRwTldjSWNLcFdQOXctU2VQd0hfNUktMzNYRVpSd1BvZ3hnb3M5NXp5OUZUU3dDQWZJYXI5aTdqb2JOSDNLZy1CQmUzbFJiZ9IBmwJBVV95cUxOb3RPZG9qcklwSFQzQ0lCczUtVklMNUtCV1hSUlJlYzN5ZThmSVFBM1p3c0huU1ZKNEVIbWFSaGc5XzVFZHdueGc3LVJpenVMVS13dU1UZkVnVkN3UFZoXzlqRHVyWFBzN1RDMUNLQmU0LXVLdjRwaFZGTXRGV1pNbmljaXBTN09Kekg4aXVQOHFIdmJZd2ZINlpKT1NNMVVYbFJ1Y2NZYjAtaGdhZE9GWkY1N1VJQk9Hb0pzMGt4ajVJVmZXVl9FWldGQW80Q1hvU1pXYUhSUDNpMjVEVzVET2dNNHhDc1hHOTQ3b2xfYmhUMU5HaVRNMGRFVE1pWGRsdzhxeXBXNXhfZHhuYlVicXBWc1FLano5Um1N?oc=5",
-      "source": "The Economic Times",
-      "published_at_utc": "2026-12-17T15:38:45+00:00",
-      "age_hours": 10.9,
-      "relevance_score": 42,
-      "tags": [
-        "반도체/AI"
-      ],
-      "category": "semiconductor",
-      "needs_verification": true
-    },
-    {
-      "title": "US Chip Stocks Rally as Nvidia, AMD and Intel Jump on China Sales Hopes and Semiconductor Index Gains - Kotak Neo",
-      "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxPUlc4YWcyVUE3cDhqc05ranZqZWx6bkJHemFqUkZXZjVFdVdCYUZLNGFsYlBHcnVLN0lKZ1BiRUQ0YjduX09jNTk1ekpqZ3ZEblF4cklxSUczV0FNSzVWWWNZNlZyeWx6cF8zcV9ZZXpRRjc3dTVzSDg1T2dLeTRFejdYZWxQaGc3M2dRZ0tET2IteE9BRHpZcmpwR0tmdmhQaW5fTEljb0Fxckx1MUNIZ2ZJUzhycFlhT2NqTW92YVBQSVIzc1FpWXVXanlQQlZ5cmJjTkFpVm43NHBNaGdZ?oc=5",
-      "source": "Kotak Neo",
-      "published_at_utc": "2026-12-17T15:36:42+00:00",
-      "age_hours": 11.0,
-      "relevance_score": 42,
-      "tags": [
-        "반도체/AI"
-      ],
-      "category": "semiconductor",
-      "needs_verification": true
-    },
-    {
-      "title": "Nvidia and other chipmaker stocks gain as investors eye Lutnick hearing, Micron earnings - Yahoo Finance",
-      "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxOOVlpMVFHbno1eVZDRGRfU09PRmpwTjItOVlQQW8xSTdHU1hyYU5BMzJJd1F6d0g4bHFmdnBUSExHei0xTkFhclBtVTBTT0xnWjNVRml3VVRNUy02NnJhdEloLUFxUUlDQWdmb3MyOGZwQkQzLUQwMG1IbmVacUkzc25yTWEwdUdsSmdhSmhrWVBucTQxRXRfWnRtRExsNlRfOHJJZk03dHY5eHJZUU9jcjlXMVZUU0RyLXA1a2NQQXpkNFVSQVl6cEx3ZzRLZDZPWUgwTG5Md0JPTGVW?oc=5",
-      "source": "Yahoo Finance",
-      "published_at_utc": "2026-12-17T13:36:46+00:00",
-      "age_hours": 13.0,
-      "relevance_score": 41,
-      "tags": [
-        "반도체/AI"
-      ],
-      "category": "semiconductor",
-      "needs_verification": true
-    },
-    {
-      "title": "Stocks surge, Nasdaq leaps more than 4% as tech powers rally - Reuters",
-      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQRTg2ZmNGOVJIOHk1N1VlZ19kc0FnX2N4d0ozU0JQMUY1eHA3TDgwa2hTRjhLeDA1NE1lcXVaZmp4MGV5Tm5Ya0NoU0dsd3ZOSHZxNFZ6S1Vpc25oeEx3Qm05Z3FWWi0xYUR3Q0F3UU56OFY2azY0WFg1dlBaMHhnZExFSHZYVENMc204YnNLYnBaVHJUdTNSUWdBaW1hd3pibHFwTVYyWVNyTWs?oc=5",
-      "source": "Reuters",
-      "published_at_utc": "2026-12-17T21:44:20+00:00",
-      "age_hours": 4.8,
-      "relevance_score": 29,
-      "tags": [],
-      "category": "us_market",
-      "needs_verification": true
-    },
-    {
-      "title": "US Stocks Soar on Exuberance Around AI Trade: Markets Wrap - Bloomberg.com",
-      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQZklXeUI0OXFyNHNsTGVEWUV6MThNbFR0QUIyTHZmaDdtZWJvUUFUaTl0U1BSVUViMUJoWGZCZkg4RW1yZGZCSXpvVDNEbF9iUjBGR3NZdnVnR2RrZURDTThiUzg1VHUta1lmTzFHUDgwZmJLcEdyQ2VMbW9fQ2J3cnl5eFJxUHUxNkN5SEp6ZlJvQUJzNDZPTVFiMHpPSUMwcmhsdnhsdzd1bVM3U2pRWUJnbw?oc=5",
-      "source": "Bloomberg.com",
-      "published_at_utc": "2026-12-17T21:35:51+00:00",
-      "age_hours": 5.0,
-      "relevance_score": 29,
-      "tags": [],
-      "category": "us_market",
-      "needs_verification": true
-    },
-    {
-      "title": "Stock Market Today: S&P 500, Nasdaq Surge as US Equities Add $1.6 Trillion in 30 Minutes - Coinpaper",
-      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQTVZESFdjc2NMcUZVRnFuQkpjYUMzbHhqV3pERTVVR1o3R0hJR2RjbHNWY0FuSW56ZEEtQ3d2UFFQMzFIUGh0eUV6NkRqMVFtOG9DRzhsaDBQVExrd05zVGtQZElIVzY1d25UeFJGRE9HUVhZdm41cUhhX2stS0p4R09PZWNpRmw3SnVwVXJnNDIwbEd5elFBcTVVNkRKUHR5T1ZuTkZn?oc=5",
-      "source": "Coinpaper",
-      "published_at_utc": "2026-12-17T15:27:53+00:00",
-      "age_hours": 11.1,
-      "relevance_score": 27,
-      "tags": [],
-      "category": "us_market",
-      "needs_verification": true
-    },
-    {
-      "title": "Stock Market Today: Dow Jones, S&P 500, Nasdaq 100 Futures Rise as Trump Expands White House AI Accord - Benzinga",
-      "url": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxQNGFsOE5RMTdvLWFVbWwxVG5LUEpCa25sMkFQMVJnT0loMG1zX3BNNzQwd3NjcTktdzBTT2VDZC1vV1ExYTctb3NDVHBEY0tKOUlOSF9FckFlOTh6SFJpT3o4NFhGTVM3eHdvNlFVeWdjRjViOEc5eEp2N3ZkVHhsZlQzOGJ5a0pRRzFGNlB3TGtOSTY1anVCQkt4dF90RnNZTVh6XzZIQVFDQTVWSlhGbDVody0wX2RkWldnWm9NYTMxRk9ra1Y5YTNiR0I0RlFYUVlFdXBSZExfZWpUQVh2OHpETFNHVVhBS2h0SkU1TkpFWkZVcU9wMVRsc2U?oc=5",
-      "source": "Benzinga",
-      "published_at_utc": "2026-12-17T13:37:00+00:00",
-      "age_hours": 13.0,
-      "relevance_score": 26,
-      "tags": [],
-      "category": "us_market",
-      "needs_verification": true
-    },
-    {
-      "title": "US stocks rise toward their biggest gain since the day after Thanksgiving as tech leads the way - Idaho State Journal",
-      "url": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxOZGx0Y0NfNjl5VjNvb1JROFA0aW1lTUhQa0w1LWNtSmkxQm1pd0M3ZkZvMzhyV1FaV3d6UHV1c1JxUXRTUEQ0QzV1SHh2eVMxb3R0c09zZmZ0aVo1S0oyVEpMYWJ1VmtfNmRId183bDhqdFVOVVpaRWdsTjZlTEZLb1NaTDNIRHhrME5wMU9Pc3FFTjkxNzRoTVhoeUtES0MxcW1FZzlwR3BGUjh3SlFyMG9telE4QjQ5NlZZTXpWeDZodm1CX05iaFRLWC1ScGlCU2UwMUVQMWdZd3pTVW4xbi0yU2FZRXhyNW9vREUxN3BXZ2c?oc=5",
-      "source": "Idaho State Journal",
-      "published_at_utc": "2026-12-16T19:56:10+00:00",
-      "age_hours": 30.6,
-      "relevance_score": 10,
-      "tags": [],
-      "category": "korea",
-      "needs_verification": true
-    },
-    {
-      "title": "Wall Street wobbles in mixed trading a day after the Dow lost all of its gain for 2026 - The Herald Journal",
-      "url": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxPczNXTTJQNVZvM1FLWWtiYmZiNjJieGE1UklPalZKbmpSRkp4ZlZ6Y0Y5YTlCZVdpQWRVM2NkbU1KZFd0Rlp6WFQ4UDkyMHdLYjNiay1IU3JSTC1XczA2SDB4S2dDVlZoY0RpT2cxNGxadVdmakxmV2NMdHdyaEpacjdPVWpBQnd6ZkdubDAzN2dlMjVxaWlnNWJ2QVJMSUhrbGwwMGJpbHhReW5mWXVfU2haczRKNnB5bXprdGhVMTVxbFk3LVJJbjk0ZVV1Um1uRG95djdjNC1ITS1DRnllbnZmcVRYeWk0ZkhmXzh0cHRpcDczYnZQa1hvTQ?oc=5",
-      "source": "The Herald Journal",
-      "published_at_utc": "2026-12-16T17:18:57+00:00",
-      "age_hours": 33.3,
-      "relevance_score": 9,
-      "tags": [],
-      "category": "korea",
-      "needs_verification": true
-    }
-  ],
+  "top_headlines": [],
   "cautions": [
+    "뉴스 수집 시각이 오래되거나 확인되지 않아 기사 분석을 보류했습니다",
     "기사 본문과 제목 사실관계 미검증",
     "관련성 점수는 확률/매매신호가 아님",
     "뉴스 제목은 자동 번역되지 않음",
