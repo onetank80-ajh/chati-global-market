@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "generated_at_utc": "2026-12-21T00:36:20.889137+00:00",
-  "generated_at_kst": "2026-12-21T09:36:20.889137+09:00",
+  "generated_at_utc": "2026-12-21T00:45:38.141774+00:00",
+  "generated_at_kst": "2026-12-21T09:45:38.141774+09:00",
   "source": "Google News public RSS (headlines/links; not verified article contents)",
   "news_kind": "headline_links_not_ai_analysis",
   "items": [
@@ -45,7 +45,7 @@
       "title": "META_TITLE_QUOTE - Yahoo Finance",
       "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFBpVTJIYnhWcW1kNFFKTHNoajhPeE9zSW9lTElhZkZvcEo3MExtQnpIZjBRek95cWJ0XzRKMzBtMHh0Ty1SYVRESUxfRTJ4Zw?oc=5",
       "source": "Yahoo Finance",
-      "published_at_utc": "2026-12-20T04:42:11+00:00"
+      "published_at_utc": "2026-12-20T04:05:00+00:00"
     },
     {
       "category": "semiconductor",
