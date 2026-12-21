@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "generated_at_utc": "2026-12-21T01:01:51.833476+00:00",
-  "generated_at_kst": "2026-12-21T10:01:51.833476+09:00",
+  "generated_at_utc": "2026-12-21T01:05:22.911297+00:00",
+  "generated_at_kst": "2026-12-21T10:05:22.911297+09:00",
   "source": "Google News public RSS (headlines/links; not verified article contents)",
   "news_kind": "headline_links_not_ai_analysis",
   "items": [
@@ -35,17 +35,10 @@
     },
     {
       "category": "us_market",
-      "title": "Wall Street Futures Flat as AI Spending Doubts and Fed Rate Path Weigh on Holiday Week - finance.biggo.com",
-      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5GWmgxSjFyd0d6ZjRPUGFJY3BpOXFvY2FtYnpNOFphTW1pc1g2Q1lvVHZpSGFrZTJ4TFBQemdvYmJRN3NsTmc0X0RwaVZaaGdrVjczRWMzc0xnNGFnTS1ITU1TSTNOWFJVN0lPMzZfZWlZRGl1VEE?oc=5",
-      "source": "finance.biggo.com",
-      "published_at_utc": "2026-12-21T00:24:51+00:00"
-    },
-    {
-      "category": "semiconductor",
-      "title": "META_TITLE_QUOTE - Yahoo Finance",
-      "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFBpVTJIYnhWcW1kNFFKTHNoajhPeE9zSW9lTElhZkZvcEo3MExtQnpIZjBRek95cWJ0XzRKMzBtMHh0Ty1SYVRESUxfRTJ4Zw?oc=5",
-      "source": "Yahoo Finance",
-      "published_at_utc": "2026-12-20T04:05:00+00:00"
+      "title": "Biweekly Investment Insights: A Look Back and a Look Ahead - Nasdaq",
+      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNRjBRTWNCXzdwbXdCTGZBNGxvTUY4TWtVaXA2U202RTdqZkZ6cnBzbTNxTnk4Vm1hdmluMExzRkM5UUtuR01TVk1POTNJX3FKUlVsV29NRExKZV9saVpKM1pjN3BYbXpfZDl5Z1dzXzFPN2VTVVo0aklqbGdHRU9JMnlOQVFJTE16NmJNTjF3bkRKcHp0eWVSMkZrMk9RbDd2eXJNM0JMbw?oc=5",
+      "source": "Nasdaq",
+      "published_at_utc": "2026-12-19T16:03:07+00:00"
     },
     {
       "category": "semiconductor",
@@ -74,6 +67,13 @@
       "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE5SaTNjNTNsbDUwNW9pNHlqZzJnTkFKcWVacDYxcjB4Nm9lNnpEZGM5dzY4blRzRGxNWDdmcTVWdXNGZ3drNkhaNVZjX1NEWGhiYWw2d2xfVQ?oc=5",
       "source": "The Korea Herald",
       "published_at_utc": "2026-12-20T08:01:37+00:00"
+    },
+    {
+      "category": "semiconductor",
+      "title": "Nvidia’s Biggest China Rival Plans to Double Its AI Chip Shipments - 24/7 Wall St.",
+      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPSnZpNTdmZ3NQY1U5OFE0N3RXN2RBbk1lUERLTUp6bTAyam45TUJnWTByMUNGM3Rua2xXUGZhcFVTMEp2V0kxenBoaG1qek9rTnoxdTU5WDJUSTdNTUcyRlF0V0M0cHh4bU5qSWlMWmRuWVUxUXgtNDVZYU1ZaW5vZ28yRDhJUUd2NUY2cmNqeDFvcmNNTkhBV0IwQmtDeC1hc0lWdHFnWHJjU3dvc2c?oc=5",
+      "source": "24/7 Wall St.",
+      "published_at_utc": "2026-12-19T14:52:00+00:00"
     },
     {
       "category": "korea",

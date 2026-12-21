@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "generated_at_utc": "2026-12-21T00:45:39.327528+00:00",
-  "generated_at_kst": "2026-12-21T09:45:39.327528+09:00",
+  "generated_at_utc": "2026-12-21T01:05:24.068140+00:00",
+  "generated_at_kst": "2026-12-21T10:05:24.068140+09:00",
   "analysis_kind": "rule_based_headline_only_not_ai_not_forecast",
   "method": "48시간 이내 뉴스 제목만 키워드 매칭; 신선도=100-시간*2; 지수 방향 별도 표시",
   "cautions": [
@@ -22,8 +22,8 @@
     },
     {
       "indicator": "원/달러",
-      "change_percent": -0.001,
-      "reference_direction": "우호적"
+      "change_percent": 0.18,
+      "reference_direction": "주의"
     }
   ],
   "headlines": [
@@ -33,7 +33,7 @@
       "source": "머니투데이",
       "published_at_utc": "2026-12-21T00:23:50+00:00",
       "category": "korea",
-      "age_hours": 0.4,
+      "age_hours": 0.7,
       "freshness_score": 99,
       "headline_tone": "긍정 표현",
       "sectors": []
@@ -44,8 +44,8 @@
       "source": "The Economic Times",
       "published_at_utc": "2026-12-21T00:01:59+00:00",
       "category": "us_market",
-      "age_hours": 0.7,
-      "freshness_score": 99,
+      "age_hours": 1.1,
+      "freshness_score": 98,
       "headline_tone": "혼재/불명",
       "sectors": []
     },
@@ -55,20 +55,9 @@
       "source": "Chosunbiz",
       "published_at_utc": "2026-12-20T23:45:00+00:00",
       "category": "korea",
-      "age_hours": 1.0,
-      "freshness_score": 98,
-      "headline_tone": "혼재/불명",
-      "sectors": []
-    },
-    {
-      "title": "Stock Futures Rise After Wall Street Records Weekly Gains - cwibc.co.id",
-      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBQeHJiaWd2dHIxcmFIdUZOSWlvaFl3RldVSFliWGdUdlY0NWJnOGViWGRhUkFuVFdDSjgwRXpwN1FDSGh4ZWlxS2NvbnFZUnNtdTlzeVpjU2g3Mk5yZ3NWMGFsMF9jbWowSG5pa3dn?oc=5",
-      "source": "cwibc.co.id",
-      "published_at_utc": "2026-12-20T23:29:00+00:00",
-      "category": "us_market",
       "age_hours": 1.3,
       "freshness_score": 97,
-      "headline_tone": "긍정 표현",
+      "headline_tone": "혼재/불명",
       "sectors": []
     },
     {
@@ -77,7 +66,7 @@
       "source": "Bloomberg.com",
       "published_at_utc": "2026-12-20T23:21:30+00:00",
       "category": "us_market",
-      "age_hours": 1.4,
+      "age_hours": 1.7,
       "freshness_score": 97,
       "headline_tone": "혼재/불명",
       "sectors": [
@@ -90,7 +79,7 @@
       "source": "FXEmpire",
       "published_at_utc": "2026-12-20T22:24:29+00:00",
       "category": "us_market",
-      "age_hours": 2.4,
+      "age_hours": 2.7,
       "freshness_score": 95,
       "headline_tone": "혼재/불명",
       "sectors": []
@@ -101,8 +90,8 @@
       "source": "BigGo Finance",
       "published_at_utc": "2026-12-20T16:09:46+00:00",
       "category": "korea",
-      "age_hours": 8.6,
-      "freshness_score": 83,
+      "age_hours": 8.9,
+      "freshness_score": 82,
       "headline_tone": "혼재/불명",
       "sectors": []
     },
@@ -112,8 +101,8 @@
       "source": "Seeking Alpha",
       "published_at_utc": "2026-12-20T14:33:56+00:00",
       "category": "semiconductor",
-      "age_hours": 10.2,
-      "freshness_score": 80,
+      "age_hours": 10.5,
+      "freshness_score": 79,
       "headline_tone": "혼재/불명",
       "sectors": [
         "반도체/AI"
@@ -125,8 +114,8 @@
       "source": "The Korea Herald",
       "published_at_utc": "2026-12-20T08:01:37+00:00",
       "category": "semiconductor",
-      "age_hours": 16.7,
-      "freshness_score": 67,
+      "age_hours": 17.1,
+      "freshness_score": 66,
       "headline_tone": "혼재/불명",
       "sectors": [
         "반도체/AI"
@@ -138,19 +127,8 @@
       "source": "www.theconnectmoney.com",
       "published_at_utc": "2026-12-20T05:15:00+00:00",
       "category": "us_market",
-      "age_hours": 19.5,
-      "freshness_score": 61,
-      "headline_tone": "혼재/불명",
-      "sectors": []
-    },
-    {
-      "title": "META_TITLE_QUOTE - Yahoo Finance",
-      "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFBpVTJIYnhWcW1kNFFKTHNoajhPeE9zSW9lTElhZkZvcEo3MExtQnpIZjBRek95cWJ0XzRKMzBtMHh0Ty1SYVRESUxfRTJ4Zw?oc=5",
-      "source": "Yahoo Finance",
-      "published_at_utc": "2026-12-20T04:05:00+00:00",
-      "category": "semiconductor",
-      "age_hours": 20.7,
-      "freshness_score": 59,
+      "age_hours": 19.8,
+      "freshness_score": 60,
       "headline_tone": "혼재/불명",
       "sectors": []
     },
@@ -160,7 +138,7 @@
       "source": "The Motley Fool",
       "published_at_utc": "2026-12-19T23:30:01+00:00",
       "category": "semiconductor",
-      "age_hours": 25.3,
+      "age_hours": 25.6,
       "freshness_score": 49,
       "headline_tone": "혼재/불명",
       "sectors": [
@@ -173,8 +151,32 @@
       "source": "www.theconnectmoney.com",
       "published_at_utc": "2026-12-19T23:15:00+00:00",
       "category": "korea",
-      "age_hours": 25.5,
-      "freshness_score": 49,
+      "age_hours": 25.8,
+      "freshness_score": 48,
+      "headline_tone": "혼재/불명",
+      "sectors": [
+        "반도체/AI"
+      ]
+    },
+    {
+      "title": "Biweekly Investment Insights: A Look Back and a Look Ahead - Nasdaq",
+      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNRjBRTWNCXzdwbXdCTGZBNGxvTUY4TWtVaXA2U202RTdqZkZ6cnBzbTNxTnk4Vm1hdmluMExzRkM5UUtuR01TVk1POTNJX3FKUlVsV29NRExKZV9saVpKM1pjN3BYbXpfZDl5Z1dzXzFPN2VTVVo0aklqbGdHRU9JMnlOQVFJTE16NmJNTjF3bkRKcHp0eWVSMkZrMk9RbDd2eXJNM0JMbw?oc=5",
+      "source": "Nasdaq",
+      "published_at_utc": "2026-12-19T16:03:07+00:00",
+      "category": "us_market",
+      "age_hours": 33.0,
+      "freshness_score": 34,
+      "headline_tone": "혼재/불명",
+      "sectors": []
+    },
+    {
+      "title": "Nvidia’s Biggest China Rival Plans to Double Its AI Chip Shipments - 24/7 Wall St.",
+      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPSnZpNTdmZ3NQY1U5OFE0N3RXN2RBbk1lUERLTUp6bTAyam45TUJnWTByMUNGM3Rua2xXUGZhcFVTMEp2V0kxenBoaG1qek9rTnoxdTU5WDJUSTdNTUcyRlF0V0M0cHh4bU5qSWlMWmRuWVUxUXgtNDVZYU1ZaW5vZ28yRDhJUUd2NUY2cmNqeDFvcmNNTkhBV0IwQmtDeC1hc0lWdHFnWHJjU3dvc2c?oc=5",
+      "source": "24/7 Wall St.",
+      "published_at_utc": "2026-12-19T14:52:00+00:00",
+      "category": "semiconductor",
+      "age_hours": 34.2,
+      "freshness_score": 32,
       "headline_tone": "혼재/불명",
       "sectors": [
         "반도체/AI"
@@ -186,7 +188,7 @@
       "source": "Nasdaq",
       "published_at_utc": "2026-12-19T09:26:00+00:00",
       "category": "semiconductor",
-      "age_hours": 39.3,
+      "age_hours": 39.7,
       "freshness_score": 21,
       "headline_tone": "혼재/불명",
       "sectors": [
@@ -199,7 +201,7 @@
       "source": "The Arkansas Democrat-Gazette",
       "published_at_utc": "2026-12-19T07:56:00+00:00",
       "category": "korea",
-      "age_hours": 40.8,
+      "age_hours": 41.2,
       "freshness_score": 18,
       "headline_tone": "긍정 표현",
       "sectors": []
