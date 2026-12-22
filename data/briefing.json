@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "generated_at_utc": "2026-12-22T02:48:53.548474+00:00",
-  "generated_at_kst": "2026-12-22T11:48:53.548474+09:00",
+  "generated_at_utc": "2026-12-22T02:53:41.168626+00:00",
+  "generated_at_kst": "2026-12-22T11:53:41.168626+09:00",
   "analysis_kind": "rule_based_headline_only_not_ai_not_forecast",
   "method": "48시간 이내 뉴스 제목만 키워드 매칭; 신선도=100-시간*2; 지수 방향 별도 표시",
   "cautions": [
@@ -22,7 +22,7 @@
     },
     {
       "indicator": "원/달러",
-      "change_percent": -0.308,
+      "change_percent": -0.313,
       "reference_direction": "우호적"
     }
   ],
@@ -33,7 +33,7 @@
       "source": "Businesskorea",
       "published_at_utc": "2026-12-22T02:29:26+00:00",
       "category": "korea",
-      "age_hours": 0.3,
+      "age_hours": 0.4,
       "freshness_score": 99,
       "headline_tone": "부정 표현",
       "sectors": []
@@ -44,8 +44,8 @@
       "source": "NewsBreak: Local News & Alerts",
       "published_at_utc": "2026-12-22T00:34:09+00:00",
       "category": "korea",
-      "age_hours": 2.2,
-      "freshness_score": 96,
+      "age_hours": 2.3,
+      "freshness_score": 95,
       "headline_tone": "부정 표현",
       "sectors": [
         "반도체/AI"
@@ -81,7 +81,7 @@
       "source": "조선일보",
       "published_at_utc": "2026-12-21T22:41:37+00:00",
       "category": "us_market",
-      "age_hours": 4.1,
+      "age_hours": 4.2,
       "freshness_score": 92,
       "headline_tone": "긍정 표현",
       "sectors": []
@@ -92,7 +92,7 @@
       "source": "Bloomberg.com",
       "published_at_utc": "2026-12-21T21:14:21+00:00",
       "category": "us_market",
-      "age_hours": 5.6,
+      "age_hours": 5.7,
       "freshness_score": 89,
       "headline_tone": "혼재/불명",
       "sectors": []
@@ -103,7 +103,7 @@
       "source": "Yahoo Finance",
       "published_at_utc": "2026-12-21T19:32:01+00:00",
       "category": "semiconductor",
-      "age_hours": 7.3,
+      "age_hours": 7.4,
       "freshness_score": 85,
       "headline_tone": "혼재/불명",
       "sectors": [
@@ -116,7 +116,7 @@
       "source": "Yahoo Finance",
       "published_at_utc": "2026-12-21T18:20:02+00:00",
       "category": "semiconductor",
-      "age_hours": 8.5,
+      "age_hours": 8.6,
       "freshness_score": 83,
       "headline_tone": "혼재/불명",
       "sectors": [
@@ -142,7 +142,7 @@
       "source": "The Motley Fool",
       "published_at_utc": "2026-12-21T18:00:02+00:00",
       "category": "semiconductor",
-      "age_hours": 8.8,
+      "age_hours": 8.9,
       "freshness_score": 82,
       "headline_tone": "혼재/불명",
       "sectors": [
@@ -166,7 +166,7 @@
       "source": "The Globe and Mail",
       "published_at_utc": "2026-12-21T17:30:09+00:00",
       "category": "semiconductor",
-      "age_hours": 9.3,
+      "age_hours": 9.4,
       "freshness_score": 81,
       "headline_tone": "혼재/불명",
       "sectors": [
@@ -179,7 +179,7 @@
       "source": "Reuters",
       "published_at_utc": "2026-12-21T09:28:59+00:00",
       "category": "korea",
-      "age_hours": 17.3,
+      "age_hours": 17.4,
       "freshness_score": 65,
       "headline_tone": "혼재/불명",
       "sectors": []
@@ -190,7 +190,7 @@
       "source": "Finimize",
       "published_at_utc": "2026-12-21T05:13:18+00:00",
       "category": "korea",
-      "age_hours": 21.6,
+      "age_hours": 21.7,
       "freshness_score": 57,
       "headline_tone": "긍정 표현",
       "sectors": [
@@ -203,7 +203,7 @@
       "source": "www.theconnectmoney.com",
       "published_at_utc": "2026-12-20T23:16:00+00:00",
       "category": "korea",
-      "age_hours": 27.5,
+      "age_hours": 27.6,
       "freshness_score": 45,
       "headline_tone": "혼재/불명",
       "sectors": [

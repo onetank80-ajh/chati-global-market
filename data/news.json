@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "generated_at_utc": "2026-12-22T02:48:52.300789+00:00",
-  "generated_at_kst": "2026-12-22T11:48:52.300789+09:00",
+  "generated_at_utc": "2026-12-22T02:53:39.785512+00:00",
+  "generated_at_kst": "2026-12-22T11:53:39.785512+09:00",
   "source": "Google News public RSS (headlines/links; not verified article contents)",
   "news_kind": "headline_links_not_ai_analysis",
   "items": [
