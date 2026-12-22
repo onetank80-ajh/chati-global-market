@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "generated_at_utc": "2026-12-22T03:11:30.638217+00:00",
-  "generated_at_kst": "2026-12-22T12:11:30.638217+09:00",
+  "generated_at_utc": "2026-12-22T03:14:01.912653+00:00",
+  "generated_at_kst": "2026-12-22T12:14:01.912653+09:00",
   "source": "Google News public RSS (headlines/links; not verified article contents)",
   "news_kind": "headline_links_not_ai_analysis",
   "items": [
@@ -84,13 +84,6 @@
     },
     {
       "category": "korea",
-      "title": "South Korea Financial Markets - The Herald Journal",
-      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNeGJtYXFOdGpjLTlVWXhseGQtNXVyX2hZa3ptZFM2UDFDcVMyWUNBMlRKeUU5ODNJTEV3YkJYTE5mRUcxeklHYXhFN3hOdmxOTDNtSXdXalVtNUY0ZC0wYlNQRDFGVlF0S2k3aE9DNllzMEp3bDRUdV9qdW1BWnh4WU5ZS293cUo3dXFFUkJtSDR3MkxnZThXUDI1TE02YVBHTTY0U3B5OVZKMlJ1SHJ3Q1RDU0Q?oc=5",
-      "source": "The Herald Journal",
-      "published_at_utc": "2026-12-22T02:50:38+00:00"
-    },
-    {
-      "category": "korea",
       "title": "Japan, South Korea Stocks Open Lower; Kospi Falls Nearly 1% as Samsung, SK Hynix Drop Over 1% - NewsBreak: Local News & Alerts",
       "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxQR210WlhGc0VzOG82N1NNTjRieU9wdmNtYjNBajFRZkJBOGhlRVpUVHNoc0ZmeXBsZ0Q0eVR4Q3JmVE5JaGg5UHhoVmFEUVI4X2hQODNqRmpSbzNCT21ZeUhkS2VlTDVOR1Utc3JQZVpIc3FnMDRHcHZwUUs4aG5GQV9pLUg2UnhVdk1HcVlKTlBkc0ZWTjdNQWNmYjhGTENJRnlUS2d3NnBIdjQ2bDlsRElKOEFJUmUtSWo2Mm52XzdpWG4tWFdDclBhNWdVNFM4QlRiMmlHbzJwQUhIUmNzREVMUQ?oc=5",
       "source": "NewsBreak: Local News & Alerts",
@@ -109,6 +102,13 @@
       "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9oZzJqbTIzYkFiWXRFR1BlZDdTV1R5R2Nqd0ViNVBSaWpqenpfcTIwUjdKMFh3eGQwMDRmZUxOVG44R045aWxIbzM1ZDYxb0hseWRUQ28xOVFaOW1kV2s5dQ?oc=5",
       "source": "www.theconnectmoney.com",
       "published_at_utc": "2026-12-20T23:16:00+00:00"
+    },
+    {
+      "category": "korea",
+      "title": "South Korea’s Stock Rally Got A Helping Hand From AI Chips - Finimize",
+      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQRFhXR0dDbjBCS084MkpJME0yQmUyODFqS29oS3FzR19HWkZsREx3Vkc1TlV5emRVcl9hbmc0aWQyM3ZqbXh6b3BKYVVBRVBmZUk3T1A1dFVVbEVRTVB2d3JRUFhRMmtuQUJMSThlaWRPbW1VTkIxUzExX2dtUjNWNVF1b2tIUVpaQmVDLWRrVQ?oc=5",
+      "source": "Finimize",
+      "published_at_utc": "2026-12-21T05:13:18+00:00"
     }
   ],
   "warnings": []

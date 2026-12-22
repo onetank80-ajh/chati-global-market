@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "generated_at_utc": "2026-12-22T02:53:41.168626+00:00",
-  "generated_at_kst": "2026-12-22T11:53:41.168626+09:00",
+  "generated_at_utc": "2026-12-22T03:14:03.061412+00:00",
+  "generated_at_kst": "2026-12-22T12:14:03.061412+09:00",
   "analysis_kind": "rule_based_headline_only_not_ai_not_forecast",
   "method": "48시간 이내 뉴스 제목만 키워드 매칭; 신선도=100-시간*2; 지수 방향 별도 표시",
   "cautions": [
@@ -22,7 +22,7 @@
     },
     {
       "indicator": "원/달러",
-      "change_percent": -0.313,
+      "change_percent": -0.359,
       "reference_direction": "우호적"
     }
   ],
@@ -33,7 +33,7 @@
       "source": "Businesskorea",
       "published_at_utc": "2026-12-22T02:29:26+00:00",
       "category": "korea",
-      "age_hours": 0.4,
+      "age_hours": 0.7,
       "freshness_score": 99,
       "headline_tone": "부정 표현",
       "sectors": []
@@ -44,22 +44,9 @@
       "source": "NewsBreak: Local News & Alerts",
       "published_at_utc": "2026-12-22T00:34:09+00:00",
       "category": "korea",
-      "age_hours": 2.3,
+      "age_hours": 2.7,
       "freshness_score": 95,
       "headline_tone": "부정 표현",
-      "sectors": [
-        "반도체/AI"
-      ]
-    },
-    {
-      "title": "U.S. Stocks Rise as AI Risks, Fed Rates and Oil Weigh - Eurasia Business News",
-      "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQai1kbWN1SDVCbmRyU3dTYWswZExYb1VtMHkzS09zMTlxc3BTQ2VreGdEZGxwelVkR2ZUVDZJQ2Rhd05tRWVCdlI2c2IxdVFwSHRCaUs3c09hNXF6Yk9qWm5BZVFDZjhyY21ydE9EN2tEUml2b2Q2eFVxek5rc3o0YUZib0Y1cEVaTzlwZTIyQlM0dlFtYmFrZEN3YWkySUpPWkQwNVNwOXEtV09FN2xkNjBUb3E1WVZMMFd6WGZTbXZ3RmUtTnl2QmREc3JldzRyMW53?oc=5",
-      "source": "Eurasia Business News",
-      "published_at_utc": "2026-12-21T23:45:34+00:00",
-      "category": "us_market",
-      "age_hours": 3.1,
-      "freshness_score": 94,
-      "headline_tone": "긍정 표현",
       "sectors": [
         "반도체/AI"
       ]
@@ -70,10 +57,23 @@
       "source": "The Economic Times",
       "published_at_utc": "2026-12-22T00:03:42+00:00",
       "category": "us_market",
-      "age_hours": 2.8,
+      "age_hours": 3.2,
       "freshness_score": 94,
       "headline_tone": "혼재/불명",
       "sectors": []
+    },
+    {
+      "title": "U.S. Stocks Rise as AI Risks, Fed Rates and Oil Weigh - Eurasia Business News",
+      "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQai1kbWN1SDVCbmRyU3dTYWswZExYb1VtMHkzS09zMTlxc3BTQ2VreGdEZGxwelVkR2ZUVDZJQ2Rhd05tRWVCdlI2c2IxdVFwSHRCaUs3c09hNXF6Yk9qWm5BZVFDZjhyY21ydE9EN2tEUml2b2Q2eFVxek5rc3o0YUZib0Y1cEVaTzlwZTIyQlM0dlFtYmFrZEN3YWkySUpPWkQwNVNwOXEtV09FN2xkNjBUb3E1WVZMMFd6WGZTbXZ3RmUtTnl2QmREc3JldzRyMW53?oc=5",
+      "source": "Eurasia Business News",
+      "published_at_utc": "2026-12-21T23:45:34+00:00",
+      "category": "us_market",
+      "age_hours": 3.5,
+      "freshness_score": 93,
+      "headline_tone": "긍정 표현",
+      "sectors": [
+        "반도체/AI"
+      ]
     },
     {
       "title": "New York Stocks Rise Four Days Straight as S&P 500 Surges 6.6% - 조선일보",
@@ -81,8 +81,8 @@
       "source": "조선일보",
       "published_at_utc": "2026-12-21T22:41:37+00:00",
       "category": "us_market",
-      "age_hours": 4.2,
-      "freshness_score": 92,
+      "age_hours": 4.5,
+      "freshness_score": 91,
       "headline_tone": "긍정 표현",
       "sectors": []
     },
@@ -92,8 +92,8 @@
       "source": "Bloomberg.com",
       "published_at_utc": "2026-12-21T21:14:21+00:00",
       "category": "us_market",
-      "age_hours": 5.7,
-      "freshness_score": 89,
+      "age_hours": 6.0,
+      "freshness_score": 88,
       "headline_tone": "혼재/불명",
       "sectors": []
     },
@@ -103,34 +103,8 @@
       "source": "Yahoo Finance",
       "published_at_utc": "2026-12-21T19:32:01+00:00",
       "category": "semiconductor",
-      "age_hours": 7.4,
+      "age_hours": 7.7,
       "freshness_score": 85,
-      "headline_tone": "혼재/불명",
-      "sectors": [
-        "반도체/AI"
-      ]
-    },
-    {
-      "title": "Prediction: This Artificial Intelligence (AI) Chipmaker Will Be the Top-Performing Semiconductor Stock in 2027 (Hint: It's Not Nvidia) - Yahoo Finance",
-      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNNlJrWFRFV3MyLTRTRDN6QU1zdmxWTXJTbEp2VFhIVXBYWENnZm1kbHdtdlhXeTd5MzhKYlRuVGV2QVZiSGEzOXliaUhkUDRkUk5mcWNmeEZWVGR1WjdUejE1RHJPUmtlUG5VTVB1SnlQallQU2VLYWtuVzIycVJUM2I1elk1ZkZtQUpVUURHZWg2ZEQwYkZJUTFiek1qVHgxUnJVVmJDY2lybTNkdmhhZw?oc=5",
-      "source": "Yahoo Finance",
-      "published_at_utc": "2026-12-21T18:20:02+00:00",
-      "category": "semiconductor",
-      "age_hours": 8.6,
-      "freshness_score": 83,
-      "headline_tone": "혼재/불명",
-      "sectors": [
-        "반도체/AI"
-      ]
-    },
-    {
-      "title": "Why are Intel and AMD stocks falling today? - TradingView",
-      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPRTduckRuZU9saVp6c05oaUJRMElvTFlxMlE0NEcyalU0bHc0YTc4VHZWVU5ycFlKVUNmNENVNXA0aFUyNTB4NlFMUnRMY0NZbUEwTGFQVmQtdFBCQmljUG9VcnFnSVlhdXBEMlg0U05vejhtV3pQbzB5ZGdkMUpSTVVzNE9UZzVDZDV1TGZIZ0tlVlpDVGdSU3h1T3l5dFRQ?oc=5",
-      "source": "TradingView",
-      "published_at_utc": "2026-12-21T18:15:02+00:00",
-      "category": "semiconductor",
-      "age_hours": 8.6,
-      "freshness_score": 83,
       "headline_tone": "혼재/불명",
       "sectors": [
         "반도체/AI"
@@ -142,8 +116,47 @@
       "source": "The Motley Fool",
       "published_at_utc": "2026-12-21T18:00:02+00:00",
       "category": "semiconductor",
+      "age_hours": 9.2,
+      "freshness_score": 82,
+      "headline_tone": "혼재/불명",
+      "sectors": [
+        "반도체/AI"
+      ]
+    },
+    {
+      "title": "Prediction: This Artificial Intelligence (AI) Chipmaker Will Be the Top-Performing Semiconductor Stock in 2027 (Hint: It's Not Nvidia) - Yahoo Finance",
+      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNNlJrWFRFV3MyLTRTRDN6QU1zdmxWTXJTbEp2VFhIVXBYWENnZm1kbHdtdlhXeTd5MzhKYlRuVGV2QVZiSGEzOXliaUhkUDRkUk5mcWNmeEZWVGR1WjdUejE1RHJPUmtlUG5VTVB1SnlQallQU2VLYWtuVzIycVJUM2I1elk1ZkZtQUpVUURHZWg2ZEQwYkZJUTFiek1qVHgxUnJVVmJDY2lybTNkdmhhZw?oc=5",
+      "source": "Yahoo Finance",
+      "published_at_utc": "2026-12-21T18:20:02+00:00",
+      "category": "semiconductor",
       "age_hours": 8.9,
       "freshness_score": 82,
+      "headline_tone": "혼재/불명",
+      "sectors": [
+        "반도체/AI"
+      ]
+    },
+    {
+      "title": "Why are Intel and AMD stocks falling today? - TradingView",
+      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPRTduckRuZU9saVp6c05oaUJRMElvTFlxMlE0NEcyalU0bHc0YTc4VHZWVU5ycFlKVUNmNENVNXA0aFUyNTB4NlFMUnRMY0NZbUEwTGFQVmQtdFBCQmljUG9VcnFnSVlhdXBEMlg0U05vejhtV3pQbzB5ZGdkMUpSTVVzNE9UZzVDZDV1TGZIZ0tlVlpDVGdSU3h1T3l5dFRQ?oc=5",
+      "source": "TradingView",
+      "published_at_utc": "2026-12-21T18:15:02+00:00",
+      "category": "semiconductor",
+      "age_hours": 9.0,
+      "freshness_score": 82,
+      "headline_tone": "혼재/불명",
+      "sectors": [
+        "반도체/AI"
+      ]
+    },
+    {
+      "title": "Nvidia or VanEck Semiconductor ETF: Which One Should You Buy in 2027? - The Globe and Mail",
+      "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxNM0cyNXZfQVo2bzgzVkdjb1dFdGV3bDFiTWI5WDBqbzgtcUhWLXZ2cjk1Z2ViVTNrUEhlTVJ0NHNyRVdjLW5EWEEwY1FIX0dZMUlCWkJTOTl0YnBtWHIzeFZIdlBzRWpoLWtsb0xZNjJBOUttWGJieC1NR1Zlc0NTVXpBLThvTjhWb3pEdm9NZmhOdUt4enBqN3Mwa2FBenNENDJDMXR6Mjh2NEJhS201MVdhWFlPeC1OQWxzekllTTE1X3dKcDM4Vmt2LU1PQnM2Tkxzc2RmbFIzdkE3NmRraXBrSmktQ2M?oc=5",
+      "source": "The Globe and Mail",
+      "published_at_utc": "2026-12-21T17:30:09+00:00",
+      "category": "semiconductor",
+      "age_hours": 9.7,
+      "freshness_score": 81,
       "headline_tone": "혼재/불명",
       "sectors": [
         "반도체/AI"
@@ -155,23 +168,10 @@
       "source": "Coinpaper",
       "published_at_utc": "2026-12-21T17:57:23+00:00",
       "category": "us_market",
-      "age_hours": 8.9,
-      "freshness_score": 82,
-      "headline_tone": "혼재/불명",
-      "sectors": []
-    },
-    {
-      "title": "Nvidia or VanEck Semiconductor ETF: Which One Should You Buy in 2027? - The Globe and Mail",
-      "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxNM0cyNXZfQVo2bzgzVkdjb1dFdGV3bDFiTWI5WDBqbzgtcUhWLXZ2cjk1Z2ViVTNrUEhlTVJ0NHNyRVdjLW5EWEEwY1FIX0dZMUlCWkJTOTl0YnBtWHIzeFZIdlBzRWpoLWtsb0xZNjJBOUttWGJieC1NR1Zlc0NTVXpBLThvTjhWb3pEdm9NZmhOdUt4enBqN3Mwa2FBenNENDJDMXR6Mjh2NEJhS201MVdhWFlPeC1OQWxzekllTTE1X3dKcDM4Vmt2LU1PQnM2Tkxzc2RmbFIzdkE3NmRraXBrSmktQ2M?oc=5",
-      "source": "The Globe and Mail",
-      "published_at_utc": "2026-12-21T17:30:09+00:00",
-      "category": "semiconductor",
-      "age_hours": 9.4,
+      "age_hours": 9.3,
       "freshness_score": 81,
       "headline_tone": "혼재/불명",
-      "sectors": [
-        "반도체/AI"
-      ]
+      "sectors": []
     },
     {
       "title": "South Korean stock stabilisation fund is in operation, market watchdog chief says - Reuters",
@@ -179,8 +179,8 @@
       "source": "Reuters",
       "published_at_utc": "2026-12-21T09:28:59+00:00",
       "category": "korea",
-      "age_hours": 17.4,
-      "freshness_score": 65,
+      "age_hours": 17.8,
+      "freshness_score": 64,
       "headline_tone": "혼재/불명",
       "sectors": []
     },
@@ -190,8 +190,8 @@
       "source": "Finimize",
       "published_at_utc": "2026-12-21T05:13:18+00:00",
       "category": "korea",
-      "age_hours": 21.7,
-      "freshness_score": 57,
+      "age_hours": 22.0,
+      "freshness_score": 56,
       "headline_tone": "긍정 표현",
       "sectors": [
         "반도체/AI"
@@ -203,8 +203,8 @@
       "source": "www.theconnectmoney.com",
       "published_at_utc": "2026-12-20T23:16:00+00:00",
       "category": "korea",
-      "age_hours": 27.6,
-      "freshness_score": 45,
+      "age_hours": 28.0,
+      "freshness_score": 44,
       "headline_tone": "혼재/불명",
       "sectors": [
         "반도체/AI"
