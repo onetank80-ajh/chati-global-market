@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "generated_at_utc": "2026-12-21T01:05:24.068140+00:00",
-  "generated_at_kst": "2026-12-21T10:05:24.068140+09:00",
+  "generated_at_utc": "2026-12-22T02:48:53.548474+00:00",
+  "generated_at_kst": "2026-12-22T11:48:53.548474+09:00",
   "analysis_kind": "rule_based_headline_only_not_ai_not_forecast",
   "method": "48시간 이내 뉴스 제목만 키워드 매칭; 신선도=100-시간*2; 지수 방향 별도 표시",
   "cautions": [
@@ -12,199 +12,203 @@
   "market_signals": [
     {
       "indicator": "미국 대형주",
-      "change_percent": 1.455,
+      "change_percent": 0.655,
       "reference_direction": "우호적"
     },
     {
       "indicator": "반도체",
-      "change_percent": 0.141,
-      "reference_direction": "우호적"
+      "change_percent": -0.675,
+      "reference_direction": "주의"
     },
     {
       "indicator": "원/달러",
-      "change_percent": 0.18,
-      "reference_direction": "주의"
+      "change_percent": -0.308,
+      "reference_direction": "우호적"
     }
   ],
   "headlines": [
     {
-      "title": "Kospi rises above 5,200 as stocks open higher on Wall Street gains - 머니투데이",
-      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9YRHc4V0R3RTg1TjR1QjBiY1Y1TW5EMWdYUHJKRmpMRWxXZWY4Y0lsSjJaaGpBUlRXcGRYVmRYbnU5QzAyY2RUWjdjZTJaSXVoQUpya0JpbVotZ0ZlaEFsRlY5QmJtTThrUlg3TQ?oc=5",
-      "source": "머니투데이",
-      "published_at_utc": "2026-12-21T00:23:50+00:00",
+      "title": "[Opening Market] KOSPI Starts at 5,261.63, down 0.54% Amid Continuous Foreigners' Sell-off - Businesskorea",
+      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9IN1R1WWdaOENfaHVOU0E3dXNoNklTNkU3QUgwN1M1SG02TkxWWk12dFYyTlpxM191VDJjTGd2cDVrU05nV0VxX2Q5eGdyVWNzcVhZTXR5NW94ZUg5VVV6d2hvWk5CcTgxdjFkUXZTMlVwTzhQ?oc=5",
+      "source": "Businesskorea",
+      "published_at_utc": "2026-12-22T02:29:26+00:00",
       "category": "korea",
-      "age_hours": 0.7,
+      "age_hours": 0.3,
       "freshness_score": 99,
+      "headline_tone": "부정 표현",
+      "sectors": []
+    },
+    {
+      "title": "Japan, South Korea Stocks Open Lower; Kospi Falls Nearly 1% as Samsung, SK Hynix Drop Over 1% - NewsBreak: Local News & Alerts",
+      "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxQR210WlhGc0VzOG82N1NNTjRieU9wdmNtYjNBajFRZkJBOGhlRVpUVHNoc0ZmeXBsZ0Q0eVR4Q3JmVE5JaGg5UHhoVmFEUVI4X2hQODNqRmpSbzNCT21ZeUhkS2VlTDVOR1Utc3JQZVpIc3FnMDRHcHZwUUs4aG5GQV9pLUg2UnhVdk1HcVlKTlBkc0ZWTjdNQWNmYjhGTENJRnlUS2d3NnBIdjQ2bDlsRElKOEFJUmUtSWo2Mm52XzdpWG4tWFdDclBhNWdVNFM4QlRiMmlHbzJwQUhIUmNzREVMUQ?oc=5",
+      "source": "NewsBreak: Local News & Alerts",
+      "published_at_utc": "2026-12-22T00:34:09+00:00",
+      "category": "korea",
+      "age_hours": 2.2,
+      "freshness_score": 96,
+      "headline_tone": "부정 표현",
+      "sectors": [
+        "반도체/AI"
+      ]
+    },
+    {
+      "title": "U.S. Stocks Rise as AI Risks, Fed Rates and Oil Weigh - Eurasia Business News",
+      "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQai1kbWN1SDVCbmRyU3dTYWswZExYb1VtMHkzS09zMTlxc3BTQ2VreGdEZGxwelVkR2ZUVDZJQ2Rhd05tRWVCdlI2c2IxdVFwSHRCaUs3c09hNXF6Yk9qWm5BZVFDZjhyY21ydE9EN2tEUml2b2Q2eFVxek5rc3o0YUZib0Y1cEVaTzlwZTIyQlM0dlFtYmFrZEN3YWkySUpPWkQwNVNwOXEtV09FN2xkNjBUb3E1WVZMMFd6WGZTbXZ3RmUtTnl2QmREc3JldzRyMW53?oc=5",
+      "source": "Eurasia Business News",
+      "published_at_utc": "2026-12-21T23:45:34+00:00",
+      "category": "us_market",
+      "age_hours": 3.1,
+      "freshness_score": 94,
+      "headline_tone": "긍정 표현",
+      "sectors": [
+        "반도체/AI"
+      ]
+    },
+    {
+      "title": "US Stock Market today: Reasons behind S&P 500, Nasdaq, Dow Jones' major gains in Christmas week - The Economic Times",
+      "url": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxPaHpXcjlEbGhCV0szdjlUMTlqS0ZVdGpqVS1FQmhHZmpkV1psR1dPY1M5TWp6RDdKSmFySFpuakRlOEFNY3JUcFlqX2hnQ0VWeG1SbDdZeFlSSm5WNkhfYUVvYk13MVhlTld5TVhDcGZlTVQ3ZHlCa2I0ZU1sVjUtUER5ZTdSNXpQMHJmOWR5TE5rck9LX09Fdk4za3lJVEFxMWFDcl9IWFBiLWFIQ0phVGZVYmlHZ0RpTlJaSnVqRnEta1ZvM1lRRWpuRTFrSHh5WDV3a0M3NjdhVzdLbmNZdExxTTBfTmhCdi1kcVUxYWXSAfYBQVVfeXFMUEFmbGdCVHR6SGtaREFtMFFjMm9xRmpuUXhSWFZrdHZ0WnpRcXAzVXpCeUZEa2N2eHN3THhhUzRDNzhHNTgyb3pxd1JfYlpLemFPWTYxei1UTlZoVWJUalBxOHgzT0dfa2hMSVd2ZWpkbVpUd1IwU2dLVlE0S3FjNXdhSk0wdnJSaVpnZXBqU0ROaWRsZnVOdGRaMl9KaXJKNUN1QllHX2dKby1hOWc3VnUzTkJqZm1USi1RRlAtSml0RElfVlBSUmdKUmFHOFZHWUZOdUxfMjFHMDdnSm4wSnNSZE5zUDZYdzNJS2d5RE9qdkZndy1B?oc=5",
+      "source": "The Economic Times",
+      "published_at_utc": "2026-12-22T00:03:42+00:00",
+      "category": "us_market",
+      "age_hours": 2.8,
+      "freshness_score": 94,
+      "headline_tone": "혼재/불명",
+      "sectors": []
+    },
+    {
+      "title": "New York Stocks Rise Four Days Straight as S&P 500 Surges 6.6% - 조선일보",
+      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQWlBmSmRMVG1qdDlGOWYxTklxSDNPVDN3UXFjX1JXZVF5UUJSaGt1NzU4YkQyZlh0b1Nxb3plcjlnUXZVMU14dEZTY1JUZjlvVVNUUzM5TGxGQTFXV2Nrd19kYzBaeW11elpoRkxZSXNkNWw0alMyenRTNXY4VDRlUlVIRkJCbEtJNWllMnR3?oc=5",
+      "source": "조선일보",
+      "published_at_utc": "2026-12-21T22:41:37+00:00",
+      "category": "us_market",
+      "age_hours": 4.1,
+      "freshness_score": 92,
       "headline_tone": "긍정 표현",
       "sectors": []
     },
     {
-      "title": "US Stock Market prediction: S&P 500, Dow Jones, Nasdaq set for positive trading on Monday as Wall Street i - The Economic Times",
-      "url": "https://news.google.com/rss/articles/CBMipgJBVV95cUxNc0FpNEw0WWFEUTBnNnM4MW1ubjZwaHlTT011RHA2YW50T2VvLUQyWXhVc0hqeDd6ZHNCT1F2b1R3OGNBQm80N3hFdy15d19pNzF0bmlkU0VweFNJbnc5RnhkaHdlUW84UVp3T1BVcEQ5cWFLU1VCQ1ZjVk81WXZVc29iUFBDRzhFUnJ0dE9GcThsM2s3bVRtOVp6dHRfVE5ZMzJpc2VUY29yZGF3ZzY0eGtQYUF2NGdUMnBmbzlNTXFNVkxkN20wRlh2TGJReXhBTzhSdlI3RXNWbEZDRERFcE9UVk9zbXlONmM3em9zaG4tanlUcnBkamJ6dHBTT0w0bHVWUVBMN01BeWtZX0FxVHI0djZQc19KLW56NmFDX1ZrSGR2eFHSAasCQVVfeXFMTUE3YlFiXzU3cUxCVzdtQ3dlLWhjdnhpQ010WF9vRkpBWXk5UmRNUndSWG1yUEpwbWlxcjBHLVNiaEs3MnBnUm5DQU5pWDVpMm9fTDBRS1ZKNnVHQnQta1NaU3R4YlZKVF9TZGFkVjVXTHl3WlRsMnBhZjU4TWpFS2xYUGQ0YzRVOE5NZXlWNVd0aXhnOVB0ZmZ5Q19GV3JKYjdUM1BreHJkTWMtZmw0dFFNTXNrTDlyMTRscDNxMThkVDh5Rmh3TEJBTjZlYlRTTnFrelJDeHg4NHFsLVFNem9hdUVvRUZBOFdLOG1nWTQ0Z2F4YVNvcUMyTFk1MTBpeURnV1FnT2JZNV8xQUdoUGFUTEZnc0VIQVozbTlCQ3hEbTE2LVluN3Y4Y3M?oc=5",
-      "source": "The Economic Times",
-      "published_at_utc": "2026-12-21T00:01:59+00:00",
-      "category": "us_market",
-      "age_hours": 1.1,
-      "freshness_score": 98,
-      "headline_tone": "혼재/불명",
-      "sectors": []
-    },
-    {
-      "title": "Hana Securities sees KOSDAQ outperforming KOSPI, with pension flows a variable - Chosunbiz",
-      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxORVQySzZPSTVoYkVyczZsam53czZmTjFKR09fc0lwS0lkcFNPbWhVdk1zR241RklwV2oxX0xpQWdTX3FpZ3hQYWZMMk15eFdrZHcyTHprdlpJb2w3V0xiYW9KdGlnR3U4ZXVocWlqVUtWdXZ4Z1FhaUdEemRzRGN1b9IBlAFBVV95cUxQb2oydFhEb2FqU0QtdGFDQldGMGJ6emF1QnBmel9iWGpJUFBrNlptdmJOYk9mNFZxVFdTbjZzNmxNd244ZFNvZDgwbTJULXhJcjlOQktlbFloYlFlY2p6VzZjdnZHd1dRTWxTR093S1RpaDlNOEJVMnc5SG9MNnFXZW9CWmZqVTJleFlpMlk5c0FxYnhp?oc=5",
-      "source": "Chosunbiz",
-      "published_at_utc": "2026-12-20T23:45:00+00:00",
-      "category": "korea",
-      "age_hours": 1.3,
-      "freshness_score": 97,
-      "headline_tone": "혼재/불명",
-      "sectors": []
-    },
-    {
-      "title": "Stocks in Asia May Slip on US Chip Export Curbs: Markets Wrap - Bloomberg.com",
+      "title": "S&P 500 Set for Longest Winning Run Since October: Markets Wrap - Bloomberg.com",
       "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPME9BaXJFUk9ISWRtWXQ4cTdIVllybTZDVk90S2t6eEEtOGU2bUFzRXB2T3ZCYWtvM3BoVzdnbDZ6UFZjeUJ2bTBKelNDWF9CUmVMUTg3R1RBblBYdEIwRjdkS1BTdUU4Snpsdld4bnNuZGJ6YzVndkdhQ0o4bFdzbTQyYV9lWGtPYTBnMjFkZVVwVWxu?oc=5",
       "source": "Bloomberg.com",
-      "published_at_utc": "2026-12-20T23:21:30+00:00",
+      "published_at_utc": "2026-12-21T21:14:21+00:00",
       "category": "us_market",
-      "age_hours": 1.7,
-      "freshness_score": 97,
+      "age_hours": 5.6,
+      "freshness_score": 89,
+      "headline_tone": "혼재/불명",
+      "sectors": []
+    },
+    {
+      "title": "28 of 30 Chip Stocks Are Now Beating Nvidia - Yahoo Finance",
+      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOckozZWdzMDFqUVlhS1hQU0YxV2tmY1dkWnRORGRwcWNoU2pBd2VjZnhrMVp2d3BZdDdGVDVILU56cWRfZGdjT01KbUxNZ01iSTAxdjJ4N1RZZkVfRlY1ZmlQdHM3ZXlTTkFBaDhOTmhZbWZ5U0xxYjh3Q1pFVE15RF9KZEVldDM0UHlnUzhZMA?oc=5",
+      "source": "Yahoo Finance",
+      "published_at_utc": "2026-12-21T19:32:01+00:00",
+      "category": "semiconductor",
+      "age_hours": 7.3,
+      "freshness_score": 85,
       "headline_tone": "혼재/불명",
       "sectors": [
         "반도체/AI"
       ]
     },
     {
-      "title": "The Week Ahead: PCE Inflation Test Follows Stock Market Rebound - FXEmpire",
-      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQbkg2QmdSdkxOR3N3Tm5FLTRsT1FpdUd2dlgtQU85U3BQSXdLMXpLOVlPSUdvTVdsWGF2aFBFRUg4T19jWmtEZ3g3SXllYk5hNGhIREVaY2VGb1phdlU2Qm9hU3l3MnNKdi1seVVzSnQ0Y1psWDdsTW4xRlpKTk5sVUVwNkl5d1hwSHBDYVBpcVFnanJRQkxsSzBCOE9SWmVkbVluMlFnV3JZZks3Q3NCSGpVSQ?oc=5",
-      "source": "FXEmpire",
-      "published_at_utc": "2026-12-20T22:24:29+00:00",
-      "category": "us_market",
-      "age_hours": 2.7,
-      "freshness_score": 95,
+      "title": "Prediction: This Artificial Intelligence (AI) Chipmaker Will Be the Top-Performing Semiconductor Stock in 2027 (Hint: It's Not Nvidia) - Yahoo Finance",
+      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNNlJrWFRFV3MyLTRTRDN6QU1zdmxWTXJTbEp2VFhIVXBYWENnZm1kbHdtdlhXeTd5MzhKYlRuVGV2QVZiSGEzOXliaUhkUDRkUk5mcWNmeEZWVGR1WjdUejE1RHJPUmtlUG5VTVB1SnlQallQU2VLYWtuVzIycVJUM2I1elk1ZkZtQUpVUURHZWg2ZEQwYkZJUTFiek1qVHgxUnJVVmJDY2lybTNkdmhhZw?oc=5",
+      "source": "Yahoo Finance",
+      "published_at_utc": "2026-12-21T18:20:02+00:00",
+      "category": "semiconductor",
+      "age_hours": 8.5,
+      "freshness_score": 83,
       "headline_tone": "혼재/불명",
-      "sectors": []
+      "sectors": [
+        "반도체/AI"
+      ]
     },
     {
-      "title": "South Korea's KOSPI Closes at 5,153.66, Surging 2.26% as Institutions Buy 837.5 Billion Won to Reclaim 5,100 Level - BigGo Finance",
-      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1aNFJReGU4cHNtM09jeS0xc3lnYTNlc2phWkZFX3BYYU8ySWFOdUEyeXh5SUlaSGdQSFpCSGhkRkk4NEw4VnZvRmUtRHRVeDJoeF8tUjJmMWZldjEzRENBTGcwVnZfMTd1ejQycnFjLXlpM0pFSGc?oc=5",
-      "source": "BigGo Finance",
-      "published_at_utc": "2026-12-20T16:09:46+00:00",
-      "category": "korea",
+      "title": "Why are Intel and AMD stocks falling today? - TradingView",
+      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPRTduckRuZU9saVp6c05oaUJRMElvTFlxMlE0NEcyalU0bHc0YTc4VHZWVU5ycFlKVUNmNENVNXA0aFUyNTB4NlFMUnRMY0NZbUEwTGFQVmQtdFBCQmljUG9VcnFnSVlhdXBEMlg0U05vejhtV3pQbzB5ZGdkMUpSTVVzNE9UZzVDZDV1TGZIZ0tlVlpDVGdSU3h1T3l5dFRQ?oc=5",
+      "source": "TradingView",
+      "published_at_utc": "2026-12-21T18:15:02+00:00",
+      "category": "semiconductor",
+      "age_hours": 8.6,
+      "freshness_score": 83,
+      "headline_tone": "혼재/불명",
+      "sectors": [
+        "반도체/AI"
+      ]
+    },
+    {
+      "title": "Prediction: This Artificial Intelligence (AI) Chipmaker Will Be the Top-Performing Semiconductor Stock in 2027 (Hint: It's Not Nvidia) - The Motley Fool",
+      "url": "https://news.google.com/rss/articles/CBMigAJBVV95cUxPZ0lmeTdFTGVhVS1VZG5ZXzBxRHluMTFCbVZxcjZ5ajJtNVJ3cmloZnV0cGVhR21DYV9BU2xacTNrZ29BZFBRbXZrbEg5cHJWeEpiNUdOdVA1QlRpWmxiU2RMLTBDcE9nZmR6M3U0elQ0RHhMN0VJbDh0cGpENURITHhPamRJcktqQzI5NlNEMEFUdGw4MHRDUUdERV9iRzREVnktbDJPelJHZlJvUk5DYmFZZjlCOWl2aE9RekdqTkNBVkRHeDFyOEVuZzRVdU9FSXpaWjJwbEY0RDlrbXprM005eWx1S21Tc2UxTktCZVo4NkNqZGtvM1lwLS1WSnJW?oc=5",
+      "source": "The Motley Fool",
+      "published_at_utc": "2026-12-21T18:00:02+00:00",
+      "category": "semiconductor",
+      "age_hours": 8.8,
+      "freshness_score": 82,
+      "headline_tone": "혼재/불명",
+      "sectors": [
+        "반도체/AI"
+      ]
+    },
+    {
+      "title": "Stock Market Today: S&P 500, Nasdaq Extend Rally Ahead of Inflation Data - Coinpaper",
+      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQZmdBbjlRZ1d5bzZ1bzhSRm5XeW1nNzM4OGZsemdTaVduU3d3YlBOdlFNcFV4ZEpqZDhzNlVOdnk1RGRILXBDQWI3dUpMX0cwbVB5dzJibUhqbEFuZmFsblFWa3dsZUY3Vy1rWkhUSjZpeUZZXzRhck0wTVRYc2lYbzNhdGZZVjBLYTBoTzhvaGpVM2tGNlZxRlpkUE5TSUFiLVBVZA?oc=5",
+      "source": "Coinpaper",
+      "published_at_utc": "2026-12-21T17:57:23+00:00",
+      "category": "us_market",
       "age_hours": 8.9,
       "freshness_score": 82,
       "headline_tone": "혼재/불명",
       "sectors": []
     },
     {
-      "title": "Senate passes tougher AI chip export controls, raising risks for Nvidia (NVDA) - Seeking Alpha",
-      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNR0dJSkZOMnlpR1VxdTRvbHUxbnFiY3ZPZkdwN1RYR3Q0b09xRTJoZWFfM0YzbUVORXJfV1NFdm5PZ0hTOTdHTHU3QWt5SlBxYlY0aVdTbVU1bExCN2ZlbDBKR0VFU2NkMWQ4SU9NWWxMNDNmMGRnZ1VoUE1raUpOVkZ5eGxRWUlyM3RkelhUQWZtMUE4WG1haEhyLTFveVhqWXAyOUxwZGk4Vmdx?oc=5",
-      "source": "Seeking Alpha",
-      "published_at_utc": "2026-12-20T14:33:56+00:00",
+      "title": "Nvidia or VanEck Semiconductor ETF: Which One Should You Buy in 2027? - The Globe and Mail",
+      "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxNM0cyNXZfQVo2bzgzVkdjb1dFdGV3bDFiTWI5WDBqbzgtcUhWLXZ2cjk1Z2ViVTNrUEhlTVJ0NHNyRVdjLW5EWEEwY1FIX0dZMUlCWkJTOTl0YnBtWHIzeFZIdlBzRWpoLWtsb0xZNjJBOUttWGJieC1NR1Zlc0NTVXpBLThvTjhWb3pEdm9NZmhOdUt4enBqN3Mwa2FBenNENDJDMXR6Mjh2NEJhS201MVdhWFlPeC1OQWxzekllTTE1X3dKcDM4Vmt2LU1PQnM2Tkxzc2RmbFIzdkE3NmRraXBrSmktQ2M?oc=5",
+      "source": "The Globe and Mail",
+      "published_at_utc": "2026-12-21T17:30:09+00:00",
       "category": "semiconductor",
-      "age_hours": 10.5,
-      "freshness_score": 79,
+      "age_hours": 9.3,
+      "freshness_score": 81,
       "headline_tone": "혼재/불명",
       "sectors": [
         "반도체/AI"
       ]
     },
     {
-      "title": "Retail investors ditch leveraged US chip ETFs for Nvidia - The Korea Herald",
-      "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE5SaTNjNTNsbDUwNW9pNHlqZzJnTkFKcWVacDYxcjB4Nm9lNnpEZGM5dzY4blRzRGxNWDdmcTVWdXNGZ3drNkhaNVZjX1NEWGhiYWw2d2xfVQ?oc=5",
-      "source": "The Korea Herald",
-      "published_at_utc": "2026-12-20T08:01:37+00:00",
-      "category": "semiconductor",
-      "age_hours": 17.1,
-      "freshness_score": 66,
-      "headline_tone": "혼재/불명",
-      "sectors": [
-        "반도체/AI"
-      ]
-    },
-    {
-      "title": "[2026 Stock Market Chronicle] April, International Edition | Nasdaq Rises for 13th Straight Session… Wall Street Shrugs Off War Shock to Hit Record Highs - www.theconnectmoney.com",
-      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9vTFpoVlIzVTNiSWNRY09WZ0tmUE9lakNMNXhTUzEwUnJ0MkRsRE9Hc3dOVEZNQUVVb19pLUJJeXlTWG9fYXYycUV6UjI1UnNaQ1dHYmNvYTRxT1I2NUtOVw?oc=5",
-      "source": "www.theconnectmoney.com",
-      "published_at_utc": "2026-12-20T05:15:00+00:00",
-      "category": "us_market",
-      "age_hours": 19.8,
-      "freshness_score": 60,
+      "title": "South Korean stock stabilisation fund is in operation, market watchdog chief says - Reuters",
+      "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxNc2xLN09zZFppeE11b2h6eHdORjI2VkQtTkVPejdfbDh6eE4wb2VPTnlWNFJRSExNNTRkQzhCY1VUYU9aNE9GLWNtalBvRU1iZlJHMlVxS0lraS1zc3Noa3ZWTWtwOE9SRlZJUHRLME0wbzBVRml5Rzh1b2NKTHdJVFZEUmVham9YbVpsSGtzRGQ4OGZvdTFFNlJvZy1QQkVfMGxvUDdBMUtaTHV1NEdYei1ybkRHWWo5OW9WTW02eVl3ZHRhWVpvNzQxdkhlS2tlYUFXa3BQZmgwSDM1bV9lOHpsMi00Tmgt?oc=5",
+      "source": "Reuters",
+      "published_at_utc": "2026-12-21T09:28:59+00:00",
+      "category": "korea",
+      "age_hours": 17.3,
+      "freshness_score": 65,
       "headline_tone": "혼재/불명",
       "sectors": []
     },
     {
-      "title": "Semiconductor Stocks Are Historically Cheap. Here Are the Top 5 to Buy for 2027, According to Select Wall Street Analysts. - The Motley Fool",
-      "url": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxOajVtbDEzeFpHeHlSekZibW9ZUkFpeThOTXFqc2haTlVudW5VdGdYQlZjNUF4aVdtWmNTSlZtTGtzWGNuSlZLdGRDVFRwdWdZSnpFVFlnQ0ZscHZ0OWV5Vmp0OFJ1UzliWHNWLWpFZmFpaDJMbDFTTHU3a05DYndyTkgwaERJWVZiVnpCd25Wd0tGQVNYZ0xPdTgwRHVqWVhjMklHMHJIMGoxcGxoZk5SbnlCSmtDS3lEZzhHMTZWYnFJX1dVSDlaSFl6WlhFUXFmcUNJZXpYMDdDLVczcm5SYkgwTVUwaWh0LWdUWERNY2R6b2ls?oc=5",
-      "source": "The Motley Fool",
-      "published_at_utc": "2026-12-19T23:30:01+00:00",
-      "category": "semiconductor",
-      "age_hours": 25.6,
-      "freshness_score": 49,
-      "headline_tone": "혼재/불명",
-      "sectors": [
-        "반도체/AI"
-      ]
-    },
-    {
-      "title": "[2026 Stock Market Year in Review] April: South Korea | KOSPI Rebounds 30% in a Month, With Samsung Electronics’ 57.2 Trillion Won in Profit on Hopes for a Cease-Fire - www.theconnectmoney.com",
-      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBLZ0hXQ3BTUktYaG1DR1R5dVZ1NXhOc1RYYnZaWmdpSlBHVkhpU3ZBZzM0bzB4S1FNVGxPYUQtZXBZcFJpZUY1a1ZINjZJZHBFR2JKRWhTZjB2d2Y2a1hNSg?oc=5",
-      "source": "www.theconnectmoney.com",
-      "published_at_utc": "2026-12-19T23:15:00+00:00",
+      "title": "South Korea’s Stock Rally Got A Helping Hand From AI Chips - Finimize",
+      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQRFhXR0dDbjBCS084MkpJME0yQmUyODFqS29oS3FzR19HWkZsREx3Vkc1TlV5emRVcl9hbmc0aWQyM3ZqbXh6b3BKYVVBRVBmZUk3T1A1dFVVbEVRTVB2d3JRUFhRMmtuQUJMSThlaWRPbW1VTkIxUzExX2dtUjNWNVF1b2tIUVpaQmVDLWRrVQ?oc=5",
+      "source": "Finimize",
+      "published_at_utc": "2026-12-21T05:13:18+00:00",
       "category": "korea",
-      "age_hours": 25.8,
-      "freshness_score": 48,
-      "headline_tone": "혼재/불명",
-      "sectors": [
-        "반도체/AI"
-      ]
-    },
-    {
-      "title": "Biweekly Investment Insights: A Look Back and a Look Ahead - Nasdaq",
-      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNRjBRTWNCXzdwbXdCTGZBNGxvTUY4TWtVaXA2U202RTdqZkZ6cnBzbTNxTnk4Vm1hdmluMExzRkM5UUtuR01TVk1POTNJX3FKUlVsV29NRExKZV9saVpKM1pjN3BYbXpfZDl5Z1dzXzFPN2VTVVo0aklqbGdHRU9JMnlOQVFJTE16NmJNTjF3bkRKcHp0eWVSMkZrMk9RbDd2eXJNM0JMbw?oc=5",
-      "source": "Nasdaq",
-      "published_at_utc": "2026-12-19T16:03:07+00:00",
-      "category": "us_market",
-      "age_hours": 33.0,
-      "freshness_score": 34,
-      "headline_tone": "혼재/불명",
-      "sectors": []
-    },
-    {
-      "title": "Nvidia’s Biggest China Rival Plans to Double Its AI Chip Shipments - 24/7 Wall St.",
-      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPSnZpNTdmZ3NQY1U5OFE0N3RXN2RBbk1lUERLTUp6bTAyam45TUJnWTByMUNGM3Rua2xXUGZhcFVTMEp2V0kxenBoaG1qek9rTnoxdTU5WDJUSTdNTUcyRlF0V0M0cHh4bU5qSWlMWmRuWVUxUXgtNDVZYU1ZaW5vZ28yRDhJUUd2NUY2cmNqeDFvcmNNTkhBV0IwQmtDeC1hc0lWdHFnWHJjU3dvc2c?oc=5",
-      "source": "24/7 Wall St.",
-      "published_at_utc": "2026-12-19T14:52:00+00:00",
-      "category": "semiconductor",
-      "age_hours": 34.2,
-      "freshness_score": 32,
-      "headline_tone": "혼재/불명",
-      "sectors": [
-        "반도체/AI"
-      ]
-    },
-    {
-      "title": "My 3 Favorite AI Semiconductor Stocks for 2027 - Nasdaq",
-      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBBZTdLRlRhNmUwRFpmUEh5ZjROTHVFdFFsb0NMMVB4ZkhEclBGTDFGWHZ6cVAxektRRHRLV0dhNjdGbVJBQmFKSGctWGxaQ3h1Ni1aN2xLbzZkMDZuUHNyOGxjaGNuUG9tdmN4VHhHRVhtUDgtVkxRQkZjYjlwX0k?oc=5",
-      "source": "Nasdaq",
-      "published_at_utc": "2026-12-19T09:26:00+00:00",
-      "category": "semiconductor",
-      "age_hours": 39.7,
-      "freshness_score": 21,
-      "headline_tone": "혼재/불명",
-      "sectors": [
-        "반도체/AI"
-      ]
-    },
-    {
-      "title": "Wall Street continues to see rally - The Arkansas Democrat-Gazette",
-      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNYUpoSjdhaDQ0dTRscWNMMmw1ejdtUndIZTJDMDV4QlJSY2FlbW9HSExUVFo3RGkxbVY1MmtSaGJ2c1FBNHBtMWpqMXNZRnhxc2U3ckl2RVRZQzh6QmF3LXlfdGhvNjJQMTB5c2NIdWJBdGdKSG1WUFdfSXMzNGduVGhpOXFfR0RhUlFv?oc=5",
-      "source": "The Arkansas Democrat-Gazette",
-      "published_at_utc": "2026-12-19T07:56:00+00:00",
-      "category": "korea",
-      "age_hours": 41.2,
-      "freshness_score": 18,
+      "age_hours": 21.6,
+      "freshness_score": 57,
       "headline_tone": "긍정 표현",
-      "sectors": []
+      "sectors": [
+        "반도체/AI"
+      ]
+    },
+    {
+      "title": "[2026 Stock Market Chronicle] May: South Korea | KOSPI tops 8,000 then plunges 6%… ‘₩2m Hynix’ and the KOSDAQ’s逆行 - www.theconnectmoney.com",
+      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9oZzJqbTIzYkFiWXRFR1BlZDdTV1R5R2Nqd0ViNVBSaWpqenpfcTIwUjdKMFh3eGQwMDRmZUxOVG44R045aWxIbzM1ZDYxb0hseWRUQ28xOVFaOW1kV2s5dQ?oc=5",
+      "source": "www.theconnectmoney.com",
+      "published_at_utc": "2026-12-20T23:16:00+00:00",
+      "category": "korea",
+      "age_hours": 27.5,
+      "freshness_score": 45,
+      "headline_tone": "혼재/불명",
+      "sectors": [
+        "반도체/AI"
+      ]
     }
   ]
 }
