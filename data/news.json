@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "generated_at_utc": "2026-12-22T02:53:39.785512+00:00",
-  "generated_at_kst": "2026-12-22T11:53:39.785512+09:00",
+  "generated_at_utc": "2026-12-22T03:11:30.638217+00:00",
+  "generated_at_kst": "2026-12-22T12:11:30.638217+09:00",
   "source": "Google News public RSS (headlines/links; not verified article contents)",
   "news_kind": "headline_links_not_ai_analysis",
   "items": [
@@ -14,17 +14,17 @@
     },
     {
       "category": "us_market",
-      "title": "New York Stocks Rise Four Days Straight as S&P 500 Surges 6.6% - 조선일보",
-      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQWlBmSmRMVG1qdDlGOWYxTklxSDNPVDN3UXFjX1JXZVF5UUJSaGt1NzU4YkQyZlh0b1Nxb3plcjlnUXZVMU14dEZTY1JUZjlvVVNUUzM5TGxGQTFXV2Nrd19kYzBaeW11elpoRkxZSXNkNWw0alMyenRTNXY4VDRlUlVIRkJCbEtJNWllMnR3?oc=5",
-      "source": "조선일보",
-      "published_at_utc": "2026-12-21T22:41:37+00:00"
-    },
-    {
-      "category": "us_market",
       "title": "U.S. Stocks Rise as AI Risks, Fed Rates and Oil Weigh - Eurasia Business News",
       "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQai1kbWN1SDVCbmRyU3dTYWswZExYb1VtMHkzS09zMTlxc3BTQ2VreGdEZGxwelVkR2ZUVDZJQ2Rhd05tRWVCdlI2c2IxdVFwSHRCaUs3c09hNXF6Yk9qWm5BZVFDZjhyY21ydE9EN2tEUml2b2Q2eFVxek5rc3o0YUZib0Y1cEVaTzlwZTIyQlM0dlFtYmFrZEN3YWkySUpPWkQwNVNwOXEtV09FN2xkNjBUb3E1WVZMMFd6WGZTbXZ3RmUtTnl2QmREc3JldzRyMW53?oc=5",
       "source": "Eurasia Business News",
       "published_at_utc": "2026-12-21T23:45:34+00:00"
+    },
+    {
+      "category": "us_market",
+      "title": "New York Stocks Rise Four Days Straight as S&P 500 Surges 6.6% - 조선일보",
+      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQWlBmSmRMVG1qdDlGOWYxTklxSDNPVDN3UXFjX1JXZVF5UUJSaGt1NzU4YkQyZlh0b1Nxb3plcjlnUXZVMU14dEZTY1JUZjlvVVNUUzM5TGxGQTFXV2Nrd19kYzBaeW11elpoRkxZSXNkNWw0alMyenRTNXY4VDRlUlVIRkJCbEtJNWllMnR3?oc=5",
+      "source": "조선일보",
+      "published_at_utc": "2026-12-21T22:41:37+00:00"
     },
     {
       "category": "us_market",
@@ -84,10 +84,10 @@
     },
     {
       "category": "korea",
-      "title": "South Korean stock stabilisation fund is in operation, market watchdog chief says - Reuters",
-      "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxNc2xLN09zZFppeE11b2h6eHdORjI2VkQtTkVPejdfbDh6eE4wb2VPTnlWNFJRSExNNTRkQzhCY1VUYU9aNE9GLWNtalBvRU1iZlJHMlVxS0lraS1zc3Noa3ZWTWtwOE9SRlZJUHRLME0wbzBVRml5Rzh1b2NKTHdJVFZEUmVham9YbVpsSGtzRGQ4OGZvdTFFNlJvZy1QQkVfMGxvUDdBMUtaTHV1NEdYei1ybkRHWWo5OW9WTW02eVl3ZHRhWVpvNzQxdkhlS2tlYUFXa3BQZmgwSDM1bV9lOHpsMi00Tmgt?oc=5",
-      "source": "Reuters",
-      "published_at_utc": "2026-12-21T09:28:59+00:00"
+      "title": "South Korea Financial Markets - The Herald Journal",
+      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNeGJtYXFOdGpjLTlVWXhseGQtNXVyX2hZa3ptZFM2UDFDcVMyWUNBMlRKeUU5ODNJTEV3YkJYTE5mRUcxeklHYXhFN3hOdmxOTDNtSXdXalVtNUY0ZC0wYlNQRDFGVlF0S2k3aE9DNllzMEp3bDRUdV9qdW1BWnh4WU5ZS293cUo3dXFFUkJtSDR3MkxnZThXUDI1TE02YVBHTTY0U3B5OVZKMlJ1SHJ3Q1RDU0Q?oc=5",
+      "source": "The Herald Journal",
+      "published_at_utc": "2026-12-22T02:50:38+00:00"
     },
     {
       "category": "korea",
@@ -98,10 +98,10 @@
     },
     {
       "category": "korea",
-      "title": "South Korea’s Stock Rally Got A Helping Hand From AI Chips - Finimize",
-      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQRFhXR0dDbjBCS084MkpJME0yQmUyODFqS29oS3FzR19HWkZsREx3Vkc1TlV5emRVcl9hbmc0aWQyM3ZqbXh6b3BKYVVBRVBmZUk3T1A1dFVVbEVRTVB2d3JRUFhRMmtuQUJMSThlaWRPbW1VTkIxUzExX2dtUjNWNVF1b2tIUVpaQmVDLWRrVQ?oc=5",
-      "source": "Finimize",
-      "published_at_utc": "2026-12-21T05:13:18+00:00"
+      "title": "South Korean stock stabilisation fund is in operation, market watchdog chief says - Reuters",
+      "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxNc2xLN09zZFppeE11b2h6eHdORjI2VkQtTkVPejdfbDh6eE4wb2VPTnlWNFJRSExNNTRkQzhCY1VUYU9aNE9GLWNtalBvRU1iZlJHMlVxS0lraS1zc3Noa3ZWTWtwOE9SRlZJUHRLME0wbzBVRml5Rzh1b2NKTHdJVFZEUmVham9YbVpsSGtzRGQ4OGZvdTFFNlJvZy1QQkVfMGxvUDdBMUtaTHV1NEdYei1ybkRHWWo5OW9WTW02eVl3ZHRhWVpvNzQxdkhlS2tlYUFXa3BQZmgwSDM1bV9lOHpsMi00Tmgt?oc=5",
+      "source": "Reuters",
+      "published_at_utc": "2026-12-21T09:28:59+00:00"
     },
     {
       "category": "korea",
