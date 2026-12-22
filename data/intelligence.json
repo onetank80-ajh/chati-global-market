@@ -1,11 +1,11 @@
 {
   "schema_version": 1,
-  "generated_at_utc": "2026-12-22T02:53:36.618192+00:00",
+  "generated_at_utc": "2026-12-22T03:13:58.860110+00:00",
   "analysis_kind": "rule_based_headlines_only_no_translation_no_ai_no_prediction",
   "headline_count_before": 15,
   "headline_count_after": 14,
   "news_snapshot_fresh": true,
-  "market_snapshot_at": "2026-12-22T11:53:36.489788+09:00",
+  "market_snapshot_at": "2026-12-22T12:13:58.760697+09:00",
   "market_signals": {
     "sp500": {
       "change_percent": 0.655,
@@ -18,7 +18,7 @@
       "status": "ok"
     },
     "usdkrw": {
-      "change_percent": -0.313,
+      "change_percent": -0.359,
       "market_date": "2026-12-22",
       "status": "ok"
     },
@@ -57,22 +57,8 @@
       "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxQR210WlhGc0VzOG82N1NNTjRieU9wdmNtYjNBajFRZkJBOGhlRVpUVHNoc0ZmeXBsZ0Q0eVR4Q3JmVE5JaGg5UHhoVmFEUVI4X2hQODNqRmpSbzNCT21ZeUhkS2VlTDVOR1Utc3JQZVpIc3FnMDRHcHZwUUs4aG5GQV9pLUg2UnhVdk1HcVlKTlBkc0ZWTjdNQWNmYjhGTENJRnlUS2d3NnBIdjQ2bDlsRElKOEFJUmUtSWo2Mm52XzdpWG4tWFdDclBhNWdVNFM4QlRiMmlHbzJwQUhIUmNzREVMUQ?oc=5",
       "source": "NewsBreak: Local News & Alerts",
       "published_at_utc": "2026-12-22T00:34:09+00:00",
-      "age_hours": 2.3,
+      "age_hours": 2.7,
       "relevance_score": 80,
-      "tags": [
-        "한국시장 직접언급",
-        "반도체/AI"
-      ],
-      "category": "korea",
-      "needs_verification": true
-    },
-    {
-      "title": "South Korea’s Stock Rally Got A Helping Hand From AI Chips - Finimize",
-      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQRFhXR0dDbjBCS084MkpJME0yQmUyODFqS29oS3FzR19HWkZsREx3Vkc1TlV5emRVcl9hbmc0aWQyM3ZqbXh6b3BKYVVBRVBmZUk3T1A1dFVVbEVRTVB2d3JRUFhRMmtuQUJMSThlaWRPbW1VTkIxUzExX2dtUjNWNVF1b2tIUVpaQmVDLWRrVQ?oc=5",
-      "source": "Finimize",
-      "published_at_utc": "2026-12-21T05:13:18+00:00",
-      "age_hours": 21.7,
-      "relevance_score": 73,
       "tags": [
         "한국시장 직접언급",
         "반도체/AI"
@@ -85,7 +71,7 @@
       "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9oZzJqbTIzYkFiWXRFR1BlZDdTV1R5R2Nqd0ViNVBSaWpqenpfcTIwUjdKMFh3eGQwMDRmZUxOVG44R045aWxIbzM1ZDYxb0hseWRUQ28xOVFaOW1kV2s5dQ?oc=5",
       "source": "www.theconnectmoney.com",
       "published_at_utc": "2026-12-20T23:16:00+00:00",
-      "age_hours": 27.6,
+      "age_hours": 28.0,
       "relevance_score": 71,
       "tags": [
         "한국시장 직접언급",
@@ -95,11 +81,24 @@
       "needs_verification": true
     },
     {
+      "title": "South Korea Financial Markets - The Herald Journal",
+      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNeGJtYXFOdGpjLTlVWXhseGQtNXVyX2hZa3ptZFM2UDFDcVMyWUNBMlRKeUU5ODNJTEV3YkJYTE5mRUcxeklHYXhFN3hOdmxOTDNtSXdXalVtNUY0ZC0wYlNQRDFGVlF0S2k3aE9DNllzMEp3bDRUdV9qdW1BWnh4WU5ZS293cUo3dXFFUkJtSDR3MkxnZThXUDI1TE02YVBHTTY0U3B5OVZKMlJ1SHJ3Q1RDU0Q?oc=5",
+      "source": "The Herald Journal",
+      "published_at_utc": "2026-12-22T02:50:38+00:00",
+      "age_hours": 0.4,
+      "relevance_score": 55,
+      "tags": [
+        "한국시장 직접언급"
+      ],
+      "category": "korea",
+      "needs_verification": true
+    },
+    {
       "title": "[Opening Market] KOSPI Starts at 5,261.63, down 0.54% Amid Continuous Foreigners' Sell-off - Businesskorea",
       "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9IN1R1WWdaOENfaHVOU0E3dXNoNklTNkU3QUgwN1M1SG02TkxWWk12dFYyTlpxM191VDJjTGd2cDVrU05nV0VxX2Q5eGdyVWNzcVhZTXR5NW94ZUg5VVV6d2hvWk5CcTgxdjFkUXZTMlVwTzhQ?oc=5",
       "source": "Businesskorea",
       "published_at_utc": "2026-12-22T02:29:26+00:00",
-      "age_hours": 0.4,
+      "age_hours": 0.7,
       "relevance_score": 55,
       "tags": [
         "한국시장 직접언급"
@@ -112,7 +111,7 @@
       "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxNc2xLN09zZFppeE11b2h6eHdORjI2VkQtTkVPejdfbDh6eE4wb2VPTnlWNFJRSExNNTRkQzhCY1VUYU9aNE9GLWNtalBvRU1iZlJHMlVxS0lraS1zc3Noa3ZWTWtwOE9SRlZJUHRLME0wbzBVRml5Rzh1b2NKTHdJVFZEUmVham9YbVpsSGtzRGQ4OGZvdTFFNlJvZy1QQkVfMGxvUDdBMUtaTHV1NEdYei1ybkRHWWo5OW9WTW02eVl3ZHRhWVpvNzQxdkhlS2tlYUFXa3BQZmgwSDM1bV9lOHpsMi00Tmgt?oc=5",
       "source": "Reuters",
       "published_at_utc": "2026-12-21T09:28:59+00:00",
-      "age_hours": 17.4,
+      "age_hours": 17.7,
       "relevance_score": 50,
       "tags": [
         "한국시장 직접언급"
@@ -125,7 +124,7 @@
       "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQai1kbWN1SDVCbmRyU3dTYWswZExYb1VtMHkzS09zMTlxc3BTQ2VreGdEZGxwelVkR2ZUVDZJQ2Rhd05tRWVCdlI2c2IxdVFwSHRCaUs3c09hNXF6Yk9qWm5BZVFDZjhyY21ydE9EN2tEUml2b2Q2eFVxek5rc3o0YUZib0Y1cEVaTzlwZTIyQlM0dlFtYmFrZEN3YWkySUpPWkQwNVNwOXEtV09FN2xkNjBUb3E1WVZMMFd6WGZTbXZ3RmUtTnl2QmREc3JldzRyMW53?oc=5",
       "source": "Eurasia Business News",
       "published_at_utc": "2026-12-21T23:45:34+00:00",
-      "age_hours": 3.1,
+      "age_hours": 3.5,
       "relevance_score": 49,
       "tags": [
         "거시경제"
@@ -138,8 +137,8 @@
       "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQZmdBbjlRZ1d5bzZ1bzhSRm5XeW1nNzM4OGZsemdTaVduU3d3YlBOdlFNcFV4ZEpqZDhzNlVOdnk1RGRILXBDQWI3dUpMX0cwbVB5dzJibUhqbEFuZmFsblFWa3dsZUY3Vy1rWkhUSjZpeUZZXzRhck0wTVRYc2lYbzNhdGZZVjBLYTBoTzhvaGpVM2tGNlZxRlpkUE5TSUFiLVBVZA?oc=5",
       "source": "Coinpaper",
       "published_at_utc": "2026-12-21T17:57:23+00:00",
-      "age_hours": 8.9,
-      "relevance_score": 48,
+      "age_hours": 9.3,
+      "relevance_score": 47,
       "tags": [
         "거시경제"
       ],
@@ -151,7 +150,7 @@
       "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOckozZWdzMDFqUVlhS1hQU0YxV2tmY1dkWnRORGRwcWNoU2pBd2VjZnhrMVp2d3BZdDdGVDVILU56cWRfZGdjT01KbUxNZ01iSTAxdjJ4N1RZZkVfRlY1ZmlQdHM3ZXlTTkFBaDhOTmhZbWZ5U0xxYjh3Q1pFVE15RF9KZEVldDM0UHlnUzhZMA?oc=5",
       "source": "Yahoo Finance",
       "published_at_utc": "2026-12-21T19:32:01+00:00",
-      "age_hours": 7.4,
+      "age_hours": 7.7,
       "relevance_score": 43,
       "tags": [
         "반도체/AI"
@@ -164,7 +163,7 @@
       "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPRTduckRuZU9saVp6c05oaUJRMElvTFlxMlE0NEcyalU0bHc0YTc4VHZWVU5ycFlKVUNmNENVNXA0aFUyNTB4NlFMUnRMY0NZbUEwTGFQVmQtdFBCQmljUG9VcnFnSVlhdXBEMlg0U05vejhtV3pQbzB5ZGdkMUpSTVVzNE9UZzVDZDV1TGZIZ0tlVlpDVGdSU3h1T3l5dFRQ?oc=5",
       "source": "TradingView",
       "published_at_utc": "2026-12-21T18:15:02+00:00",
-      "age_hours": 8.6,
+      "age_hours": 9.0,
       "relevance_score": 43,
       "tags": [
         "반도체/AI"
@@ -177,8 +176,8 @@
       "url": "https://news.google.com/rss/articles/CBMigAJBVV95cUxPZ0lmeTdFTGVhVS1VZG5ZXzBxRHluMTFCbVZxcjZ5ajJtNVJ3cmloZnV0cGVhR21DYV9BU2xacTNrZ29BZFBRbXZrbEg5cHJWeEpiNUdOdVA1QlRpWmxiU2RMLTBDcE9nZmR6M3U0elQ0RHhMN0VJbDh0cGpENURITHhPamRJcktqQzI5NlNEMEFUdGw4MHRDUUdERV9iRzREVnktbDJPelJHZlJvUk5DYmFZZjlCOWl2aE9RekdqTkNBVkRHeDFyOEVuZzRVdU9FSXpaWjJwbEY0RDlrbXprM005eWx1S21Tc2UxTktCZVo4NkNqZGtvM1lwLS1WSnJW?oc=5",
       "source": "The Motley Fool",
       "published_at_utc": "2026-12-21T18:00:02+00:00",
-      "age_hours": 8.9,
-      "relevance_score": 43,
+      "age_hours": 9.2,
+      "relevance_score": 42,
       "tags": [
         "반도체/AI"
       ],
@@ -190,7 +189,7 @@
       "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxNM0cyNXZfQVo2bzgzVkdjb1dFdGV3bDFiTWI5WDBqbzgtcUhWLXZ2cjk1Z2ViVTNrUEhlTVJ0NHNyRVdjLW5EWEEwY1FIX0dZMUlCWkJTOTl0YnBtWHIzeFZIdlBzRWpoLWtsb0xZNjJBOUttWGJieC1NR1Zlc0NTVXpBLThvTjhWb3pEdm9NZmhOdUt4enBqN3Mwa2FBenNENDJDMXR6Mjh2NEJhS201MVdhWFlPeC1OQWxzekllTTE1X3dKcDM4Vmt2LU1PQnM2Tkxzc2RmbFIzdkE3NmRraXBrSmktQ2M?oc=5",
       "source": "The Globe and Mail",
       "published_at_utc": "2026-12-21T17:30:09+00:00",
-      "age_hours": 9.4,
+      "age_hours": 9.7,
       "relevance_score": 42,
       "tags": [
         "반도체/AI"
@@ -203,8 +202,8 @@
       "url": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxPaHpXcjlEbGhCV0szdjlUMTlqS0ZVdGpqVS1FQmhHZmpkV1psR1dPY1M5TWp6RDdKSmFySFpuakRlOEFNY3JUcFlqX2hnQ0VWeG1SbDdZeFlSSm5WNkhfYUVvYk13MVhlTld5TVhDcGZlTVQ3ZHlCa2I0ZU1sVjUtUER5ZTdSNXpQMHJmOWR5TE5rck9LX09Fdk4za3lJVEFxMWFDcl9IWFBiLWFIQ0phVGZVYmlHZ0RpTlJaSnVqRnEta1ZvM1lRRWpuRTFrSHh5WDV3a0M3NjdhVzdLbmNZdExxTTBfTmhCdi1kcVUxYWXSAfYBQVVfeXFMUEFmbGdCVHR6SGtaREFtMFFjMm9xRmpuUXhSWFZrdHZ0WnpRcXAzVXpCeUZEa2N2eHN3THhhUzRDNzhHNTgyb3pxd1JfYlpLemFPWTYxei1UTlZoVWJUalBxOHgzT0dfa2hMSVd2ZWpkbVpUd1IwU2dLVlE0S3FjNXdhSk0wdnJSaVpnZXBqU0ROaWRsZnVOdGRaMl9KaXJKNUN1QllHX2dKby1hOWc3VnUzTkJqZm1USi1RRlAtSml0RElfVlBSUmdKUmFHOFZHWUZOdUxfMjFHMDdnSm4wSnNSZE5zUDZYdzNJS2d5RE9qdkZndy1B?oc=5",
       "source": "The Economic Times",
       "published_at_utc": "2026-12-22T00:03:42+00:00",
-      "age_hours": 2.8,
-      "relevance_score": 30,
+      "age_hours": 3.2,
+      "relevance_score": 29,
       "tags": [],
       "category": "us_market",
       "needs_verification": true

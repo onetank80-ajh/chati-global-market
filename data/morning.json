@@ -1,14 +1,14 @@
 {
   "schema_version": 1,
-  "generated_at_kst": "2026-12-22T11:53:36.656598+09:00",
+  "generated_at_kst": "2026-12-22T12:13:58.891110+09:00",
   "analysis_kind": "rule_based_not_ai",
-  "market_snapshot_at": "2026-12-22T11:53:36.489788+09:00",
-  "news_snapshot_at": "2026-12-22T11:48:52.300789+09:00",
+  "market_snapshot_at": "2026-12-22T12:13:58.760697+09:00",
+  "news_snapshot_at": "2026-12-22T12:11:30.638217+09:00",
   "market_snapshot_age_hours": 0.0,
   "market_snapshot_fresh": true,
   "scheduled_briefing_at_kst": "2026-12-22T06:30:00+09:00",
-  "briefing_delay_minutes": 323.6,
-  "briefing_deadline_delay_minutes": 263.6,
+  "briefing_delay_minutes": 344.0,
+  "briefing_deadline_delay_minutes": 284.0,
   "briefing_late_over_10min": true,
   "briefing_deadline_at_kst": "2026-12-22T07:30:00+09:00",
   "briefing_missed_0730_deadline": true,
@@ -27,7 +27,7 @@
     },
     {
       "name": "원/달러",
-      "change_percent": -0.313,
+      "change_percent": -0.359,
       "market_date": "2026-12-22",
       "meaning": "원화 강세 방향"
     }
@@ -63,16 +63,16 @@
       "published_at_utc": "2026-12-21T21:14:21+00:00"
     },
     {
-      "title": "New York Stocks Rise Four Days Straight as S&P 500 Surges 6.6% - 조선일보",
-      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQWlBmSmRMVG1qdDlGOWYxTklxSDNPVDN3UXFjX1JXZVF5UUJSaGt1NzU4YkQyZlh0b1Nxb3plcjlnUXZVMU14dEZTY1JUZjlvVVNUUzM5TGxGQTFXV2Nrd19kYzBaeW11elpoRkxZSXNkNWw0alMyenRTNXY4VDRlUlVIRkJCbEtJNWllMnR3?oc=5",
-      "source": "조선일보",
-      "published_at_utc": "2026-12-21T22:41:37+00:00"
-    },
-    {
       "title": "U.S. Stocks Rise as AI Risks, Fed Rates and Oil Weigh - Eurasia Business News",
       "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQai1kbWN1SDVCbmRyU3dTYWswZExYb1VtMHkzS09zMTlxc3BTQ2VreGdEZGxwelVkR2ZUVDZJQ2Rhd05tRWVCdlI2c2IxdVFwSHRCaUs3c09hNXF6Yk9qWm5BZVFDZjhyY21ydE9EN2tEUml2b2Q2eFVxek5rc3o0YUZib0Y1cEVaTzlwZTIyQlM0dlFtYmFrZEN3YWkySUpPWkQwNVNwOXEtV09FN2xkNjBUb3E1WVZMMFd6WGZTbXZ3RmUtTnl2QmREc3JldzRyMW53?oc=5",
       "source": "Eurasia Business News",
       "published_at_utc": "2026-12-21T23:45:34+00:00"
+    },
+    {
+      "title": "New York Stocks Rise Four Days Straight as S&P 500 Surges 6.6% - 조선일보",
+      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQWlBmSmRMVG1qdDlGOWYxTklxSDNPVDN3UXFjX1JXZVF5UUJSaGt1NzU4YkQyZlh0b1Nxb3plcjlnUXZVMU14dEZTY1JUZjlvVVNUUzM5TGxGQTFXV2Nrd19kYzBaeW11elpoRkxZSXNkNWw0alMyenRTNXY4VDRlUlVIRkJCbEtJNWllMnR3?oc=5",
+      "source": "조선일보",
+      "published_at_utc": "2026-12-21T22:41:37+00:00"
     },
     {
       "title": "Stock Market Today: S&P 500, Nasdaq Extend Rally Ahead of Inflation Data - Coinpaper",
