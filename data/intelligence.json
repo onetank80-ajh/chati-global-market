@@ -1,11 +1,11 @@
 {
   "schema_version": 1,
-  "generated_at_utc": "2026-12-23T02:05:35.839494+00:00",
+  "generated_at_utc": "2026-12-23T03:28:02.996256+00:00",
   "analysis_kind": "rule_based_headlines_only_no_translation_no_ai_no_prediction",
   "headline_count_before": 15,
-  "headline_count_after": 13,
+  "headline_count_after": 12,
   "news_snapshot_fresh": true,
-  "market_snapshot_at": "2026-12-23T11:05:35.740550+09:00",
+  "market_snapshot_at": "2026-12-23T11:57:14.243397+09:00",
   "market_signals": {
     "sp500": {
       "change_percent": -0.423,
@@ -18,7 +18,7 @@
       "status": "ok"
     },
     "usdkrw": {
-      "change_percent": 0.468,
+      "change_percent": 0.426,
       "market_date": "2026-12-23",
       "status": "ok"
     },
@@ -57,8 +57,8 @@
       "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE00eU1kZWNvZWw3RmhXZEtKbkVZZ1ZXdnhPTHpNV21tQUJPMjJySzN3ZTQza1dfZ0trUEpaZEdvN1JIWlZaMmJMU0dfTHBGMV9uTDNwSDhLbEkwRnJmZ0pyeWtUUXhpQzl4MEVkUXhud0FaMTN0?oc=5",
       "source": "Businesskorea",
       "published_at_utc": "2026-12-22T08:45:21+00:00",
-      "age_hours": 17.3,
-      "relevance_score": 75,
+      "age_hours": 18.7,
+      "relevance_score": 74,
       "tags": [
         "한국시장 직접언급",
         "반도체/AI"
@@ -71,7 +71,7 @@
       "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE43NjZZYWFrUm4xNzNjaFVCQ2QwWWNiNXk4eFBNZng0aWM1LWN2V0gyalhhMGxQb3RPX1JVd0pLcFNPbGpSazg1Y3gtZENna0lGZmtDQmY2ZTE?oc=5",
       "source": "파이낸셜뉴스",
       "published_at_utc": "2026-12-23T00:47:01+00:00",
-      "age_hours": 1.3,
+      "age_hours": 2.7,
       "relevance_score": 55,
       "tags": [
         "한국시장 직접언급"
@@ -84,36 +84,10 @@
       "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNWHgwTDBtbDl5UnlKTnhOS3p5bjBBV1JMUHpkRzJZWV9Ra3EwejlwUEg1R2F4RmlkNDExV2hKRnJOOWpDYmg2V1FOazVjd0Itd21GSkxUSzBYZEFMbXU2TjBnanoxanZvQnJIZUE3X19IdjVzMkdKMXR1Mm9QSWVDOWtKd2lod2M0NzVsYTdlak1MM2s2X3ljcXcyMnc5VENpZGdVT0d0WHFPYk5Tbllqdnh1UnZjYzdZ?oc=5",
       "source": "Reuters",
       "published_at_utc": "2026-12-23T00:22:05+00:00",
-      "age_hours": 1.7,
-      "relevance_score": 55,
+      "age_hours": 3.1,
+      "relevance_score": 54,
       "tags": [
         "반도체/AI"
-      ],
-      "category": "us_market",
-      "needs_verification": true
-    },
-    {
-      "title": "Korean Investors Flee to U.S. Markets and Parking ETFs Amid Volatility - 조선일보",
-      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNSnBpVlBWcWR4ekRjdWZINGw1bFhGQnJzUllsekdhSERKelg0czN3bUswWkxPLXI4d2gxVXRSZEkxUHVxdzNHbmg2Y0N3UThQVEF0S3h0aFV1bXh3M3R3RHpQbGJXVUdjbktzM0M4eXlSU2w5bGY1RnVCLW05YWIwWGJzMS1kVXhoNFFhdmF3?oc=5",
-      "source": "조선일보",
-      "published_at_utc": "2026-12-22T23:58:12+00:00",
-      "age_hours": 2.1,
-      "relevance_score": 55,
-      "tags": [
-        "한국시장 직접언급"
-      ],
-      "category": "korea",
-      "needs_verification": true
-    },
-    {
-      "title": "Uh-Oh! The New Fed Rate Hike Forecast for 2027 Has Arrived, and It's a Doozy for Wall Street's AI-Driven Stock Market. - The Motley Fool",
-      "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxQOFJTblJrU2Vwd0xCY2h1U3RoNkwzTlRBV3hkUlF3VnhMWU5udkoxckxNZER2T1ZiNms1RmhjUHphZllXMkZadjFVMDJqbnZtOTQzR0NwSDBRYmltc2FrVlhMdHY1ejA2UjUzcXNUVVFEZmROcVd2Qld1bUR6amhheXR2Q2luV0prcHA4eC1QS1ZUWFROdUxQTVVUeDM4bnJFR0Q5YTlDNEx2dExKX3ZmYVlvV0dEVzNfbG1ET3FubmVxcTFoMVFMVC00eDliX2ZvSWQtWmdqajJiZG9iLTBuTQ?oc=5",
-      "source": "The Motley Fool",
-      "published_at_utc": "2026-12-22T09:01:01+00:00",
-      "age_hours": 17.1,
-      "relevance_score": 45,
-      "tags": [
-        "거시경제"
       ],
       "category": "us_market",
       "needs_verification": true
@@ -123,7 +97,7 @@
       "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNTlJJV2NUVzYzdEtZcXE5eVRJZ0R5SGp6bjFteTEwc1IyZFlYSEs4VDR0QXNwX3FRMmIzbWVRbXQ2UG1tNkhHVUV6WHRoemZBaDlIbUtqVFBzRUc0Vm02eTBJMEQyUExKUGxySm5PNkVSdld1SHpYQ3dBbmx3ZFNBem5WOE5GSTk0YkQ0S2p4YUFhSW9jRzlZcUlTbXA1a09EbTBwdGR4Nm5hMW1WV0FkSlFaeE42ZEdobHBMRjRPc0wyejA2S00teXU3SGk1TG44?oc=5",
       "source": "MarketWatch",
       "published_at_utc": "2026-12-22T22:45:00+00:00",
-      "age_hours": 3.3,
+      "age_hours": 4.7,
       "relevance_score": 44,
       "tags": [
         "반도체/AI"
@@ -136,7 +110,7 @@
       "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOZFQyMmNkZkF0RjZEZHNwcDdldmxjYnY2UVN6RW9iQkxTdGJJU0F5MTRfMk5jV3liMmVoaXpfVlpSWEhISmJrd3VqVE1RdHFFbVNpQ3ItVXRUeUxDN0x0MlhLYmlLNWJaOXFKeEE4LVZmNWpHTEM1cVFCM2dDY1YwTmQ2Y0hrZw?oc=5",
       "source": "Kalshi News",
       "published_at_utc": "2026-12-22T21:37:10+00:00",
-      "age_hours": 4.5,
+      "age_hours": 5.8,
       "relevance_score": 44,
       "tags": [
         "반도체/AI"
@@ -145,12 +119,25 @@
       "needs_verification": true
     },
     {
+      "title": "Uh-Oh! The New Fed Rate Hike Forecast for 2027 Has Arrived, and It's a Doozy for Wall Street's AI-Driven Stock Market. - The Motley Fool",
+      "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxQOFJTblJrU2Vwd0xCY2h1U3RoNkwzTlRBV3hkUlF3VnhMWU5udkoxckxNZER2T1ZiNms1RmhjUHphZllXMkZadjFVMDJqbnZtOTQzR0NwSDBRYmltc2FrVlhMdHY1ejA2UjUzcXNUVVFEZmROcVd2Qld1bUR6amhheXR2Q2luV0prcHA4eC1QS1ZUWFROdUxQTVVUeDM4bnJFR0Q5YTlDNEx2dExKX3ZmYVlvV0dEVzNfbG1ET3FubmVxcTFoMVFMVC00eDliX2ZvSWQtWmdqajJiZG9iLTBuTQ?oc=5",
+      "source": "The Motley Fool",
+      "published_at_utc": "2026-12-22T09:01:01+00:00",
+      "age_hours": 18.5,
+      "relevance_score": 44,
+      "tags": [
+        "거시경제"
+      ],
+      "category": "us_market",
+      "needs_verification": true
+    },
+    {
       "title": "Nvidia vs. Broadcom: Which Artificial Intelligence (AI) Chip Stock Is the Better Buy Into 2027? - The Motley Fool",
       "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNcDJPR2Y4NFNjVVBNYTIxRVBWdW4zODBVVUFHUnFhZ1h4cEZCbHVwUThnQWZ5SEpnTnd0RDZ5VE9vVVpONW1DQWN4MTFwbmVoNEJYMXlsTGNMYWxaZm8yQ1p2R0N5MzdTOW5XSnQtOVdGcjJKNE5URkoyTlFHaGI2R3lCYURqYVkyRlU4TGlCTXRSQUNjXzgyTXpXVVFpdjlZWUo0ZWJ1UjVaVl9sUkk1YTZFWmEzdURVb1BZTnY0Wkp4VWw2LXlSaTNFVDQtUQ?oc=5",
       "source": "The Motley Fool",
       "published_at_utc": "2026-12-22T20:30:02+00:00",
-      "age_hours": 5.6,
-      "relevance_score": 44,
+      "age_hours": 7.0,
+      "relevance_score": 43,
       "tags": [
         "반도체/AI"
       ],
@@ -162,8 +149,8 @@
       "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQejRpRFE2YktENXdPem9PeEZtUTBCRzZ5Njh5R0lBZ3FUUkxlcld1WHk1QW1sQ201T2lFSHdfOGNBS2piYnpQeE1TX2Q5UldXRlBCRHZWZ2M5LTBHWUI3ck1sX3lCbk1pV3JGZ1E5VGxvQ1JGZy1SLVBLMV9LT1BDQl95cDJjZU9PQ3FzRm5DMGFOWFFOOWs3Sy1fY20tUGJ5NHBWV0k1RWRia2NOQXBxLTA3OFpncHpHZWZR?oc=5",
       "source": "Nasdaq",
       "published_at_utc": "2026-12-22T18:24:00+00:00",
-      "age_hours": 7.7,
-      "relevance_score": 43,
+      "age_hours": 9.1,
+      "relevance_score": 42,
       "tags": [
         "반도체/AI"
       ],
@@ -171,25 +158,12 @@
       "needs_verification": true
     },
     {
-      "title": "Global shares are mixed after US approves chip exports controls on China - The Herald Journal",
-      "url": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxQQkVTOTZVOUxzZF80eUd5Qk9PLWFHakROV0NEbFRuenBNTDVyWTZ3a3F1R01NT3prdVNOZE1id1VkRWFMY1puN0s3aE0teDhoam96Q2pZMzRQOThjUlBubzR5MGNoQzFnbG84TVZ5OGpXVFVJcHVrekVQb190STNEa2RsUzdIMXpNRFA4VGhNT0c3aDlfQ2xJbmFiS240QWphOEgya2l1YmFBUkE5cm1TbWllMDNwdnZtWXVTZTlsZTFHajFvbkU5bEZ0cVdRNFpYbVlZUy0zWHlzUzRweE1CSTYyWGxDcnRTcVVGSFYtUDc?oc=5",
-      "source": "The Herald Journal",
+      "title": "Global shares are mixed after US approves chip exports controls on China - FOX 56 News",
+      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOd3BINjE3UTFXUHQ1WmE1Nm5TU1VmTy1aTW9YUmtMVklWcEV2alpVcThQMnRNX1hmWVZFMDdvdFVna3hsZHY5SHBFOEd1WWdiYmUxQm5WdVZNV0NyMGl0WEFTbjhyMThtVndTb2M1a0VyRW9MblBENWhLbUhVRks0ckdSMGczLTRVXzFmTW45eTRMR0xfOVNscmtDNi1waGdhcno3dEU0VklfdjE3TDQxXzNkZjVfSFNCTlhBR9IBwgFBVV95cUxQLVc4dXZfMzkyS3I4dnhEa1NyLUNvTFJPOVhNblVOcDcwanFhdWV3MWlmSEtwSDVDRTdwMjZXY3lQR0FYUGlzMF9hRzVrajNQLVQ1Z0NzTkF4VWN5QmJCWDNPVGNtY1NPN09XemZWQkE3ZXlfd0RxRmF5dkdvR19Hczh2Z0NsaF93T0hzcXA3MTMtV3hpNldESGNVY3VRR0R6SFdRRVVuRk1aUUQzWVU3WS1HVnl3YmQ3RnFmYm1VQjdHUQ?oc=5",
+      "source": "FOX 56 News",
       "published_at_utc": "2026-12-22T09:59:18+00:00",
-      "age_hours": 16.1,
+      "age_hours": 17.5,
       "relevance_score": 40,
-      "tags": [
-        "반도체/AI"
-      ],
-      "category": "korea",
-      "needs_verification": true
-    },
-    {
-      "title": "Asian shares mostly fall after US approves chip exports controls on China - KSNT 27 News",
-      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQNHBwakhsTThSY19QSm1aelRMdmJfMkZXc0k5eURLTzZFZ1lVRk0wb0ZWNHEwU1lzSG1odmVTamN5cnl1X2g1aHRIOFNFRlFUcXlWVGxaSHctb21WaENubnc5aTRSdk5xSUdHZ3g0emxJdEtyYkYzWkFjcmNNOW9abEVxSUxSRl82TVdqb0UtT2xHcjdqcTc0YzhvZnR2MFJIa0ZMLURhdEN6cEVvOE9iYXh1UEtSX3lNX1Nn0gHAAUFVX3lxTE43cnd3YkxXN1VqTmNFNU1MV3FfNFZlSXNfSEZvWFRUaWFxNFVkdkNhb0RTb3JpY3RqSV8xRER6cW81dTdvSFNoUDdidFpXSWhiMHBxWW5JbS1BSkNFbVMySFk3NUFrN3NXdWFfaUZNZW5zUWdIZTZOSWc2bU1Td3ZZUGRZVnJyY29HWUU2RUxINXA3YnZzRUhzNkhqeWI5R3RrQVBCUXBuZU5KT2FwU0RCUmtzdlN3dkJQRFE3Vmw0Sg?oc=5",
-      "source": "KSNT 27 News",
-      "published_at_utc": "2026-12-22T07:26:03+00:00",
-      "age_hours": 18.7,
-      "relevance_score": 39,
       "tags": [
         "반도체/AI"
       ],
@@ -201,10 +175,32 @@
       "url": "https://news.google.com/rss/articles/CBMiqgJBVV95cUxPeUxUeDladG94YjlKUDFfeFA3bmN4dkx0U290WXlkNkNjT2tLTl9UNzJSaTNJZEtHRXFVX201VlF5eVVMVm9PWGMyVkVMT0hRQWZ0VFlDUS14c253TGlpcjRLUkY3eEJvUmh4RXJsZk1zTXhUZHJWeENzeFEta1otME5sZEJpd2hhcDJCZ19WLTN3YXBUQ3NiLVlZczd5aHU5QVMtWGZRZ29wQ1kyd1lhaVM4czI3RE1mTlNBYUNiRG5qQVZ2clJ5QTR6TWZSWGhJcFBjN1l1TWVEd3N6UnF1dWRweXVsRVQyaEhsaUo4bUJQRVVQYkhWbU92XzN3djJYRGppcWNoVEdYNGVEa0RSVU0xcnpBczBPc3c0bllGNm9fYndTTXhpMXRn0gGvAkFVX3lxTE5MYTEzcXhBYWdpc1FMMElBYWdSbzUxOURqbGpOakpJWm12eUJLazBmTTJrUHVfaWFFaWF0SUtLWk9PRE9ocVZNNDNHNzI3Nko4dTRmN0tHWXBxOXFqcjBOa2NJSUU2N2FOOFBaeUY2RDJvYTVUQXhwWGQ2YTFnTlM1OS03SnFXanpZQXA0OGV0NjRCTWFkREp3NkVUZEJrWlkyMl9IdjRSLXF5MHpYSFhud3hsb1NVcDhkbzBsN2VhY3pZdkZZcFlaeC04R2dWaWhBazZ4U0pYT3ltZnJ5eDBXcWw5OGZZNmFFRjl1VTdRNUhPZXRDV0l2YXVMRERKV0RKa2NlWENHYkY4alFSckFXbU8zeFBSSVpBaTh4WVgzRklpd0tHcmd3YXAtQkVPdw?oc=5",
       "source": "The Economic Times",
       "published_at_utc": "2026-12-23T00:30:25+00:00",
-      "age_hours": 1.6,
+      "age_hours": 3.0,
       "relevance_score": 30,
       "tags": [],
       "category": "us_market",
+      "needs_verification": true
+    },
+    {
+      "title": "Stock Market Today: S&P 500 and Nasdaq Fall, $500 Billion Wiped Out in 30 Minutes - Coinpaper",
+      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPdTU0aUdwYklGck1mOWZfV1pTZGZ1dEtlZ0owTWg1SDZMNzIyR2RHalM1Y2E4TzhyWG9CcllFMDMyMUVqRm9DWjI2TnRhN21IdUFwN2pnUXF0UGRKai0wc1FJNXJrd3cyZ0lGWGhYOE5BNGJjVWdON1UtMEJqb3hEN3hnMXdra3QwNmJNczMwT0tiajEzZ2l5VjUyWmdvd042TFhXQTFlQl84WVBvWnZV?oc=5",
+      "source": "Coinpaper",
+      "published_at_utc": "2026-12-22T15:30:40+00:00",
+      "age_hours": 12.0,
+      "relevance_score": 27,
+      "tags": [],
+      "category": "us_market",
+      "needs_verification": true
+    },
+    {
+      "title": "Tech stocks fall and help break Wall Street's 4-day winning streak - Bozeman Daily Chronicle",
+      "url": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxOYTZFaUwzakp1bTY1ZVNjM0ZFdHpWOHNLb0pZRVJLckI4UHdSUm5Xdk5vSTRubXlCNkhmNEFhUmpXcHJVcjRPWjZGa2NZR1pSQ3ltRGFhRnhOQUVmZXZKTU5aVmYxUWliNUNzQXJGZHo2T1l1OEVUR3dVdE5PaGppLXNmX2Z2WnZtbXlmT1R2ZHlEVXJ6dUpTTE10YUNWN0VuSzZtMFBVVHozU2xmbjNPNWlZMTVJbnU0a2hZaFpWM2xNSExiMnU2VFZ0SjAxMC0zYUlaWDN4RUhBUkE5X3lrV1YweU9Hdl9FQjM3M3FCN2dackdlckxBNHl4bw?oc=5",
+      "source": "Bozeman Daily Chronicle",
+      "published_at_utc": "2026-12-22T21:50:00+00:00",
+      "age_hours": 5.6,
+      "relevance_score": 19,
+      "tags": [],
+      "category": "korea",
       "needs_verification": true
     }
   ],
