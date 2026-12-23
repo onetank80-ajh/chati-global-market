@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
   "records": [],
-  "updated_at_kst": "2026-12-23T11:57:14.441320+09:00",
+  "updated_at_kst": "2026-12-24T03:05:11.089337+09:00",
   "rule": "up >0.1%, down <-0.1%, otherwise flat"
 }
