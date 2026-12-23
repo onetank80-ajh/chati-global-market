@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "generated_at_utc": "2026-12-23T01:34:30.354850+00:00",
-  "generated_at_kst": "2026-12-23T10:34:30.354850+09:00",
+  "generated_at_utc": "2026-12-23T01:48:01.032178+00:00",
+  "generated_at_kst": "2026-12-23T10:48:01.032178+09:00",
   "source": "Google News public RSS (headlines/links; not verified article contents)",
   "news_kind": "headline_links_not_ai_analysis",
   "items": [
@@ -84,13 +84,6 @@
     },
     {
       "category": "korea",
-      "title": "Korean Investors Flee to U.S. Markets and Parking ETFs Amid Volatility - 조선일보",
-      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNSnBpVlBWcWR4ekRjdWZINGw1bFhGQnJzUllsekdhSERKelg0czN3bUswWkxPLXI4d2gxVXRSZEkxUHVxdzNHbmg2Y0N3UThQVEF0S3h0aFV1bXh3M3R3RHpQbGJXVUdjbktzM0M4eXlSU2w5bGY1RnVCLW05YWIwWGJzMS1kVXhoNFFhdmF3?oc=5",
-      "source": "조선일보",
-      "published_at_utc": "2026-12-22T23:58:12+00:00"
-    },
-    {
-      "category": "korea",
       "title": "Global shares are mixed after US approves chip exports controls on China - FOX 56 News",
       "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOd3BINjE3UTFXUHQ1WmE1Nm5TU1VmTy1aTW9YUmtMVklWcEV2alpVcThQMnRNX1hmWVZFMDdvdFVna3hsZHY5SHBFOEd1WWdiYmUxQm5WdVZNV0NyMGl0WEFTbjhyMThtVndTb2M1a0VyRW9MblBENWhLbUhVRks0ckdSMGczLTRVXzFmTW45eTRMR0xfOVNscmtDNi1waGdhcno3dEU0VklfdjE3TDQxXzNkZjVfSFNCTlhBR9IBwgFBVV95cUxQLVc4dXZfMzkyS3I4dnhEa1NyLUNvTFJPOVhNblVOcDcwanFhdWV3MWlmSEtwSDVDRTdwMjZXY3lQR0FYUGlzMF9hRzVrajNQLVQ1Z0NzTkF4VWN5QmJCWDNPVGNtY1NPN09XemZWQkE3ZXlfd0RxRmF5dkdvR19Hczh2Z0NsaF93T0hzcXA3MTMtV3hpNldESGNVY3VRR0R6SFdRRVVuRk1aUUQzWVU3WS1HVnl3YmQ3RnFmYm1VQjdHUQ?oc=5",
       "source": "FOX 56 News",
@@ -109,6 +102,13 @@
       "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE00eU1kZWNvZWw3RmhXZEtKbkVZZ1ZXdnhPTHpNV21tQUJPMjJySzN3ZTQza1dfZ0trUEpaZEdvN1JIWlZaMmJMU0dfTHBGMV9uTDNwSDhLbEkwRnJmZ0pyeWtUUXhpQzl4MEVkUXhud0FaMTN0?oc=5",
       "source": "Businesskorea",
       "published_at_utc": "2026-12-22T08:45:21+00:00"
+    },
+    {
+      "category": "korea",
+      "title": "Global shares are mixed after US approves chip exports controls on China - The Herald Journal",
+      "url": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxQQkVTOTZVOUxzZF80eUd5Qk9PLWFHakROV0NEbFRuenBNTDVyWTZ3a3F1R01NT3prdVNOZE1id1VkRWFMY1puN0s3aE0teDhoam96Q2pZMzRQOThjUlBubzR5MGNoQzFnbG84TVZ5OGpXVFVJcHVrekVQb190STNEa2RsUzdIMXpNRFA4VGhNT0c3aDlfQ2xJbmFiS240QWphOEgya2l1YmFBUkE5cm1TbWllMDNwdnZtWXVTZTlsZTFHajFvbkU5bEZ0cVdRNFpYbVlZUy0zWHlzUzRweE1CSTYyWGxDcnRTcVVGSFYtUDc?oc=5",
+      "source": "The Herald Journal",
+      "published_at_utc": "2026-12-22T09:59:18+00:00"
     }
   ],
   "warnings": []

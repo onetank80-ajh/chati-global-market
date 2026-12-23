@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "generated_at_utc": "2026-12-23T01:34:31.611296+00:00",
-  "generated_at_kst": "2026-12-23T10:34:31.611296+09:00",
+  "generated_at_utc": "2026-12-23T01:48:02.256022+00:00",
+  "generated_at_kst": "2026-12-23T10:48:02.256022+09:00",
   "analysis_kind": "rule_based_headline_only_not_ai_not_forecast",
   "method": "48시간 이내 뉴스 제목만 키워드 매칭; 신선도=100-시간*2; 지수 방향 별도 표시",
   "cautions": [
@@ -22,19 +22,30 @@
     },
     {
       "indicator": "원/달러",
-      "change_percent": 0.426,
+      "change_percent": 0.454,
       "reference_direction": "주의"
     }
   ],
   "headlines": [
+    {
+      "title": "fn Morning Market Update: South Korea's KOSPI Jumps 2.44% as Foreigners Return - 파이낸셜뉴스",
+      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE43NjZZYWFrUm4xNzNjaFVCQ2QwWWNiNXk4eFBNZng0aWM1LWN2V0gyalhhMGxQb3RPX1JVd0pLcFNPbGpSazg1Y3gtZENna0lGZmtDQmY2ZTE?oc=5",
+      "source": "파이낸셜뉴스",
+      "published_at_utc": "2026-12-23T00:47:01+00:00",
+      "category": "korea",
+      "age_hours": 1.0,
+      "freshness_score": 98,
+      "headline_tone": "혼재/불명",
+      "sectors": []
+    },
     {
       "title": "S&P 500, Nasdaq end lower on chip-export curbs, Nvidia downgrade - Reuters",
       "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNWHgwTDBtbDl5UnlKTnhOS3p5bjBBV1JMUHpkRzJZWV9Ra3EwejlwUEg1R2F4RmlkNDExV2hKRnJOOWpDYmg2V1FOazVjd0Itd21GSkxUSzBYZEFMbXU2TjBnanoxanZvQnJIZUE3X19IdjVzMkdKMXR1Mm9QSWVDOWtKd2lod2M0NzVsYTdlak1MM2s2X3ljcXcyMnc5VENpZGdVT0d0WHFPYk5Tbllqdnh1UnZjYzdZ?oc=5",
       "source": "Reuters",
       "published_at_utc": "2026-12-23T00:22:05+00:00",
       "category": "us_market",
-      "age_hours": 1.2,
-      "freshness_score": 98,
+      "age_hours": 1.4,
+      "freshness_score": 97,
       "headline_tone": "부정 표현",
       "sectors": [
         "반도체/AI"
@@ -46,31 +57,9 @@
       "source": "The Economic Times",
       "published_at_utc": "2026-12-23T00:30:25+00:00",
       "category": "us_market",
-      "age_hours": 1.1,
-      "freshness_score": 98,
-      "headline_tone": "부정 표현",
-      "sectors": []
-    },
-    {
-      "title": "fn Morning Market Update: South Korea's KOSPI Jumps 2.44% as Foreigners Return - 파이낸셜뉴스",
-      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE43NjZZYWFrUm4xNzNjaFVCQ2QwWWNiNXk4eFBNZng0aWM1LWN2V0gyalhhMGxQb3RPX1JVd0pLcFNPbGpSazg1Y3gtZENna0lGZmtDQmY2ZTE?oc=5",
-      "source": "파이낸셜뉴스",
-      "published_at_utc": "2026-12-23T00:47:01+00:00",
-      "category": "korea",
-      "age_hours": 0.8,
-      "freshness_score": 98,
-      "headline_tone": "혼재/불명",
-      "sectors": []
-    },
-    {
-      "title": "Korean Investors Flee to U.S. Markets and Parking ETFs Amid Volatility - 조선일보",
-      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNSnBpVlBWcWR4ekRjdWZINGw1bFhGQnJzUllsekdhSERKelg0czN3bUswWkxPLXI4d2gxVXRSZEkxUHVxdzNHbmg2Y0N3UThQVEF0S3h0aFV1bXh3M3R3RHpQbGJXVUdjbktzM0M4eXlSU2w5bGY1RnVCLW05YWIwWGJzMS1kVXhoNFFhdmF3?oc=5",
-      "source": "조선일보",
-      "published_at_utc": "2026-12-22T23:58:12+00:00",
-      "category": "korea",
-      "age_hours": 1.6,
+      "age_hours": 1.3,
       "freshness_score": 97,
-      "headline_tone": "혼재/불명",
+      "headline_tone": "부정 표현",
       "sectors": []
     },
     {
@@ -79,8 +68,21 @@
       "source": "MarketWatch",
       "published_at_utc": "2026-12-22T22:45:00+00:00",
       "category": "semiconductor",
-      "age_hours": 2.8,
+      "age_hours": 3.1,
       "freshness_score": 94,
+      "headline_tone": "혼재/불명",
+      "sectors": [
+        "반도체/AI"
+      ]
+    },
+    {
+      "title": "Perps roundup: AI chip export bill drags Nvidia, chip stocks as investors take profits on Anthropic - Kalshi News",
+      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOZFQyMmNkZkF0RjZEZHNwcDdldmxjYnY2UVN6RW9iQkxTdGJJU0F5MTRfMk5jV3liMmVoaXpfVlpSWEhISmJrd3VqVE1RdHFFbVNpQ3ItVXRUeUxDN0x0MlhLYmlLNWJaOXFKeEE4LVZmNWpHTEM1cVFCM2dDY1YwTmQ2Y0hrZw?oc=5",
+      "source": "Kalshi News",
+      "published_at_utc": "2026-12-22T21:37:10+00:00",
+      "category": "semiconductor",
+      "age_hours": 4.2,
+      "freshness_score": 92,
       "headline_tone": "혼재/불명",
       "sectors": [
         "반도체/AI"
@@ -92,23 +94,10 @@
       "source": "Bozeman Daily Chronicle",
       "published_at_utc": "2026-12-22T21:50:00+00:00",
       "category": "korea",
-      "age_hours": 3.7,
-      "freshness_score": 93,
-      "headline_tone": "부정 표현",
-      "sectors": []
-    },
-    {
-      "title": "Perps roundup: AI chip export bill drags Nvidia, chip stocks as investors take profits on Anthropic - Kalshi News",
-      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOZFQyMmNkZkF0RjZEZHNwcDdldmxjYnY2UVN6RW9iQkxTdGJJU0F5MTRfMk5jV3liMmVoaXpfVlpSWEhISmJrd3VqVE1RdHFFbVNpQ3ItVXRUeUxDN0x0MlhLYmlLNWJaOXFKeEE4LVZmNWpHTEM1cVFCM2dDY1YwTmQ2Y0hrZw?oc=5",
-      "source": "Kalshi News",
-      "published_at_utc": "2026-12-22T21:37:10+00:00",
-      "category": "semiconductor",
       "age_hours": 4.0,
       "freshness_score": 92,
-      "headline_tone": "혼재/불명",
-      "sectors": [
-        "반도체/AI"
-      ]
+      "headline_tone": "부정 표현",
+      "sectors": []
     },
     {
       "title": "S&P 500, Nasdaq end lower on chip-export curbs, Nvidia downgrade - Yahoo Finance",
@@ -116,8 +105,8 @@
       "source": "Yahoo Finance",
       "published_at_utc": "2026-12-22T21:27:05+00:00",
       "category": "us_market",
-      "age_hours": 4.1,
-      "freshness_score": 92,
+      "age_hours": 4.3,
+      "freshness_score": 91,
       "headline_tone": "부정 표현",
       "sectors": [
         "반도체/AI"
@@ -129,8 +118,8 @@
       "source": "The Motley Fool",
       "published_at_utc": "2026-12-22T20:30:02+00:00",
       "category": "semiconductor",
-      "age_hours": 5.1,
-      "freshness_score": 90,
+      "age_hours": 5.3,
+      "freshness_score": 89,
       "headline_tone": "혼재/불명",
       "sectors": [
         "반도체/AI"
@@ -142,8 +131,8 @@
       "source": "Nasdaq",
       "published_at_utc": "2026-12-22T18:24:00+00:00",
       "category": "semiconductor",
-      "age_hours": 7.2,
-      "freshness_score": 86,
+      "age_hours": 7.4,
+      "freshness_score": 85,
       "headline_tone": "혼재/불명",
       "sectors": [
         "반도체/AI"
@@ -155,8 +144,8 @@
       "source": "Coinpaper",
       "published_at_utc": "2026-12-22T15:30:40+00:00",
       "category": "us_market",
-      "age_hours": 10.1,
-      "freshness_score": 80,
+      "age_hours": 10.3,
+      "freshness_score": 79,
       "headline_tone": "부정 표현",
       "sectors": []
     },
@@ -166,8 +155,21 @@
       "source": "FOX 56 News",
       "published_at_utc": "2026-12-22T09:59:18+00:00",
       "category": "korea",
-      "age_hours": 15.6,
-      "freshness_score": 69,
+      "age_hours": 15.8,
+      "freshness_score": 68,
+      "headline_tone": "혼재/불명",
+      "sectors": [
+        "반도체/AI"
+      ]
+    },
+    {
+      "title": "Global shares are mixed after US approves chip exports controls on China - The Herald Journal",
+      "url": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxQQkVTOTZVOUxzZF80eUd5Qk9PLWFHakROV0NEbFRuenBNTDVyWTZ3a3F1R01NT3prdVNOZE1id1VkRWFMY1puN0s3aE0teDhoam96Q2pZMzRQOThjUlBubzR5MGNoQzFnbG84TVZ5OGpXVFVJcHVrekVQb190STNEa2RsUzdIMXpNRFA4VGhNT0c3aDlfQ2xJbmFiS240QWphOEgya2l1YmFBUkE5cm1TbWllMDNwdnZtWXVTZTlsZTFHajFvbkU5bEZ0cVdRNFpYbVlZUy0zWHlzUzRweE1CSTYyWGxDcnRTcVVGSFYtUDc?oc=5",
+      "source": "The Herald Journal",
+      "published_at_utc": "2026-12-22T09:59:18+00:00",
+      "category": "korea",
+      "age_hours": 15.8,
+      "freshness_score": 68,
       "headline_tone": "혼재/불명",
       "sectors": [
         "반도체/AI"
@@ -179,8 +181,8 @@
       "source": "The Motley Fool",
       "published_at_utc": "2026-12-22T09:01:01+00:00",
       "category": "us_market",
-      "age_hours": 16.6,
-      "freshness_score": 67,
+      "age_hours": 16.8,
+      "freshness_score": 66,
       "headline_tone": "부정 표현",
       "sectors": []
     },
@@ -190,7 +192,7 @@
       "source": "Businesskorea",
       "published_at_utc": "2026-12-22T08:45:21+00:00",
       "category": "korea",
-      "age_hours": 16.8,
+      "age_hours": 17.0,
       "freshness_score": 66,
       "headline_tone": "부정 표현",
       "sectors": [
