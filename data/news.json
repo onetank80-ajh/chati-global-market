@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "generated_at_utc": "2026-12-23T01:48:01.032178+00:00",
-  "generated_at_kst": "2026-12-23T10:48:01.032178+09:00",
+  "generated_at_utc": "2026-12-23T02:03:00.831381+00:00",
+  "generated_at_kst": "2026-12-23T11:03:00.831381+09:00",
   "source": "Google News public RSS (headlines/links; not verified article contents)",
   "news_kind": "headline_links_not_ai_analysis",
   "items": [
@@ -77,17 +77,17 @@
     },
     {
       "category": "korea",
-      "title": "Tech stocks fall and help break Wall Street's 4-day winning streak - Bozeman Daily Chronicle",
-      "url": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxOYTZFaUwzakp1bTY1ZVNjM0ZFdHpWOHNLb0pZRVJLckI4UHdSUm5Xdk5vSTRubXlCNkhmNEFhUmpXcHJVcjRPWjZGa2NZR1pSQ3ltRGFhRnhOQUVmZXZKTU5aVmYxUWliNUNzQXJGZHo2T1l1OEVUR3dVdE5PaGppLXNmX2Z2WnZtbXlmT1R2ZHlEVXJ6dUpTTE10YUNWN0VuSzZtMFBVVHozU2xmbjNPNWlZMTVJbnU0a2hZaFpWM2xNSExiMnU2VFZ0SjAxMC0zYUlaWDN4RUhBUkE5X3lrV1YweU9Hdl9FQjM3M3FCN2dackdlckxBNHl4bw?oc=5",
-      "source": "Bozeman Daily Chronicle",
-      "published_at_utc": "2026-12-22T21:50:00+00:00"
+      "title": "Korean Investors Flee to U.S. Markets and Parking ETFs Amid Volatility - 조선일보",
+      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNSnBpVlBWcWR4ekRjdWZINGw1bFhGQnJzUllsekdhSERKelg0czN3bUswWkxPLXI4d2gxVXRSZEkxUHVxdzNHbmg2Y0N3UThQVEF0S3h0aFV1bXh3M3R3RHpQbGJXVUdjbktzM0M4eXlSU2w5bGY1RnVCLW05YWIwWGJzMS1kVXhoNFFhdmF3?oc=5",
+      "source": "조선일보",
+      "published_at_utc": "2026-12-22T23:58:12+00:00"
     },
     {
       "category": "korea",
-      "title": "Global shares are mixed after US approves chip exports controls on China - FOX 56 News",
-      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOd3BINjE3UTFXUHQ1WmE1Nm5TU1VmTy1aTW9YUmtMVklWcEV2alpVcThQMnRNX1hmWVZFMDdvdFVna3hsZHY5SHBFOEd1WWdiYmUxQm5WdVZNV0NyMGl0WEFTbjhyMThtVndTb2M1a0VyRW9MblBENWhLbUhVRks0ckdSMGczLTRVXzFmTW45eTRMR0xfOVNscmtDNi1waGdhcno3dEU0VklfdjE3TDQxXzNkZjVfSFNCTlhBR9IBwgFBVV95cUxQLVc4dXZfMzkyS3I4dnhEa1NyLUNvTFJPOVhNblVOcDcwanFhdWV3MWlmSEtwSDVDRTdwMjZXY3lQR0FYUGlzMF9hRzVrajNQLVQ1Z0NzTkF4VWN5QmJCWDNPVGNtY1NPN09XemZWQkE3ZXlfd0RxRmF5dkdvR19Hczh2Z0NsaF93T0hzcXA3MTMtV3hpNldESGNVY3VRR0R6SFdRRVVuRk1aUUQzWVU3WS1HVnl3YmQ3RnFmYm1VQjdHUQ?oc=5",
-      "source": "FOX 56 News",
-      "published_at_utc": "2026-12-22T09:59:18+00:00"
+      "title": "Asian shares mostly fall after US approves chip exports controls on China - KSNT 27 News",
+      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQNHBwakhsTThSY19QSm1aelRMdmJfMkZXc0k5eURLTzZFZ1lVRk0wb0ZWNHEwU1lzSG1odmVTamN5cnl1X2g1aHRIOFNFRlFUcXlWVGxaSHctb21WaENubnc5aTRSdk5xSUdHZ3g0emxJdEtyYkYzWkFjcmNNOW9abEVxSUxSRl82TVdqb0UtT2xHcjdqcTc0YzhvZnR2MFJIa0ZMLURhdEN6cEVvOE9iYXh1UEtSX3lNX1Nn0gHAAUFVX3lxTE43cnd3YkxXN1VqTmNFNU1MV3FfNFZlSXNfSEZvWFRUaWFxNFVkdkNhb0RTb3JpY3RqSV8xRER6cW81dTdvSFNoUDdidFpXSWhiMHBxWW5JbS1BSkNFbVMySFk3NUFrN3NXdWFfaUZNZW5zUWdIZTZOSWc2bU1Td3ZZUGRZVnJyY29HWUU2RUxINXA3YnZzRUhzNkhqeWI5R3RrQVBCUXBuZU5KT2FwU0RCUmtzdlN3dkJQRFE3Vmw0Sg?oc=5",
+      "source": "KSNT 27 News",
+      "published_at_utc": "2026-12-22T07:26:03+00:00"
     },
     {
       "category": "korea",
