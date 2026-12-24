@@ -1,30 +1,30 @@
 {
   "schema_version": 1,
-  "generated_at_utc": "2026-12-23T03:28:02.996256+00:00",
+  "generated_at_utc": "2026-12-24T01:41:50.246888+00:00",
   "analysis_kind": "rule_based_headlines_only_no_translation_no_ai_no_prediction",
   "headline_count_before": 15,
   "headline_count_after": 12,
   "news_snapshot_fresh": true,
-  "market_snapshot_at": "2026-12-23T11:57:14.243397+09:00",
+  "market_snapshot_at": "2026-12-24T10:41:50.163201+09:00",
   "market_signals": {
     "sp500": {
-      "change_percent": -0.423,
-      "market_date": "2026-12-22",
-      "status": "ok"
-    },
-    "sox": {
-      "change_percent": -4.572,
-      "market_date": "2026-12-22",
-      "status": "ok"
-    },
-    "usdkrw": {
-      "change_percent": 0.426,
+      "change_percent": 0.825,
       "market_date": "2026-12-23",
       "status": "ok"
     },
+    "sox": {
+      "change_percent": 1.745,
+      "market_date": "2026-12-23",
+      "status": "ok"
+    },
+    "usdkrw": {
+      "change_percent": -0.064,
+      "market_date": "2026-12-24",
+      "status": "ok"
+    },
     "nasdaq": {
-      "change_percent": -1.084,
-      "market_date": "2026-12-22",
+      "change_percent": 1.144,
+      "market_date": "2026-12-23",
       "status": "ok"
     }
   },
@@ -35,19 +35,19 @@
         "삼성전자",
         "SK하이닉스"
       ],
-      "view": "변동성 주의",
+      "view": "방향 확인 필요",
       "basis": "필라델피아 반도체지수와 최근 뉴스 제목"
     },
     {
       "name": "미국 대형주 연동",
       "related_stocks": [],
-      "view": "방향 확인 필요",
+      "view": "우호적 참고",
       "basis": "S&P500 종가 방향"
     },
     {
       "name": "환율 민감 업종",
       "related_stocks": [],
-      "view": "환율 변동 확인",
+      "view": "원화 강세 참고",
       "basis": "원/달러 환율 변화"
     }
   ],
@@ -57,8 +57,8 @@
       "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE00eU1kZWNvZWw3RmhXZEtKbkVZZ1ZXdnhPTHpNV21tQUJPMjJySzN3ZTQza1dfZ0trUEpaZEdvN1JIWlZaMmJMU0dfTHBGMV9uTDNwSDhLbEkwRnJmZ0pyeWtUUXhpQzl4MEVkUXhud0FaMTN0?oc=5",
       "source": "Businesskorea",
       "published_at_utc": "2026-12-22T08:45:21+00:00",
-      "age_hours": 18.7,
-      "relevance_score": 74,
+      "age_hours": 40.9,
+      "relevance_score": 67,
       "tags": [
         "한국시장 직접언급",
         "반도체/AI"
@@ -71,8 +71,8 @@
       "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE43NjZZYWFrUm4xNzNjaFVCQ2QwWWNiNXk4eFBNZng0aWM1LWN2V0gyalhhMGxQb3RPX1JVd0pLcFNPbGpSazg1Y3gtZENna0lGZmtDQmY2ZTE?oc=5",
       "source": "파이낸셜뉴스",
       "published_at_utc": "2026-12-23T00:47:01+00:00",
-      "age_hours": 2.7,
-      "relevance_score": 55,
+      "age_hours": 24.9,
+      "relevance_score": 47,
       "tags": [
         "한국시장 직접언급"
       ],
@@ -84,8 +84,8 @@
       "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNWHgwTDBtbDl5UnlKTnhOS3p5bjBBV1JMUHpkRzJZWV9Ra3EwejlwUEg1R2F4RmlkNDExV2hKRnJOOWpDYmg2V1FOazVjd0Itd21GSkxUSzBYZEFMbXU2TjBnanoxanZvQnJIZUE3X19IdjVzMkdKMXR1Mm9QSWVDOWtKd2lod2M0NzVsYTdlak1MM2s2X3ljcXcyMnc5VENpZGdVT0d0WHFPYk5Tbllqdnh1UnZjYzdZ?oc=5",
       "source": "Reuters",
       "published_at_utc": "2026-12-23T00:22:05+00:00",
-      "age_hours": 3.1,
-      "relevance_score": 54,
+      "age_hours": 25.3,
+      "relevance_score": 47,
       "tags": [
         "반도체/AI"
       ],
@@ -97,21 +97,8 @@
       "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNTlJJV2NUVzYzdEtZcXE5eVRJZ0R5SGp6bjFteTEwc1IyZFlYSEs4VDR0QXNwX3FRMmIzbWVRbXQ2UG1tNkhHVUV6WHRoemZBaDlIbUtqVFBzRUc0Vm02eTBJMEQyUExKUGxySm5PNkVSdld1SHpYQ3dBbmx3ZFNBem5WOE5GSTk0YkQ0S2p4YUFhSW9jRzlZcUlTbXA1a09EbTBwdGR4Nm5hMW1WV0FkSlFaeE42ZEdobHBMRjRPc0wyejA2S00teXU3SGk1TG44?oc=5",
       "source": "MarketWatch",
       "published_at_utc": "2026-12-22T22:45:00+00:00",
-      "age_hours": 4.7,
-      "relevance_score": 44,
-      "tags": [
-        "반도체/AI"
-      ],
-      "category": "semiconductor",
-      "needs_verification": true
-    },
-    {
-      "title": "Perps roundup: AI chip export bill drags Nvidia, chip stocks as investors take profits on Anthropic - Kalshi News",
-      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOZFQyMmNkZkF0RjZEZHNwcDdldmxjYnY2UVN6RW9iQkxTdGJJU0F5MTRfMk5jV3liMmVoaXpfVlpSWEhISmJrd3VqVE1RdHFFbVNpQ3ItVXRUeUxDN0x0MlhLYmlLNWJaOXFKeEE4LVZmNWpHTEM1cVFCM2dDY1YwTmQ2Y0hrZw?oc=5",
-      "source": "Kalshi News",
-      "published_at_utc": "2026-12-22T21:37:10+00:00",
-      "age_hours": 5.8,
-      "relevance_score": 44,
+      "age_hours": 26.9,
+      "relevance_score": 37,
       "tags": [
         "반도체/AI"
       ],
@@ -123,8 +110,8 @@
       "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxQOFJTblJrU2Vwd0xCY2h1U3RoNkwzTlRBV3hkUlF3VnhMWU5udkoxckxNZER2T1ZiNms1RmhjUHphZllXMkZadjFVMDJqbnZtOTQzR0NwSDBRYmltc2FrVlhMdHY1ejA2UjUzcXNUVVFEZmROcVd2Qld1bUR6amhheXR2Q2luV0prcHA4eC1QS1ZUWFROdUxQTVVUeDM4bnJFR0Q5YTlDNEx2dExKX3ZmYVlvV0dEVzNfbG1ET3FubmVxcTFoMVFMVC00eDliX2ZvSWQtWmdqajJiZG9iLTBuTQ?oc=5",
       "source": "The Motley Fool",
       "published_at_utc": "2026-12-22T09:01:01+00:00",
-      "age_hours": 18.5,
-      "relevance_score": 44,
+      "age_hours": 40.7,
+      "relevance_score": 37,
       "tags": [
         "거시경제"
       ],
@@ -132,12 +119,25 @@
       "needs_verification": true
     },
     {
+      "title": "Perps roundup: AI chip export bill drags Nvidia, chip stocks as investors take profits on Anthropic - Kalshi News",
+      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOZFQyMmNkZkF0RjZEZHNwcDdldmxjYnY2UVN6RW9iQkxTdGJJU0F5MTRfMk5jV3liMmVoaXpfVlpSWEhISmJrd3VqVE1RdHFFbVNpQ3ItVXRUeUxDN0x0MlhLYmlLNWJaOXFKeEE4LVZmNWpHTEM1cVFCM2dDY1YwTmQ2Y0hrZw?oc=5",
+      "source": "Kalshi News",
+      "published_at_utc": "2026-12-22T21:37:10+00:00",
+      "age_hours": 28.1,
+      "relevance_score": 36,
+      "tags": [
+        "반도체/AI"
+      ],
+      "category": "semiconductor",
+      "needs_verification": true
+    },
+    {
       "title": "Nvidia vs. Broadcom: Which Artificial Intelligence (AI) Chip Stock Is the Better Buy Into 2027? - The Motley Fool",
       "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNcDJPR2Y4NFNjVVBNYTIxRVBWdW4zODBVVUFHUnFhZ1h4cEZCbHVwUThnQWZ5SEpnTnd0RDZ5VE9vVVpONW1DQWN4MTFwbmVoNEJYMXlsTGNMYWxaZm8yQ1p2R0N5MzdTOW5XSnQtOVdGcjJKNE5URkoyTlFHaGI2R3lCYURqYVkyRlU4TGlCTXRSQUNjXzgyTXpXVVFpdjlZWUo0ZWJ1UjVaVl9sUkk1YTZFWmEzdURVb1BZTnY0Wkp4VWw2LXlSaTNFVDQtUQ?oc=5",
       "source": "The Motley Fool",
       "published_at_utc": "2026-12-22T20:30:02+00:00",
-      "age_hours": 7.0,
-      "relevance_score": 43,
+      "age_hours": 29.2,
+      "relevance_score": 36,
       "tags": [
         "반도체/AI"
       ],
@@ -149,8 +149,8 @@
       "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQejRpRFE2YktENXdPem9PeEZtUTBCRzZ5Njh5R0lBZ3FUUkxlcld1WHk1QW1sQ201T2lFSHdfOGNBS2piYnpQeE1TX2Q5UldXRlBCRHZWZ2M5LTBHWUI3ck1sX3lCbk1pV3JGZ1E5VGxvQ1JGZy1SLVBLMV9LT1BDQl95cDJjZU9PQ3FzRm5DMGFOWFFOOWs3Sy1fY20tUGJ5NHBWV0k1RWRia2NOQXBxLTA3OFpncHpHZWZR?oc=5",
       "source": "Nasdaq",
       "published_at_utc": "2026-12-22T18:24:00+00:00",
-      "age_hours": 9.1,
-      "relevance_score": 42,
+      "age_hours": 31.3,
+      "relevance_score": 35,
       "tags": [
         "반도체/AI"
       ],
@@ -162,8 +162,8 @@
       "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOd3BINjE3UTFXUHQ1WmE1Nm5TU1VmTy1aTW9YUmtMVklWcEV2alpVcThQMnRNX1hmWVZFMDdvdFVna3hsZHY5SHBFOEd1WWdiYmUxQm5WdVZNV0NyMGl0WEFTbjhyMThtVndTb2M1a0VyRW9MblBENWhLbUhVRks0ckdSMGczLTRVXzFmTW45eTRMR0xfOVNscmtDNi1waGdhcno3dEU0VklfdjE3TDQxXzNkZjVfSFNCTlhBR9IBwgFBVV95cUxQLVc4dXZfMzkyS3I4dnhEa1NyLUNvTFJPOVhNblVOcDcwanFhdWV3MWlmSEtwSDVDRTdwMjZXY3lQR0FYUGlzMF9hRzVrajNQLVQ1Z0NzTkF4VWN5QmJCWDNPVGNtY1NPN09XemZWQkE3ZXlfd0RxRmF5dkdvR19Hczh2Z0NsaF93T0hzcXA3MTMtV3hpNldESGNVY3VRR0R6SFdRRVVuRk1aUUQzWVU3WS1HVnl3YmQ3RnFmYm1VQjdHUQ?oc=5",
       "source": "FOX 56 News",
       "published_at_utc": "2026-12-22T09:59:18+00:00",
-      "age_hours": 17.5,
-      "relevance_score": 40,
+      "age_hours": 39.7,
+      "relevance_score": 32,
       "tags": [
         "반도체/AI"
       ],
@@ -175,8 +175,8 @@
       "url": "https://news.google.com/rss/articles/CBMiqgJBVV95cUxPeUxUeDladG94YjlKUDFfeFA3bmN4dkx0U290WXlkNkNjT2tLTl9UNzJSaTNJZEtHRXFVX201VlF5eVVMVm9PWGMyVkVMT0hRQWZ0VFlDUS14c253TGlpcjRLUkY3eEJvUmh4RXJsZk1zTXhUZHJWeENzeFEta1otME5sZEJpd2hhcDJCZ19WLTN3YXBUQ3NiLVlZczd5aHU5QVMtWGZRZ29wQ1kyd1lhaVM4czI3RE1mTlNBYUNiRG5qQVZ2clJ5QTR6TWZSWGhJcFBjN1l1TWVEd3N6UnF1dWRweXVsRVQyaEhsaUo4bUJQRVVQYkhWbU92XzN3djJYRGppcWNoVEdYNGVEa0RSVU0xcnpBczBPc3c0bllGNm9fYndTTXhpMXRn0gGvAkFVX3lxTE5MYTEzcXhBYWdpc1FMMElBYWdSbzUxOURqbGpOakpJWm12eUJLazBmTTJrUHVfaWFFaWF0SUtLWk9PRE9ocVZNNDNHNzI3Nko4dTRmN0tHWXBxOXFqcjBOa2NJSUU2N2FOOFBaeUY2RDJvYTVUQXhwWGQ2YTFnTlM1OS03SnFXanpZQXA0OGV0NjRCTWFkREp3NkVUZEJrWlkyMl9IdjRSLXF5MHpYSFhud3hsb1NVcDhkbzBsN2VhY3pZdkZZcFlaeC04R2dWaWhBazZ4U0pYT3ltZnJ5eDBXcWw5OGZZNmFFRjl1VTdRNUhPZXRDV0l2YXVMRERKV0RKa2NlWENHYkY4alFSckFXbU8zeFBSSVpBaTh4WVgzRklpd0tHcmd3YXAtQkVPdw?oc=5",
       "source": "The Economic Times",
       "published_at_utc": "2026-12-23T00:30:25+00:00",
-      "age_hours": 3.0,
-      "relevance_score": 30,
+      "age_hours": 25.2,
+      "relevance_score": 22,
       "tags": [],
       "category": "us_market",
       "needs_verification": true
@@ -186,8 +186,8 @@
       "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPdTU0aUdwYklGck1mOWZfV1pTZGZ1dEtlZ0owTWg1SDZMNzIyR2RHalM1Y2E4TzhyWG9CcllFMDMyMUVqRm9DWjI2TnRhN21IdUFwN2pnUXF0UGRKai0wc1FJNXJrd3cyZ0lGWGhYOE5BNGJjVWdON1UtMEJqb3hEN3hnMXdra3QwNmJNczMwT0tiajEzZ2l5VjUyWmdvd042TFhXQTFlQl84WVBvWnZV?oc=5",
       "source": "Coinpaper",
       "published_at_utc": "2026-12-22T15:30:40+00:00",
-      "age_hours": 12.0,
-      "relevance_score": 27,
+      "age_hours": 34.2,
+      "relevance_score": 19,
       "tags": [],
       "category": "us_market",
       "needs_verification": true
@@ -197,8 +197,8 @@
       "url": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxOYTZFaUwzakp1bTY1ZVNjM0ZFdHpWOHNLb0pZRVJLckI4UHdSUm5Xdk5vSTRubXlCNkhmNEFhUmpXcHJVcjRPWjZGa2NZR1pSQ3ltRGFhRnhOQUVmZXZKTU5aVmYxUWliNUNzQXJGZHo2T1l1OEVUR3dVdE5PaGppLXNmX2Z2WnZtbXlmT1R2ZHlEVXJ6dUpTTE10YUNWN0VuSzZtMFBVVHozU2xmbjNPNWlZMTVJbnU0a2hZaFpWM2xNSExiMnU2VFZ0SjAxMC0zYUlaWDN4RUhBUkE5X3lrV1YweU9Hdl9FQjM3M3FCN2dackdlckxBNHl4bw?oc=5",
       "source": "Bozeman Daily Chronicle",
       "published_at_utc": "2026-12-22T21:50:00+00:00",
-      "age_hours": 5.6,
-      "relevance_score": 19,
+      "age_hours": 27.9,
+      "relevance_score": 11,
       "tags": [],
       "category": "korea",
       "needs_verification": true
