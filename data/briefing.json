@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "generated_at_utc": "2026-12-24T01:41:54.670930+00:00",
-  "generated_at_kst": "2026-12-24T10:41:54.670930+09:00",
+  "generated_at_utc": "2026-12-24T01:58:42.456141+00:00",
+  "generated_at_kst": "2026-12-24T10:58:42.456141+09:00",
   "analysis_kind": "rule_based_headline_only_not_ai_not_forecast",
   "method": "48시간 이내 뉴스 제목만 키워드 매칭; 신선도=100-시간*2; 지수 방향 별도 표시",
   "cautions": [
@@ -22,7 +22,7 @@
     },
     {
       "indicator": "원/달러",
-      "change_percent": -0.064,
+      "change_percent": -0.078,
       "reference_direction": "우호적"
     }
   ],
@@ -33,7 +33,7 @@
       "source": "www.theconnectmoney.com",
       "published_at_utc": "2026-12-23T23:16:00+00:00",
       "category": "korea",
-      "age_hours": 2.4,
+      "age_hours": 2.7,
       "freshness_score": 95,
       "headline_tone": "긍정 표현",
       "sectors": [
@@ -46,21 +46,8 @@
       "source": "The Motley Fool",
       "published_at_utc": "2026-12-23T22:54:06+00:00",
       "category": "semiconductor",
-      "age_hours": 2.8,
+      "age_hours": 3.1,
       "freshness_score": 94,
-      "headline_tone": "혼재/불명",
-      "sectors": [
-        "반도체/AI"
-      ]
-    },
-    {
-      "title": "Wall St ends higher on Nvidia but trade choppy as inflation data spurs caution - Reuters",
-      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNRkh3N2FNMUlBWm9nSTJVYlRjeUpiUGlZYm9BZ1ozVXhkMFFzRU02VFVzejBEYlBkMW40dFl4WUxvUEd4N25WVUttTGUzbE9nY0lLZkZPMFFqSWl4cVhWcVZHd1l4QW1scnNYREZJWkZmSUNocVkyeThEbUVEYmR4MEwwZVEwMGdyS2w4WTVuRTZkSmNsS1VWeVpOSWlNRWk0a3ZUMXRyRzlwVEE?oc=5",
-      "source": "Reuters",
-      "published_at_utc": "2026-12-23T21:31:43+00:00",
-      "category": "us_market",
-      "age_hours": 4.2,
-      "freshness_score": 92,
       "headline_tone": "혼재/불명",
       "sectors": [
         "반도체/AI"
@@ -72,7 +59,7 @@
       "source": "Oninvest",
       "published_at_utc": "2026-12-23T21:26:46+00:00",
       "category": "us_market",
-      "age_hours": 4.3,
+      "age_hours": 4.5,
       "freshness_score": 91,
       "headline_tone": "혼재/불명",
       "sectors": []
@@ -83,10 +70,23 @@
       "source": "Post Register",
       "published_at_utc": "2026-12-23T21:24:40+00:00",
       "category": "korea",
-      "age_hours": 4.3,
+      "age_hours": 4.6,
       "freshness_score": 91,
       "headline_tone": "긍정 표현",
       "sectors": []
+    },
+    {
+      "title": "Wall St ends higher on Nvidia but trade choppy as inflation data spurs caution - Reuters",
+      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNRkh3N2FNMUlBWm9nSTJVYlRjeUpiUGlZYm9BZ1ozVXhkMFFzRU02VFVzejBEYlBkMW40dFl4WUxvUEd4N25WVUttTGUzbE9nY0lLZkZPMFFqSWl4cVhWcVZHd1l4QW1scnNYREZJWkZmSUNocVkyeThEbUVEYmR4MEwwZVEwMGdyS2w4WTVuRTZkSmNsS1VWeVpOSWlNRWk0a3ZUMXRyRzlwVEE?oc=5",
+      "source": "Reuters",
+      "published_at_utc": "2026-12-23T21:31:43+00:00",
+      "category": "us_market",
+      "age_hours": 4.4,
+      "freshness_score": 91,
+      "headline_tone": "혼재/불명",
+      "sectors": [
+        "반도체/AI"
+      ]
     },
     {
       "title": "Core PCE inflation jumps to three-year high, raising odds of a January Fed rate hike - CEO Economy",
@@ -94,7 +94,7 @@
       "source": "CEO Economy",
       "published_at_utc": "2026-12-23T17:26:40+00:00",
       "category": "us_market",
-      "age_hours": 8.3,
+      "age_hours": 8.5,
       "freshness_score": 83,
       "headline_tone": "부정 표현",
       "sectors": []
@@ -105,8 +105,8 @@
       "source": "24/7 Wall St.",
       "published_at_utc": "2026-12-23T16:03:00+00:00",
       "category": "semiconductor",
-      "age_hours": 9.6,
-      "freshness_score": 81,
+      "age_hours": 9.9,
+      "freshness_score": 80,
       "headline_tone": "혼재/불명",
       "sectors": [
         "반도체/AI"
@@ -118,8 +118,8 @@
       "source": "Coinpaper",
       "published_at_utc": "2026-12-23T16:12:31+00:00",
       "category": "us_market",
-      "age_hours": 9.5,
-      "freshness_score": 81,
+      "age_hours": 9.8,
+      "freshness_score": 80,
       "headline_tone": "혼재/불명",
       "sectors": []
     },
@@ -129,8 +129,8 @@
       "source": "Idaho State Journal",
       "published_at_utc": "2026-12-23T14:33:29+00:00",
       "category": "korea",
-      "age_hours": 11.1,
-      "freshness_score": 78,
+      "age_hours": 11.4,
+      "freshness_score": 77,
       "headline_tone": "혼재/불명",
       "sectors": []
     },
@@ -140,8 +140,8 @@
       "source": "Benzinga",
       "published_at_utc": "2026-12-23T13:40:00+00:00",
       "category": "us_market",
-      "age_hours": 12.0,
-      "freshness_score": 76,
+      "age_hours": 12.3,
+      "freshness_score": 75,
       "headline_tone": "혼재/불명",
       "sectors": []
     },
@@ -151,7 +151,7 @@
       "source": "Businesskorea",
       "published_at_utc": "2026-12-23T09:24:06+00:00",
       "category": "korea",
-      "age_hours": 16.3,
+      "age_hours": 16.6,
       "freshness_score": 67,
       "headline_tone": "혼재/불명",
       "sectors": []
@@ -162,8 +162,8 @@
       "source": "Bozeman Daily Chronicle",
       "published_at_utc": "2026-12-23T05:30:50+00:00",
       "category": "korea",
-      "age_hours": 20.2,
-      "freshness_score": 60,
+      "age_hours": 20.5,
+      "freshness_score": 59,
       "headline_tone": "혼재/불명",
       "sectors": [
         "반도체/AI"
@@ -175,7 +175,7 @@
       "source": "MarketWatch",
       "published_at_utc": "2026-12-22T22:45:00+00:00",
       "category": "semiconductor",
-      "age_hours": 26.9,
+      "age_hours": 27.2,
       "freshness_score": 46,
       "headline_tone": "혼재/불명",
       "sectors": [
@@ -188,7 +188,7 @@
       "source": "Yahoo Finance",
       "published_at_utc": "2026-12-22T18:24:03+00:00",
       "category": "semiconductor",
-      "age_hours": 31.3,
+      "age_hours": 31.6,
       "freshness_score": 37,
       "headline_tone": "혼재/불명",
       "sectors": [
@@ -201,8 +201,8 @@
       "source": "Reuters",
       "published_at_utc": "2026-12-22T10:12:00+00:00",
       "category": "semiconductor",
-      "age_hours": 39.5,
-      "freshness_score": 21,
+      "age_hours": 39.8,
+      "freshness_score": 20,
       "headline_tone": "부정 표현",
       "sectors": [
         "반도체/AI"
