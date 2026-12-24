@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "generated_at_utc": "2026-12-24T02:20:22.736348+00:00",
-  "generated_at_kst": "2026-12-24T11:20:22.736348+09:00",
+  "generated_at_utc": "2026-12-24T02:22:44.086618+00:00",
+  "generated_at_kst": "2026-12-24T11:22:44.086618+09:00",
   "source": "Google News public RSS (headlines/links; not verified article contents)",
   "news_kind": "headline_links_not_ai_analysis",
   "items": [
@@ -35,10 +35,10 @@
     },
     {
       "category": "us_market",
-      "title": "Core PCE inflation jumps to three-year high, raising odds of a January Fed rate hike - CEO Economy",
-      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOY3RYTWROWkhkSHdnX2x3VjNHLWxhVlRKdlNwS2dHZmcySWlUY2ZWR0V0d0JMOHFVS0p2ZVpiZkNfT3JyUXM3WjhXQzg5TWJvcVIxXzltMjY1SXo1bWtpLUk1VURNTHh1Y0llYXBianRvQmFzQzRvWkZTZHN4eVZVcG9ybG9wRVRwMHU5Um11MzhHQjQ0ZkRySkZEQWh0YjMxSFE?oc=5",
-      "source": "CEO Economy",
-      "published_at_utc": "2026-12-23T17:26:40+00:00"
+      "title": "US stocks open subdued after inflation data; AI worries linger - The Economic Times",
+      "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxPYkhOTVYyR2pXN2lLOFNqVUNwY0Y0eXNPT3JZU1VSMVNNUllVQnh0YmNMY0wtMUdWOEJib253dU55N3pibFJ5S2FlYy1yNS14dGdsa19PYjFXZGlHSURacDdycnpkemlSOHRqN0M3STgwcEpOdy11SU9kaHprUk5CWXRyVlUwRzVFMFBLWTFvd0wwTEpBaHVMQUFDRTB3SFJyTnN3U1FITGN1YmwzZ3Vic0F4UndNRmJtc0VNOEJrSHRrRWNSWlUtQUJzTXA5am1vN3JBVUtqRFRSdEM1VWxUWGl5ZER6Z9IB6wFBVV95cUxNS20ySjJzR1N0T0tBR21BUFc0dmx0MzlqT2lIUTdHNVZoNFRQbUZyWXVBNlN3Tm82eWg3b3ByVnZBc3BUbXdfd2VXUUZpYUJzLTNQUkU5TWxWUkM1NUtOanBjNm1mZmhTdElzUGVOeHp1ZzlTMlNvWGs2MHJqN2dSeEJaOWZXRVZHYXdUZXVueXZKUDJpV3JJN1pOX3piZF9ycGNUa0h0djNWMnFST0E4U0JHbG1FS1BWbG94OFd5b1VFNGFiNTBEWGV6eGIwU29ONXVFNjJ0OWxNM1hjUlQwc2dkbDF3WDFmcTA0?oc=5",
+      "source": "The Economic Times",
+      "published_at_utc": "2026-12-23T14:37:42+00:00"
     },
     {
       "category": "semiconductor",
@@ -63,24 +63,17 @@
     },
     {
       "category": "semiconductor",
-      "title": "S&P 500, Nasdaq end lower on chip-export curbs, Nvidia downgrade - Reuters",
-      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNWHgwTDBtbDl5UnlKTnhOS3p5bjBBV1JMUHpkRzJZWV9Ra3EwejlwUEg1R2F4RmlkNDExV2hKRnJOOWpDYmg2V1FOazVjd0Itd21GSkxUSzBYZEFMbXU2TjBnanoxanZvQnJIZUE3X19IdjVzMkdKMXR1Mm9QSWVDOWtKd2lod2M0NzVsYTdlak1MM2s2X3ljcXcyMnc5VENpZGdVT0d0WHFPYk5Tbllqdnh1UnZjYzdZ?oc=5",
-      "source": "Reuters",
-      "published_at_utc": "2026-12-22T10:12:00+00:00"
-    },
-    {
-      "category": "semiconductor",
       "title": "Nvidia and other chip stocks slide after the Match Act passes. China’s next move is the big question. - MarketWatch",
       "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNTlJJV2NUVzYzdEtZcXE5eVRJZ0R5SGp6bjFteTEwc1IyZFlYSEs4VDR0QXNwX3FRMmIzbWVRbXQ2UG1tNkhHVUV6WHRoemZBaDlIbUtqVFBzRUc0Vm02eTBJMEQyUExKUGxySm5PNkVSdld1SHpYQ3dBbmx3ZFNBem5WOE5GSTk0YkQ0S2p4YUFhSW9jRzlZcUlTbXA1a09EbTBwdGR4Nm5hMW1WV0FkSlFaeE42ZEdobHBMRjRPc0wyejA2S00teXU3SGk1TG44?oc=5",
       "source": "MarketWatch",
       "published_at_utc": "2026-12-22T22:45:00+00:00"
     },
     {
-      "category": "korea",
-      "title": "[2026 Stock Market Record] August: South Korea | Markets Rise Despite 3% Base Rate… The Power of Semiconductors and Shareholder Returns - www.theconnectmoney.com",
-      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBIOW9zc3BQVzhGcEVzRXVMelNxVHJpOXBFVzdqdEJPdmZNRHdHRHhOLXg2SHlNbEM0cVRSdXJ1dTJRMmhsNEZ4aC1sVHVPNmF1VWpaX3NWMVZYUy1GbDNNTw?oc=5",
-      "source": "www.theconnectmoney.com",
-      "published_at_utc": "2026-12-23T23:16:00+00:00"
+      "category": "semiconductor",
+      "title": "S&P 500, Nasdaq end lower on chip-export curbs, Nvidia downgrade - Reuters",
+      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNWHgwTDBtbDl5UnlKTnhOS3p5bjBBV1JMUHpkRzJZWV9Ra3EwejlwUEg1R2F4RmlkNDExV2hKRnJOOWpDYmg2V1FOazVjd0Itd21GSkxUSzBYZEFMbXU2TjBnanoxanZvQnJIZUE3X19IdjVzMkdKMXR1Mm9QSWVDOWtKd2lod2M0NzVsYTdlak1MM2s2X3ljcXcyMnc5VENpZGdVT0d0WHFPYk5Tbllqdnh1UnZjYzdZ?oc=5",
+      "source": "Reuters",
+      "published_at_utc": "2026-12-22T10:12:00+00:00"
     },
     {
       "category": "korea",
@@ -109,6 +102,13 @@
       "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBXRERGMGUwdTJpUmdMWEhURGNrOFdFeUpqUUs1MTcyRUZlc09lRVNPLWY4M01SWlFqSi1jRlZiZ3lWcVVfeExXVzZDZ0tnSXhuQWhqYzNxMEhXaTg3Sk9YNHcxYS10T0hHd29GV1FoSmJDeFVx?oc=5",
       "source": "Businesskorea",
       "published_at_utc": "2026-12-23T09:24:06+00:00"
+    },
+    {
+      "category": "korea",
+      "title": "[2026 Stock Market Year in Review] July, South Korea | KOSPI Falls 22%…Historic 17.91% Rebound on Final Trading Day - www.theconnectmoney.com",
+      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE94SkNIR0QzY2ZwVklhZkRYNktvdDg4RElrS3l5ck85d2Y1X0gtdVBmLTI0WVlEYnVBWXRUMkR6bEpDWTNBZmFNRWRka3IwTnhJR0VOdTB0di03dEJmYlBQeg?oc=5",
+      "source": "www.theconnectmoney.com",
+      "published_at_utc": "2026-12-22T23:16:00+00:00"
     }
   ],
   "warnings": []
