@@ -1,14 +1,14 @@
 {
   "schema_version": 1,
-  "generated_at_kst": "2026-12-24T11:22:41.209318+09:00",
+  "generated_at_kst": "2026-12-24T12:33:27.051741+09:00",
   "analysis_kind": "rule_based_not_ai",
-  "market_snapshot_at": "2026-12-24T11:22:41.060783+09:00",
-  "news_snapshot_at": "2026-12-24T11:20:22.736348+09:00",
-  "market_snapshot_age_hours": 0.0,
+  "market_snapshot_at": "2026-12-24T11:55:52.554912+09:00",
+  "news_snapshot_at": "2026-12-24T11:22:44.086618+09:00",
+  "market_snapshot_age_hours": 0.63,
   "market_snapshot_fresh": true,
   "scheduled_briefing_at_kst": "2026-12-24T06:30:00+09:00",
-  "briefing_delay_minutes": 292.7,
-  "briefing_deadline_delay_minutes": 232.7,
+  "briefing_delay_minutes": 363.5,
+  "briefing_deadline_delay_minutes": 303.5,
   "briefing_late_over_10min": true,
   "briefing_deadline_at_kst": "2026-12-24T07:30:00+09:00",
   "briefing_missed_0730_deadline": true,
@@ -27,7 +27,7 @@
     },
     {
       "name": "원/달러",
-      "change_percent": -0.138,
+      "change_percent": -0.16,
       "market_date": "2026-12-24",
       "meaning": "원화 강세 방향"
     }
@@ -81,10 +81,10 @@
       "published_at_utc": "2026-12-23T13:40:00+00:00"
     },
     {
-      "title": "Core PCE inflation jumps to three-year high, raising odds of a January Fed rate hike - CEO Economy",
-      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOY3RYTWROWkhkSHdnX2x3VjNHLWxhVlRKdlNwS2dHZmcySWlUY2ZWR0V0d0JMOHFVS0p2ZVpiZkNfT3JyUXM3WjhXQzg5TWJvcVIxXzltMjY1SXo1bWtpLUk1VURNTHh1Y0llYXBianRvQmFzQzRvWkZTZHN4eVZVcG9ybG9wRVRwMHU5Um11MzhHQjQ0ZkRySkZEQWh0YjMxSFE?oc=5",
-      "source": "CEO Economy",
-      "published_at_utc": "2026-12-23T17:26:40+00:00"
+      "title": "US stocks open subdued after inflation data; AI worries linger - The Economic Times",
+      "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxPYkhOTVYyR2pXN2lLOFNqVUNwY0Y0eXNPT3JZU1VSMVNNUllVQnh0YmNMY0wtMUdWOEJib253dU55N3pibFJ5S2FlYy1yNS14dGdsa19PYjFXZGlHSURacDdycnpkemlSOHRqN0M3STgwcEpOdy11SU9kaHprUk5CWXRyVlUwRzVFMFBLWTFvd0wwTEpBaHVMQUFDRTB3SFJyTnN3U1FITGN1YmwzZ3Vic0F4UndNRmJtc0VNOEJrSHRrRWNSWlUtQUJzTXA5am1vN3JBVUtqRFRSdEM1VWxUWGl5ZER6Z9IB6wFBVV95cUxNS20ySjJzR1N0T0tBR21BUFc0dmx0MzlqT2lIUTdHNVZoNFRQbUZyWXVBNlN3Tm82eWg3b3ByVnZBc3BUbXdfd2VXUUZpYUJzLTNQUkU5TWxWUkM1NUtOanBjNm1mZmhTdElzUGVOeHp1ZzlTMlNvWGs2MHJqN2dSeEJaOWZXRVZHYXdUZXVueXZKUDJpV3JJN1pOX3piZF9ycGNUa0h0djNWMnFST0E4U0JHbG1FS1BWbG94OFd5b1VFNGFiNTBEWGV6eGIwU29ONXVFNjJ0OWxNM1hjUlQwc2dkbDF3WDFmcTA0?oc=5",
+      "source": "The Economic Times",
+      "published_at_utc": "2026-12-23T14:37:42+00:00"
     },
     {
       "title": "Stock Market Today, Dec. 23: Nvidia Rises on Reports of $250 Billion SpaceX Chip Order - The Motley Fool",
