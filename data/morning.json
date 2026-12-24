@@ -1,14 +1,14 @@
 {
   "schema_version": 1,
-  "generated_at_kst": "2026-12-24T10:58:37.538133+09:00",
+  "generated_at_kst": "2026-12-24T11:22:41.209318+09:00",
   "analysis_kind": "rule_based_not_ai",
-  "market_snapshot_at": "2026-12-24T10:58:37.387925+09:00",
-  "news_snapshot_at": "2026-12-24T10:41:53.307776+09:00",
+  "market_snapshot_at": "2026-12-24T11:22:41.060783+09:00",
+  "news_snapshot_at": "2026-12-24T11:20:22.736348+09:00",
   "market_snapshot_age_hours": 0.0,
   "market_snapshot_fresh": true,
   "scheduled_briefing_at_kst": "2026-12-24T06:30:00+09:00",
-  "briefing_delay_minutes": 268.6,
-  "briefing_deadline_delay_minutes": 208.6,
+  "briefing_delay_minutes": 292.7,
+  "briefing_deadline_delay_minutes": 232.7,
   "briefing_late_over_10min": true,
   "briefing_deadline_at_kst": "2026-12-24T07:30:00+09:00",
   "briefing_missed_0730_deadline": true,
@@ -27,7 +27,7 @@
     },
     {
       "name": "원/달러",
-      "change_percent": -0.078,
+      "change_percent": -0.138,
       "market_date": "2026-12-24",
       "meaning": "원화 강세 방향"
     }
@@ -60,7 +60,7 @@
       "title": "Wall St ends higher on Nvidia but trade choppy as inflation data spurs caution - Reuters",
       "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNRkh3N2FNMUlBWm9nSTJVYlRjeUpiUGlZYm9BZ1ozVXhkMFFzRU02VFVzejBEYlBkMW40dFl4WUxvUEd4N25WVUttTGUzbE9nY0lLZkZPMFFqSWl4cVhWcVZHd1l4QW1scnNYREZJWkZmSUNocVkyeThEbUVEYmR4MEwwZVEwMGdyS2w4WTVuRTZkSmNsS1VWeVpOSWlNRWk0a3ZUMXRyRzlwVEE?oc=5",
       "source": "Reuters",
-      "published_at_utc": "2026-12-23T21:31:43+00:00"
+      "published_at_utc": "2026-12-24T00:33:24+00:00"
     },
     {
       "title": "Stock Market Today: S&P 500, Nasdaq Rise Despite Core Inflation Hitting 3.4% - Coinpaper",
@@ -93,16 +93,16 @@
       "published_at_utc": "2026-12-23T22:54:06+00:00"
     },
     {
+      "title": "Trump Signals Opposition To AI Chips Bill, Warns Of China Trade War - Investor's Business Daily",
+      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOOVRIcmQ2WDBfQlpvc3hueHRfRldWTDlrbEJiVXotY3RVYlVDMWtlazhoSjBLRks5S0JVTlZPUkd2MjhnTHRkUlVaTmdzRy1mZjc5Ny12ZFR1RGs0ZXZLY0hObGUxVFhUR1hjalpLX2I5R243YUxWSlpSYk02b3BTdVNRbDRDemVZSWgxekpXeHozZUZ0NHNV?oc=5",
+      "source": "Investor's Business Daily",
+      "published_at_utc": "2026-12-23T21:34:00+00:00"
+    },
+    {
       "title": "Cathie Wood's ARK Boosted Its Taiwan Semiconductor Stake 20% in a Week While Nearly Halving NVIDIA. TSM Has Climbed 8% Over That Stretch - 24/7 Wall St.",
       "url": "https://news.google.com/rss/articles/CBMihwJBVV95cUxPX1hKM204SGhmejhxcG1kemRtWDQ1U0psMGJiR1hTeW1Wejl2cjNweG1NUTVQanQxZV9lUy1YaWRTRmRGS05tMzltak5ZVWlIUWw3MkcydTJvejYzdkhCZldCVndXTzFqUVVWWThRcThkVEI2MElOd2ptd0REUDlmR19SSFdDMEprMG41SG5IUjQ0d0QwaHl5WExMMG5peTZnNDhLRDRHRUppUkhYX3IxZFRWVUtmVERJS1hEcF9WWnBCQVpNVXFWeGd4dnlyeUxCb2VtcHB6U1h6aVcyRHg1a1E4OWpONFNMbXptT3VKNGhUaTluQ2NaZlZUTWZXTmlZck9TM25Taw?oc=5",
       "source": "24/7 Wall St.",
       "published_at_utc": "2026-12-23T16:03:00+00:00"
-    },
-    {
-      "title": "S&P 500, Nasdaq end lower on chip-export curbs, Nvidia downgrade - Reuters",
-      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNWHgwTDBtbDl5UnlKTnhOS3p5bjBBV1JMUHpkRzJZWV9Ra3EwejlwUEg1R2F4RmlkNDExV2hKRnJOOWpDYmg2V1FOazVjd0Itd21GSkxUSzBYZEFMbXU2TjBnanoxanZvQnJIZUE3X19IdjVzMkdKMXR1Mm9QSWVDOWtKd2lod2M0NzVsYTdlak1MM2s2X3ljcXcyMnc5VENpZGdVT0d0WHFPYk5Tbllqdnh1UnZjYzdZ?oc=5",
-      "source": "Reuters",
-      "published_at_utc": "2026-12-22T10:12:00+00:00"
     }
   ],
   "news_snapshot_fresh": true,
