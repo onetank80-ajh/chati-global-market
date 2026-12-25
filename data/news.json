@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "generated_at_utc": "2026-12-25T01:33:23.615402+00:00",
-  "generated_at_kst": "2026-12-25T10:33:23.615402+09:00",
+  "generated_at_utc": "2026-12-25T01:54:54.294968+00:00",
+  "generated_at_kst": "2026-12-25T10:54:54.294968+09:00",
   "source": "Google News public RSS (headlines/links; not verified article contents)",
   "news_kind": "headline_links_not_ai_analysis",
   "items": [
@@ -10,7 +10,7 @@
       "title": "Wall St ends higher on Nvidia but trade choppy as inflation data spurs caution - Reuters",
       "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNRkh3N2FNMUlBWm9nSTJVYlRjeUpiUGlZYm9BZ1ozVXhkMFFzRU02VFVzejBEYlBkMW40dFl4WUxvUEd4N25WVUttTGUzbE9nY0lLZkZPMFFqSWl4cVhWcVZHd1l4QW1scnNYREZJWkZmSUNocVkyeThEbUVEYmR4MEwwZVEwMGdyS2w4WTVuRTZkSmNsS1VWeVpOSWlNRWk0a3ZUMXRyRzlwVEE?oc=5",
       "source": "Reuters",
-      "published_at_utc": "2026-12-24T00:33:24+00:00"
+      "published_at_utc": "2026-12-23T10:51:00+00:00"
     },
     {
       "category": "us_market",
@@ -77,6 +77,13 @@
     },
     {
       "category": "korea",
+      "title": "[2026 Stock Market Year in Review] September: South Korea | OpenAI Tailwinds Push Stocks Toward 7,000, Then Rate Shock Hits After Chuseok - www.theconnectmoney.com",
+      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5JRWljQ0ZPVXNwLUxHUUc0akNCNnNxaFhiU0ZVNFd2RkhNTWVrWlpycmJEcVlXS0tNRlQ5TWlRMXlOWnZvTGY1amtWSk9ac2g3b3ZOUWdRdFF2Qlc4blRFZQ?oc=5",
+      "source": "www.theconnectmoney.com",
+      "published_at_utc": "2026-12-24T23:16:00+00:00"
+    },
+    {
+      "category": "korea",
       "title": "US, China trade truce lends Christmas lift to stocks - Sacramento Bee",
       "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1KSUZ3MXpYVldVakVxWjhZN3Uxem5tSGppLTVGQWpSNXAxalR2SG4wS0lEQzA2MTBtekd3RlpNWDI4N1F5TUcwNHFYN1V3LTJiNENPZmVTQWZKak5WLUhsWmdvOGZjZUZBWmhhVmFFZkJyclN1Z25WS1Z2QQ?oc=5",
       "source": "Sacramento Bee",
@@ -102,13 +109,6 @@
       "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxNVjZQVThHaE9VVFNEb3pwb2xLZ3c4U1IyU2hoamp2aUhoZ3htbmF2MjZod051bFI4dENfU2JXT3ZOcU5CQ3NHUEJmbTQ3WkFXOFpqSUt4MXI1aGg3TF8zTDY4TWF2dVdiVnFUWlB5S0ltcnA5dF92YjJQUnFVRUlMZkdpZWJSakJFaW54U1lVWEs4LUkzakR5eTNuWFdmSFdWQ1h1aGFMVHkzWGJJa09ydHkycEtyem5yT0J5YUozekRXWGt3ZHo0VGhaZFp4NDVDWDY5UV9OSG5VbWxZT2ZOTmFLM0V3dlI0eUZj?oc=5",
       "source": "Rutland Herald",
       "published_at_utc": "2026-12-23T21:11:26+00:00"
-    },
-    {
-      "category": "korea",
-      "title": "Asian shares are mixed after chip stocks sank on Wall Street - Bozeman Daily Chronicle",
-      "url": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxPQ2V5RDZFazRRR3pKTWJ6MlVBeU9PV0N1VWd2TXd6OUJRblpyemRfMDhoYTQ3b0pnMXdNb1pFSDYwdHRUbjF6emloakFlcjhaWHV6cjJPSUZzUXh1YmN3UjgtRkZDSTEwUjJPcjQ5SHhYU1BfR3lzSmpBUk4yZm1aS0pSU0tDSlR1bjhUMDc1VlJmOGl6ak9CVlMxRFFaMklPX0t4NEYyS29tbV9nMi1hNWJxZTE2RkFjVWhyd1ZMVFBTVVpVZFlmbzcySEd0eWlVaUlwRzJDY1ExRjViTFpmTVM2YnZycEtiRlFJU3NxNWpHZkhF?oc=5",
-      "source": "Bozeman Daily Chronicle",
-      "published_at_utc": "2026-12-23T05:30:50+00:00"
     }
   ],
   "warnings": []
