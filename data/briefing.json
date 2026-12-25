@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "generated_at_utc": "2026-12-25T01:54:55.431648+00:00",
-  "generated_at_kst": "2026-12-25T10:54:55.431648+09:00",
+  "generated_at_utc": "2026-12-25T02:22:49.947733+00:00",
+  "generated_at_kst": "2026-12-25T11:22:49.947733+09:00",
   "analysis_kind": "rule_based_headline_only_not_ai_not_forecast",
   "method": "48시간 이내 뉴스 제목만 키워드 매칭; 신선도=100-시간*2; 지수 방향 별도 표시",
   "cautions": [
@@ -22,7 +22,7 @@
     },
     {
       "indicator": "원/달러",
-      "change_percent": -0.239,
+      "change_percent": -0.24,
       "reference_direction": "우호적"
     }
   ],
@@ -33,8 +33,8 @@
       "source": "www.theconnectmoney.com",
       "published_at_utc": "2026-12-24T23:16:00+00:00",
       "category": "korea",
-      "age_hours": 2.6,
-      "freshness_score": 95,
+      "age_hours": 3.1,
+      "freshness_score": 94,
       "headline_tone": "혼재/불명",
       "sectors": [
         "반도체/AI"
@@ -46,8 +46,8 @@
       "source": "Yahoo Finance",
       "published_at_utc": "2026-12-24T21:20:02+00:00",
       "category": "semiconductor",
-      "age_hours": 4.6,
-      "freshness_score": 91,
+      "age_hours": 5.0,
+      "freshness_score": 90,
       "headline_tone": "혼재/불명",
       "sectors": [
         "반도체/AI"
@@ -59,8 +59,21 @@
       "source": "The Motley Fool",
       "published_at_utc": "2026-12-24T21:00:02+00:00",
       "category": "semiconductor",
-      "age_hours": 4.9,
-      "freshness_score": 90,
+      "age_hours": 5.4,
+      "freshness_score": 89,
+      "headline_tone": "혼재/불명",
+      "sectors": [
+        "반도체/AI"
+      ]
+    },
+    {
+      "title": "Stock Market Today: S&P 500 Gains 1.8% This Week as Chip Stocks Lose 4.4% - Coinpaper",
+      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPR00yeGRkSjM0QzU1d0VaX3NqalZ3NmdvQTdxTHZJN3lyZXJRZmFNN2RMLU1lUmY0UHFUNGlfVnJlZ1k5MHFGb1c1cWJ1QUc1RmtYek1BMUVaejFBV1VYb1h0c0tHNFdNOV9lV0pCWnR5ZUJuTk42VDNVeFg0a3M5Vnd2M3EwakNlcTZFRjFDbUxFaktXTmdtU1NLcmJjMG14QnpoVQ?oc=5",
+      "source": "Coinpaper",
+      "published_at_utc": "2026-12-24T20:07:57+00:00",
+      "category": "semiconductor",
+      "age_hours": 6.2,
+      "freshness_score": 88,
       "headline_tone": "혼재/불명",
       "sectors": [
         "반도체/AI"
@@ -72,8 +85,8 @@
       "source": "BigGo Finance",
       "published_at_utc": "2026-12-24T19:20:47+00:00",
       "category": "us_market",
-      "age_hours": 6.6,
-      "freshness_score": 87,
+      "age_hours": 7.0,
+      "freshness_score": 86,
       "headline_tone": "혼재/불명",
       "sectors": []
     },
@@ -83,8 +96,8 @@
       "source": "Benzinga",
       "published_at_utc": "2026-12-24T13:35:00+00:00",
       "category": "us_market",
-      "age_hours": 12.3,
-      "freshness_score": 75,
+      "age_hours": 12.8,
+      "freshness_score": 74,
       "headline_tone": "긍정 표현",
       "sectors": []
     },
@@ -94,8 +107,8 @@
       "source": "CoinCodex",
       "published_at_utc": "2026-12-24T11:56:00+00:00",
       "category": "us_market",
-      "age_hours": 14.0,
-      "freshness_score": 72,
+      "age_hours": 14.4,
+      "freshness_score": 71,
       "headline_tone": "혼재/불명",
       "sectors": []
     },
@@ -105,8 +118,8 @@
       "source": "TradingView",
       "published_at_utc": "2026-12-24T07:44:00+00:00",
       "category": "us_market",
-      "age_hours": 18.2,
-      "freshness_score": 64,
+      "age_hours": 18.6,
+      "freshness_score": 63,
       "headline_tone": "긍정 표현",
       "sectors": []
     },
@@ -116,8 +129,8 @@
       "source": "Sacramento Bee",
       "published_at_utc": "2026-12-24T05:10:06+00:00",
       "category": "korea",
-      "age_hours": 20.7,
-      "freshness_score": 59,
+      "age_hours": 21.2,
+      "freshness_score": 58,
       "headline_tone": "혼재/불명",
       "sectors": []
     },
@@ -127,8 +140,8 @@
       "source": "Post Register",
       "published_at_utc": "2026-12-23T22:15:22+00:00",
       "category": "korea",
-      "age_hours": 27.7,
-      "freshness_score": 45,
+      "age_hours": 28.1,
+      "freshness_score": 44,
       "headline_tone": "긍정 표현",
       "sectors": []
     },
@@ -138,8 +151,8 @@
       "source": "Investor's Business Daily",
       "published_at_utc": "2026-12-23T21:34:00+00:00",
       "category": "semiconductor",
-      "age_hours": 28.3,
-      "freshness_score": 43,
+      "age_hours": 28.8,
+      "freshness_score": 42,
       "headline_tone": "혼재/불명",
       "sectors": [
         "반도체/AI"
@@ -151,23 +164,10 @@
       "source": "Rutland Herald",
       "published_at_utc": "2026-12-23T21:11:26+00:00",
       "category": "korea",
-      "age_hours": 28.7,
-      "freshness_score": 43,
+      "age_hours": 29.2,
+      "freshness_score": 42,
       "headline_tone": "긍정 표현",
       "sectors": []
-    },
-    {
-      "title": "Nvidia Fell 4.6% and AMD Dropped 5.8%. Should Investors Buy the AI Chip Sell-Off Heading Into 2027? - 24/7 Wall St.",
-      "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQeUZqZzBmR0J2Vi1oeUpSMUNYeDJvRC1JZ29XNWFHN0E4dVk0clJZYUhHazVLaU8xbXZiUElRZlhvUGZneE5DLXpxV000VllISjRiY1FoX21nOGFKd2dUMzJSR1Q0MmRtTkRVRklmeVREV1VEVzhUSVlIZC0zYXAyVHZEdXdPc2F3M0pUeFBQZzZjNWg4VlFVV2NOUGV1ZG4xSHRGSjBUbTUxeEVGdWdrcTNSOWtUbGVLLXlnMUhKRkUtYkhaYTFkOXRuWEZ2QWx3aGdHZVdB?oc=5",
-      "source": "24/7 Wall St.",
-      "published_at_utc": "2026-12-23T18:00:00+00:00",
-      "category": "semiconductor",
-      "age_hours": 31.9,
-      "freshness_score": 36,
-      "headline_tone": "부정 표현",
-      "sectors": [
-        "반도체/AI"
-      ]
     },
     {
       "title": "Prediction: Nvidia Stock Will Skyrocket in 2027 Thanks to This Incredible News From Micron CEO Sanjay Mehrotra - Nasdaq",
@@ -175,8 +175,8 @@
       "source": "Nasdaq",
       "published_at_utc": "2026-12-23T17:22:00+00:00",
       "category": "semiconductor",
-      "age_hours": 32.5,
-      "freshness_score": 35,
+      "age_hours": 33.0,
+      "freshness_score": 34,
       "headline_tone": "혼재/불명",
       "sectors": [
         "반도체/AI"
@@ -188,8 +188,8 @@
       "source": "Idaho State Journal",
       "published_at_utc": "2026-12-23T15:43:42+00:00",
       "category": "korea",
-      "age_hours": 34.2,
-      "freshness_score": 32,
+      "age_hours": 34.7,
+      "freshness_score": 31,
       "headline_tone": "혼재/불명",
       "sectors": []
     },
@@ -199,8 +199,8 @@
       "source": "Reuters",
       "published_at_utc": "2026-12-23T10:51:00+00:00",
       "category": "us_market",
-      "age_hours": 39.1,
-      "freshness_score": 22,
+      "age_hours": 39.5,
+      "freshness_score": 21,
       "headline_tone": "혼재/불명",
       "sectors": [
         "반도체/AI"
