@@ -1,14 +1,14 @@
 {
   "schema_version": 1,
-  "generated_at_kst": "2026-12-25T10:54:51.469345+09:00",
+  "generated_at_kst": "2026-12-25T11:22:45.464596+09:00",
   "analysis_kind": "rule_based_not_ai",
-  "market_snapshot_at": "2026-12-25T10:54:51.342415+09:00",
-  "news_snapshot_at": "2026-12-25T10:33:23.615402+09:00",
+  "market_snapshot_at": "2026-12-25T11:22:45.304244+09:00",
+  "news_snapshot_at": "2026-12-25T11:18:39.090060+09:00",
   "market_snapshot_age_hours": 0.0,
   "market_snapshot_fresh": true,
   "scheduled_briefing_at_kst": "2026-12-25T06:30:00+09:00",
-  "briefing_delay_minutes": 264.9,
-  "briefing_deadline_delay_minutes": 204.9,
+  "briefing_delay_minutes": 292.8,
+  "briefing_deadline_delay_minutes": 232.8,
   "briefing_late_over_10min": true,
   "briefing_deadline_at_kst": "2026-12-25T07:30:00+09:00",
   "briefing_missed_0730_deadline": true,
@@ -27,7 +27,7 @@
     },
     {
       "name": "원/달러",
-      "change_percent": -0.239,
+      "change_percent": -0.24,
       "market_date": "2026-12-25",
       "meaning": "원화 강세 방향"
     }
@@ -60,7 +60,7 @@
       "title": "Wall St ends higher on Nvidia but trade choppy as inflation data spurs caution - Reuters",
       "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNRkh3N2FNMUlBWm9nSTJVYlRjeUpiUGlZYm9BZ1ozVXhkMFFzRU02VFVzejBEYlBkMW40dFl4WUxvUEd4N25WVUttTGUzbE9nY0lLZkZPMFFqSWl4cVhWcVZHd1l4QW1scnNYREZJWkZmSUNocVkyeThEbUVEYmR4MEwwZVEwMGdyS2w4WTVuRTZkSmNsS1VWeVpOSWlNRWk0a3ZUMXRyRzlwVEE?oc=5",
       "source": "Reuters",
-      "published_at_utc": "2026-12-24T00:33:24+00:00"
+      "published_at_utc": "2026-12-23T10:51:00+00:00"
     },
     {
       "title": "Stock Market Today: Dow, S&P 500, Nasdaq Futures Rise on Trade Truce Extension With China — BLIN, SPCX, C - Benzinga",
