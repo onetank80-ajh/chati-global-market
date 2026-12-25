@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "generated_at_utc": "2026-12-24T02:22:44.086618+00:00",
-  "generated_at_kst": "2026-12-24T11:22:44.086618+09:00",
+  "generated_at_utc": "2026-12-25T01:33:23.615402+00:00",
+  "generated_at_kst": "2026-12-25T10:33:23.615402+09:00",
   "source": "Google News public RSS (headlines/links; not verified article contents)",
   "news_kind": "headline_links_not_ai_analysis",
   "items": [
@@ -14,38 +14,45 @@
     },
     {
       "category": "us_market",
-      "title": "Stock Market Today: S&P 500, Nasdaq Rise Despite Core Inflation Hitting 3.4% - Coinpaper",
-      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOX1VDMjV5Q09JZzBZRHBkWldGRW1OSVk0SGRsT3NTSk9zNFYwMmpqZ1N1c0xCQWNtby1TY0RUSkFtYkh6cXlEN1E1S185SmdxZEJGWkF0VFVvR0tKTVE2bzRZTFgtVXVzcmFGVG9weDVjY25rdWF4NmxBdmFTbHJEV3dSektOVHIxNVYwSm1oYmg0SmtoWlUyM0NiMVJhVjI4Z1VoTjRpdDQ?oc=5",
-      "source": "Coinpaper",
-      "published_at_utc": "2026-12-23T16:12:31+00:00"
-    },
-    {
-      "category": "us_market",
-      "title": "\"The stock market has turned into a pinball machine\": The S&P 500 and Nasdaq rebounded ahead of Christmas - Oninvest",
-      "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxQcTFZTTZBenVaUGZhUkRBN2I2cV9BVTBTNWR6WmpiYnV5Umc4YV9IYVlUbERCYlF1a2pjLUgwdnQtcGpuSXl2WGU4dVNhLVd2eGNRVmpMYXNNUXpaaXItaHFJdzhhblIxdmdWRWNWRUQta0FpRE1qUFhQenIzSlI1VzZCcG5kbzk1TzNWRjdUSkxFSGpBVkE1Szl5QWNEYVlBbWcwUFQtNnN6LXFkTHp5LURpMmlJbWdmZXJMamxxWWhtYkE2bVh4bHBlR3RPY3I3VE9RZmdKcUwzdw?oc=5",
-      "source": "Oninvest",
-      "published_at_utc": "2026-12-23T21:26:46+00:00"
-    },
-    {
-      "category": "us_market",
-      "title": "Stock Market Today: Dow, S&P 500 and Nasdaq 100 Futures Rise Ahead of PCE Inflation Data — SPCX, ANT, KOD - Benzinga",
-      "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxNeHllNGE2dmNsRndrYUt5RENaWjFQNndLak4tWVpZMGZOSEtmVzZ2UXhwMFA5bzVidHVKSmE3TTQxcFZBaklBUWtOQXhTTlFkVDlVaXFrOU1obElSVXAzQlZDTjlwV2NfZkJ0SkpoLURpQzR2V3JxVkFuVGF5aHduN2RLMUNwbFNRWXdKSnp6S2dxY01GeEg0bS12bExMVFZydDJiRnEtX2l4WnNVRkRJam1jd045Q2dGRVIwc3hmdDkwRHpFVDRvNVRONkxEanZ5RmE2Wld3TU9ZZ3p1VnhuQ09QWHY?oc=5",
+      "title": "Stock Market Today: Dow, S&P 500, Nasdaq Futures Rise on Trade Truce Extension With China — BLIN, SPCX, C - Benzinga",
+      "url": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxPdVhGb3NiTmU4cU8wcmJQMkVtdngxTjFqSEZpSElSNlJ4WEZ2VE1BaHNlcEgxOERtVnZtTncxQ1prcnNsRm9PMldtUVA3anZTVTU4UGNOd0w1Wl9BdDNQNHNRXzZ1dWxocUh1OGxEcUNnZmk1RWJaU090WnVZWmRfN2Y1cW1NcTlIVGdQNExRcmtmRXpnRlRBVDU0M1hWSUNNdFo1Z0hmbjhvMHlqMVNlRUJNTThrbW9GRkVHUFV5dkFuSk5TWFo4YTJMRlJPb2J3WXhpWFo3TkxoT0ZCMFRlNC1vdjZ6RlVpaVE2Z1NBMkc5RXBTMGEwQ0JB?oc=5",
       "source": "Benzinga",
-      "published_at_utc": "2026-12-23T13:40:00+00:00"
+      "published_at_utc": "2026-12-24T13:35:00+00:00"
     },
     {
       "category": "us_market",
-      "title": "US stocks open subdued after inflation data; AI worries linger - The Economic Times",
-      "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxPYkhOTVYyR2pXN2lLOFNqVUNwY0Y0eXNPT3JZU1VSMVNNUllVQnh0YmNMY0wtMUdWOEJib253dU55N3pibFJ5S2FlYy1yNS14dGdsa19PYjFXZGlHSURacDdycnpkemlSOHRqN0M3STgwcEpOdy11SU9kaHprUk5CWXRyVlUwRzVFMFBLWTFvd0wwTEpBaHVMQUFDRTB3SFJyTnN3U1FITGN1YmwzZ3Vic0F4UndNRmJtc0VNOEJrSHRrRWNSWlUtQUJzTXA5am1vN3JBVUtqRFRSdEM1VWxUWGl5ZER6Z9IB6wFBVV95cUxNS20ySjJzR1N0T0tBR21BUFc0dmx0MzlqT2lIUTdHNVZoNFRQbUZyWXVBNlN3Tm82eWg3b3ByVnZBc3BUbXdfd2VXUUZpYUJzLTNQUkU5TWxWUkM1NUtOanBjNm1mZmhTdElzUGVOeHp1ZzlTMlNvWGs2MHJqN2dSeEJaOWZXRVZHYXdUZXVueXZKUDJpV3JJN1pOX3piZF9ycGNUa0h0djNWMnFST0E4U0JHbG1FS1BWbG94OFd5b1VFNGFiNTBEWGV6eGIwU29ONXVFNjJ0OWxNM1hjUlQwc2dkbDF3WDFmcTA0?oc=5",
-      "source": "The Economic Times",
-      "published_at_utc": "2026-12-23T14:37:42+00:00"
+      "title": "S&P 500 and Nasdaq Aim for Fourth Straight Gain as PCE Inflation Test Looms - BigGo Finance",
+      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9ZLXZvNF9OZVZCbFZHSUFzY2pPczRrOXE5dzNBR0UwMTdFREcxbUM4eXZ2YmktMDdYOUpoT2FzN3lBZGtRdWZEaVJZYkJUSU1lWEkzZ1FkeVM0WGYzbFB2VklJckJvN0c2ZjZDZ1YySndiRU1QVHc?oc=5",
+      "source": "BigGo Finance",
+      "published_at_utc": "2026-12-24T19:20:47+00:00"
+    },
+    {
+      "category": "us_market",
+      "title": "Stock Market Today: Dow, S&P 500, Nasdaq Futures Climb on U.S.-China Trade Truce - CoinCodex",
+      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNODFxUFBqYURKcVhjVzJYOU5rd2RxenEtdjlNVXVOem9QbkxuSlNTLTA3dmZTRHRsRDVTUDQyY3pRQ2ZnNHhVcWw0N3NoY0IyZi1vU21wdldRaDRTWGd0TkVxVVduRklOa0NzazRmNmlqN2hZQVlYamdnQUJ2ZDk1b2h3Mmk3S3Y0VVBJVEkxLVBualRZaHdiaF9HZlB1UDQ2TnNWeHlRbHYyTDNaMkxUMg?oc=5",
+      "source": "CoinCodex",
+      "published_at_utc": "2026-12-24T11:56:00+00:00"
+    },
+    {
+      "category": "us_market",
+      "title": "Nasdaq Reclaims 25,000, Dow Tops 50,000, S&P 500 Nears 7,400: Christmas Rally Is So Back - TradingView",
+      "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxPNlVlc2pLOEEwUEhneU11a18yek1mQTZFN1RWOVlZOENkamtGemtmY2xJeXcxazl3UzBQYXlQOHh6QXdHUzFLSEJURDZmWnNtWEFULVVsbFZLNXhmSlhWRnNRTTkzUGM3SldTNllTSlpyNWlueXhqanR1cWllQzI1cGh6X3MzTkY3ZFRSY1hVaElRYUpiU1lOZ041UUo0OHZjb3BPZVdqZVJacDQzZmFaZ0RKc21lNUlIR0p5d3ppc21HbE81elRKZmVZWDBBTGtZdXNyTmtzWjhMRlRYMXU4bA?oc=5",
+      "source": "TradingView",
+      "published_at_utc": "2026-12-24T07:44:00+00:00"
     },
     {
       "category": "semiconductor",
-      "title": "Stock Market Today, Dec. 23: Nvidia Rises on Reports of $250 Billion SpaceX Chip Order - The Motley Fool",
-      "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxOWXlDRVIwY2I2WmxZdThYaVc2LVJZemV6djJTTUY4cm91Y3JyRFQySEhZaFlQc21NbklScGZpV01xVldEUE9WSDZCMzhELTVMbnJwMGNFczhSOUJnMTZKZkpJdmZJU3ZMeUtnSkRfNm91Yjg5WmdGVGVRcWh1aF9MXzYtWHI4eHF0TFFmd1lFWmZZamJfWmlva0xNX2xtOGJ4Qm1SdjAwVjNMTnB1cnFtLUZfeTYzdXhtaEJNRXdJRWhMdVhlTEpzbE5yOE05TEszekJBN0NvWjJYVDdERUZj?oc=5",
+      "title": "Not Nvidia. Not Broadcom. This Stock Gets Paid Either Way in the AI Chip War. - Yahoo Finance",
+      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPNmcyUW9NOHRyOXgxeS1fdGRrWGhLczhEMHhqQVVSMy1nMjgtSHVldW4tRFdBT3ozU2oxdHkyT01yRXg1MS11ZEh5YWpncms4bGhhd0lBWDBCTkRTTUVaYUlzMWFGTmJVT24tNWNMSDIwTy1oVER4SVRINjZ0UXBOeDRVaTN4bi1CTmFhTGtsNGZGZ181aklxaw?oc=5",
+      "source": "Yahoo Finance",
+      "published_at_utc": "2026-12-24T21:20:02+00:00"
+    },
+    {
+      "category": "semiconductor",
+      "title": "Not Nvidia. Not Broadcom. This Stock Gets Paid Either Way in the AI Chip War. - The Motley Fool",
+      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPRk1HMEhqZENnS2RwWks2V3Y2Tm8zNjh1dFdLS1M2ZFlkcXViTnZ0ckNjb00yYnRWS19CcERZZXI3OUpUVEJ2QjhLMGlLSU4wVTE0RTkxUXFoekhGZm1oekc2TkExbXJWeXI2cEFtM1FXWE9IUjFUNWpMUG9xZ3kzVkRtakIxaEJGSVBTQTdMOFpwbk9BWWtiOHZ6OFdwUkVidkRJTW5ZVGZiREFBWDExaGZzZEpYTFdr?oc=5",
       "source": "The Motley Fool",
-      "published_at_utc": "2026-12-23T22:54:06+00:00"
+      "published_at_utc": "2026-12-24T21:00:02+00:00"
     },
     {
       "category": "semiconductor",
@@ -56,38 +63,45 @@
     },
     {
       "category": "semiconductor",
-      "title": "Cathie Wood's ARK Boosted Its Taiwan Semiconductor Stake 20% in a Week While Nearly Halving NVIDIA. TSM Has Climbed 8% Over That Stretch - 24/7 Wall St.",
-      "url": "https://news.google.com/rss/articles/CBMihwJBVV95cUxPX1hKM204SGhmejhxcG1kemRtWDQ1U0psMGJiR1hTeW1Wejl2cjNweG1NUTVQanQxZV9lUy1YaWRTRmRGS05tMzltak5ZVWlIUWw3MkcydTJvejYzdkhCZldCVndXTzFqUVVWWThRcThkVEI2MElOd2ptd0REUDlmR19SSFdDMEprMG41SG5IUjQ0d0QwaHl5WExMMG5peTZnNDhLRDRHRUppUkhYX3IxZFRWVUtmVERJS1hEcF9WWnBCQVpNVXFWeGd4dnlyeUxCb2VtcHB6U1h6aVcyRHg1a1E4OWpONFNMbXptT3VKNGhUaTluQ2NaZlZUTWZXTmlZck9TM25Taw?oc=5",
+      "title": "Prediction: Nvidia Stock Will Skyrocket in 2027 Thanks to This Incredible News From Micron CEO Sanjay Mehrotra - Nasdaq",
+      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQcVkySkpNbDlaQzZ3dlBnaHFxU3pJekFMNm01VTFxS240cW82amZCT0pnbVJXYTBCN1lveHlyeWt4SWJIcVVPVFYtc2hlcEVlSlNwc0lrN0YxRkxtYUxJZGdKcVRVVTh4TENZTEFGd1RRWXJLSHRrZktBaGFmeUZlV1VjRjJjMng4T0ZBZlo4NkJSUVhpUXdwVzNtYWRyUmwtcmhCZEFUY0RKN3VuYTQtYWp2dy00ZW8?oc=5",
+      "source": "Nasdaq",
+      "published_at_utc": "2026-12-23T17:22:00+00:00"
+    },
+    {
+      "category": "semiconductor",
+      "title": "Nvidia Fell 4.6% and AMD Dropped 5.8%. Should Investors Buy the AI Chip Sell-Off Heading Into 2027? - 24/7 Wall St.",
+      "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQeUZqZzBmR0J2Vi1oeUpSMUNYeDJvRC1JZ29XNWFHN0E4dVk0clJZYUhHazVLaU8xbXZiUElRZlhvUGZneE5DLXpxV000VllISjRiY1FoX21nOGFKd2dUMzJSR1Q0MmRtTkRVRklmeVREV1VEVzhUSVlIZC0zYXAyVHZEdXdPc2F3M0pUeFBQZzZjNWg4VlFVV2NOUGV1ZG4xSHRGSjBUbTUxeEVGdWdrcTNSOWtUbGVLLXlnMUhKRkUtYkhaYTFkOXRuWEZ2QWx3aGdHZVdB?oc=5",
       "source": "24/7 Wall St.",
-      "published_at_utc": "2026-12-23T16:03:00+00:00"
+      "published_at_utc": "2026-12-23T18:00:00+00:00"
     },
     {
-      "category": "semiconductor",
-      "title": "Nvidia and other chip stocks slide after the Match Act passes. China’s next move is the big question. - MarketWatch",
-      "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNTlJJV2NUVzYzdEtZcXE5eVRJZ0R5SGp6bjFteTEwc1IyZFlYSEs4VDR0QXNwX3FRMmIzbWVRbXQ2UG1tNkhHVUV6WHRoemZBaDlIbUtqVFBzRUc0Vm02eTBJMEQyUExKUGxySm5PNkVSdld1SHpYQ3dBbmx3ZFNBem5WOE5GSTk0YkQ0S2p4YUFhSW9jRzlZcUlTbXA1a09EbTBwdGR4Nm5hMW1WV0FkSlFaeE42ZEdobHBMRjRPc0wyejA2S00teXU3SGk1TG44?oc=5",
-      "source": "MarketWatch",
-      "published_at_utc": "2026-12-22T22:45:00+00:00"
+      "category": "korea",
+      "title": "US, China trade truce lends Christmas lift to stocks - Sacramento Bee",
+      "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1KSUZ3MXpYVldVakVxWjhZN3Uxem5tSGppLTVGQWpSNXAxalR2SG4wS0lEQzA2MTBtekd3RlpNWDI4N1F5TUcwNHFYN1V3LTJiNENPZmVTQWZKak5WLUhsWmdvOGZjZUZBWmhhVmFFZkJyclN1Z25WS1Z2QQ?oc=5",
+      "source": "Sacramento Bee",
+      "published_at_utc": "2026-12-24T05:10:06+00:00"
     },
     {
-      "category": "semiconductor",
-      "title": "S&P 500, Nasdaq end lower on chip-export curbs, Nvidia downgrade - Reuters",
-      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNWHgwTDBtbDl5UnlKTnhOS3p5bjBBV1JMUHpkRzJZWV9Ra3EwejlwUEg1R2F4RmlkNDExV2hKRnJOOWpDYmg2V1FOazVjd0Itd21GSkxUSzBYZEFMbXU2TjBnanoxanZvQnJIZUE3X19IdjVzMkdKMXR1Mm9QSWVDOWtKd2lod2M0NzVsYTdlak1MM2s2X3ljcXcyMnc5VENpZGdVT0d0WHFPYk5Tbllqdnh1UnZjYzdZ?oc=5",
-      "source": "Reuters",
-      "published_at_utc": "2026-12-22T10:12:00+00:00"
+      "category": "korea",
+      "title": "Wall Street drifts in its last full day of trading this week - Idaho State Journal",
+      "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxQSFg2cmpOZlI3Y1V0RlcyMUdNQWZPQlJPTXZKUUhRRDBGbUNYX0VwMWFWa05sUEhJeWhuRjk0ckVhTTAxaEdWTmRvQnFVaV8yQjBjMXRDWXFUTi1ZODdlNUdmallyU1BZZnp2WFdJM2tGelBCUXZ4Q21QYzl5S3pvRXhhRENQcDNUWXlqdFZvOWpBN2NQeHRCSTlpeGljMjdFZTVuWGZyNEhmaUlZcXdTNFAyWUdIUGJMTUF0ZFZPNzZUY1BjZWhvWEZyLUNVTHRVWUFxVXN2NTlzaXhzNjFLSVhabw?oc=5",
+      "source": "Idaho State Journal",
+      "published_at_utc": "2026-12-23T15:43:42+00:00"
     },
     {
       "category": "korea",
       "title": "US stocks rise in their last full day of trading for the week - Post Register",
-      "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxORXhDVHk1VlV2dWtncTBLampVbE9ra3VNaUxnRE14ZFhOTmd4QkRHTEdGVEswWjRUOEZETDdkSVNtclNZUjlESm11U0MwSWN1ZTROMWV3dWFYaU0zZlFVbGcwTlNrbHVxcTBlTTh0S3c2Q2ZTSHJmdnBQcmQ3QU1RaF96VGVUcmN3RjVjN0ZyaTlPcm9CNF9YSVJRck5NX1p0WUpfSGcxVW1nR3FVSzJXNUYwN0xYSHJWMm5WN0xIclZJUWUzNjJCZUdaclA5b21IajN5MDNZQnpyUmFEbHVaUEw4Yw?oc=5",
+      "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxOUjVpc3d1TkhzTzVKT01veFA3alNfT2tCdE1Qb0lRUmFuTnZDeXN0cmxCZEc2eGhuS2VHVDBSYjh0R1p0Z1lrRXlnNHhpSk5hQkRUNUxTRm9IQUFOTXR3ZW11NHBkNkM3Yjd0MkptamZ6MlRGdnVleUpjbkd2RmJPZ0dXaFhZT2M0OGxrLXdfTE9hakRsTWJQTlZaYjZIWkstRE0xS3Yxa2VMMi0yWjN0S29mcmg0QXRmaHRMbDRfOG0tTXFPNm5xOFRGTjYxS2lMRUM5X2pLazN5NGFUY3lVNTd3?oc=5",
       "source": "Post Register",
-      "published_at_utc": "2026-12-23T21:24:40+00:00"
+      "published_at_utc": "2026-12-23T22:15:22+00:00"
     },
     {
       "category": "korea",
-      "title": "Wall Street drifts in quiet, mixed trading in its last full day of the week - Idaho State Journal",
-      "url": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxPeU1TUHJmaE1HMUhjaHZTY3hoTFh2Y0NHeWtMRXRiNDN2amdBMktVdjIyX0x5eWpXOW5KSHNaaW12T1p5NGFzQnY0S01LNHBiaFNRRC02empyVlRFMmVGMXYwaHcyVWdqOVJrMkZtVHBBTFRUZ3kzai1QdU9qZmE0Si1vUjl0YU1hQm9qaXNDSXV2cnFxTmdyV01NdVprU18tcEVYOFdMR0RtMVg1T2FNZ01DbXQ0YlVHd2ZRM1dXQUhBNWlqSVFNMFQ2RUIyd1hSdGw2VVhKZ0xIQXNYSjZNc1FVRGh3VXFtb21VdTR6cjBTc3ViUEE?oc=5",
-      "source": "Idaho State Journal",
-      "published_at_utc": "2026-12-23T14:33:29+00:00"
+      "title": "US stocks rise in their last full day of trading for the week - Rutland Herald",
+      "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxNVjZQVThHaE9VVFNEb3pwb2xLZ3c4U1IyU2hoamp2aUhoZ3htbmF2MjZod051bFI4dENfU2JXT3ZOcU5CQ3NHUEJmbTQ3WkFXOFpqSUt4MXI1aGg3TF8zTDY4TWF2dVdiVnFUWlB5S0ltcnA5dF92YjJQUnFVRUlMZkdpZWJSakJFaW54U1lVWEs4LUkzakR5eTNuWFdmSFdWQ1h1aGFMVHkzWGJJa09ydHkycEtyem5yT0J5YUozekRXWGt3ZHo0VGhaZFp4NDVDWDY5UV9OSG5VbWxZT2ZOTmFLM0V3dlI0eUZj?oc=5",
+      "source": "Rutland Herald",
+      "published_at_utc": "2026-12-23T21:11:26+00:00"
     },
     {
       "category": "korea",
@@ -95,20 +109,6 @@
       "url": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxPQ2V5RDZFazRRR3pKTWJ6MlVBeU9PV0N1VWd2TXd6OUJRblpyemRfMDhoYTQ3b0pnMXdNb1pFSDYwdHRUbjF6emloakFlcjhaWHV6cjJPSUZzUXh1YmN3UjgtRkZDSTEwUjJPcjQ5SHhYU1BfR3lzSmpBUk4yZm1aS0pSU0tDSlR1bjhUMDc1VlJmOGl6ak9CVlMxRFFaMklPX0t4NEYyS29tbV9nMi1hNWJxZTE2RkFjVWhyd1ZMVFBTVVpVZFlmbzcySEd0eWlVaUlwRzJDY1ExRjViTFpmTVM2YnZycEtiRlFJU3NxNWpHZkhF?oc=5",
       "source": "Bozeman Daily Chronicle",
       "published_at_utc": "2026-12-23T05:30:50+00:00"
-    },
-    {
-      "category": "korea",
-      "title": "[Closing Market] KOSPI Rebounds Above 5,220 on Institutional Buying - Businesskorea",
-      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBXRERGMGUwdTJpUmdMWEhURGNrOFdFeUpqUUs1MTcyRUZlc09lRVNPLWY4M01SWlFqSi1jRlZiZ3lWcVVfeExXVzZDZ0tnSXhuQWhqYzNxMEhXaTg3Sk9YNHcxYS10T0hHd29GV1FoSmJDeFVx?oc=5",
-      "source": "Businesskorea",
-      "published_at_utc": "2026-12-23T09:24:06+00:00"
-    },
-    {
-      "category": "korea",
-      "title": "[2026 Stock Market Year in Review] July, South Korea | KOSPI Falls 22%…Historic 17.91% Rebound on Final Trading Day - www.theconnectmoney.com",
-      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE94SkNIR0QzY2ZwVklhZkRYNktvdDg4RElrS3l5ck85d2Y1X0gtdVBmLTI0WVlEYnVBWXRUMkR6bEpDWTNBZmFNRWRka3IwTnhJR0VOdTB0di03dEJmYlBQeg?oc=5",
-      "source": "www.theconnectmoney.com",
-      "published_at_utc": "2026-12-22T23:16:00+00:00"
     }
   ],
   "warnings": []
