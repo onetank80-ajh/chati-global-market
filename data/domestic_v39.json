@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "generated_at_utc": "2026-12-24T14:48:56.258269+00:00",
-  "generated_at_kst": "2026-12-24T23:48:56.258269+09:00",
+  "generated_at_utc": "2026-12-25T14:44:59.544176+00:00",
+  "generated_at_kst": "2026-12-25T23:44:59.544176+09:00",
   "data_kind": "daily_close_snapshot_not_live",
   "source": "Yahoo Finance via yfinance (unofficial, may be delayed)",
   "markets": {
@@ -13,7 +13,7 @@
       "close": 5246.43,
       "previous_close": 5223.44,
       "change_percent": 0.44,
-      "volume": 166544
+      "volume": 166500
     },
     "kosdaq": {
       "symbol": "^KQ11",
@@ -23,7 +23,7 @@
       "close": 737.23,
       "previous_close": 740.53,
       "change_percent": -0.446,
-      "volume": 537538
+      "volume": 537500
     },
     "samsung": {
       "symbol": "005930.KS",
