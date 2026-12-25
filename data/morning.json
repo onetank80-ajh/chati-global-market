@@ -1,34 +1,34 @@
 {
   "schema_version": 1,
-  "generated_at_kst": "2026-12-24T12:33:27.051741+09:00",
+  "generated_at_kst": "2026-12-25T10:33:20.182582+09:00",
   "analysis_kind": "rule_based_not_ai",
-  "market_snapshot_at": "2026-12-24T11:55:52.554912+09:00",
+  "market_snapshot_at": "2026-12-25T10:33:20.038415+09:00",
   "news_snapshot_at": "2026-12-24T11:22:44.086618+09:00",
-  "market_snapshot_age_hours": 0.63,
+  "market_snapshot_age_hours": 0.0,
   "market_snapshot_fresh": true,
-  "scheduled_briefing_at_kst": "2026-12-24T06:30:00+09:00",
-  "briefing_delay_minutes": 363.5,
-  "briefing_deadline_delay_minutes": 303.5,
+  "scheduled_briefing_at_kst": "2026-12-25T06:30:00+09:00",
+  "briefing_delay_minutes": 243.3,
+  "briefing_deadline_delay_minutes": 183.3,
   "briefing_late_over_10min": true,
-  "briefing_deadline_at_kst": "2026-12-24T07:30:00+09:00",
+  "briefing_deadline_at_kst": "2026-12-25T07:30:00+09:00",
   "briefing_missed_0730_deadline": true,
   "indicators": [
     {
       "name": "미국 대형주",
-      "change_percent": 0.825,
-      "market_date": "2026-12-23",
+      "change_percent": 0.711,
+      "market_date": "2026-12-24",
       "meaning": "상승"
     },
     {
       "name": "반도체",
-      "change_percent": 1.745,
-      "market_date": "2026-12-23",
-      "meaning": "상승"
+      "change_percent": -0.895,
+      "market_date": "2026-12-24",
+      "meaning": "하락"
     },
     {
       "name": "원/달러",
-      "change_percent": -0.16,
-      "market_date": "2026-12-24",
+      "change_percent": -0.239,
+      "market_date": "2026-12-25",
       "meaning": "원화 강세 방향"
     }
   ],
@@ -39,7 +39,7 @@
         "삼성전자",
         "SK하이닉스"
       ],
-      "view": "방향 확인 필요",
+      "view": "변동성 주의",
       "basis": "필라델피아 반도체지수와 최근 뉴스 제목"
     },
     {
