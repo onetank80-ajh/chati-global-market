@@ -1,16 +1,16 @@
 {
   "schema_version": 1,
-  "generated_at_kst": "2026-12-25T12:16:28.389765+09:00",
+  "generated_at_kst": "2026-12-28T10:28:57.318555+09:00",
   "analysis_kind": "rule_based_not_ai",
-  "market_snapshot_at": "2026-12-25T11:47:00.752540+09:00",
+  "market_snapshot_at": "2026-12-28T10:28:57.153989+09:00",
   "news_snapshot_at": "2026-12-25T11:22:48.801797+09:00",
-  "market_snapshot_age_hours": 0.49,
+  "market_snapshot_age_hours": 0.0,
   "market_snapshot_fresh": true,
-  "scheduled_briefing_at_kst": "2026-12-25T06:30:00+09:00",
-  "briefing_delay_minutes": 346.5,
-  "briefing_deadline_delay_minutes": 286.5,
+  "scheduled_briefing_at_kst": "2026-12-28T06:30:00+09:00",
+  "briefing_delay_minutes": 239.0,
+  "briefing_deadline_delay_minutes": 179.0,
   "briefing_late_over_10min": true,
-  "briefing_deadline_at_kst": "2026-12-25T07:30:00+09:00",
+  "briefing_deadline_at_kst": "2026-12-28T07:30:00+09:00",
   "briefing_missed_0730_deadline": true,
   "indicators": [
     {
@@ -27,8 +27,8 @@
     },
     {
       "name": "원/달러",
-      "change_percent": -0.242,
-      "market_date": "2026-12-25",
+      "change_percent": -0.006,
+      "market_date": "2026-12-24",
       "meaning": "원화 강세 방향"
     }
   ],
@@ -40,7 +40,7 @@
         "SK하이닉스"
       ],
       "view": "변동성 주의",
-      "basis": "필라델피아 반도체지수와 최근 뉴스 제목"
+      "basis": "필라델피아 반도체지수(최근 뉴스 근거 없음)"
     },
     {
       "name": "미국 대형주 연동",
@@ -55,58 +55,10 @@
       "basis": "원/달러 환율 변화"
     }
   ],
-  "headlines": [
-    {
-      "title": "Wall St ends higher on Nvidia but trade choppy as inflation data spurs caution - Reuters",
-      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNRkh3N2FNMUlBWm9nSTJVYlRjeUpiUGlZYm9BZ1ozVXhkMFFzRU02VFVzejBEYlBkMW40dFl4WUxvUEd4N25WVUttTGUzbE9nY0lLZkZPMFFqSWl4cVhWcVZHd1l4QW1scnNYREZJWkZmSUNocVkyeThEbUVEYmR4MEwwZVEwMGdyS2w4WTVuRTZkSmNsS1VWeVpOSWlNRWk0a3ZUMXRyRzlwVEE?oc=5",
-      "source": "Reuters",
-      "published_at_utc": "2026-12-23T10:51:00+00:00"
-    },
-    {
-      "title": "Stock Market Today: Dow, S&P 500, Nasdaq Futures Rise on Trade Truce Extension With China — BLIN, SPCX, C - Benzinga",
-      "url": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxPdVhGb3NiTmU4cU8wcmJQMkVtdngxTjFqSEZpSElSNlJ4WEZ2VE1BaHNlcEgxOERtVnZtTncxQ1prcnNsRm9PMldtUVA3anZTVTU4UGNOd0w1Wl9BdDNQNHNRXzZ1dWxocUh1OGxEcUNnZmk1RWJaU090WnVZWmRfN2Y1cW1NcTlIVGdQNExRcmtmRXpnRlRBVDU0M1hWSUNNdFo1Z0hmbjhvMHlqMVNlRUJNTThrbW9GRkVHUFV5dkFuSk5TWFo4YTJMRlJPb2J3WXhpWFo3TkxoT0ZCMFRlNC1vdjZ6RlVpaVE2Z1NBMkc5RXBTMGEwQ0JB?oc=5",
-      "source": "Benzinga",
-      "published_at_utc": "2026-12-24T13:35:00+00:00"
-    },
-    {
-      "title": "S&P 500 and Nasdaq Aim for Fourth Straight Gain as PCE Inflation Test Looms - BigGo Finance",
-      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9ZLXZvNF9OZVZCbFZHSUFzY2pPczRrOXE5dzNBR0UwMTdFREcxbUM4eXZ2YmktMDdYOUpoT2FzN3lBZGtRdWZEaVJZYkJUSU1lWEkzZ1FkeVM0WGYzbFB2VklJckJvN0c2ZjZDZ1YySndiRU1QVHc?oc=5",
-      "source": "BigGo Finance",
-      "published_at_utc": "2026-12-24T19:20:47+00:00"
-    },
-    {
-      "title": "Stock Market Today: Dow, S&P 500, Nasdaq Futures Climb on U.S.-China Trade Truce - CoinCodex",
-      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNODFxUFBqYURKcVhjVzJYOU5rd2RxenEtdjlNVXVOem9QbkxuSlNTLTA3dmZTRHRsRDVTUDQyY3pRQ2ZnNHhVcWw0N3NoY0IyZi1vU21wdldRaDRTWGd0TkVxVVduRklOa0NzazRmNmlqN2hZQVlYamdnQUJ2ZDk1b2h3Mmk3S3Y0VVBJVEkxLVBualRZaHdiaF9HZlB1UDQ2TnNWeHlRbHYyTDNaMkxUMg?oc=5",
-      "source": "CoinCodex",
-      "published_at_utc": "2026-12-24T11:56:00+00:00"
-    },
-    {
-      "title": "Nasdaq Reclaims 25,000, Dow Tops 50,000, S&P 500 Nears 7,400: Christmas Rally Is So Back - TradingView",
-      "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxPNlVlc2pLOEEwUEhneU11a18yek1mQTZFN1RWOVlZOENkamtGemtmY2xJeXcxazl3UzBQYXlQOHh6QXdHUzFLSEJURDZmWnNtWEFULVVsbFZLNXhmSlhWRnNRTTkzUGM3SldTNllTSlpyNWlueXhqanR1cWllQzI1cGh6X3MzTkY3ZFRSY1hVaElRYUpiU1lOZ041UUo0OHZjb3BPZVdqZVJacDQzZmFaZ0RKc21lNUlIR0p5d3ppc21HbE81elRKZmVZWDBBTGtZdXNyTmtzWjhMRlRYMXU4bA?oc=5",
-      "source": "TradingView",
-      "published_at_utc": "2026-12-24T07:44:00+00:00"
-    },
-    {
-      "title": "Not Nvidia. Not Broadcom. This Stock Gets Paid Either Way in the AI Chip War. - Yahoo Finance",
-      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPNmcyUW9NOHRyOXgxeS1fdGRrWGhLczhEMHhqQVVSMy1nMjgtSHVldW4tRFdBT3ozU2oxdHkyT01yRXg1MS11ZEh5YWpncms4bGhhd0lBWDBCTkRTTUVaYUlzMWFGTmJVT24tNWNMSDIwTy1oVER4SVRINjZ0UXBOeDRVaTN4bi1CTmFhTGtsNGZGZ181aklxaw?oc=5",
-      "source": "Yahoo Finance",
-      "published_at_utc": "2026-12-24T21:20:02+00:00"
-    },
-    {
-      "title": "Not Nvidia. Not Broadcom. This Stock Gets Paid Either Way in the AI Chip War. - The Motley Fool",
-      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPRk1HMEhqZENnS2RwWks2V3Y2Tm8zNjh1dFdLS1M2ZFlkcXViTnZ0ckNjb00yYnRWS19CcERZZXI3OUpUVEJ2QjhLMGlLSU4wVTE0RTkxUXFoekhGZm1oekc2TkExbXJWeXI2cEFtM1FXWE9IUjFUNWpMUG9xZ3kzVkRtakIxaEJGSVBTQTdMOFpwbk9BWWtiOHZ6OFdwUkVidkRJTW5ZVGZiREFBWDExaGZzZEpYTFdr?oc=5",
-      "source": "The Motley Fool",
-      "published_at_utc": "2026-12-24T21:00:02+00:00"
-    },
-    {
-      "title": "Trump Signals Opposition To AI Chips Bill, Warns Of China Trade War - Investor's Business Daily",
-      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOOVRIcmQ2WDBfQlpvc3hueHRfRldWTDlrbEJiVXotY3RVYlVDMWtlazhoSjBLRks5S0JVTlZPUkd2MjhnTHRkUlVaTmdzRy1mZjc5Ny12ZFR1RGs0ZXZLY0hObGUxVFhUR1hjalpLX2I5R243YUxWSlpSYk02b3BTdVNRbDRDemVZSWgxekpXeHozZUZ0NHNV?oc=5",
-      "source": "Investor's Business Daily",
-      "published_at_utc": "2026-12-23T21:34:00+00:00"
-    }
-  ],
-  "news_snapshot_fresh": true,
+  "headlines": [],
+  "news_snapshot_fresh": false,
   "warnings": [
+    "뉴스 수집 시각이 오래되었거나 확인되지 않아 이전 헤드라인을 숨겼습니다.",
     "오전 7시 30분 브리핑 게시 목표 시각을 넘겼습니다.",
     "기존 market.json/news.json 스냅샷을 바탕으로 생성",
     "기사 본문 미검증, AI 번역·요약 아님",

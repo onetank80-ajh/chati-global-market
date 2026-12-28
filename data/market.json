@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "generated_at_utc": "2026-12-25T02:47:00.752540+00:00",
-  "generated_at_kst": "2026-12-25T11:47:00.752540+09:00",
+  "generated_at_utc": "2026-12-28T01:28:57.153989+00:00",
+  "generated_at_kst": "2026-12-28T10:28:57.153989+09:00",
   "data_kind": "daily_close_snapshot_not_live",
   "source": "Yahoo Finance via yfinance (unofficial, may be delayed)",
   "markets": {
@@ -20,9 +20,9 @@
       "symbol": "^SOX",
       "name": "PHLX Semiconductor",
       "unit": "points",
-      "close": 9743.2529,
+      "close": 9743.25,
       "previous_close": 9831.2695,
-      "change": -88.0166,
+      "change": -88.0195,
       "change_percent": -0.895,
       "market_date": "2026-12-24",
       "status": "ok"
@@ -31,11 +31,11 @@
       "symbol": "KRW=X",
       "name": "USD/KRW",
       "unit": "KRW per USD",
-      "close": 1333.02,
-      "previous_close": 1336.25,
-      "change": -3.23,
-      "change_percent": -0.242,
-      "market_date": "2026-12-25",
+      "close": 1336.25,
+      "previous_close": 1336.33,
+      "change": -0.08,
+      "change_percent": -0.006,
+      "market_date": "2026-12-24",
       "status": "ok"
     },
     "nasdaq": {
