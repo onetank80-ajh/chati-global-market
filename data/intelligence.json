@@ -1,11 +1,11 @@
 {
   "schema_version": 1,
-  "generated_at_utc": "2026-12-28T01:28:57.283735+00:00",
+  "generated_at_utc": "2026-12-28T01:44:01.784384+00:00",
   "analysis_kind": "rule_based_headlines_only_no_translation_no_ai_no_prediction",
   "headline_count_before": 15,
-  "headline_count_after": 0,
-  "news_snapshot_fresh": false,
-  "market_snapshot_at": "2026-12-28T10:28:57.153989+09:00",
+  "headline_count_after": 14,
+  "news_snapshot_fresh": true,
+  "market_snapshot_at": "2026-12-28T10:44:01.681388+09:00",
   "market_signals": {
     "sp500": {
       "change_percent": 0.711,
@@ -18,8 +18,8 @@
       "status": "ok"
     },
     "usdkrw": {
-      "change_percent": -0.006,
-      "market_date": "2026-12-24",
+      "change_percent": 0.13,
+      "market_date": "2026-12-28",
       "status": "ok"
     },
     "nasdaq": {
@@ -36,7 +36,7 @@
         "SK하이닉스"
       ],
       "view": "변동성 주의",
-      "basis": "필라델피아 반도체지수(최근 뉴스 근거 없음)"
+      "basis": "필라델피아 반도체지수와 최근 뉴스 제목"
     },
     {
       "name": "미국 대형주 연동",
@@ -47,13 +47,164 @@
     {
       "name": "환율 민감 업종",
       "related_stocks": [],
-      "view": "원화 강세 참고",
+      "view": "환율 변동 확인",
       "basis": "원/달러 환율 변화"
     }
   ],
-  "top_headlines": [],
+  "top_headlines": [
+    {
+      "title": "“Samsung Electronics, SK hynix and the KOSPI Can All Rise Further”... A 20-Year Value-Investing Veteran’s Insight - 매일경제",
+      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE9zSmt2QXJjWnR5dzYxSkVYcUNnbnZ3RmxCRGtuZFRvRXpZQXdxNVhpSE41SExyakJjM2lxN2prMHVLcXg4Q01WVW5pRjE4cFE?oc=5",
+      "source": "매일경제",
+      "published_at_utc": "2026-12-27T21:13:33+00:00",
+      "age_hours": 4.5,
+      "relevance_score": 79,
+      "tags": [
+        "한국시장 직접언급",
+        "반도체/AI"
+      ],
+      "category": "korea",
+      "needs_verification": true
+    },
+    {
+      "title": "Seoul shares open lower on year-end dividend cutoff - The Korea Times",
+      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPTmk4TnZHVkRaNmJocDJvT2FYUVlKY09ZLU9ydWs2em5lMGxNQ3EyelpyS3VjcGtxcUNuVTlpRnoteE1OV0FCcXI4Rk9OT0lNbmFHRmVtT2lWaFJCUW9HZ1RfeE83eDF2cHJ6TkQzX2VUaUhUNzNzUTZpdTJnMUR0bXBRUzM0emFnNjNWMnpOZUlQbzZadUUwdGVGQ2VZUdIBowFBVV95cUxNN1dRbVNQWE80NVByVTZUaGdVZGRMSDZFV08wbnZFNDNPTkVDMDZwY2ZKNVpSSEZuWmZtczZmek5WbXI3R0c5aWd0aVozaXpISWVRRXlwR0I0TWl4M2t2Nk5wblpqTUVveUZmM3dlNHZqTjFHa1pjTFJqRy1ZVnJQWVdnSVlUdWQ5RmpaTmt4aHNhSUtNY1UtMmFIRUxuVWxhSFdV?oc=5",
+      "source": "The Korea Times",
+      "published_at_utc": "2026-12-28T00:33:02+00:00",
+      "age_hours": 1.2,
+      "relevance_score": 55,
+      "tags": [
+        "한국시장 직접언급"
+      ],
+      "category": "korea",
+      "needs_verification": true
+    },
+    {
+      "title": "Korea fund may cushion stocks but cannot replace foreign investors - Chosunbiz",
+      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQRUlFekpiRDhLTUJZUjNFNGswZndsckY4MTZsVjNuOFI4RjVGbDdPcFZZcVN1NE5HSlR3TmFTUXdQa3JsS1NNRHZabW9nZHlhUDRmNk9NY0FFRDVpZXRXRUQtY1pjM053Wmt2NWhQYlBKQ1ZDUnBaRGY4SWFkaVFWT9IBlAFBVV95cUxOcDQ1OFo3UlNGZ2RpRDU3amVSdlhqemlLNVVWVm9zYldvRl81T09FVXBHQXRQanhERjRFQ2RuN3ZwanBOWlpxclJnSHlPeVBLeVRVNTNuU1VBLS1QZFFTMTc0SGNwZV9ubGpkWTNDazhZZ1BlT0QtQUxaOFhfWDM4alFWREJPeDV0RHBnYkRWaU1WSGph?oc=5",
+      "source": "Chosunbiz",
+      "published_at_utc": "2026-12-27T21:00:00+00:00",
+      "age_hours": 4.7,
+      "relevance_score": 54,
+      "tags": [
+        "한국시장 직접언급"
+      ],
+      "category": "korea",
+      "needs_verification": true
+    },
+    {
+      "title": "South Korea's KOSPI Faces Pivotal Final Three Trading Days of the Year as Ex-Dividend Date and FOMC Minutes Set Direction - BigGo Finance",
+      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5CNkNKMklqNkhRYm94bEJSMmZTWnRvay1OaUlsM3BsMy1MQ1YyYVJfZGpSbFFJZVFRWUJpVmsxdXpHeWF3TWpKeU44RTlPUFRQbDA3b3NRSU53ZndjSFp3SjdEMmtpVHJENTlDamlrcjhRdmRfZXc?oc=5",
+      "source": "BigGo Finance",
+      "published_at_utc": "2026-12-27T16:32:18+00:00",
+      "age_hours": 9.2,
+      "relevance_score": 52,
+      "tags": [
+        "한국시장 직접언급"
+      ],
+      "category": "korea",
+      "needs_verification": true
+    },
+    {
+      "title": "The Week Ahead: Fed Minutes Test Stock Market Recovery in Holiday-Shortened Week - FXEmpire",
+      "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPdndVOHdjNTZ6dUd2ZXplc0dyZUhtQ1hOcm0tX0hSRjl2bE9YZVRZMUZORzFZeGFsYWJUelJaLW1RUnlFOUtrMjFaNzl6LUlBMzQ2a3ZMbU1jU29OTkQxUUJnZ21YMnJCVjRueDVKeDJBR2J4VWlIQ0wzUWpIYzc0YlpuYkU5b3pPSE9IeC1UOExtUWc2aFpFUkszNjJVQ2RBcmVHNkVHWVNHVXM2bTRiYWhmZ1pfOGhNLTBhbTBpczFhZHcxTlZnc2dR?oc=5",
+      "source": "FXEmpire",
+      "published_at_utc": "2026-12-28T00:39:41+00:00",
+      "age_hours": 1.1,
+      "relevance_score": 50,
+      "tags": [
+        "거시경제"
+      ],
+      "category": "us_market",
+      "needs_verification": true
+    },
+    {
+      "title": "New York Stocks Rally as U.S.-China Trade Truce Extended 6 Months… Nvidia Surges 4.4%, Dow Up 325 Points - BigGo Finance",
+      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9GS09jaHk5aDVxOHZDVG9xSG1LcHRtTi1hcHZsclJqU3VWbmpUc1Y2YXR2NXdnV3ZBRnFIRUhibFBCYW51VnVkVnVEV1VJRVJrQnNUVjVlSk5YNkVhRW52MS1PUzFUU1hpSEJKeFpqYTdPLVlUWGc?oc=5",
+      "source": "BigGo Finance",
+      "published_at_utc": "2026-12-27T13:48:07+00:00",
+      "age_hours": 11.9,
+      "relevance_score": 42,
+      "tags": [
+        "반도체/AI"
+      ],
+      "category": "semiconductor",
+      "needs_verification": true
+    },
+    {
+      "title": "Prediction: Nvidia Could Be the Safest Semiconductor Investment for 2027 Despite Export Restrictions - Nasdaq",
+      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPa3huQVVReEZQR3g0dkZOTDNjdzRlMXNNeFdLN3ZUcGxyLTBlMnpIQk9zMHBCNnRYLURVZHlrbkVNRlpDUzRxTVo5SWxXYW5jbWYxUUJMZ1ZLaXMtNXpQMkxEcXZxTndYS1FZT2JyVTI4dVkwb0dmekx4TlpMXzU5eFpzUXZlQk55STlWN3NJdFhmTTBRVGNfZ1UyZHh3M3RWM0RFV0dGZlhnVm9Ua19N?oc=5",
+      "source": "Nasdaq",
+      "published_at_utc": "2026-12-27T00:05:00+00:00",
+      "age_hours": 25.7,
+      "relevance_score": 37,
+      "tags": [
+        "반도체/AI"
+      ],
+      "category": "semiconductor",
+      "needs_verification": true
+    },
+    {
+      "title": "Taiwan Semiconductor (TSMC) Makes Chips for Nvidia, AMD, Apple, and Broadcom. Here's Why That's a Superpower. - The Globe and Mail",
+      "url": "https://news.google.com/rss/articles/CBMimAJBVV95cUxPdVBQeTFNcXhtR0xqeElCekJGUUZGejJHalQ0N2JlaXoycml4X3pPRHppTFg5UndQT2NvYWlpTU5NbjdGbmFmanRIdUZ5dGotRjdyWUNwWUg3X1JobjJjMm5IVlBCYVMzTTJWNXc3YzNIOXZHOWFYbldJVFV2UXQ2dUU3dGlmMld0Ynl2NE5WMGU1RktrVWswbXZBb0VyRW00QmF5Sk1IZ0hwdElXNm5LYk81d3YwUE1nQjFvRUVlekVERXFqcGlaNHdHSU9CNEdjUTU1VWJHUGtQTzlFblN4VV9yVkl4RUpLT3ZLU3p2QllBT0FHNUVfMzRkZnEtSHRKSHhwNXpfUzRVM1JDaVhnNnR2SV8zZlVi?oc=5",
+      "source": "The Globe and Mail",
+      "published_at_utc": "2026-12-26T20:35:15+00:00",
+      "age_hours": 29.1,
+      "relevance_score": 36,
+      "tags": [
+        "반도체/AI"
+      ],
+      "category": "semiconductor",
+      "needs_verification": true
+    },
+    {
+      "title": "Should You Forget Nvidia and Buy This Other AI Semiconductor Stock Instead? - The Motley Fool",
+      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQSC10THp2cWJhMkxQcDB1ZXRYWEpxcm0zQnQzVmFTMGtUQ3RmMjgtVHg0a1hBTl9pSC0wUktLUm9aeGFzaHQ3dlFiUGh2WHc3RmUyek5TeERRc2RpV2I4NnNhZmtXbmZ0R3hyXzRvUUQ4ckZxMkZFcXhLckhiVEFXOW9VQkxGc2h2aWwyb1dHajJ2emtQa3p6M0UwQmxNX3pySG1kNVo0STRwaXdOUWY1aTVUak05ekprdVE?oc=5",
+      "source": "The Motley Fool",
+      "published_at_utc": "2026-12-26T10:02:01+00:00",
+      "age_hours": 39.7,
+      "relevance_score": 32,
+      "tags": [
+        "반도체/AI"
+      ],
+      "category": "semiconductor",
+      "needs_verification": true
+    },
+    {
+      "title": "Asian Stocks Set for Cautious Start, Bitcoin Gains: Markets Wrap - Bloomberg.com",
+      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNR0htWE4zaGJ0V292a1pHTktOZG9zUXlHMEFqVmZMSlRIRTZ4Y2FBYUd4dllBWnJuWnFKXzdydGlRdldqVlhreTNWd1J2OVUxRzFoLWlxeHFHNTN1WEpaNTEtVmtOcDFBTHBzX0c2eWFhbU01RlpMeEd0My15b1pGVmpLb2VrRW0tUlROUDVLRnU1VFhyUlpsM0JaUEp5cHFFelNMbTFEUlFTTXpGLVFBTFhpYw?oc=5",
+      "source": "Bloomberg.com",
+      "published_at_utc": "2026-12-28T00:20:00+00:00",
+      "age_hours": 1.4,
+      "relevance_score": 30,
+      "tags": [],
+      "category": "us_market",
+      "needs_verification": true
+    },
+    {
+      "title": "Stock futures were little changed ahead of final trading week of 2026: Live updates - CNBC",
+      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1sNXB4djBvT1J1WDlVUGpjM3B0b0xYdC1HM0NNZ1NwWVN0eWxtaWU1d05jaktDcjZQWEJKYVdOTndMVmlZUUJIMUViM28yWXhwMnlNeElneXBJV2tfRms5MjgwWU1IaDRiUm1fVFRtX2Vja0Y3Vl9z0gF8QVVfeXFMUHVaN0xUNHpTU3dsMUR1NC16U3dja3JMNDN6OXktU20yMlMzS2lRNnB0c0ZicHQ1NXpLbF9lN0I4bTAyNVI4WEswaEN5bEpjd2ZfNlc2T0cxUW9DZ2k5TF9IbUkzcHJ1QkNUaG15bEtlRkZSNWx1clYzRDl0Mw?oc=5",
+      "source": "CNBC",
+      "published_at_utc": "2026-12-27T23:06:00+00:00",
+      "age_hours": 2.6,
+      "relevance_score": 30,
+      "tags": [],
+      "category": "us_market",
+      "needs_verification": true
+    },
+    {
+      "title": "US stock markets this week: Wall Street ends 2nd straight week in green - Will Santa rally extend another week? - Livemint",
+      "url": "https://news.google.com/rss/articles/CBMiiAJBVV95cUxOTkJGZEJqY0JaLXlUTVhPMFh0VFF1SnB2X3E4c1RwaHVzcVAtVTY0MF9fY2JMWHFsS25YUzdJZXpxZDNDWDctd3liWHV2eXhXd21qQWx5ZVRYZDBBZU1ESjZNVDdkSHMweTF4eXA2WGVDblBldl84bGZFNHAtOEZjQ0F1NkpiSF9Ha28ybDg5SGxtMi1tQXJMbjNnOWdSb3BrRVF2c21wYjdHek5pdDY2UFE0NkRyNUlNQUkwSGdKN2o2aWdlOVU0VEo1WUhjQ2NxV2I5ZzZOQUtKMnN2Z0N5X241OF94SzJDUm50RzJURWZhZFZEb19GUXJ3NmpBNlJOTE5zVXYtOGvSAY4CQVVfeXFMUF9pQVRXYmo3T3Y2LTBjN245aGxKRUUzZUFNVmtOWDB4dXlwT0JTTUNHMXVUcHI1TjVjRzJiMkEwTEduWndJS3pub3BnSldRcG9xYkQtVWxwc2lNQld5MVZSVThpZjNvdTliYjV3SjA3ZGZyR2E3cUlDSU9USjB0MVRJdjcyT2MwcktEWEZYZ3dJRDFmNnJaRUJLdE94VDZOT0FXeGU0R0pSTTFxNWVJdDYxRVI2aU5wQWVwelJhTWZHbkpKM3pweEtKc3VOMHlTeVd6NjVURVZVRHlNeW9CdHpHZUR3ZmI4T2pzeEtDZDBlaTJ5aHhlN3Bhb3RlUmtOU0pmYUlQOUtHc1JyR19B?oc=5",
+      "source": "Livemint",
+      "published_at_utc": "2026-12-27T13:40:50+00:00",
+      "age_hours": 12.1,
+      "relevance_score": 26,
+      "tags": [],
+      "category": "us_market",
+      "needs_verification": true
+    }
+  ],
   "cautions": [
-    "뉴스 수집 시각이 오래되거나 확인되지 않아 기사 분석을 보류했습니다",
     "기사 본문과 제목 사실관계 미검증",
     "관련성 점수는 확률/매매신호가 아님",
     "뉴스 제목은 자동 번역되지 않음",
