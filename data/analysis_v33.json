@@ -1,11 +1,11 @@
 {
   "schema_version": 1,
   "version": "3.3-experimental",
-  "generated_at_kst": "2026-12-28T11:24:17.763912+09:00",
+  "generated_at_kst": "2026-12-29T06:39:12.521611+09:00",
   "analysis_kind": "explainable_rules_not_ai_not_backtested",
   "analysis_mode": "retrospective_or_unverified",
   "eligible_for_prediction_record": false,
-  "snapshot_age_hours": 0.0,
+  "snapshot_age_hours": 19.25,
   "market_snapshot_at": "2026-12-28T02:24:17.679981+00:00",
   "coverage": 1.0,
   "factors": [
