@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "generated_at_utc": "2026-12-28T01:44:05.980888+00:00",
-  "generated_at_kst": "2026-12-28T10:44:05.980888+09:00",
+  "generated_at_utc": "2026-12-28T02:00:35.673209+00:00",
+  "generated_at_kst": "2026-12-28T11:00:35.673209+09:00",
   "analysis_kind": "rule_based_headline_only_not_ai_not_forecast",
   "method": "48시간 이내 뉴스 제목만 키워드 매칭; 신선도=100-시간*2; 지수 방향 별도 표시",
   "cautions": [
@@ -22,19 +22,41 @@
     },
     {
       "indicator": "원/달러",
-      "change_percent": 0.13,
+      "change_percent": 0.032,
       "reference_direction": "주의"
     }
   ],
   "headlines": [
+    {
+      "title": "South Korea Financial Markets - The Batesville Daily Guard",
+      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPSjFhWWxWRGNQWjZ3RzVHZ25GQWFSSWI2NTZheVMwOUxXRXU5UkhKQ1FzZ1VnY2hfcUhWMGlTYnpzUkUwRHRLSUpCLVZ1ZGp4N0xxdkNPOUVOa0dYRTJmendPemNtU0wyQWVNRGJtdTdhYU9KcEpKaWQ0aEZIR0V2aFhfeE1HNUNyWlNJbVdEZEFpUW1BZDk1LWVzYTh1bHNYaFVadERodGVUOGFjZ0tBTXJhSGpHbFk?oc=5",
+      "source": "The Batesville Daily Guard",
+      "published_at_utc": "2026-12-28T01:50:31+00:00",
+      "category": "korea",
+      "age_hours": 0.2,
+      "freshness_score": 100,
+      "headline_tone": "혼재/불명",
+      "sectors": []
+    },
+    {
+      "title": "Asian Stocks Set for Cautious Start, Bitcoin Gains: Markets Wrap - Bloomberg.com",
+      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNR0htWE4zaGJ0V292a1pHTktOZG9zUXlHMEFqVmZMSlRIRTZ4Y2FBYUd4dllBWnJuWnFKXzdydGlRdldqVlhreTNWd1J2OVUxRzFoLWlxeHFHNTN1WEpaNTEtVmtOcDFBTHBzX0c2eWFhbU01RlpMeEd0My15b1pGVmpLb2VrRW0tUlROUDVLRnU1VFhyUlpsM0JaUEp5cHFFelNMbTFEUlFTTXpGLVFBTFhpYw?oc=5",
+      "source": "Bloomberg.com",
+      "published_at_utc": "2026-12-28T01:18:00+00:00",
+      "category": "us_market",
+      "age_hours": 0.7,
+      "freshness_score": 99,
+      "headline_tone": "혼재/불명",
+      "sectors": []
+    },
     {
       "title": "Seoul shares open lower on year-end dividend cutoff - The Korea Times",
       "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPTmk4TnZHVkRaNmJocDJvT2FYUVlKY09ZLU9ydWs2em5lMGxNQ3EyelpyS3VjcGtxcUNuVTlpRnoteE1OV0FCcXI4Rk9OT0lNbmFHRmVtT2lWaFJCUW9HZ1RfeE83eDF2cHJ6TkQzX2VUaUhUNzNzUTZpdTJnMUR0bXBRUzM0emFnNjNWMnpOZUlQbzZadUUwdGVGQ2VZUdIBowFBVV95cUxNN1dRbVNQWE80NVByVTZUaGdVZGRMSDZFV08wbnZFNDNPTkVDMDZwY2ZKNVpSSEZuWmZtczZmek5WbXI3R0c5aWd0aVozaXpISWVRRXlwR0I0TWl4M2t2Nk5wblpqTUVveUZmM3dlNHZqTjFHa1pjTFJqRy1ZVnJQWVdnSVlUdWQ5RmpaTmt4aHNhSUtNY1UtMmFIRUxuVWxhSFdV?oc=5",
       "source": "The Korea Times",
       "published_at_utc": "2026-12-28T00:33:02+00:00",
       "category": "korea",
-      "age_hours": 1.2,
-      "freshness_score": 98,
+      "age_hours": 1.5,
+      "freshness_score": 97,
       "headline_tone": "부정 표현",
       "sectors": []
     },
@@ -44,18 +66,7 @@
       "source": "FXEmpire",
       "published_at_utc": "2026-12-28T00:39:41+00:00",
       "category": "us_market",
-      "age_hours": 1.1,
-      "freshness_score": 98,
-      "headline_tone": "혼재/불명",
-      "sectors": []
-    },
-    {
-      "title": "Asian Stocks Set for Cautious Start, Bitcoin Gains: Markets Wrap - Bloomberg.com",
-      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNR0htWE4zaGJ0V292a1pHTktOZG9zUXlHMEFqVmZMSlRIRTZ4Y2FBYUd4dllBWnJuWnFKXzdydGlRdldqVlhreTNWd1J2OVUxRzFoLWlxeHFHNTN1WEpaNTEtVmtOcDFBTHBzX0c2eWFhbU01RlpMeEd0My15b1pGVmpLb2VrRW0tUlROUDVLRnU1VFhyUlpsM0JaUEp5cHFFelNMbTFEUlFTTXpGLVFBTFhpYw?oc=5",
-      "source": "Bloomberg.com",
-      "published_at_utc": "2026-12-28T00:20:00+00:00",
-      "category": "us_market",
-      "age_hours": 1.4,
+      "age_hours": 1.3,
       "freshness_score": 97,
       "headline_tone": "혼재/불명",
       "sectors": []
@@ -66,8 +77,8 @@
       "source": "Chosunbiz",
       "published_at_utc": "2026-12-27T21:00:00+00:00",
       "category": "korea",
-      "age_hours": 4.7,
-      "freshness_score": 91,
+      "age_hours": 5.0,
+      "freshness_score": 90,
       "headline_tone": "혼재/불명",
       "sectors": []
     },
@@ -77,8 +88,8 @@
       "source": "매일경제",
       "published_at_utc": "2026-12-27T21:13:33+00:00",
       "category": "korea",
-      "age_hours": 4.5,
-      "freshness_score": 91,
+      "age_hours": 4.8,
+      "freshness_score": 90,
       "headline_tone": "긍정 표현",
       "sectors": [
         "반도체/AI"
@@ -90,7 +101,7 @@
       "source": "Benzinga",
       "published_at_utc": "2026-12-27T19:20:04+00:00",
       "category": "us_market",
-      "age_hours": 6.4,
+      "age_hours": 6.7,
       "freshness_score": 87,
       "headline_tone": "혼재/불명",
       "sectors": [
@@ -103,20 +114,9 @@
       "source": "BigGo Finance",
       "published_at_utc": "2026-12-27T16:32:18+00:00",
       "category": "korea",
-      "age_hours": 9.2,
-      "freshness_score": 82,
+      "age_hours": 9.5,
+      "freshness_score": 81,
       "headline_tone": "혼재/불명",
-      "sectors": []
-    },
-    {
-      "title": "US stock markets this week: Wall Street ends 2nd straight week in green - Will Santa rally extend another week? - Livemint",
-      "url": "https://news.google.com/rss/articles/CBMiiAJBVV95cUxOTkJGZEJqY0JaLXlUTVhPMFh0VFF1SnB2X3E4c1RwaHVzcVAtVTY0MF9fY2JMWHFsS25YUzdJZXpxZDNDWDctd3liWHV2eXhXd21qQWx5ZVRYZDBBZU1ESjZNVDdkSHMweTF4eXA2WGVDblBldl84bGZFNHAtOEZjQ0F1NkpiSF9Ha28ybDg5SGxtMi1tQXJMbjNnOWdSb3BrRVF2c21wYjdHek5pdDY2UFE0NkRyNUlNQUkwSGdKN2o2aWdlOVU0VEo1WUhjQ2NxV2I5ZzZOQUtKMnN2Z0N5X241OF94SzJDUm50RzJURWZhZFZEb19GUXJ3NmpBNlJOTE5zVXYtOGvSAY4CQVVfeXFMUF9pQVRXYmo3T3Y2LTBjN245aGxKRUUzZUFNVmtOWDB4dXlwT0JTTUNHMXVUcHI1TjVjRzJiMkEwTEduWndJS3pub3BnSldRcG9xYkQtVWxwc2lNQld5MVZSVThpZjNvdTliYjV3SjA3ZGZyR2E3cUlDSU9USjB0MVRJdjcyT2MwcktEWEZYZ3dJRDFmNnJaRUJLdE94VDZOT0FXeGU0R0pSTTFxNWVJdDYxRVI2aU5wQWVwelJhTWZHbkpKM3pweEtKc3VOMHlTeVd6NjVURVZVRHlNeW9CdHpHZUR3ZmI4T2pzeEtDZDBlaTJ5aHhlN3Bhb3RlUmtOU0pmYUlQOUtHc1JyR19B?oc=5",
-      "source": "Livemint",
-      "published_at_utc": "2026-12-27T13:40:50+00:00",
-      "category": "us_market",
-      "age_hours": 12.1,
-      "freshness_score": 76,
-      "headline_tone": "긍정 표현",
       "sectors": []
     },
     {
@@ -125,7 +125,7 @@
       "source": "BigGo Finance",
       "published_at_utc": "2026-12-27T13:18:57+00:00",
       "category": "semiconductor",
-      "age_hours": 12.4,
+      "age_hours": 12.7,
       "freshness_score": 75,
       "headline_tone": "긍정 표현",
       "sectors": [
@@ -133,13 +133,24 @@
       ]
     },
     {
+      "title": "US stock markets this week: Wall Street ends 2nd straight week in green - Will Santa rally extend another week? - Livemint",
+      "url": "https://news.google.com/rss/articles/CBMiiAJBVV95cUxOTkJGZEJqY0JaLXlUTVhPMFh0VFF1SnB2X3E4c1RwaHVzcVAtVTY0MF9fY2JMWHFsS25YUzdJZXpxZDNDWDctd3liWHV2eXhXd21qQWx5ZVRYZDBBZU1ESjZNVDdkSHMweTF4eXA2WGVDblBldl84bGZFNHAtOEZjQ0F1NkpiSF9Ha28ybDg5SGxtMi1tQXJMbjNnOWdSb3BrRVF2c21wYjdHek5pdDY2UFE0NkRyNUlNQUkwSGdKN2o2aWdlOVU0VEo1WUhjQ2NxV2I5ZzZOQUtKMnN2Z0N5X241OF94SzJDUm50RzJURWZhZFZEb19GUXJ3NmpBNlJOTE5zVXYtOGvSAY4CQVVfeXFMUF9pQVRXYmo3T3Y2LTBjN245aGxKRUUzZUFNVmtOWDB4dXlwT0JTTUNHMXVUcHI1TjVjRzJiMkEwTEduWndJS3pub3BnSldRcG9xYkQtVWxwc2lNQld5MVZSVThpZjNvdTliYjV3SjA3ZGZyR2E3cUlDSU9USjB0MVRJdjcyT2MwcktEWEZYZ3dJRDFmNnJaRUJLdE94VDZOT0FXeGU0R0pSTTFxNWVJdDYxRVI2aU5wQWVwelJhTWZHbkpKM3pweEtKc3VOMHlTeVd6NjVURVZVRHlNeW9CdHpHZUR3ZmI4T2pzeEtDZDBlaTJ5aHhlN3Bhb3RlUmtOU0pmYUlQOUtHc1JyR19B?oc=5",
+      "source": "Livemint",
+      "published_at_utc": "2026-12-27T13:40:50+00:00",
+      "category": "us_market",
+      "age_hours": 12.3,
+      "freshness_score": 75,
+      "headline_tone": "긍정 표현",
+      "sectors": []
+    },
+    {
       "title": "Prediction: Nvidia Could Be the Safest Semiconductor Investment for 2027 Despite Export Restrictions - Nasdaq",
       "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPa3huQVVReEZQR3g0dkZOTDNjdzRlMXNNeFdLN3ZUcGxyLTBlMnpIQk9zMHBCNnRYLURVZHlrbkVNRlpDUzRxTVo5SWxXYW5jbWYxUUJMZ1ZLaXMtNXpQMkxEcXZxTndYS1FZT2JyVTI4dVkwb0dmekx4TlpMXzU5eFpzUXZlQk55STlWN3NJdFhmTTBRVGNfZ1UyZHh3M3RWM0RFV0dGZlhnVm9Ua19N?oc=5",
       "source": "Nasdaq",
       "published_at_utc": "2026-12-27T00:05:00+00:00",
       "category": "semiconductor",
-      "age_hours": 25.7,
-      "freshness_score": 49,
+      "age_hours": 25.9,
+      "freshness_score": 48,
       "headline_tone": "혼재/불명",
       "sectors": [
         "반도체/AI"
@@ -151,8 +162,8 @@
       "source": "Nasdaq",
       "published_at_utc": "2026-12-26T20:43:11+00:00",
       "category": "us_market",
-      "age_hours": 29.0,
-      "freshness_score": 42,
+      "age_hours": 29.3,
+      "freshness_score": 41,
       "headline_tone": "혼재/불명",
       "sectors": []
     },
@@ -162,21 +173,8 @@
       "source": "The Globe and Mail",
       "published_at_utc": "2026-12-26T20:35:15+00:00",
       "category": "semiconductor",
-      "age_hours": 29.1,
-      "freshness_score": 42,
-      "headline_tone": "혼재/불명",
-      "sectors": [
-        "반도체/AI"
-      ]
-    },
-    {
-      "title": "Should You Forget Nvidia and Buy This Other AI Semiconductor Stock Instead? - The Motley Fool",
-      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQSC10THp2cWJhMkxQcDB1ZXRYWEpxcm0zQnQzVmFTMGtUQ3RmMjgtVHg0a1hBTl9pSC0wUktLUm9aeGFzaHQ3dlFiUGh2WHc3RmUyek5TeERRc2RpV2I4NnNhZmtXbmZ0R3hyXzRvUUQ4ckZxMkZFcXhLckhiVEFXOW9VQkxGc2h2aWwyb1dHajJ2emtQa3p6M0UwQmxNX3pySG1kNVo0STRwaXdOUWY1aTVUak05ekprdVE?oc=5",
-      "source": "The Motley Fool",
-      "published_at_utc": "2026-12-26T10:02:01+00:00",
-      "category": "semiconductor",
-      "age_hours": 39.7,
-      "freshness_score": 21,
+      "age_hours": 29.4,
+      "freshness_score": 41,
       "headline_tone": "혼재/불명",
       "sectors": [
         "반도체/AI"
@@ -188,7 +186,7 @@
       "source": "Yahoo Finance",
       "published_at_utc": "2026-12-26T10:22:01+00:00",
       "category": "semiconductor",
-      "age_hours": 39.4,
+      "age_hours": 39.6,
       "freshness_score": 21,
       "headline_tone": "혼재/불명",
       "sectors": [
@@ -196,15 +194,17 @@
       ]
     },
     {
-      "title": "The wild year in the world’s hottest stock market - Financial Times",
-      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNTmY4MV9xcmRQN3NDU2VCNEdES0I3bzgwN1publl6aERpOEJwbV9ScElQY1ZNWk9yQ2hndjNXQ0QxZHdIM1g0Qk9NNzVoSFFrUXdYaDE0MmdPWURZNkQ5dTY2RENlQ05SNlFRa1BBeU9peXl4Y09VT1JwNG9rWFdRZFlxaDc?oc=5",
-      "source": "Financial Times",
-      "published_at_utc": "2026-12-26T02:01:43+00:00",
-      "category": "korea",
-      "age_hours": 47.7,
-      "freshness_score": 5,
+      "title": "Should You Forget Nvidia and Buy This Other AI Semiconductor Stock Instead? - The Motley Fool",
+      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQSC10THp2cWJhMkxQcDB1ZXRYWEpxcm0zQnQzVmFTMGtUQ3RmMjgtVHg0a1hBTl9pSC0wUktLUm9aeGFzaHQ3dlFiUGh2WHc3RmUyek5TeERRc2RpV2I4NnNhZmtXbmZ0R3hyXzRvUUQ4ckZxMkZFcXhLckhiVEFXOW9VQkxGc2h2aWwyb1dHajJ2emtQa3p6M0UwQmxNX3pySG1kNVo0STRwaXdOUWY1aTVUak05ekprdVE?oc=5",
+      "source": "The Motley Fool",
+      "published_at_utc": "2026-12-26T10:02:01+00:00",
+      "category": "semiconductor",
+      "age_hours": 40.0,
+      "freshness_score": 20,
       "headline_tone": "혼재/불명",
-      "sectors": []
+      "sectors": [
+        "반도체/AI"
+      ]
     }
   ]
 }
