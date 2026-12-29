@@ -1,45 +1,10 @@
 {
   "schema_version": 1,
-  "generated_at_utc": "2026-12-29T04:01:55.328451+00:00",
-  "generated_at_kst": "2026-12-29T13:01:55.328451+09:00",
+  "generated_at_utc": "2026-12-29T04:10:01.518013+00:00",
+  "generated_at_kst": "2026-12-29T13:10:01.518013+09:00",
   "source": "Google News public RSS (headlines/links; not verified article contents)",
   "news_kind": "headline_links_not_ai_analysis",
   "items": [
-    {
-      "category": "us_market",
-      "title": "Wall Street ends lower as Cuba attack dampens risk appetite - Reuters",
-      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNSnB6SzNjajdYZS1iR2hxaEt6bktJenVidkRrQ3BKVU5xeTJROWJNTlVkMnhPdnFlYjNrSlBFaFpORE1sMEU4ZTdtMzRIY2pxZ3RuU2FVSTktQ0pYa1FrREZ6XzNGclFUS01nd3RXbkhEbS1QZ2c0SFlTN1VxQnhUYXdNRF82WV9ZMndwR01rYnN4RzJSQ2pzVXZMMnQzdUZIcDhxazluTUhkUzJKcEQ2Qzg1clp6Y00?oc=5",
-      "source": "Reuters",
-      "published_at_utc": "2026-12-29T01:46:09+00:00"
-    },
-    {
-      "category": "us_market",
-      "title": "Stock Market Today: Dow Slips 157 Points, Nasdaq Falls 0.80% as Cuba Strike and Chip Bill Weigh - Around Prague",
-      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOMmhjeF83NzhfVFp0aEJ2Mzd5MXprczBDRnBZeFBBNDJjUURlaU10TWFtd2FNdjRpZGtaRE1hSFpibHIySXRPdEloX0RTWmVYZ3Y5Z2UtZ0RnblhhS3ZZYm0tbFRmWlZsU2xfQUNubGw0aTRyc2FUdWFGOFFoVXlkcll5NGpuTVBLOG10eE1iLWtnMThDbkdZV19Rd29OR0tFbEtFYk5lMVVJczhxMzNvRg?oc=5",
-      "source": "Around Prague",
-      "published_at_utc": "2026-12-28T17:53:14+00:00"
-    },
-    {
-      "category": "us_market",
-      "title": "Stock Market Today: Cuba Strikes Send S&P 500 and Nasdaq Lower - Coinpaper",
-      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPMjZ6QUcxUENSVGRpQlFiY0tHWklvU3lDQzRNakZacVhDNVFidzgzeWR2MV9wVnJGNmtnNjVjV1V3TVhpdlVPeTlycEpnLU5vSGFtNF9zc0NDWFBiNFV5cjVIWnFtQzNpc3REQ3oyc2p2c09KMUJ1bThnb1kzM3lEYWhLdHd6cldQNWwyN1oyTXVXYjAxZUZSOQ?oc=5",
-      "source": "Coinpaper",
-      "published_at_utc": "2026-12-28T16:55:24+00:00"
-    },
-    {
-      "category": "us_market",
-      "title": "Stock Market Today: Dow Jones, S&P 500, Nasdaq 100 Futures Fall After Trump Announces US Strike on Cuba - Benzinga",
-      "url": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxNaHo2NmxYdzdobjJXZDduLUhzS0RoMW9YYTltTXpfa2cxRlV4b0tBNWVraFY3Rm5VZXdfTHh0ZWRaWkU1STZ4SVlxTEM5M1NOeWgyWDNPMFZjeklKdm96cVBUYWdmMWd2aXdYQmxIYnpoT0lqcFdtZHVCeEprZ2pkdmI5SEc5RVhjbUlEcVBXS09VeC1mUDFqZWo4aWNBbkQwU0dQdHpXSzdrY2VfN19uUDFONlVKVThuUlRsQi1hUXFyOVctemRXX2lkbWNvOF9CVkFFT3FqMXVMMHRsWF9XLTJDdW02NUhqRUNWSFprLUJhZmtYeEVQNVpteGhGQQ?oc=5",
-      "source": "Benzinga",
-      "published_at_utc": "2026-12-28T13:37:00+00:00"
-    },
-    {
-      "category": "us_market",
-      "title": "S&P 500, Nasdaq end lower as China tensions weigh; KOSPI recovers after 2% slide - The Financial Express",
-      "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxOOXptY2d5UW8wNGVJZzVXdGtCci1kV2ozZVBkbXVERlJiRjR6WFZkSXMyTWt5UkxIUUZ1Sm5Sei1QcEpCWUlTZU9ub0tIdTdkek9zYWwyVXJ0RUF6dFhtZy1RT3RlQTg4R3BIR280WktSQlhyOG50OUd3SURIcW1qUENRV2RYa0ZlMnU4a1U4R19yODFrc1hBTFRXbWVMcExIMXFlRXZDeU5lbGxRSjF5UHo4SndITXhKM1ZibTdUQlZfMU9XbUNYVjJjWkdvaEdyYlI2elZnT0tzSzDSAeIBQVVfeXFMT2dxMWJaOVByZW5FanlvTW4xRTRnNGFFU25oekYxRnRDcVo0ZGhmNkxwM3ZKbWNWN1dUVGYtY2YyRkJUbVEtYUZyYlBoSDZGNC1SRmNfRWpYNzZTREtyWmhiUUpNRkEzSkd6ak9YSUxHZlliSzRENUJpdWNKbFZUNXBqUlNXbm5FNHBDMHctVWxpSTlrODlVSmJmd2VSMURCLTBDTG1yMGFHWnhjNDNEZUsyd2g4cmNTTG9jQUdKVzNvUVZSNkd1N3NvM1UwU3BTRnA0QUVXYl8zZi12bE9TLVJzQQ?oc=5",
-      "source": "The Financial Express",
-      "published_at_utc": "2026-12-29T01:23:03+00:00"
-    },
     {
       "category": "semiconductor",
       "title": "Chip Stocks SanDisk, Micron, Nvidia, and AMD Are Falling in Premarket Today. Here’s Why - Yahoo Finance",
@@ -85,9 +50,23 @@
     {
       "category": "korea",
       "title": "US stocks lower following US strikes on Cuba, pullback in big tech stocks - Idaho State Journal",
-      "url": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxNRlFza01LSUtnWG53MTZDUjRBMWRfYXV4empueUFJSE9fTDJ0eVJMTldzdmI0OTJ2TEJObDJUZEdDZXBzV3JUTjUzajJNMHpkV194Q3BOc1BKeDRpblJuMGZFX0hiLW1yM0swcEVBcHk2TVFFbkVHbDR6SE5ZT3RIT09PRTNHYmdoNmxNTXJxTk53UEp6cWtLM0FhbGdaU2U4a2g1MDV4bTZGNVdfTmx0RVVneGRRQXNtbkI2OXpJMGpzTWlNWEdyYXc0ejNVLUZvdVdmM2llY2ZpT3pLdXdEclNSSGg3RGEwRmNqb1JmSEpwZDg?oc=5",
+      "url": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxPVkp0RnVRamczQmNGN0czYXdNRDBnVWtaU2w5U0poRlVyTGtzVVlaR043SS1EZ3U0Z3AxNnlMZF9Cdi1NZURKb1J2WS12TXplYjhlRVROZTUzMTlpaE4wR3NPMFA4R2poTUVOa3h2QzZWeDVqZjZNZE40SWRHZ1VHc1RKVWMtdm9aY2JSdEtrNmU5cFlMNjNwWjJCbmtNYkc0SzEtdTFGd1B0NTJ5eUh5c2FFMGdyYTRtN3pod21jcmFwUmNKUTBwUjFHTzFxRTRUcUpaYmFrMG93OFpOQTVqSkRra3paS3VrQmdCVnZTWVFVLUY0ZWlSM242R3cxaDA?oc=5",
       "source": "Idaho State Journal",
       "published_at_utc": "2026-12-28T19:29:34+00:00"
+    },
+    {
+      "category": "korea",
+      "title": "US stocks slip following US strikes on Cuba, pullback in Big Tech stocks - Post Register",
+      "url": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxOdEZUNHFDZkt4NHh1WkVmTWJrVVczN0ZxWHQ1ekdpMG1oQk55aEh4ZnpjT0plSVNXdEhTOHozTTRPVUFVNmdLUWgwY3ZreDVZdGZtZjBpUjlqc1U0ZkdCbjRsWlQ3NEZaZi1GcWoycmQ2N1ZDSmVQZ3BQWmRmOEZTMjhBb2JxUmVCZXgzaFBhRU5WNnpxbnNyQXQ5VnkydHJmX0FrN0p5QzhOYWVTeXY0OS0xcXlhVURGQ1dXNWV6ZUdQOXhyNXphQ1VwbzVubWpGMTFCU1hybGpXbUsySml0YVI4aXhyMUF3RjdsRk40enM?oc=5",
+      "source": "Post Register",
+      "published_at_utc": "2026-12-28T21:28:41+00:00"
+    },
+    {
+      "category": "korea",
+      "title": "US futures slip following strikes on Cuba as investors move assets to safe havens - WJTV",
+      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOUUNaRmlzc0d2QkpRTjdaZWtSUXpONE1IT0tSRVlFaXlUNVgzRXd0WHpjZzVybHBwcHZnQWNhV29PSmJ0NkNSVVhBTkRQS0haaWlaZ3lJZkNXWGR2QW1XNUtUUF8tdVBWdU1FWnI2dXl0alozNmZsQlJPUmdHTlNBY0xTRE5OOUk4Z2o0a09GNWpJMnVQT1Z3bmkxSkRaanpONUR4OGJGVldUNTNDTFVIMmhtTi1qSmJZLURDb0hlMTFBdFXSAcgBQVVfeXFMTWc4VmZXbnVQWlRTa3hXZm80NEZCQWFrdndVcnN3NVk0bWdPM29OWERhZFZFWHdLZXNVaGljZ1BFN2NJTE1YaWM2Z2VGeEZFQmgwVFdQWVdZTE51MFNnU3kzM0J1VWk4QWQ4alhHcGhGWU1ZY2J3a3V5M1dxbVhlN0trVXA5UGhvSHdnYmpwZ2lNekQ0VVNGaUdXbndxaDJsSWc0SEt2a3dDTHBmM1FvU2t5V3JHQ1ZOejhHXzVzR1VPeDBuOXB2RC0?oc=5",
+      "source": "WJTV",
+      "published_at_utc": "2026-12-28T13:13:12+00:00"
     },
     {
       "category": "korea",
@@ -95,21 +74,9 @@
       "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOcV94a0h5SVNEZmpkUEcxZUhVb19jMUliZkVHd0VjZWdjRFFZUDJZNlY4NlMwcmVXLUFuaW5XekxaXy1QQ2FWU2duaWpiT0JMU1lReEl2WElfQzBmdTJUdjN3XzgzVTZTZXNJUXlMYjZNbndySTJxUXFFTXc0Wk94UFU5VkVBZDUya0pBT1lhdk0xOEhuYVJPWkRsbUZ2UVNWSXNQMm0yYzZlMlFFWkxYcHFvMNIBuAFBVV95cUxPVXZid3YtX3lDR1JvYmQzOXMzamFTdFlJVmNUZTlaWGhnSjQzR2d4R1QtWHd3cVA1bWxKZi03WHhsRG5BQ0w1XzFnc1JqZFlkRE1KMlhDck5hcjhab3pibXk5ai03bHRSbVBPSUhDcjZ6amJlamZkY3pheXpDTWlsaDhqYmpmczNGMUxoSEt0eXUtOHJiZ0hkR1pCZGtrYmtXSUt6RnhHN3dBbEU5MnRDcjEzbU5qNkxi?oc=5",
       "source": "WGN-TV",
       "published_at_utc": "2026-12-28T15:16:20+00:00"
-    },
-    {
-      "category": "korea",
-      "title": "US stocks slip following US strikes on Cuba, pullback in Big Tech stocks - record-eagle.com",
-      "url": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxQSFdJYWVmYlNsbTdBUDJ2YnZqZlc1RWhTaVZMWTRJT3hZbURlWV93c2s0OVBseVUxRVpraUEwbEhNMlBMWjFBSmVjY3N3Unc2d2Jta2Rzc2Q1NGVKeWtGeEItV2tmRnFTbGdwMWJ0al8wUnUwdGhDalA0S096bnZ6Nm9NbVItdWxPZ3psdjVUMjZsenlvNS1yajlnT1h4WWMwN3JCYVgyU0FtS1J0c3NSYzlmWTN0RTI0R1dmUVVwUDJuS0pHcVBkYklPRWprMndVclBDVnNhSVoxaHNPOVZhSlo1TE5zN2V2cUtwQUpPeFM1dXU3?oc=5",
-      "source": "record-eagle.com",
-      "published_at_utc": "2026-12-28T21:28:41+00:00"
-    },
-    {
-      "category": "korea",
-      "title": "US futures slip following strikes on Cuba as investors move assets to safe havens - KWKT - FOX 44",
-      "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNUWJ0Wk52Umk4TGFSZ0RIdWFQeEVLbGJWWkVtaUo1ZDd4MmN0LUVZN3ByTGN6YVdiZEhaMmk1VUpkclNHaVMxS25iTHh0NFFzNFcyZ1VwbXFwWTdQSThVVWVNc0tuWHRXb0R0ZC1YZjFYLUpITGtsakhQUi1iYXhoT3Rnam1qWmZWb1N5dW8xWm96eXdvc3lSd2N1Um1heUF4eEJKTzBCYlJ4WlJZXzY4bVV6R2tTcllLd2ctbzBKS1JKNWpzU2FjSVlYLVM3SE430gHWAUFVX3lxTE5PbkZNak5DdkVIcnRmU2ktXzdfLUZrSmVuTHZGYzZKVm53bDg1N2VTVDZQOUFycU91SHptRXJ2TkhROFdONzkxemI5WjRPWm9hSXFEZVM3OFhxYm1yVnBqUkRLMDNVREx6VW40V1BIVVF2VGNKTDVYZDlITFpkbTJERC1ESF8zM2JaeGJMODlCRU5wNDlwaUNkZFdaaFd5bUJnWXR3TnVmWG1BTDZoQnJPZFM4WFBHV1BjOVdyNzdCaFhYYmlyaG54bVIyNkQyZy1CZWVLc1E?oc=5",
-      "source": "KWKT - FOX 44",
-      "published_at_utc": "2026-12-28T13:13:12+00:00"
     }
   ],
-  "warnings": []
+  "warnings": [
+    "us_market: HTTPError: HTTP Error 429: Too Many Requests"
+  ]
 }
