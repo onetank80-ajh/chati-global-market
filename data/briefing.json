@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "generated_at_utc": "2026-12-29T03:54:07.819609+00:00",
-  "generated_at_kst": "2026-12-29T12:54:07.819609+09:00",
+  "generated_at_utc": "2026-12-29T04:01:56.518315+00:00",
+  "generated_at_kst": "2026-12-29T13:01:56.518315+09:00",
   "analysis_kind": "rule_based_headline_only_not_ai_not_forecast",
   "method": "48시간 이내 뉴스 제목만 키워드 매칭; 신선도=100-시간*2; 지수 방향 별도 표시",
   "cautions": [
@@ -22,7 +22,7 @@
     },
     {
       "indicator": "원/달러",
-      "change_percent": 0.068,
+      "change_percent": 0.081,
       "reference_direction": "주의"
     }
   ],
@@ -33,23 +33,12 @@
       "source": "Livemint",
       "published_at_utc": "2026-12-29T03:09:34+00:00",
       "category": "semiconductor",
-      "age_hours": 0.7,
-      "freshness_score": 99,
+      "age_hours": 0.9,
+      "freshness_score": 98,
       "headline_tone": "부정 표현",
       "sectors": [
         "반도체/AI"
       ]
-    },
-    {
-      "title": "Wall Street ends lower as Cuba attack dampens risk appetite - Reuters",
-      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNSnB6SzNjajdYZS1iR2hxaEt6bktJenVidkRrQ3BKVU5xeTJROWJNTlVkMnhPdnFlYjNrSlBFaFpORE1sMEU4ZTdtMzRIY2pxZ3RuU2FVSTktQ0pYa1FrREZ6XzNGclFUS01nd3RXbkhEbS1QZ2c0SFlTN1VxQnhUYXdNRF82WV9ZMndwR01rYnN4RzJSQ2pzVXZMMnQzdUZIcDhxazluTUhkUzJKcEQ2Qzg1clp6Y00?oc=5",
-      "source": "Reuters",
-      "published_at_utc": "2026-12-29T01:46:09+00:00",
-      "category": "us_market",
-      "age_hours": 2.1,
-      "freshness_score": 96,
-      "headline_tone": "부정 표현",
-      "sectors": []
     },
     {
       "title": "S&P 500, Nasdaq end lower as China tensions weigh; KOSPI recovers after 2% slide - The Financial Express",
@@ -57,7 +46,18 @@
       "source": "The Financial Express",
       "published_at_utc": "2026-12-29T01:23:03+00:00",
       "category": "us_market",
-      "age_hours": 2.5,
+      "age_hours": 2.6,
+      "freshness_score": 95,
+      "headline_tone": "부정 표현",
+      "sectors": []
+    },
+    {
+      "title": "Wall Street ends lower as Cuba attack dampens risk appetite - Reuters",
+      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNSnB6SzNjajdYZS1iR2hxaEt6bktJenVidkRrQ3BKVU5xeTJROWJNTlVkMnhPdnFlYjNrSlBFaFpORE1sMEU4ZTdtMzRIY2pxZ3RuU2FVSTktQ0pYa1FrREZ6XzNGclFUS01nd3RXbkhEbS1QZ2c0SFlTN1VxQnhUYXdNRF82WV9ZMndwR01rYnN4RzJSQ2pzVXZMMnQzdUZIcDhxazluTUhkUzJKcEQ2Qzg1clp6Y00?oc=5",
+      "source": "Reuters",
+      "published_at_utc": "2026-12-29T01:46:09+00:00",
+      "category": "us_market",
+      "age_hours": 2.3,
       "freshness_score": 95,
       "headline_tone": "부정 표현",
       "sectors": []
@@ -68,7 +68,7 @@
       "source": "BigGo Finance",
       "published_at_utc": "2026-12-29T00:35:00+00:00",
       "category": "semiconductor",
-      "age_hours": 3.3,
+      "age_hours": 3.4,
       "freshness_score": 93,
       "headline_tone": "혼재/불명",
       "sectors": [
@@ -81,7 +81,7 @@
       "source": "record-eagle.com",
       "published_at_utc": "2026-12-28T21:28:41+00:00",
       "category": "korea",
-      "age_hours": 6.4,
+      "age_hours": 6.6,
       "freshness_score": 87,
       "headline_tone": "혼재/불명",
       "sectors": []
@@ -92,7 +92,7 @@
       "source": "Yahoo Finance",
       "published_at_utc": "2026-12-28T19:56:05+00:00",
       "category": "semiconductor",
-      "age_hours": 8.0,
+      "age_hours": 8.1,
       "freshness_score": 84,
       "headline_tone": "혼재/불명",
       "sectors": [
@@ -105,7 +105,7 @@
       "source": "Idaho State Journal",
       "published_at_utc": "2026-12-28T19:29:34+00:00",
       "category": "korea",
-      "age_hours": 8.4,
+      "age_hours": 8.5,
       "freshness_score": 83,
       "headline_tone": "부정 표현",
       "sectors": []
@@ -116,7 +116,7 @@
       "source": "KFOR",
       "published_at_utc": "2026-12-28T19:29:34+00:00",
       "category": "korea",
-      "age_hours": 8.4,
+      "age_hours": 8.5,
       "freshness_score": 83,
       "headline_tone": "혼재/불명",
       "sectors": []
@@ -127,7 +127,7 @@
       "source": "Around Prague",
       "published_at_utc": "2026-12-28T17:53:14+00:00",
       "category": "us_market",
-      "age_hours": 10.0,
+      "age_hours": 10.1,
       "freshness_score": 80,
       "headline_tone": "혼재/불명",
       "sectors": [
@@ -140,7 +140,7 @@
       "source": "Coinpaper",
       "published_at_utc": "2026-12-28T16:55:24+00:00",
       "category": "us_market",
-      "age_hours": 11.0,
+      "age_hours": 11.1,
       "freshness_score": 78,
       "headline_tone": "부정 표현",
       "sectors": []
@@ -151,7 +151,7 @@
       "source": "24/7 Wall St.",
       "published_at_utc": "2026-12-28T16:03:00+00:00",
       "category": "semiconductor",
-      "age_hours": 11.9,
+      "age_hours": 12.0,
       "freshness_score": 76,
       "headline_tone": "혼재/불명",
       "sectors": [
@@ -164,8 +164,8 @@
       "source": "The Motley Fool",
       "published_at_utc": "2026-12-28T15:45:02+00:00",
       "category": "semiconductor",
-      "age_hours": 12.2,
-      "freshness_score": 76,
+      "age_hours": 12.3,
+      "freshness_score": 75,
       "headline_tone": "혼재/불명",
       "sectors": [
         "반도체/AI"
@@ -177,19 +177,8 @@
       "source": "WGN-TV",
       "published_at_utc": "2026-12-28T15:16:20+00:00",
       "category": "korea",
-      "age_hours": 12.6,
-      "freshness_score": 75,
-      "headline_tone": "부정 표현",
-      "sectors": []
-    },
-    {
-      "title": "US stocks fall following U.S. strikes on Cuba, pullback in big tech stocks - WOODTV.com",
-      "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPMmtwWWs0Smx0aHFEYkU0M3dPMDJianJtekZub18wMHBSUWQ1TGNGNjVGeTBQbGdCaDI2SFRXdGdzUEQxcXo4QWNoVmhiUHZJWFljUkNiSmVkWExKNHBnc21iXzNXTFB1RVhJa0RIaWtwZ0twTHA5X0lzSVVQQnQ0MzFvWEVYNDFhVGNnWHRKQ1VkSWY0czNTSnlpX29YdThGdXAzSFRpZjIwNDJBcUJWZ2VnRXl3RmphSTJ6VXo2ZVNpTDBHcjFsYzYxbWk0SXfSAdQBQVVfeXFMT0JIM19EZUpETm5XXzlwZEpPMUxDNmlYWTVCU0EtcDdRbWNJbm1LUThzRzhZeWtvTFZHSXhUYWlyZzM5OXZxQ2haNHY3NTlTQkNGQ1JMMjI3M0k2NUlkYS0zMURFcVhlcW9yekZ2VVRPSWJBX2psVC1BSnUzMkhCdnZwaWJLQ2IyUWNGcUczWFdZdnNNaFdwUk14VTFSX0JNN0tOX3Q1LTF2R1picU9rQmQxcDg3V0x6bXhCZFlNdGR2RnFwcGdrOXlESWFoRDhRbXA4WGE?oc=5",
-      "source": "WOODTV.com",
-      "published_at_utc": "2026-12-28T15:38:19+00:00",
-      "category": "korea",
-      "age_hours": 12.3,
-      "freshness_score": 75,
+      "age_hours": 12.8,
+      "freshness_score": 74,
       "headline_tone": "부정 표현",
       "sectors": []
     },
@@ -199,9 +188,20 @@
       "source": "Benzinga",
       "published_at_utc": "2026-12-28T13:37:00+00:00",
       "category": "us_market",
-      "age_hours": 14.3,
+      "age_hours": 14.4,
       "freshness_score": 71,
       "headline_tone": "부정 표현",
+      "sectors": []
+    },
+    {
+      "title": "US futures slip following strikes on Cuba as investors move assets to safe havens - KWKT - FOX 44",
+      "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNUWJ0Wk52Umk4TGFSZ0RIdWFQeEVLbGJWWkVtaUo1ZDd4MmN0LUVZN3ByTGN6YVdiZEhaMmk1VUpkclNHaVMxS25iTHh0NFFzNFcyZ1VwbXFwWTdQSThVVWVNc0tuWHRXb0R0ZC1YZjFYLUpITGtsakhQUi1iYXhoT3Rnam1qWmZWb1N5dW8xWm96eXdvc3lSd2N1Um1heUF4eEJKTzBCYlJ4WlJZXzY4bVV6R2tTcllLd2ctbzBKS1JKNWpzU2FjSVlYLVM3SE430gHWAUFVX3lxTE5PbkZNak5DdkVIcnRmU2ktXzdfLUZrSmVuTHZGYzZKVm53bDg1N2VTVDZQOUFycU91SHptRXJ2TkhROFdONzkxemI5WjRPWm9hSXFEZVM3OFhxYm1yVnBqUkRLMDNVREx6VW40V1BIVVF2VGNKTDVYZDlITFpkbTJERC1ESF8zM2JaeGJMODlCRU5wNDlwaUNkZFdaaFd5bUJnWXR3TnVmWG1BTDZoQnJPZFM4WFBHV1BjOVdyNzdCaFhYYmlyaG54bVIyNkQyZy1CZWVLc1E?oc=5",
+      "source": "KWKT - FOX 44",
+      "published_at_utc": "2026-12-28T13:13:12+00:00",
+      "category": "korea",
+      "age_hours": 14.8,
+      "freshness_score": 70,
+      "headline_tone": "혼재/불명",
       "sectors": []
     }
   ]

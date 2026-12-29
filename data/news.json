@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "generated_at_utc": "2026-12-29T03:54:06.607194+00:00",
-  "generated_at_kst": "2026-12-29T12:54:06.607194+09:00",
+  "generated_at_utc": "2026-12-29T04:01:55.328451+00:00",
+  "generated_at_kst": "2026-12-29T13:01:55.328451+09:00",
   "source": "Google News public RSS (headlines/links; not verified article contents)",
   "news_kind": "headline_links_not_ai_analysis",
   "items": [
@@ -98,17 +98,17 @@
     },
     {
       "category": "korea",
-      "title": "US stocks fall following U.S. strikes on Cuba, pullback in big tech stocks - WOODTV.com",
-      "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPMmtwWWs0Smx0aHFEYkU0M3dPMDJianJtekZub18wMHBSUWQ1TGNGNjVGeTBQbGdCaDI2SFRXdGdzUEQxcXo4QWNoVmhiUHZJWFljUkNiSmVkWExKNHBnc21iXzNXTFB1RVhJa0RIaWtwZ0twTHA5X0lzSVVQQnQ0MzFvWEVYNDFhVGNnWHRKQ1VkSWY0czNTSnlpX29YdThGdXAzSFRpZjIwNDJBcUJWZ2VnRXl3RmphSTJ6VXo2ZVNpTDBHcjFsYzYxbWk0SXfSAdQBQVVfeXFMT0JIM19EZUpETm5XXzlwZEpPMUxDNmlYWTVCU0EtcDdRbWNJbm1LUThzRzhZeWtvTFZHSXhUYWlyZzM5OXZxQ2haNHY3NTlTQkNGQ1JMMjI3M0k2NUlkYS0zMURFcVhlcW9yekZ2VVRPSWJBX2psVC1BSnUzMkhCdnZwaWJLQ2IyUWNGcUczWFdZdnNNaFdwUk14VTFSX0JNN0tOX3Q1LTF2R1picU9rQmQxcDg3V0x6bXhCZFlNdGR2RnFwcGdrOXlESWFoRDhRbXA4WGE?oc=5",
-      "source": "WOODTV.com",
-      "published_at_utc": "2026-12-28T15:38:19+00:00"
-    },
-    {
-      "category": "korea",
       "title": "US stocks slip following US strikes on Cuba, pullback in Big Tech stocks - record-eagle.com",
       "url": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxQSFdJYWVmYlNsbTdBUDJ2YnZqZlc1RWhTaVZMWTRJT3hZbURlWV93c2s0OVBseVUxRVpraUEwbEhNMlBMWjFBSmVjY3N3Unc2d2Jta2Rzc2Q1NGVKeWtGeEItV2tmRnFTbGdwMWJ0al8wUnUwdGhDalA0S096bnZ6Nm9NbVItdWxPZ3psdjVUMjZsenlvNS1yajlnT1h4WWMwN3JCYVgyU0FtS1J0c3NSYzlmWTN0RTI0R1dmUVVwUDJuS0pHcVBkYklPRWprMndVclBDVnNhSVoxaHNPOVZhSlo1TE5zN2V2cUtwQUpPeFM1dXU3?oc=5",
       "source": "record-eagle.com",
       "published_at_utc": "2026-12-28T21:28:41+00:00"
+    },
+    {
+      "category": "korea",
+      "title": "US futures slip following strikes on Cuba as investors move assets to safe havens - KWKT - FOX 44",
+      "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNUWJ0Wk52Umk4TGFSZ0RIdWFQeEVLbGJWWkVtaUo1ZDd4MmN0LUVZN3ByTGN6YVdiZEhaMmk1VUpkclNHaVMxS25iTHh0NFFzNFcyZ1VwbXFwWTdQSThVVWVNc0tuWHRXb0R0ZC1YZjFYLUpITGtsakhQUi1iYXhoT3Rnam1qWmZWb1N5dW8xWm96eXdvc3lSd2N1Um1heUF4eEJKTzBCYlJ4WlJZXzY4bVV6R2tTcllLd2ctbzBKS1JKNWpzU2FjSVlYLVM3SE430gHWAUFVX3lxTE5PbkZNak5DdkVIcnRmU2ktXzdfLUZrSmVuTHZGYzZKVm53bDg1N2VTVDZQOUFycU91SHptRXJ2TkhROFdONzkxemI5WjRPWm9hSXFEZVM3OFhxYm1yVnBqUkRLMDNVREx6VW40V1BIVVF2VGNKTDVYZDlITFpkbTJERC1ESF8zM2JaeGJMODlCRU5wNDlwaUNkZFdaaFd5bUJnWXR3TnVmWG1BTDZoQnJPZFM4WFBHV1BjOVdyNzdCaFhYYmlyaG54bVIyNkQyZy1CZWVLc1E?oc=5",
+      "source": "KWKT - FOX 44",
+      "published_at_utc": "2026-12-28T13:13:12+00:00"
     }
   ],
   "warnings": []
