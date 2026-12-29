@@ -1,35 +1,35 @@
 {
   "schema_version": 1,
-  "generated_at_kst": "2026-12-28T12:02:55.520796+09:00",
+  "generated_at_kst": "2026-12-29T12:54:03.557415+09:00",
   "analysis_kind": "rule_based_not_ai",
-  "market_snapshot_at": "2026-12-28T11:24:17.679981+09:00",
+  "market_snapshot_at": "2026-12-29T12:54:03.374558+09:00",
   "news_snapshot_at": "2026-12-28T11:00:34.527473+09:00",
-  "market_snapshot_age_hours": 0.64,
+  "market_snapshot_age_hours": 0.0,
   "market_snapshot_fresh": true,
-  "scheduled_briefing_at_kst": "2026-12-28T06:30:00+09:00",
-  "briefing_delay_minutes": 332.9,
-  "briefing_deadline_delay_minutes": 272.9,
+  "scheduled_briefing_at_kst": "2026-12-29T06:30:00+09:00",
+  "briefing_delay_minutes": 384.1,
+  "briefing_deadline_delay_minutes": 324.1,
   "briefing_late_over_10min": true,
-  "briefing_deadline_at_kst": "2026-12-28T07:30:00+09:00",
+  "briefing_deadline_at_kst": "2026-12-29T07:30:00+09:00",
   "briefing_missed_0730_deadline": true,
   "indicators": [
     {
       "name": "미국 대형주",
-      "change_percent": 0.711,
-      "market_date": "2026-12-24",
-      "meaning": "상승"
-    },
-    {
-      "name": "반도체",
-      "change_percent": -0.895,
-      "market_date": "2026-12-24",
+      "change_percent": -0.161,
+      "market_date": "2026-12-28",
       "meaning": "하락"
     },
     {
-      "name": "원/달러",
-      "change_percent": -0.055,
+      "name": "반도체",
+      "change_percent": 0.84,
       "market_date": "2026-12-28",
-      "meaning": "원화 강세 방향"
+      "meaning": "상승"
+    },
+    {
+      "name": "원/달러",
+      "change_percent": 0.068,
+      "market_date": "2026-12-29",
+      "meaning": "원화 약세 방향"
     }
   ],
   "sectors": [
@@ -39,74 +39,26 @@
         "삼성전자",
         "SK하이닉스"
       ],
-      "view": "변동성 주의",
-      "basis": "필라델피아 반도체지수와 최근 뉴스 제목"
+      "view": "방향 확인 필요",
+      "basis": "필라델피아 반도체지수(최근 뉴스 근거 없음)"
     },
     {
       "name": "미국 대형주 연동",
       "related_stocks": [],
-      "view": "우호적 참고",
+      "view": "방향 확인 필요",
       "basis": "S&P500 종가 방향"
     },
     {
       "name": "환율 민감 업종",
       "related_stocks": [],
-      "view": "원화 강세 참고",
+      "view": "환율 변동 확인",
       "basis": "원/달러 환율 변화"
     }
   ],
-  "headlines": [
-    {
-      "title": "Asian Stocks Set for Cautious Start, Bitcoin Gains: Markets Wrap - Bloomberg.com",
-      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNR0htWE4zaGJ0V292a1pHTktOZG9zUXlHMEFqVmZMSlRIRTZ4Y2FBYUd4dllBWnJuWnFKXzdydGlRdldqVlhreTNWd1J2OVUxRzFoLWlxeHFHNTN1WEpaNTEtVmtOcDFBTHBzX0c2eWFhbU01RlpMeEd0My15b1pGVmpLb2VrRW0tUlROUDVLRnU1VFhyUlpsM0JaUEp5cHFFelNMbTFEUlFTTXpGLVFBTFhpYw?oc=5",
-      "source": "Bloomberg.com",
-      "published_at_utc": "2026-12-28T01:18:00+00:00"
-    },
-    {
-      "title": "The Week Ahead: Fed Minutes Test Stock Market Recovery in Holiday-Shortened Week - FXEmpire",
-      "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPdndVOHdjNTZ6dUd2ZXplc0dyZUhtQ1hOcm0tX0hSRjl2bE9YZVRZMUZORzFZeGFsYWJUelJaLW1RUnlFOUtrMjFaNzl6LUlBMzQ2a3ZMbU1jU29OTkQxUUJnZ21YMnJCVjRueDVKeDJBR2J4VWlIQ0wzUWpIYzc0YlpuYkU5b3pPSE9IeC1UOExtUWc2aFpFUkszNjJVQ2RBcmVHNkVHWVNHVXM2bTRiYWhmZ1pfOGhNLTBhbTBpczFhZHcxTlZnc2dR?oc=5",
-      "source": "FXEmpire",
-      "published_at_utc": "2026-12-28T00:39:41+00:00"
-    },
-    {
-      "title": "US stock markets this week: Wall Street ends 2nd straight week in green - Will Santa rally extend another week? - Livemint",
-      "url": "https://news.google.com/rss/articles/CBMiiAJBVV95cUxOTkJGZEJqY0JaLXlUTVhPMFh0VFF1SnB2X3E4c1RwaHVzcVAtVTY0MF9fY2JMWHFsS25YUzdJZXpxZDNDWDctd3liWHV2eXhXd21qQWx5ZVRYZDBBZU1ESjZNVDdkSHMweTF4eXA2WGVDblBldl84bGZFNHAtOEZjQ0F1NkpiSF9Ha28ybDg5SGxtMi1tQXJMbjNnOWdSb3BrRVF2c21wYjdHek5pdDY2UFE0NkRyNUlNQUkwSGdKN2o2aWdlOVU0VEo1WUhjQ2NxV2I5ZzZOQUtKMnN2Z0N5X241OF94SzJDUm50RzJURWZhZFZEb19GUXJ3NmpBNlJOTE5zVXYtOGvSAY4CQVVfeXFMUF9pQVRXYmo3T3Y2LTBjN245aGxKRUUzZUFNVmtOWDB4dXlwT0JTTUNHMXVUcHI1TjVjRzJiMkEwTEduWndJS3pub3BnSldRcG9xYkQtVWxwc2lNQld5MVZSVThpZjNvdTliYjV3SjA3ZGZyR2E3cUlDSU9USjB0MVRJdjcyT2MwcktEWEZYZ3dJRDFmNnJaRUJLdE94VDZOT0FXeGU0R0pSTTFxNWVJdDYxRVI2aU5wQWVwelJhTWZHbkpKM3pweEtKc3VOMHlTeVd6NjVURVZVRHlNeW9CdHpHZUR3ZmI4T2pzeEtDZDBlaTJ5aHhlN3Bhb3RlUmtOU0pmYUlQOUtHc1JyR19B?oc=5",
-      "source": "Livemint",
-      "published_at_utc": "2026-12-27T13:40:50+00:00"
-    },
-    {
-      "title": "Biweekly Investment Insights: A Look Back and a Look Ahead - Nasdaq",
-      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNRjBRTWNCXzdwbXdCTGZBNGxvTUY4TWtVaXA2U202RTdqZkZ6cnBzbTNxTnk4Vm1hdmluMExzRkM5UUtuR01TVk1POTNJX3FKUlVsV29NRExKZV9saVpKM1pjN3BYbXpfZDl5Z1dzXzFPN2VTVVo0aklqbGdHRU9JMnlOQVFJTE16NmJNTjF3bkRKcHp0eWVSMkZrMk9RbDd2eXJNM0JMbw?oc=5",
-      "source": "Nasdaq",
-      "published_at_utc": "2026-12-26T20:43:11+00:00"
-    },
-    {
-      "title": "Key US Stock Market Risks in 2027: AI Bubble, Bond Vigilantes, Cybersecurity - Benzinga",
-      "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPekYyYi10M3B4TmRtd2paTnVkWFlJYkVuNUFDMlNLWVdyc2lUVFZQaHo0SUNUVHJrYzBJYTJJRDVONDBseE03clRBOTN1VjVNeFN5VlBsWGoyMmhEZ1ZERHhvOWluMllWUVpqaDBONUhDMk5WVm1MSjZYak9wVVhlb25CWDR0U3dUWHBVaHAzeEpINThUWXZIRTdXeWRTWUpUeTVhaWt2VnZYVVg4dkdoS0RLYnMteGhCYWZXanhqNzk1M1NleFNxUjV3?oc=5",
-      "source": "Benzinga",
-      "published_at_utc": "2026-12-27T19:20:04+00:00"
-    },
-    {
-      "title": "Prediction: Nvidia Could Be the Safest Semiconductor Investment for 2027 Despite Export Restrictions - Nasdaq",
-      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPa3huQVVReEZQR3g0dkZOTDNjdzRlMXNNeFdLN3ZUcGxyLTBlMnpIQk9zMHBCNnRYLURVZHlrbkVNRlpDUzRxTVo5SWxXYW5jbWYxUUJMZ1ZLaXMtNXpQMkxEcXZxTndYS1FZT2JyVTI4dVkwb0dmekx4TlpMXzU5eFpzUXZlQk55STlWN3NJdFhmTTBRVGNfZ1UyZHh3M3RWM0RFV0dGZlhnVm9Ua19N?oc=5",
-      "source": "Nasdaq",
-      "published_at_utc": "2026-12-27T00:05:00+00:00"
-    },
-    {
-      "title": "Should You Forget Nvidia and Buy This Other AI Semiconductor Stock Instead? - The Motley Fool",
-      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQSC10THp2cWJhMkxQcDB1ZXRYWEpxcm0zQnQzVmFTMGtUQ3RmMjgtVHg0a1hBTl9pSC0wUktLUm9aeGFzaHQ3dlFiUGh2WHc3RmUyek5TeERRc2RpV2I4NnNhZmtXbmZ0R3hyXzRvUUQ4ckZxMkZFcXhLckhiVEFXOW9VQkxGc2h2aWwyb1dHajJ2emtQa3p6M0UwQmxNX3pySG1kNVo0STRwaXdOUWY1aTVUak05ekprdVE?oc=5",
-      "source": "The Motley Fool",
-      "published_at_utc": "2026-12-26T10:02:01+00:00"
-    },
-    {
-      "title": "Taiwan Semiconductor (TSMC) Makes Chips for Nvidia, AMD, Apple, and Broadcom. Here's Why That's a Superpower. - The Globe and Mail",
-      "url": "https://news.google.com/rss/articles/CBMimAJBVV95cUxPdVBQeTFNcXhtR0xqeElCekJGUUZGejJHalQ0N2JlaXoycml4X3pPRHppTFg5UndQT2NvYWlpTU5NbjdGbmFmanRIdUZ5dGotRjdyWUNwWUg3X1JobjJjMm5IVlBCYVMzTTJWNXc3YzNIOXZHOWFYbldJVFV2UXQ2dUU3dGlmMld0Ynl2NE5WMGU1RktrVWswbXZBb0VyRW00QmF5Sk1IZ0hwdElXNm5LYk81d3YwUE1nQjFvRUVlekVERXFqcGlaNHdHSU9CNEdjUTU1VWJHUGtQTzlFblN4VV9yVkl4RUpLT3ZLU3p2QllBT0FHNUVfMzRkZnEtSHRKSHhwNXpfUzRVM1JDaVhnNnR2SV8zZlVi?oc=5",
-      "source": "The Globe and Mail",
-      "published_at_utc": "2026-12-26T20:35:15+00:00"
-    }
-  ],
-  "news_snapshot_fresh": true,
+  "headlines": [],
+  "news_snapshot_fresh": false,
   "warnings": [
+    "뉴스 수집 시각이 오래되었거나 확인되지 않아 이전 헤드라인을 숨겼습니다.",
     "오전 7시 30분 브리핑 게시 목표 시각을 넘겼습니다.",
     "기존 market.json/news.json 스냅샷을 바탕으로 생성",
     "기사 본문 미검증, AI 번역·요약 아님",
