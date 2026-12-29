@@ -1,18 +1,18 @@
 {
   "schema_version": 1,
   "result": "critical_snapshot_pushed",
-  "run_id": "52444466442",
+  "run_id": "52445478477",
   "run_attempt": "1",
-  "run_url": "https://github.com/onetank80-ajh/chati-global-market/actions/runs/52444466442",
+  "run_url": "https://github.com/onetank80-ajh/chati-global-market/actions/runs/52445478477",
   "trigger": "schedule",
-  "trigger_cron": "30 21 * * 0-4",
-  "scheduled_at_utc": "2026-12-28T21:30:00+00:00",
-  "started_at_utc": "2026-12-29T03:53:49+00:00",
-  "schedule_delay_seconds": 23029,
-  "published_at_utc": "2026-12-29T03:54:05Z",
-  "published_at_kst": "2026-12-29T12:54:05+09:00",
+  "trigger_cron": "50 21 * * 0-4",
+  "scheduled_at_utc": "2026-12-28T21:50:00+00:00",
+  "started_at_utc": "2026-12-29T04:01:38+00:00",
+  "schedule_delay_seconds": 22298,
+  "published_at_utc": "2026-12-29T04:01:53Z",
+  "published_at_kst": "2026-12-29T13:01:53+09:00",
   "published_by_0730_kst": false,
   "verified_noop_at_utc": null,
-  "observed_at_utc": "2026-12-29T03:54:05.143835+00:00",
-  "source_commit": "a10d03ccda74fc69e96e7859c90f96f16ce5fa28"
+  "observed_at_utc": "2026-12-29T04:01:53.979741+00:00",
+  "source_commit": "e10d3f0f14ce058b8fcdb4f2b9d175c336614e57"
 }
