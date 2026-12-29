@@ -1,114 +1,114 @@
 {
   "schema_version": 1,
-  "generated_at_utc": "2026-12-28T02:00:34.527473+00:00",
-  "generated_at_kst": "2026-12-28T11:00:34.527473+09:00",
+  "generated_at_utc": "2026-12-29T03:54:06.607194+00:00",
+  "generated_at_kst": "2026-12-29T12:54:06.607194+09:00",
   "source": "Google News public RSS (headlines/links; not verified article contents)",
   "news_kind": "headline_links_not_ai_analysis",
   "items": [
     {
       "category": "us_market",
-      "title": "Asian Stocks Set for Cautious Start, Bitcoin Gains: Markets Wrap - Bloomberg.com",
-      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNR0htWE4zaGJ0V292a1pHTktOZG9zUXlHMEFqVmZMSlRIRTZ4Y2FBYUd4dllBWnJuWnFKXzdydGlRdldqVlhreTNWd1J2OVUxRzFoLWlxeHFHNTN1WEpaNTEtVmtOcDFBTHBzX0c2eWFhbU01RlpMeEd0My15b1pGVmpLb2VrRW0tUlROUDVLRnU1VFhyUlpsM0JaUEp5cHFFelNMbTFEUlFTTXpGLVFBTFhpYw?oc=5",
-      "source": "Bloomberg.com",
-      "published_at_utc": "2026-12-28T01:18:00+00:00"
+      "title": "Wall Street ends lower as Cuba attack dampens risk appetite - Reuters",
+      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNSnB6SzNjajdYZS1iR2hxaEt6bktJenVidkRrQ3BKVU5xeTJROWJNTlVkMnhPdnFlYjNrSlBFaFpORE1sMEU4ZTdtMzRIY2pxZ3RuU2FVSTktQ0pYa1FrREZ6XzNGclFUS01nd3RXbkhEbS1QZ2c0SFlTN1VxQnhUYXdNRF82WV9ZMndwR01rYnN4RzJSQ2pzVXZMMnQzdUZIcDhxazluTUhkUzJKcEQ2Qzg1clp6Y00?oc=5",
+      "source": "Reuters",
+      "published_at_utc": "2026-12-29T01:46:09+00:00"
     },
     {
       "category": "us_market",
-      "title": "The Week Ahead: Fed Minutes Test Stock Market Recovery in Holiday-Shortened Week - FXEmpire",
-      "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPdndVOHdjNTZ6dUd2ZXplc0dyZUhtQ1hOcm0tX0hSRjl2bE9YZVRZMUZORzFZeGFsYWJUelJaLW1RUnlFOUtrMjFaNzl6LUlBMzQ2a3ZMbU1jU29OTkQxUUJnZ21YMnJCVjRueDVKeDJBR2J4VWlIQ0wzUWpIYzc0YlpuYkU5b3pPSE9IeC1UOExtUWc2aFpFUkszNjJVQ2RBcmVHNkVHWVNHVXM2bTRiYWhmZ1pfOGhNLTBhbTBpczFhZHcxTlZnc2dR?oc=5",
-      "source": "FXEmpire",
-      "published_at_utc": "2026-12-28T00:39:41+00:00"
+      "title": "Stock Market Today: Dow Slips 157 Points, Nasdaq Falls 0.80% as Cuba Strike and Chip Bill Weigh - Around Prague",
+      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOMmhjeF83NzhfVFp0aEJ2Mzd5MXprczBDRnBZeFBBNDJjUURlaU10TWFtd2FNdjRpZGtaRE1hSFpibHIySXRPdEloX0RTWmVYZ3Y5Z2UtZ0RnblhhS3ZZYm0tbFRmWlZsU2xfQUNubGw0aTRyc2FUdWFGOFFoVXlkcll5NGpuTVBLOG10eE1iLWtnMThDbkdZV19Rd29OR0tFbEtFYk5lMVVJczhxMzNvRg?oc=5",
+      "source": "Around Prague",
+      "published_at_utc": "2026-12-28T17:53:14+00:00"
     },
     {
       "category": "us_market",
-      "title": "US stock markets this week: Wall Street ends 2nd straight week in green - Will Santa rally extend another week? - Livemint",
-      "url": "https://news.google.com/rss/articles/CBMiiAJBVV95cUxOTkJGZEJqY0JaLXlUTVhPMFh0VFF1SnB2X3E4c1RwaHVzcVAtVTY0MF9fY2JMWHFsS25YUzdJZXpxZDNDWDctd3liWHV2eXhXd21qQWx5ZVRYZDBBZU1ESjZNVDdkSHMweTF4eXA2WGVDblBldl84bGZFNHAtOEZjQ0F1NkpiSF9Ha28ybDg5SGxtMi1tQXJMbjNnOWdSb3BrRVF2c21wYjdHek5pdDY2UFE0NkRyNUlNQUkwSGdKN2o2aWdlOVU0VEo1WUhjQ2NxV2I5ZzZOQUtKMnN2Z0N5X241OF94SzJDUm50RzJURWZhZFZEb19GUXJ3NmpBNlJOTE5zVXYtOGvSAY4CQVVfeXFMUF9pQVRXYmo3T3Y2LTBjN245aGxKRUUzZUFNVmtOWDB4dXlwT0JTTUNHMXVUcHI1TjVjRzJiMkEwTEduWndJS3pub3BnSldRcG9xYkQtVWxwc2lNQld5MVZSVThpZjNvdTliYjV3SjA3ZGZyR2E3cUlDSU9USjB0MVRJdjcyT2MwcktEWEZYZ3dJRDFmNnJaRUJLdE94VDZOT0FXeGU0R0pSTTFxNWVJdDYxRVI2aU5wQWVwelJhTWZHbkpKM3pweEtKc3VOMHlTeVd6NjVURVZVRHlNeW9CdHpHZUR3ZmI4T2pzeEtDZDBlaTJ5aHhlN3Bhb3RlUmtOU0pmYUlQOUtHc1JyR19B?oc=5",
-      "source": "Livemint",
-      "published_at_utc": "2026-12-27T13:40:50+00:00"
+      "title": "Stock Market Today: Cuba Strikes Send S&P 500 and Nasdaq Lower - Coinpaper",
+      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPMjZ6QUcxUENSVGRpQlFiY0tHWklvU3lDQzRNakZacVhDNVFidzgzeWR2MV9wVnJGNmtnNjVjV1V3TVhpdlVPeTlycEpnLU5vSGFtNF9zc0NDWFBiNFV5cjVIWnFtQzNpc3REQ3oyc2p2c09KMUJ1bThnb1kzM3lEYWhLdHd6cldQNWwyN1oyTXVXYjAxZUZSOQ?oc=5",
+      "source": "Coinpaper",
+      "published_at_utc": "2026-12-28T16:55:24+00:00"
     },
     {
       "category": "us_market",
-      "title": "Biweekly Investment Insights: A Look Back and a Look Ahead - Nasdaq",
-      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNRjBRTWNCXzdwbXdCTGZBNGxvTUY4TWtVaXA2U202RTdqZkZ6cnBzbTNxTnk4Vm1hdmluMExzRkM5UUtuR01TVk1POTNJX3FKUlVsV29NRExKZV9saVpKM1pjN3BYbXpfZDl5Z1dzXzFPN2VTVVo0aklqbGdHRU9JMnlOQVFJTE16NmJNTjF3bkRKcHp0eWVSMkZrMk9RbDd2eXJNM0JMbw?oc=5",
-      "source": "Nasdaq",
-      "published_at_utc": "2026-12-26T20:43:11+00:00"
-    },
-    {
-      "category": "us_market",
-      "title": "Key US Stock Market Risks in 2027: AI Bubble, Bond Vigilantes, Cybersecurity - Benzinga",
-      "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPekYyYi10M3B4TmRtd2paTnVkWFlJYkVuNUFDMlNLWVdyc2lUVFZQaHo0SUNUVHJrYzBJYTJJRDVONDBseE03clRBOTN1VjVNeFN5VlBsWGoyMmhEZ1ZERHhvOWluMllWUVpqaDBONUhDMk5WVm1MSjZYak9wVVhlb25CWDR0U3dUWHBVaHAzeEpINThUWXZIRTdXeWRTWUpUeTVhaWt2VnZYVVg4dkdoS0RLYnMteGhCYWZXanhqNzk1M1NleFNxUjV3?oc=5",
+      "title": "Stock Market Today: Dow Jones, S&P 500, Nasdaq 100 Futures Fall After Trump Announces US Strike on Cuba - Benzinga",
+      "url": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxNaHo2NmxYdzdobjJXZDduLUhzS0RoMW9YYTltTXpfa2cxRlV4b0tBNWVraFY3Rm5VZXdfTHh0ZWRaWkU1STZ4SVlxTEM5M1NOeWgyWDNPMFZjeklKdm96cVBUYWdmMWd2aXdYQmxIYnpoT0lqcFdtZHVCeEprZ2pkdmI5SEc5RVhjbUlEcVBXS09VeC1mUDFqZWo4aWNBbkQwU0dQdHpXSzdrY2VfN19uUDFONlVKVThuUlRsQi1hUXFyOVctemRXX2lkbWNvOF9CVkFFT3FqMXVMMHRsWF9XLTJDdW02NUhqRUNWSFprLUJhZmtYeEVQNVpteGhGQQ?oc=5",
       "source": "Benzinga",
-      "published_at_utc": "2026-12-27T19:20:04+00:00"
+      "published_at_utc": "2026-12-28T13:37:00+00:00"
+    },
+    {
+      "category": "us_market",
+      "title": "S&P 500, Nasdaq end lower as China tensions weigh; KOSPI recovers after 2% slide - The Financial Express",
+      "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxOOXptY2d5UW8wNGVJZzVXdGtCci1kV2ozZVBkbXVERlJiRjR6WFZkSXMyTWt5UkxIUUZ1Sm5Sei1QcEpCWUlTZU9ub0tIdTdkek9zYWwyVXJ0RUF6dFhtZy1RT3RlQTg4R3BIR280WktSQlhyOG50OUd3SURIcW1qUENRV2RYa0ZlMnU4a1U4R19yODFrc1hBTFRXbWVMcExIMXFlRXZDeU5lbGxRSjF5UHo4SndITXhKM1ZibTdUQlZfMU9XbUNYVjJjWkdvaEdyYlI2elZnT0tzSzDSAeIBQVVfeXFMT2dxMWJaOVByZW5FanlvTW4xRTRnNGFFU25oekYxRnRDcVo0ZGhmNkxwM3ZKbWNWN1dUVGYtY2YyRkJUbVEtYUZyYlBoSDZGNC1SRmNfRWpYNzZTREtyWmhiUUpNRkEzSkd6ak9YSUxHZlliSzRENUJpdWNKbFZUNXBqUlNXbm5FNHBDMHctVWxpSTlrODlVSmJmd2VSMURCLTBDTG1yMGFHWnhjNDNEZUsyd2g4cmNTTG9jQUdKVzNvUVZSNkd1N3NvM1UwU3BTRnA0QUVXYl8zZi12bE9TLVJzQQ?oc=5",
+      "source": "The Financial Express",
+      "published_at_utc": "2026-12-29T01:23:03+00:00"
     },
     {
       "category": "semiconductor",
-      "title": "Prediction: Nvidia Could Be the Safest Semiconductor Investment for 2027 Despite Export Restrictions - Nasdaq",
-      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPa3huQVVReEZQR3g0dkZOTDNjdzRlMXNNeFdLN3ZUcGxyLTBlMnpIQk9zMHBCNnRYLURVZHlrbkVNRlpDUzRxTVo5SWxXYW5jbWYxUUJMZ1ZLaXMtNXpQMkxEcXZxTndYS1FZT2JyVTI4dVkwb0dmekx4TlpMXzU5eFpzUXZlQk55STlWN3NJdFhmTTBRVGNfZ1UyZHh3M3RWM0RFV0dGZlhnVm9Ua19N?oc=5",
-      "source": "Nasdaq",
-      "published_at_utc": "2026-12-27T00:05:00+00:00"
-    },
-    {
-      "category": "semiconductor",
-      "title": "Should You Forget Nvidia and Buy This Other AI Semiconductor Stock Instead? - The Motley Fool",
-      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQSC10THp2cWJhMkxQcDB1ZXRYWEpxcm0zQnQzVmFTMGtUQ3RmMjgtVHg0a1hBTl9pSC0wUktLUm9aeGFzaHQ3dlFiUGh2WHc3RmUyek5TeERRc2RpV2I4NnNhZmtXbmZ0R3hyXzRvUUQ4ckZxMkZFcXhLckhiVEFXOW9VQkxGc2h2aWwyb1dHajJ2emtQa3p6M0UwQmxNX3pySG1kNVo0STRwaXdOUWY1aTVUak05ekprdVE?oc=5",
-      "source": "The Motley Fool",
-      "published_at_utc": "2026-12-26T10:02:01+00:00"
-    },
-    {
-      "category": "semiconductor",
-      "title": "Taiwan Semiconductor (TSMC) Makes Chips for Nvidia, AMD, Apple, and Broadcom. Here's Why That's a Superpower. - The Globe and Mail",
-      "url": "https://news.google.com/rss/articles/CBMimAJBVV95cUxPdVBQeTFNcXhtR0xqeElCekJGUUZGejJHalQ0N2JlaXoycml4X3pPRHppTFg5UndQT2NvYWlpTU5NbjdGbmFmanRIdUZ5dGotRjdyWUNwWUg3X1JobjJjMm5IVlBCYVMzTTJWNXc3YzNIOXZHOWFYbldJVFV2UXQ2dUU3dGlmMld0Ynl2NE5WMGU1RktrVWswbXZBb0VyRW00QmF5Sk1IZ0hwdElXNm5LYk81d3YwUE1nQjFvRUVlekVERXFqcGlaNHdHSU9CNEdjUTU1VWJHUGtQTzlFblN4VV9yVkl4RUpLT3ZLU3p2QllBT0FHNUVfMzRkZnEtSHRKSHhwNXpfUzRVM1JDaVhnNnR2SV8zZlVi?oc=5",
-      "source": "The Globe and Mail",
-      "published_at_utc": "2026-12-26T20:35:15+00:00"
-    },
-    {
-      "category": "semiconductor",
-      "title": "New York Stocks Rally as U.S.-China Trade Truce Extended 6 Months… Nvidia Surges 4.4%, Dow Up 325 Points - BigGo Finance",
-      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9GS09jaHk5aDVxOHZDVG9xSG1LcHRtTi1hcHZsclJqU3VWbmpUc1Y2YXR2NXdnV3ZBRnFIRUhibFBCYW51VnVkVnVEV1VJRVJrQnNUVjVlSk5YNkVhRW52MS1PUzFUU1hpSEJKeFpqYTdPLVlUWGc?oc=5",
-      "source": "BigGo Finance",
-      "published_at_utc": "2026-12-27T13:18:57+00:00"
-    },
-    {
-      "category": "semiconductor",
-      "title": "Should You Forget Nvidia and Buy This Other AI Semiconductor Stock Instead? - Yahoo Finance",
-      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOSXd2eU00UGNyT0M0eEVGMGcyQkRwQWMyOWs4UGVWYUF1ZDN2aDRsU2gyT0VlNHl0amRVeGlRdkc1WmxNbGo0TGhYd2xRdjhkLUJxalY1WXV3WXk0Y1FIaUZSOUNEOHpvb3QwY2t3SFE4TGRXVmVpcVBya0F0SElscEVIV3lZYzkzRTBfSjN2c0tzLUFk?oc=5",
+      "title": "Chip Stocks SanDisk, Micron, Nvidia, and AMD Are Falling in Premarket Today. Here’s Why - Yahoo Finance",
+      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPd0RURFV5eVZtU2dVVDEtSTZRSV9BXy1RNFI5NlYxRlp6WkNCZThjZXNUUG8tV0VnQ1ZwWmtqaENSenRURGp4eVlHa0NXUWFIZFRlMWZmbW9oSjhuaEVLQk5jaldNbEhoZGhnWGVyTG1XN3BwMURDVTVtNWw5VXl0dXY5WVZIMGxjc2lFcUhBdXlrSFNBOEVsRFRSd3lYU3c?oc=5",
       "source": "Yahoo Finance",
-      "published_at_utc": "2026-12-26T10:22:01+00:00"
+      "published_at_utc": "2026-12-28T19:56:05+00:00"
     },
     {
-      "category": "korea",
-      "title": "South Korea Financial Markets - The Batesville Daily Guard",
-      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPSjFhWWxWRGNQWjZ3RzVHZ25GQWFSSWI2NTZheVMwOUxXRXU5UkhKQ1FzZ1VnY2hfcUhWMGlTYnpzUkUwRHRLSUpCLVZ1ZGp4N0xxdkNPOUVOa0dYRTJmendPemNtU0wyQWVNRGJtdTdhYU9KcEpKaWQ0aEZIR0V2aFhfeE1HNUNyWlNJbVdEZEFpUW1BZDk1LWVzYTh1bHNYaFVadERodGVUOGFjZ0tBTXJhSGpHbFk?oc=5",
-      "source": "The Batesville Daily Guard",
-      "published_at_utc": "2026-12-28T01:50:31+00:00"
+      "category": "semiconductor",
+      "title": "Prediction: This Will Be the Top-Performing AI Semiconductor Stock in 2027 - The Motley Fool",
+      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNNTIxRmc2Y0VFbTdLZkdOVi1yYld1LUZSYm5vLU1xbW45aGlWTTU2OEljZ1NMalVWZmFqNzZ6NmI1UnBJQWp4WFZYRXdMOWtvQ3RSRFRNcDU0QldmRXJOUU5XcllHMkxQaU1BQlB2OUdBUGczdFl1ZjJ4VGJPdUxvcGl3YWdoanZLUVNXRUxqV3ZvYXlJMTZvUndPOFV6dnI5VGV2anM4WEpEazBQTS12a2RWRG1FU0U?oc=5",
+      "source": "The Motley Fool",
+      "published_at_utc": "2026-12-28T15:45:02+00:00"
     },
     {
-      "category": "korea",
-      "title": "Seoul shares open lower on year-end dividend cutoff - The Korea Times",
-      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPTmk4TnZHVkRaNmJocDJvT2FYUVlKY09ZLU9ydWs2em5lMGxNQ3EyelpyS3VjcGtxcUNuVTlpRnoteE1OV0FCcXI4Rk9OT0lNbmFHRmVtT2lWaFJCUW9HZ1RfeE83eDF2cHJ6TkQzX2VUaUhUNzNzUTZpdTJnMUR0bXBRUzM0emFnNjNWMnpOZUlQbzZadUUwdGVGQ2VZUdIBowFBVV95cUxNN1dRbVNQWE80NVByVTZUaGdVZGRMSDZFV08wbnZFNDNPTkVDMDZwY2ZKNVpSSEZuWmZtczZmek5WbXI3R0c5aWd0aVozaXpISWVRRXlwR0I0TWl4M2t2Nk5wblpqTUVveUZmM3dlNHZqTjFHa1pjTFJqRy1ZVnJQWVdnSVlUdWQ5RmpaTmt4aHNhSUtNY1UtMmFIRUxuVWxhSFdV?oc=5",
-      "source": "The Korea Times",
-      "published_at_utc": "2026-12-28T00:33:02+00:00"
+      "category": "semiconductor",
+      "title": "US markets today: How Nvidia, Broadcom, AMD and other AI stocks performed amid fall in Wall Street futures? Explained - Livemint",
+      "url": "https://news.google.com/rss/articles/CBMikAJBVV95cUxQR2pLb2U2Xy00QnduS2J0VGN0cEN3dFM5dEtPZk52UEl3UWxmVXZmRF80QzU3TGtoYmM1SXFPcVdkVWRPYXJUM1NSbWthTTVZX1RwSXpvSFZ1VW9DWXBmSFQxY2JGUXE4MEg2aFhBTlZiZ1VIVjgwaFpqYjFWWl9FVnN0XzVGUzFETFMtVk01VlJQUTFzN2NldkdLUGVXSXNDZENhTDJ4d2hacHBZeThDT05XbFB1MERsSVRWTjEtQ0dwazctSlpzNGlJRXEwYXY0ZmpKREtEb2xzemlUZVFsTWlOTWY4R2MyMGJuMENYTFR1cjFNSVpKM1lVSlBteWNkYnZkVmNaMVJuMTM1ZFdmdtIBlgJBVV95cUxORjdSTGJ2b3Y3V3AzWTFtSnNKYS01ZE5jZkF5NnI2ZFRhOTdGM3VCOENoejNpMGZNcTZGSU9OckVLSGgzOTdfUmFaemlpUnkyZVp0MHlKZEtybm9SeHkwajlmcnE5aHVWSTFRRWJVLXZFcU9uRnFjbDRYbTktQjNzVUV5Xy12QnFSOUFfc1d6Um9FcnRjMG1aUGtVUFQ5RFhSZEhqa2U5bEd5Zmlpd0VXNy02Q0dqNG51Zk94R2NmS1JBWUplb042RDlxTF81bmNCQ01BbnJ4V3ZIMHpqMUlwTnM5MEZETnktMGRHSW5MWlBNeFlUaDRTRDBTTldqRGt2MldMbXZHQzE4elU2aVhWVzBmanhBdw?oc=5",
+      "source": "Livemint",
+      "published_at_utc": "2026-12-29T03:09:34+00:00"
     },
     {
-      "category": "korea",
-      "title": "Korea fund may cushion stocks but cannot replace foreign investors - Chosunbiz",
-      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQRUlFekpiRDhLTUJZUjNFNGswZndsckY4MTZsVjNuOFI4RjVGbDdPcFZZcVN1NE5HSlR3TmFTUXdQa3JsS1NNRHZabW9nZHlhUDRmNk9NY0FFRDVpZXRXRUQtY1pjM053Wmt2NWhQYlBKQ1ZDUnBaRGY4SWFkaVFWT9IBlAFBVV95cUxOcDQ1OFo3UlNGZ2RpRDU3amVSdlhqemlLNVVWVm9zYldvRl81T09FVXBHQXRQanhERjRFQ2RuN3ZwanBOWlpxclJnSHlPeVBLeVRVNTNuU1VBLS1QZFFTMTc0SGNwZV9ubGpkWTNDazhZZ1BlT0QtQUxaOFhfWDM4alFWREJPeDV0RHBnYkRWaU1WSGph?oc=5",
-      "source": "Chosunbiz",
-      "published_at_utc": "2026-12-27T21:00:00+00:00"
+      "category": "semiconductor",
+      "title": "Cathie Wood's Flagship ARK Fund Sold About Half Its NVIDIA Stake in Two Weeks. The Stock Is Down 25% This Year as Chip Export Fears Mount - 24/7 Wall St.",
+      "url": "https://news.google.com/rss/articles/CBMiigJBVV95cUxPOEJTUGliYTMxUk9UblVMVXNnZzBHSmJ0MXY2UjIySGtNZXhGYUlCTUE4eE1FX05JYXZKUkFEX2ZGOFlOUDRiME9NZTVzbmNlX0hNeDgyUWtrelhITnZHamRJWmgwSkNMcFhnQjlNb19iUmFERnJkTkFnRXk0OGlvODR5Q1FocjdPb2dWREtBOEJWcGxUb2s1VkN5Q19wN0xyU1d6OXRIM0pyYTNHRUlKeThGNlctaWQ3ZV9ZZ2JyMHhNOUZKYkJHb2FFY08yUU0taDVhRF91NXNuUVU4Zm9Pc0xra0lDNENGWnAteU11SkhUSXZZVWJWMVR1cnVsTEZSQmZjT1NCenExdw?oc=5",
+      "source": "24/7 Wall St.",
+      "published_at_utc": "2026-12-28T16:03:00+00:00"
     },
     {
-      "category": "korea",
-      "title": "“Samsung Electronics, SK hynix and the KOSPI Can All Rise Further”... A 20-Year Value-Investing Veteran’s Insight - 매일경제",
-      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE9zSmt2QXJjWnR5dzYxSkVYcUNnbnZ3RmxCRGtuZFRvRXpZQXdxNVhpSE41SExyakJjM2lxN2prMHVLcXg4Q01WVW5pRjE4cFE?oc=5",
-      "source": "매일경제",
-      "published_at_utc": "2026-12-27T21:13:33+00:00"
-    },
-    {
-      "category": "korea",
-      "title": "South Korea's KOSPI Faces Pivotal Final Three Trading Days of the Year as Ex-Dividend Date and FOMC Minutes Set Direction - BigGo Finance",
-      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5CNkNKMklqNkhRYm94bEJSMmZTWnRvay1OaUlsM3BsMy1MQ1YyYVJfZGpSbFFJZVFRWUJpVmsxdXpHeWF3TWpKeU44RTlPUFRQbDA3b3NRSU53ZndjSFp3SjdEMmtpVHJENTlDamlrcjhRdmRfZXc?oc=5",
+      "category": "semiconductor",
+      "title": "Philadelphia Semiconductor Index Logs 33 Days of 5% Swings in a Single Year, Most Since Dot-Com Bubble - BigGo Finance",
+      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBVRkRsQWZhelN2SzM0cWl6SXF6T2xfbUxGVjRKMTVrR3Biei1Gek1leFFGY1pyZ0NOWXkwYmRKd3J0TkNheWVYaEM5N2lZQVkxYzZDeEhXQTlia1gxUlpPdEdGMTdnSVNDOG0zcmJPTTZ3MHZHNlE?oc=5",
       "source": "BigGo Finance",
-      "published_at_utc": "2026-12-27T16:32:18+00:00"
+      "published_at_utc": "2026-12-29T00:35:00+00:00"
+    },
+    {
+      "category": "korea",
+      "title": "US stocks slip following US strikes on Cuba, pullback in Big Tech stocks - KFOR",
+      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOZ1NhVU9haS1jV2RIaDB0dHNqRnpRRUc5cHFvSm9Kbmg1MXpXNVJvS3M5TlpndmFzMlp3WVZwWkhxRHNZc3dJMWw5QUxOVlYyVndJMmxtTjQ4aWJVd2FGQWFyaWwyV0FPWWFybGFoakphMXByRHh3a1N3RTlIZzYzRU5WSzM1dl9wTzducVJWdDdrd01odmZwXzZqb0U3dWo5TlVLQ1B0TVNycUFOMEw1WGx30gG3AUFVX3lxTE1TRjJXZ19hYUZWdXlJOFk0M0Q4QnpQMnZrNU1ZRzFBcGxORjlLeTNJekNnTmhGM3FSUmNQREM4QTR1VUF2UUgxT2VjaU9ORlRKckdCTkJjMHRxSzNEY2g4Z1F0bTVFSGdSTlo4bmlRT01NSGc3X2U5a2tvVTVZVm1jQ253bHl1bGRFLS1hd0tmSE45bl9RZWMwYmY4MWRfcGoyd2JURlExQUpEQmRrY1l4aEdJOWdnOA?oc=5",
+      "source": "KFOR",
+      "published_at_utc": "2026-12-28T19:29:34+00:00"
+    },
+    {
+      "category": "korea",
+      "title": "US stocks lower following US strikes on Cuba, pullback in big tech stocks - Idaho State Journal",
+      "url": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxNRlFza01LSUtnWG53MTZDUjRBMWRfYXV4empueUFJSE9fTDJ0eVJMTldzdmI0OTJ2TEJObDJUZEdDZXBzV3JUTjUzajJNMHpkV194Q3BOc1BKeDRpblJuMGZFX0hiLW1yM0swcEVBcHk2TVFFbkVHbDR6SE5ZT3RIT09PRTNHYmdoNmxNTXJxTk53UEp6cWtLM0FhbGdaU2U4a2g1MDV4bTZGNVdfTmx0RVVneGRRQXNtbkI2OXpJMGpzTWlNWEdyYXc0ejNVLUZvdVdmM2llY2ZpT3pLdXdEclNSSGg3RGEwRmNqb1JmSEpwZDg?oc=5",
+      "source": "Idaho State Journal",
+      "published_at_utc": "2026-12-28T19:29:34+00:00"
+    },
+    {
+      "category": "korea",
+      "title": "US stocks fall following U.S. strikes on Cuba, pullback in big tech stocks - WGN-TV",
+      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOcV94a0h5SVNEZmpkUEcxZUhVb19jMUliZkVHd0VjZWdjRFFZUDJZNlY4NlMwcmVXLUFuaW5XekxaXy1QQ2FWU2duaWpiT0JMU1lReEl2WElfQzBmdTJUdjN3XzgzVTZTZXNJUXlMYjZNbndySTJxUXFFTXc0Wk94UFU5VkVBZDUya0pBT1lhdk0xOEhuYVJPWkRsbUZ2UVNWSXNQMm0yYzZlMlFFWkxYcHFvMNIBuAFBVV95cUxPVXZid3YtX3lDR1JvYmQzOXMzamFTdFlJVmNUZTlaWGhnSjQzR2d4R1QtWHd3cVA1bWxKZi03WHhsRG5BQ0w1XzFnc1JqZFlkRE1KMlhDck5hcjhab3pibXk5ai03bHRSbVBPSUhDcjZ6amJlamZkY3pheXpDTWlsaDhqYmpmczNGMUxoSEt0eXUtOHJiZ0hkR1pCZGtrYmtXSUt6RnhHN3dBbEU5MnRDcjEzbU5qNkxi?oc=5",
+      "source": "WGN-TV",
+      "published_at_utc": "2026-12-28T15:16:20+00:00"
+    },
+    {
+      "category": "korea",
+      "title": "US stocks fall following U.S. strikes on Cuba, pullback in big tech stocks - WOODTV.com",
+      "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPMmtwWWs0Smx0aHFEYkU0M3dPMDJianJtekZub18wMHBSUWQ1TGNGNjVGeTBQbGdCaDI2SFRXdGdzUEQxcXo4QWNoVmhiUHZJWFljUkNiSmVkWExKNHBnc21iXzNXTFB1RVhJa0RIaWtwZ0twTHA5X0lzSVVQQnQ0MzFvWEVYNDFhVGNnWHRKQ1VkSWY0czNTSnlpX29YdThGdXAzSFRpZjIwNDJBcUJWZ2VnRXl3RmphSTJ6VXo2ZVNpTDBHcjFsYzYxbWk0SXfSAdQBQVVfeXFMT0JIM19EZUpETm5XXzlwZEpPMUxDNmlYWTVCU0EtcDdRbWNJbm1LUThzRzhZeWtvTFZHSXhUYWlyZzM5OXZxQ2haNHY3NTlTQkNGQ1JMMjI3M0k2NUlkYS0zMURFcVhlcW9yekZ2VVRPSWJBX2psVC1BSnUzMkhCdnZwaWJLQ2IyUWNGcUczWFdZdnNNaFdwUk14VTFSX0JNN0tOX3Q1LTF2R1picU9rQmQxcDg3V0x6bXhCZFlNdGR2RnFwcGdrOXlESWFoRDhRbXA4WGE?oc=5",
+      "source": "WOODTV.com",
+      "published_at_utc": "2026-12-28T15:38:19+00:00"
+    },
+    {
+      "category": "korea",
+      "title": "US stocks slip following US strikes on Cuba, pullback in Big Tech stocks - record-eagle.com",
+      "url": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxQSFdJYWVmYlNsbTdBUDJ2YnZqZlc1RWhTaVZMWTRJT3hZbURlWV93c2s0OVBseVUxRVpraUEwbEhNMlBMWjFBSmVjY3N3Unc2d2Jta2Rzc2Q1NGVKeWtGeEItV2tmRnFTbGdwMWJ0al8wUnUwdGhDalA0S096bnZ6Nm9NbVItdWxPZ3psdjVUMjZsenlvNS1yajlnT1h4WWMwN3JCYVgyU0FtS1J0c3NSYzlmWTN0RTI0R1dmUVVwUDJuS0pHcVBkYklPRWprMndVclBDVnNhSVoxaHNPOVZhSlo1TE5zN2V2cUtwQUpPeFM1dXU3?oc=5",
+      "source": "record-eagle.com",
+      "published_at_utc": "2026-12-28T21:28:41+00:00"
     }
   ],
   "warnings": []
