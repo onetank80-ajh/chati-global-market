@@ -1,46 +1,46 @@
 {
   "schema_version": 1,
   "version": "3.3-experimental",
-  "generated_at_kst": "2026-12-29T06:39:12.521611+09:00",
+  "generated_at_kst": "2026-12-29T13:25:31.316530+09:00",
   "analysis_kind": "explainable_rules_not_ai_not_backtested",
   "analysis_mode": "retrospective_or_unverified",
   "eligible_for_prediction_record": false,
-  "snapshot_age_hours": 19.25,
-  "market_snapshot_at": "2026-12-28T02:24:17.679981+00:00",
+  "snapshot_age_hours": 0.0,
+  "market_snapshot_at": "2026-12-29T04:25:31.221598+00:00",
   "coverage": 1.0,
   "factors": [
     {
       "key": "sp500",
       "name": "S&P500",
-      "market_date": "2026-12-24",
-      "change_percent": 0.711,
-      "signal": 1,
+      "market_date": "2026-12-28",
+      "change_percent": -0.161,
+      "signal": 0,
       "weight": 2,
       "source": "Yahoo Finance via yfinance (unofficial, may be delayed)"
     },
     {
       "key": "nasdaq",
       "name": "나스닥",
-      "market_date": "2026-12-24",
-      "change_percent": 0.632,
-      "signal": 1,
+      "market_date": "2026-12-28",
+      "change_percent": -0.383,
+      "signal": 0,
       "weight": 1,
       "source": "Yahoo Finance via yfinance (unofficial, may be delayed)"
     },
     {
       "key": "sox",
       "name": "반도체 SOX",
-      "market_date": "2026-12-24",
-      "change_percent": -0.895,
-      "signal": -1,
+      "market_date": "2026-12-28",
+      "change_percent": 0.84,
+      "signal": 1,
       "weight": 2,
       "source": "Yahoo Finance via yfinance (unofficial, may be delayed)"
     },
     {
       "key": "usdkrw",
       "name": "달러/원",
-      "market_date": "2026-12-28",
-      "change_percent": -0.055,
+      "market_date": "2026-12-29",
+      "change_percent": -0.047,
       "signal": 0,
       "weight": 1,
       "source": "Yahoo Finance via yfinance (unofficial, may be delayed)"
@@ -50,14 +50,14 @@
     {
       "market": "kospi",
       "bias": "중립/혼조",
-      "score": 1,
+      "score": 2,
       "max_abs_score": 6,
       "reason": "미국 지수·반도체·환율의 사전 정의된 가중합. 국내 실시간 수급 미포함"
     },
     {
       "market": "kosdaq",
       "bias": "중립/혼조",
-      "score": 1,
+      "score": 2,
       "max_abs_score": 6,
       "reason": "미국 지수·반도체·환율의 사전 정의된 가중합. 국내 실시간 수급 미포함"
     }
@@ -77,7 +77,7 @@
     "transcript_verified": false,
     "summary": null
   },
-  "news_headline_count": 15,
+  "news_headline_count": 10,
   "risk_checks": [
     "국내 개장 후 외국인·기관 수급",
     "국내 거래대금과 시가 갭",
