@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "generated_at_utc": "2026-12-30T02:17:11.336676+00:00",
-  "generated_at_kst": "2026-12-30T11:17:11.336676+09:00",
+  "generated_at_utc": "2026-12-30T02:32:59.411353+00:00",
+  "generated_at_kst": "2026-12-30T11:32:59.411353+09:00",
   "source": "Google News public RSS (headlines/links; not verified article contents)",
   "news_kind": "headline_links_not_ai_analysis",
   "items": [
@@ -21,6 +21,13 @@
     },
     {
       "category": "us_market",
+      "title": "US stock market today: Will there be Santa Claus rally to cheer S&P 500, Nasdaq, Dow Jones? Check top gain - The Economic Times",
+      "url": "https://news.google.com/rss/articles/CBMiqgJBVV95cUxOenkyX1hqbjZqT1I3WEpKbUtGUHlRX3hoMHRFVkJfVXhXTy1JR3ZLU2hLNHVZcmZfcHBORVpna3l3MGJMZU1vMUZrdlVvM1BwOUkxV0tSN2hOMkpQMVgwbXdfQS1Vc3Q5RElxT3JHcXk1dmZyUkl0UnY5YWxwNUgzcWc2cnotQmVIZ1prb2F0YlZ4UW5uamxLLUFDQU9oMlVLWUZOdmFfRi1WLUhDaFBvcUlsNHVtazgzSWlCLUtxYUFWY1BrNU1yb3NhR3J6TXVuZGpqZV9OSlk3ajgzM2RFS3NZMWVibGNJVWFJRzQ3aHBVbXJ2MndRdTJ1MjNHYmJva0p3OUZkQ0RMNG95UHBGSE1IVHYzelN2UUNwR2hVdENoQlZUaWtzcjNn0gGvAkFVX3lxTE1PVFZuNmJocjhseUpPTWVrbmdSUkE5SEpjOEtKUTc2RE9rLWJxTXJuMHlYdVBYRmZ3cTdpdGh3QUI0cU1tbFpRVWNIRDNKNHBLNFJKUGl0WTNvNkdTM1doY1AwWHVoeW9VNnk1WUk2ZEd6VW5uZzk5MngxNHhVRW4zcmNidFNUbFJYMENjQzdrTkFMVlNKNkFrWnBveFFJMV92SlFILUdUdlRMZFNCSE84RWVuMWdwclpWSFJBR0FaWXZWYTRlRmh4dXZDbGxEZ2lCQXpGZ0dMWDU3eTQtWUhueVJRZ3FNcGRFZVJ6QzJGbDBoaGVaSVAwRzREaU9wUV9aZ1VUYldiZHdJdkR0TnlKYjVhWGZsRmlaMjNlWmJUVGV2Ry15eGxMRlJlcEpBSQ?oc=5",
+      "source": "The Economic Times",
+      "published_at_utc": "2026-12-29T23:28:27+00:00"
+    },
+    {
+      "category": "us_market",
       "title": "US Stock Market Today: Dow, S&P 500 and Nasdaq Fall as Weak US$44 Billion Treasury Auction Fuels Rate Concerns - Stocks Down Under",
       "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5WdFpiQ2FpU3hUcElyZXVYU3JTR3JOWjEwUVhsY0lXbGRmUE9lVnNFRXVpLWZ4UjR3TzJILXZzZUNfVnJyV2FpcHBQd1VhRWVTd3NqVzFyaXpjRy1Jd1Z4VDltNXhUWW5fNndJYWlkczh3bl80aVR0NDhyTjdFZw?oc=5",
       "source": "Stocks Down Under",
@@ -32,13 +39,6 @@
       "url": "https://news.google.com/rss/articles/CBMigAJBVV95cUxOUHl1TmdwWFVNSVhLWDR4QVZaZno2RnpwMGJSLUxNOWJsQVJ5NEZiNHQwUjVEY292UGN2YkptZUFuWXdVMWlNbHFDM2lOck1GajhLV3BOX3ZQREYzMXlvZ1dFMkdDTFMzRjR3UnJISlZoMDYzX0g0UVUxZkNZbmV5YkZZWUpEN1IzMnlidDdRNXNtU01Dcy1HeGEyU2dIT0ZoZGloUjNrMkxtTG5Zb042SnQzcjVLdGRCbXNhV01KOTBmVTlXeEZacXdkM3UwYkV4bHhOWHJVQ0ZPZHk2aG5wZWVRd2F5cXZMRXF1eEpJeG85S04wcnFHU3FxbXluT2Qy?oc=5",
       "source": "TradingView",
       "published_at_utc": "2026-12-29T22:53:25+00:00"
-    },
-    {
-      "category": "us_market",
-      "title": "Stock Market Today: Dow Edges Up 34 Points as S&P 500 and Nasdaq Slip, Tech Stays Under Pressure - Around Prague",
-      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPV2Y5LVBhSU5FeXNYMG5EZ3pFeHJOMUsxUXJCUDJSdTR0RUtnenVLZEQyY3d5XzZGNE9MUFZOZkc3WFBYRE1RZkMzOFljNjE4M1VDWGQwMk5IellWanJBOWZxMFZ4SU5Pbl9FRUtQSDIxZGQ3QUZWeGlxRnh1SWxMQXRXN2NIR1lpTVRQNVVsdllhaXdHajdCa0sybV9wN04yVVQzVDd4dHJHR3FXOUJMRk1pbG0?oc=5",
-      "source": "Around Prague",
-      "published_at_utc": "2026-12-29T18:15:21+00:00"
     },
     {
       "category": "semiconductor",
@@ -70,17 +70,10 @@
     },
     {
       "category": "semiconductor",
-      "title": "Chip Stocks SanDisk, Micron, Nvidia, and AMD Are Falling in Premarket Today. Here’s Why - Yahoo Finance",
-      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPd0RURFV5eVZtU2dVVDEtSTZRSV9BXy1RNFI5NlYxRlp6WkNCZThjZXNUUG8tV0VnQ1ZwWmtqaENSenRURGp4eVlHa0NXUWFIZFRlMWZmbW9oSjhuaEVLQk5jaldNbEhoZGhnWGVyTG1XN3BwMURDVTVtNWw5VXl0dXY5WVZIMGxjc2lFcUhBdXlrSFNBOEVsRFRSd3lYU3c?oc=5",
-      "source": "Yahoo Finance",
-      "published_at_utc": "2026-12-28T19:56:05+00:00"
-    },
-    {
-      "category": "korea",
-      "title": "[Closing Market] KOSPI Recovers 5,238 Mark, KOSDAQ Surges 3.27% - Businesskorea",
-      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE11S2RsWEJvV0dwdmJpT1VjUmlDMmpqY2JtYzYzOVd1YlZkNW1zdUhzTzF3ZEFvMjM1dTRUOFdlY3o3bnp2UklDSHpuY1ZtSmUxUjNwTGhDY0ZUM3VPWTEzQ2huV1R1bzM2Zm9QWGt3X1NQbGxq?oc=5",
-      "source": "Businesskorea",
-      "published_at_utc": "2026-12-29T08:38:34+00:00"
+      "title": "US markets today: How Nvidia, Broadcom, AMD and other AI stocks performed amid fall in Wall Street futures? Explained - Livemint",
+      "url": "https://news.google.com/rss/articles/CBMikAJBVV95cUxQR2pLb2U2Xy00QnduS2J0VGN0cEN3dFM5dEtPZk52UEl3UWxmVXZmRF80QzU3TGtoYmM1SXFPcVdkVWRPYXJUM1NSbWthTTVZX1RwSXpvSFZ1VW9DWXBmSFQxY2JGUXE4MEg2aFhBTlZiZ1VIVjgwaFpqYjFWWl9FVnN0XzVGUzFETFMtVk01VlJQUTFzN2NldkdLUGVXSXNDZENhTDJ4d2hacHBZeThDT05XbFB1MERsSVRWTjEtQ0dwazctSlpzNGlJRXEwYXY0ZmpKREtEb2xzemlUZVFsTWlOTWY4R2MyMGJuMENYTFR1cjFNSVpKM1lVSlBteWNkYnZkVmNaMVJuMTM1ZFdmdtIBlgJBVV95cUxORjdSTGJ2b3Y3V3AzWTFtSnNKYS01ZE5jZkF5NnI2ZFRhOTdGM3VCOENoejNpMGZNcTZGSU9OckVLSGgzOTdfUmFaemlpUnkyZVp0MHlKZEtybm9SeHkwajlmcnE5aHVWSTFRRWJVLXZFcU9uRnFjbDRYbTktQjNzVUV5Xy12QnFSOUFfc1d6Um9FcnRjMG1aUGtVUFQ5RFhSZEhqa2U5bEd5Zmlpd0VXNy02Q0dqNG51Zk94R2NmS1JBWUplb042RDlxTF81bmNCQ01BbnJ4V3ZIMHpqMUlwTnM5MEZETnktMGRHSW5MWlBNeFlUaDRTRDBTTldqRGt2MldMbXZHQzE4elU2aVhWVzBmanhBdw?oc=5",
+      "source": "Livemint",
+      "published_at_utc": "2026-12-29T03:09:34+00:00"
     },
     {
       "category": "korea",
@@ -91,6 +84,13 @@
     },
     {
       "category": "korea",
+      "title": "[Closing Market] KOSPI Recovers 5,238 Mark, KOSDAQ Surges 3.27% - Businesskorea",
+      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE11S2RsWEJvV0dwdmJpT1VjUmlDMmpqY2JtYzYzOVd1YlZkNW1zdUhzTzF3ZEFvMjM1dTRUOFdlY3o3bnp2UklDSHpuY1ZtSmUxUjNwTGhDY0ZUM3VPWTEzQ2huV1R1bzM2Zm9QWGt3X1NQbGxq?oc=5",
+      "source": "Businesskorea",
+      "published_at_utc": "2026-12-29T08:38:34+00:00"
+    },
+    {
+      "category": "korea",
       "title": "South Korea's Kospi Market Cap Top 10 Shakeup: Shipbuilding, Defense, Nuclear Stocks Shed approximately $33.3 Billion as Money Piles Into Semiconductors - BigGo Finance",
       "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE4tRG5rSHl5TTJfM19DUjUtb01IN1JJQXF6Y2M5NzZFU2haeHRCV1lmNGp2WlZFajUzNjVJVEdCXzVlZ1VxSDdlR2hzOE5aUF9jaFBuRXlWOGQxeEwyMWViRk9ibFlPdG5wM01Qd2RGd2N1YlJOenc?oc=5",
       "source": "BigGo Finance",
@@ -98,17 +98,17 @@
     },
     {
       "category": "korea",
-      "title": "US stocks slip following US strikes on Cuba, pullback in Big Tech stocks - Idaho State Journal",
-      "url": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxPWnNFUnF3bFlUREw3QjZiZWE3dmhoU1dIRUw1aExXT29wcWFwNzhpWndLN2JNazUybmVES2g5dXQwY1diUVhySEJwSURoNkVFLW1BQkFJZXpXdDUzSF90UDh0cE1HX2VhSWF0OFM2ZlNvajBfRnhYcm8yczRlM2s2a1p6clBzU1dONG1xdDRYeFdlRFlnY2lsd3pUak16bk52Q2NHNzg2a3EwMEVPM3ExczdEakVDTVloRVBONVFpcWFYRlRFWDg3bGxLdTl3VDFIdDhTZXJUb1dHNU5FNTRiYno0UDdOZG1Da2NpR1VWT3hOUQ?oc=5",
-      "source": "Idaho State Journal",
-      "published_at_utc": "2026-12-28T21:28:41+00:00"
+      "title": "US futures slip following strikes on Cuba as investors move assets to safe havens - WJTV",
+      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOUUNaRmlzc0d2QkpRTjdaZWtSUXpONE1IT0tSRVlFaXlUNVgzRXd0WHpjZzVybHBwcHZnQWNhV29PSmJ0NkNSVVhBTkRQS0haaWlaZ3lJZkNXWGR2QW1XNUtUUF8tdVBWdU1FWnI2dXl0alozNmZsQlJPUmdHTlNBY0xTRE5OOUk4Z2o0a09GNWpJMnVQT1Z3bmkxSkRaanpONUR4OGJGVldUNTNDTFVIMmhtTi1qSmJZLURDb0hlMTFBdFXSAcgBQVVfeXFMTWc4VmZXbnVQWlRTa3hXZm80NEZCQWFrdndVcnN3NVk0bWdPM29OWERhZFZFWHdLZXNVaGljZ1BFN2NJTE1YaWM2Z2VGeEZFQmgwVFdQWVdZTE51MFNnU3kzM0J1VWk4QWQ4alhHcGhGWU1ZY2J3a3V5M1dxbVhlN0trVXA5UGhvSHdnYmpwZ2lNekQ0VVNGaUdXbndxaDJsSWc0SEt2a3dDTHBmM1FvU2t5V3JHQ1ZOejhHXzVzR1VPeDBuOXB2RC0?oc=5",
+      "source": "WJTV",
+      "published_at_utc": "2026-12-28T13:13:12+00:00"
     },
     {
       "category": "korea",
-      "title": "US stocks fall following U.S. strikes on Cuba, pullback in big tech stocks - Dayton Daily News",
-      "url": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxNV1BseU85RWhIc2RjZWY0Ykg5WU1yS3hhQVJOS21jRXdLRW9GQlIwVzVEVVBvVEV1OUtMdDQtNldPZUxDMUVaMUhfelRhWnlvUEhfZ0Fzb05xWTZ2NkpXMmZ1c1p1ZkZUclF2OFQyOHhrQl9JaHplbFhaMUtuQ3ZxdG9teFIwcmpENEdqcmVVbzBuck13WFBVYUdMNXFpRWlVc1BPZDJlSTRGeV9OOVM2WmFLQTFpYi1felpPWElrdG1NZTVOVTR6NnVwS0NOTFNkQmROTzRBcWRWMEJIelE1NWdvYzdfcHMtZmNhc05kaV84TFlLd0IxdDB3QQ?oc=5",
-      "source": "Dayton Daily News",
-      "published_at_utc": "2026-12-28T15:23:17+00:00"
+      "title": "US stocks lower following US strikes on Cuba, pullback in big tech stocks - Idaho State Journal",
+      "url": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxPVkp0RnVRamczQmNGN0czYXdNRDBnVWtaU2w5U0poRlVyTGtzVVlaR043SS1EZ3U0Z3AxNnlMZF9Cdi1NZURKb1J2WS12TXplYjhlRVROZTUzMTlpaE4wR3NPMFA4R2poTUVOa3h2QzZWeDVqZjZNZE40SWRHZ1VHc1RKVWMtdm9aY2JSdEtrNmU5cFlMNjNwWjJCbmtNYkc0SzEtdTFGd1B0NTJ5eUh5c2FFMGdyYTRtN3pod21jcmFwUmNKUTBwUjFHTzFxRTRUcUpaYmFrMG93OFpOQTVqSkRra3paS3VrQmdCVnZTWVFVLUY0ZWlSM242R3cxaDA?oc=5",
+      "source": "Idaho State Journal",
+      "published_at_utc": "2026-12-28T19:29:34+00:00"
     }
   ],
   "warnings": []
