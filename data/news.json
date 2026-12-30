@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "generated_at_utc": "2026-12-30T02:03:25.927007+00:00",
-  "generated_at_kst": "2026-12-30T11:03:25.927007+09:00",
+  "generated_at_utc": "2026-12-30T02:17:11.336676+00:00",
+  "generated_at_kst": "2026-12-30T11:17:11.336676+09:00",
   "source": "Google News public RSS (headlines/links; not verified article contents)",
   "news_kind": "headline_links_not_ai_analysis",
   "items": [
@@ -28,17 +28,17 @@
     },
     {
       "category": "us_market",
+      "title": "S&P 500, Nasdaq Drop Most In A Week After Cyberattack Targets Google’s Gemini — NVDA, GOOG, SBUX, SPCX, COIN In Focus - TradingView",
+      "url": "https://news.google.com/rss/articles/CBMigAJBVV95cUxOUHl1TmdwWFVNSVhLWDR4QVZaZno2RnpwMGJSLUxNOWJsQVJ5NEZiNHQwUjVEY292UGN2YkptZUFuWXdVMWlNbHFDM2lOck1GajhLV3BOX3ZQREYzMXlvZ1dFMkdDTFMzRjR3UnJISlZoMDYzX0g0UVUxZkNZbmV5YkZZWUpEN1IzMnlidDdRNXNtU01Dcy1HeGEyU2dIT0ZoZGloUjNrMkxtTG5Zb042SnQzcjVLdGRCbXNhV01KOTBmVTlXeEZacXdkM3UwYkV4bHhOWHJVQ0ZPZHk2aG5wZWVRd2F5cXZMRXF1eEpJeG85S04wcnFHU3FxbXluT2Qy?oc=5",
+      "source": "TradingView",
+      "published_at_utc": "2026-12-29T22:53:25+00:00"
+    },
+    {
+      "category": "us_market",
       "title": "Stock Market Today: Dow Edges Up 34 Points as S&P 500 and Nasdaq Slip, Tech Stays Under Pressure - Around Prague",
       "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPV2Y5LVBhSU5FeXNYMG5EZ3pFeHJOMUsxUXJCUDJSdTR0RUtnenVLZEQyY3d5XzZGNE9MUFZOZkc3WFBYRE1RZkMzOFljNjE4M1VDWGQwMk5IellWanJBOWZxMFZ4SU5Pbl9FRUtQSDIxZGQ3QUZWeGlxRnh1SWxMQXRXN2NIR1lpTVRQNVVsdllhaXdHajdCa0sybV9wN04yVVQzVDd4dHJHR3FXOUJMRk1pbG0?oc=5",
       "source": "Around Prague",
       "published_at_utc": "2026-12-29T18:15:21+00:00"
-    },
-    {
-      "category": "us_market",
-      "title": "Stock Market Today: Nasdaq Futures Edge Up While Dow, S&P 500 Hold Steady as Santa Rally Hopes Linger - CoinCodex",
-      "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNY0dsRjBQWG9pbUpMR3Q0bDRha3VXR253RnhsNEFCa0hkRmJPYzNUM0NqQzNGV3BBckFZMThPMnNpSkJpWUdVRHhxN28zWFVzdEV1cnJXOHRvTkgtR3NzdXZ4SlJMblhKeTZHT2pYOEZjMkJXNUpINUoxYk91ODhzeXZHbWJfVGVJR1ZlUnp6NWZpcGhhYnREZ3JEZjdGYWFWdXpFcER1a1VqOXR5cjFIdWhMdms5YUl2djkxemFIX21sYV9scnRvajljZHpNaGo0?oc=5",
-      "source": "CoinCodex",
-      "published_at_utc": "2026-12-29T09:56:00+00:00"
     },
     {
       "category": "semiconductor",
@@ -98,17 +98,17 @@
     },
     {
       "category": "korea",
-      "title": "US futures slip following strikes on Cuba as investors move assets to safe havens - WJTV",
-      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOUUNaRmlzc0d2QkpRTjdaZWtSUXpONE1IT0tSRVlFaXlUNVgzRXd0WHpjZzVybHBwcHZnQWNhV29PSmJ0NkNSVVhBTkRQS0haaWlaZ3lJZkNXWGR2QW1XNUtUUF8tdVBWdU1FWnI2dXl0alozNmZsQlJPUmdHTlNBY0xTRE5OOUk4Z2o0a09GNWpJMnVQT1Z3bmkxSkRaanpONUR4OGJGVldUNTNDTFVIMmhtTi1qSmJZLURDb0hlMTFBdFXSAcgBQVVfeXFMTWc4VmZXbnVQWlRTa3hXZm80NEZCQWFrdndVcnN3NVk0bWdPM29OWERhZFZFWHdLZXNVaGljZ1BFN2NJTE1YaWM2Z2VGeEZFQmgwVFdQWVdZTE51MFNnU3kzM0J1VWk4QWQ4alhHcGhGWU1ZY2J3a3V5M1dxbVhlN0trVXA5UGhvSHdnYmpwZ2lNekQ0VVNGaUdXbndxaDJsSWc0SEt2a3dDTHBmM1FvU2t5V3JHQ1ZOejhHXzVzR1VPeDBuOXB2RC0?oc=5",
-      "source": "WJTV",
-      "published_at_utc": "2026-12-28T13:13:12+00:00"
-    },
-    {
-      "category": "korea",
       "title": "US stocks slip following US strikes on Cuba, pullback in Big Tech stocks - Idaho State Journal",
       "url": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxPWnNFUnF3bFlUREw3QjZiZWE3dmhoU1dIRUw1aExXT29wcWFwNzhpWndLN2JNazUybmVES2g5dXQwY1diUVhySEJwSURoNkVFLW1BQkFJZXpXdDUzSF90UDh0cE1HX2VhSWF0OFM2ZlNvajBfRnhYcm8yczRlM2s2a1p6clBzU1dONG1xdDRYeFdlRFlnY2lsd3pUak16bk52Q2NHNzg2a3EwMEVPM3ExczdEakVDTVloRVBONVFpcWFYRlRFWDg3bGxLdTl3VDFIdDhTZXJUb1dHNU5FNTRiYno0UDdOZG1Da2NpR1VWT3hOUQ?oc=5",
       "source": "Idaho State Journal",
       "published_at_utc": "2026-12-28T21:28:41+00:00"
+    },
+    {
+      "category": "korea",
+      "title": "US stocks fall following U.S. strikes on Cuba, pullback in big tech stocks - Dayton Daily News",
+      "url": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxNV1BseU85RWhIc2RjZWY0Ykg5WU1yS3hhQVJOS21jRXdLRW9GQlIwVzVEVVBvVEV1OUtMdDQtNldPZUxDMUVaMUhfelRhWnlvUEhfZ0Fzb05xWTZ2NkpXMmZ1c1p1ZkZUclF2OFQyOHhrQl9JaHplbFhaMUtuQ3ZxdG9teFIwcmpENEdqcmVVbzBuck13WFBVYUdMNXFpRWlVc1BPZDJlSTRGeV9OOVM2WmFLQTFpYi1felpPWElrdG1NZTVOVTR6NnVwS0NOTFNkQmROTzRBcWRWMEJIelE1NWdvYzdfcHMtZmNhc05kaV84TFlLd0IxdDB3QQ?oc=5",
+      "source": "Dayton Daily News",
+      "published_at_utc": "2026-12-28T15:23:17+00:00"
     }
   ],
   "warnings": []
