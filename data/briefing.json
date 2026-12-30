@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "generated_at_utc": "2026-12-30T02:17:12.619719+00:00",
-  "generated_at_kst": "2026-12-30T11:17:12.619719+09:00",
+  "generated_at_utc": "2026-12-30T02:35:17.795706+00:00",
+  "generated_at_kst": "2026-12-30T11:35:17.795706+09:00",
   "analysis_kind": "rule_based_headline_only_not_ai_not_forecast",
   "method": "48시간 이내 뉴스 제목만 키워드 매칭; 신선도=100-시간*2; 지수 방향 별도 표시",
   "cautions": [
@@ -22,7 +22,7 @@
     },
     {
       "indicator": "원/달러",
-      "change_percent": -0.002,
+      "change_percent": -0.075,
       "reference_direction": "우호적"
     }
   ],
@@ -33,12 +33,23 @@
       "source": "Reuters",
       "published_at_utc": "2026-12-30T00:36:15+00:00",
       "category": "us_market",
-      "age_hours": 1.7,
-      "freshness_score": 97,
+      "age_hours": 2.0,
+      "freshness_score": 96,
       "headline_tone": "부정 표현",
       "sectors": [
         "반도체/AI"
       ]
+    },
+    {
+      "title": "US stock market today: Will there be Santa Claus rally to cheer S&P 500, Nasdaq, Dow Jones? Check top gain - The Economic Times",
+      "url": "https://news.google.com/rss/articles/CBMiqgJBVV95cUxOenkyX1hqbjZqT1I3WEpKbUtGUHlRX3hoMHRFVkJfVXhXTy1JR3ZLU2hLNHVZcmZfcHBORVpna3l3MGJMZU1vMUZrdlVvM1BwOUkxV0tSN2hOMkpQMVgwbXdfQS1Vc3Q5RElxT3JHcXk1dmZyUkl0UnY5YWxwNUgzcWc2cnotQmVIZ1prb2F0YlZ4UW5uamxLLUFDQU9oMlVLWUZOdmFfRi1WLUhDaFBvcUlsNHVtazgzSWlCLUtxYUFWY1BrNU1yb3NhR3J6TXVuZGpqZV9OSlk3ajgzM2RFS3NZMWVibGNJVWFJRzQ3aHBVbXJ2MndRdTJ1MjNHYmJva0p3OUZkQ0RMNG95UHBGSE1IVHYzelN2UUNwR2hVdENoQlZUaWtzcjNn0gGvAkFVX3lxTE1PVFZuNmJocjhseUpPTWVrbmdSUkE5SEpjOEtKUTc2RE9rLWJxTXJuMHlYdVBYRmZ3cTdpdGh3QUI0cU1tbFpRVWNIRDNKNHBLNFJKUGl0WTNvNkdTM1doY1AwWHVoeW9VNnk1WUk2ZEd6VW5uZzk5MngxNHhVRW4zcmNidFNUbFJYMENjQzdrTkFMVlNKNkFrWnBveFFJMV92SlFILUdUdlRMZFNCSE84RWVuMWdwclpWSFJBR0FaWXZWYTRlRmh4dXZDbGxEZ2lCQXpGZ0dMWDU3eTQtWUhueVJRZ3FNcGRFZVJ6QzJGbDBoaGVaSVAwRzREaU9wUV9aZ1VUYldiZHdJdkR0TnlKYjVhWGZsRmlaMjNlWmJUVGV2Ry15eGxMRlJlcEpBSQ?oc=5",
+      "source": "The Economic Times",
+      "published_at_utc": "2026-12-29T23:28:27+00:00",
+      "category": "us_market",
+      "age_hours": 3.1,
+      "freshness_score": 94,
+      "headline_tone": "긍정 표현",
+      "sectors": []
     },
     {
       "title": "S&P 500, Nasdaq Drop Most In A Week After Cyberattack Targets Google’s Gemini — NVDA, GOOG, SBUX, SPCX, COIN In Focus - TradingView",
@@ -46,7 +57,7 @@
       "source": "TradingView",
       "published_at_utc": "2026-12-29T22:53:25+00:00",
       "category": "us_market",
-      "age_hours": 3.4,
+      "age_hours": 3.7,
       "freshness_score": 93,
       "headline_tone": "부정 표현",
       "sectors": [
@@ -59,8 +70,8 @@
       "source": "The Motley Fool",
       "published_at_utc": "2026-12-29T21:42:00+00:00",
       "category": "semiconductor",
-      "age_hours": 4.6,
-      "freshness_score": 91,
+      "age_hours": 4.9,
+      "freshness_score": 90,
       "headline_tone": "혼재/불명",
       "sectors": [
         "반도체/AI"
@@ -72,20 +83,9 @@
       "source": "Stocks Down Under",
       "published_at_utc": "2026-12-29T21:24:12+00:00",
       "category": "us_market",
-      "age_hours": 4.9,
+      "age_hours": 5.2,
       "freshness_score": 90,
       "headline_tone": "부정 표현",
-      "sectors": []
-    },
-    {
-      "title": "Stock Market Today: Dow Edges Up 34 Points as S&P 500 and Nasdaq Slip, Tech Stays Under Pressure - Around Prague",
-      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPV2Y5LVBhSU5FeXNYMG5EZ3pFeHJOMUsxUXJCUDJSdTR0RUtnenVLZEQyY3d5XzZGNE9MUFZOZkc3WFBYRE1RZkMzOFljNjE4M1VDWGQwMk5IellWanJBOWZxMFZ4SU5Pbl9FRUtQSDIxZGQ3QUZWeGlxRnh1SWxMQXRXN2NIR1lpTVRQNVVsdllhaXdHajdCa0sybV9wN04yVVQzVDd4dHJHR3FXOUJMRk1pbG0?oc=5",
-      "source": "Around Prague",
-      "published_at_utc": "2026-12-29T18:15:21+00:00",
-      "category": "us_market",
-      "age_hours": 8.0,
-      "freshness_score": 84,
-      "headline_tone": "혼재/불명",
       "sectors": []
     },
     {
@@ -94,7 +94,7 @@
       "source": "FXEmpire",
       "published_at_utc": "2026-12-29T15:28:44+00:00",
       "category": "us_market",
-      "age_hours": 10.8,
+      "age_hours": 11.1,
       "freshness_score": 78,
       "headline_tone": "혼재/불명",
       "sectors": []
@@ -105,8 +105,8 @@
       "source": "Yahoo Finance",
       "published_at_utc": "2026-12-29T09:50:02+00:00",
       "category": "semiconductor",
-      "age_hours": 16.5,
-      "freshness_score": 67,
+      "age_hours": 16.8,
+      "freshness_score": 66,
       "headline_tone": "혼재/불명",
       "sectors": [
         "반도체/AI"
@@ -118,8 +118,8 @@
       "source": "Businesskorea",
       "published_at_utc": "2026-12-29T08:38:34+00:00",
       "category": "korea",
-      "age_hours": 17.6,
-      "freshness_score": 65,
+      "age_hours": 17.9,
+      "freshness_score": 64,
       "headline_tone": "혼재/불명",
       "sectors": []
     },
@@ -129,8 +129,8 @@
       "source": "BigGo Finance",
       "published_at_utc": "2026-12-29T08:15:00+00:00",
       "category": "korea",
-      "age_hours": 18.0,
-      "freshness_score": 64,
+      "age_hours": 18.3,
+      "freshness_score": 63,
       "headline_tone": "혼재/불명",
       "sectors": [
         "반도체/AI",
@@ -143,8 +143,8 @@
       "source": "Kotak Neo",
       "published_at_utc": "2026-12-29T05:18:48+00:00",
       "category": "semiconductor",
-      "age_hours": 21.0,
-      "freshness_score": 58,
+      "age_hours": 21.3,
+      "freshness_score": 57,
       "headline_tone": "혼재/불명",
       "sectors": [
         "반도체/AI"
@@ -156,7 +156,7 @@
       "source": "Idaho State Journal",
       "published_at_utc": "2026-12-28T21:28:41+00:00",
       "category": "korea",
-      "age_hours": 28.8,
+      "age_hours": 29.1,
       "freshness_score": 42,
       "headline_tone": "혼재/불명",
       "sectors": []
@@ -167,7 +167,7 @@
       "source": "WGN-TV",
       "published_at_utc": "2026-12-28T21:28:41+00:00",
       "category": "korea",
-      "age_hours": 28.8,
+      "age_hours": 29.1,
       "freshness_score": 42,
       "headline_tone": "혼재/불명",
       "sectors": []
@@ -178,7 +178,7 @@
       "source": "Yahoo Finance",
       "published_at_utc": "2026-12-28T19:56:05+00:00",
       "category": "semiconductor",
-      "age_hours": 30.4,
+      "age_hours": 30.7,
       "freshness_score": 39,
       "headline_tone": "혼재/불명",
       "sectors": [
@@ -191,18 +191,18 @@
       "source": "24/7 Wall St.",
       "published_at_utc": "2026-12-28T16:03:00+00:00",
       "category": "semiconductor",
-      "age_hours": 34.2,
-      "freshness_score": 32,
+      "age_hours": 34.5,
+      "freshness_score": 31,
       "headline_tone": "혼재/불명",
       "sectors": [
         "반도체/AI"
       ]
     },
     {
-      "title": "US stocks fall following U.S. strikes on Cuba, pullback in big tech stocks - Dayton Daily News",
-      "url": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxNV1BseU85RWhIc2RjZWY0Ykg5WU1yS3hhQVJOS21jRXdLRW9GQlIwVzVEVVBvVEV1OUtMdDQtNldPZUxDMUVaMUhfelRhWnlvUEhfZ0Fzb05xWTZ2NkpXMmZ1c1p1ZkZUclF2OFQyOHhrQl9JaHplbFhaMUtuQ3ZxdG9teFIwcmpENEdqcmVVbzBuck13WFBVYUdMNXFpRWlVc1BPZDJlSTRGeV9OOVM2WmFLQTFpYi1felpPWElrdG1NZTVOVTR6NnVwS0NOTFNkQmROTzRBcWRWMEJIelE1NWdvYzdfcHMtZmNhc05kaV84TFlLd0IxdDB3QQ?oc=5",
-      "source": "Dayton Daily News",
-      "published_at_utc": "2026-12-28T15:23:17+00:00",
+      "title": "US stocks fall following U.S. strikes on Cuba, pullback in big tech stocks - WOODTV.com",
+      "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPMmtwWWs0Smx0aHFEYkU0M3dPMDJianJtekZub18wMHBSUWQ1TGNGNjVGeTBQbGdCaDI2SFRXdGdzUEQxcXo4QWNoVmhiUHZJWFljUkNiSmVkWExKNHBnc21iXzNXTFB1RVhJa0RIaWtwZ0twTHA5X0lzSVVQQnQ0MzFvWEVYNDFhVGNnWHRKQ1VkSWY0czNTSnlpX29YdThGdXAzSFRpZjIwNDJBcUJWZ2VnRXl3RmphSTJ6VXo2ZVNpTDBHcjFsYzYxbWk0SXfSAdQBQVVfeXFMT0JIM19EZUpETm5XXzlwZEpPMUxDNmlYWTVCU0EtcDdRbWNJbm1LUThzRzhZeWtvTFZHSXhUYWlyZzM5OXZxQ2haNHY3NTlTQkNGQ1JMMjI3M0k2NUlkYS0zMURFcVhlcW9yekZ2VVRPSWJBX2psVC1BSnUzMkhCdnZwaWJLQ2IyUWNGcUczWFdZdnNNaFdwUk14VTFSX0JNN0tOX3Q1LTF2R1picU9rQmQxcDg3V0x6bXhCZFlNdGR2RnFwcGdrOXlESWFoRDhRbXA4WGE?oc=5",
+      "source": "WOODTV.com",
+      "published_at_utc": "2026-12-28T15:38:19+00:00",
       "category": "korea",
       "age_hours": 34.9,
       "freshness_score": 30,
