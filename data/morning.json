@@ -1,14 +1,14 @@
 {
   "schema_version": 1,
-  "generated_at_kst": "2026-12-30T11:03:22.614362+09:00",
+  "generated_at_kst": "2026-12-30T11:17:08.059549+09:00",
   "analysis_kind": "rule_based_not_ai",
-  "market_snapshot_at": "2026-12-30T11:03:22.473098+09:00",
-  "news_snapshot_at": "2026-12-29T13:11:05.259680+09:00",
+  "market_snapshot_at": "2026-12-30T11:17:07.905881+09:00",
+  "news_snapshot_at": "2026-12-30T11:03:25.927007+09:00",
   "market_snapshot_age_hours": 0.0,
   "market_snapshot_fresh": true,
   "scheduled_briefing_at_kst": "2026-12-30T06:30:00+09:00",
-  "briefing_delay_minutes": 273.4,
-  "briefing_deadline_delay_minutes": 213.4,
+  "briefing_delay_minutes": 287.1,
+  "briefing_deadline_delay_minutes": 227.1,
   "briefing_late_over_10min": true,
   "briefing_deadline_at_kst": "2026-12-30T07:30:00+09:00",
   "briefing_missed_0730_deadline": true,
@@ -27,7 +27,7 @@
     },
     {
       "name": "원/달러",
-      "change_percent": -0.027,
+      "change_percent": -0.002,
       "market_date": "2026-12-30",
       "meaning": "원화 강세 방향"
     }
@@ -57,52 +57,52 @@
   ],
   "headlines": [
     {
-      "title": "Wall Street ends lower as Cuba attack dampens risk appetite - Reuters",
-      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNSnB6SzNjajdYZS1iR2hxaEt6bktJenVidkRrQ3BKVU5xeTJROWJNTlVkMnhPdnFlYjNrSlBFaFpORE1sMEU4ZTdtMzRIY2pxZ3RuU2FVSTktQ0pYa1FrREZ6XzNGclFUS01nd3RXbkhEbS1QZ2c0SFlTN1VxQnhUYXdNRF82WV9ZMndwR01rYnN4RzJSQ2pzVXZMMnQzdUZIcDhxazluTUhkUzJKcEQ2Qzg1clp6Y00?oc=5",
+      "title": "Equities end lower as AI worries, rising yields stir caution - Reuters",
+      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNVzVIY2VFOGlvR29YLS1CTVRMMjhWNEFZS0dmQmU2OWZidGZEcTB3TDVLdUdJZUZnYnpRSE5sX01QRlVZWmM2SGoxMXBEZDd4VGhyeVJZYTF1bER0TmpBNnpLSzhHUUxCbFhqU05HWFdBWkdQV2pBa0lfTzN6aUR2RFkxbnFycGpORFh2RkNZZEc0elZJeWd5X3VkQkhfTzBMQndmUl9lLWlmOWF2?oc=5",
       "source": "Reuters",
-      "published_at_utc": "2026-12-29T01:46:09+00:00"
+      "published_at_utc": "2026-12-30T00:36:15+00:00"
     },
     {
-      "title": "Stock Market Today: Dow Slips 157 Points, Nasdaq Falls 0.80% as Cuba Strike and Chip Bill Weigh - Around Prague",
-      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOMmhjeF83NzhfVFp0aEJ2Mzd5MXprczBDRnBZeFBBNDJjUURlaU10TWFtd2FNdjRpZGtaRE1hSFpibHIySXRPdEloX0RTWmVYZ3Y5Z2UtZ0RnblhhS3ZZYm0tbFRmWlZsU2xfQUNubGw0aTRyc2FUdWFGOFFoVXlkcll5NGpuTVBLOG10eE1iLWtnMThDbkdZV19Rd29OR0tFbEtFYk5lMVVJczhxMzNvRg?oc=5",
+      "title": "S&P 500 and Nasdaq-100: Tech Weakness Tests Stock Market Buyers - FXEmpire",
+      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQeDNlYXFIZDBXMEtSak1vNVkyV0dzbnF1Q3pMM0JpcjRsMGR4cFJDaE0welk1OFA4eUhuUGhOcWVzbHlBNmFjcDcwbi11VUgtbmFNcVlBamZ1elUyVHY5RVlpY25lckY1WEtVbkMyb3FkUURuLXJMYU1JbE5Oa1VTdkg1SWtjdTVWb0tWbjREYkJDOV9hVjRCd3B0XzRxekd4dlVVQ3Q4LVpGcDdKQmRnR0x3?oc=5",
+      "source": "FXEmpire",
+      "published_at_utc": "2026-12-29T15:28:44+00:00"
+    },
+    {
+      "title": "US Stock Market Today: Dow, S&P 500 and Nasdaq Fall as Weak US$44 Billion Treasury Auction Fuels Rate Concerns - Stocks Down Under",
+      "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5WdFpiQ2FpU3hUcElyZXVYU3JTR3JOWjEwUVhsY0lXbGRmUE9lVnNFRXVpLWZ4UjR3TzJILXZzZUNfVnJyV2FpcHBQd1VhRWVTd3NqVzFyaXpjRy1Jd1Z4VDltNXhUWW5fNndJYWlkczh3bl80aVR0NDhyTjdFZw?oc=5",
+      "source": "Stocks Down Under",
+      "published_at_utc": "2026-12-29T21:24:12+00:00"
+    },
+    {
+      "title": "Stock Market Today: Dow Edges Up 34 Points as S&P 500 and Nasdaq Slip, Tech Stays Under Pressure - Around Prague",
+      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPV2Y5LVBhSU5FeXNYMG5EZ3pFeHJOMUsxUXJCUDJSdTR0RUtnenVLZEQyY3d5XzZGNE9MUFZOZkc3WFBYRE1RZkMzOFljNjE4M1VDWGQwMk5IellWanJBOWZxMFZ4SU5Pbl9FRUtQSDIxZGQ3QUZWeGlxRnh1SWxMQXRXN2NIR1lpTVRQNVVsdllhaXdHajdCa0sybV9wN04yVVQzVDd4dHJHR3FXOUJMRk1pbG0?oc=5",
       "source": "Around Prague",
-      "published_at_utc": "2026-12-28T17:53:14+00:00"
+      "published_at_utc": "2026-12-29T18:15:21+00:00"
     },
     {
-      "title": "Stock Market Today: Cuba Strikes Send S&P 500 and Nasdaq Lower - Coinpaper",
-      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPMjZ6QUcxUENSVGRpQlFiY0tHWklvU3lDQzRNakZacVhDNVFidzgzeWR2MV9wVnJGNmtnNjVjV1V3TVhpdlVPeTlycEpnLU5vSGFtNF9zc0NDWFBiNFV5cjVIWnFtQzNpc3REQ3oyc2p2c09KMUJ1bThnb1kzM3lEYWhLdHd6cldQNWwyN1oyTXVXYjAxZUZSOQ?oc=5",
-      "source": "Coinpaper",
-      "published_at_utc": "2026-12-28T16:55:24+00:00"
+      "title": "Stock Market Today: Nasdaq Futures Edge Up While Dow, S&P 500 Hold Steady as Santa Rally Hopes Linger - CoinCodex",
+      "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNY0dsRjBQWG9pbUpMR3Q0bDRha3VXR253RnhsNEFCa0hkRmJPYzNUM0NqQzNGV3BBckFZMThPMnNpSkJpWUdVRHhxN28zWFVzdEV1cnJXOHRvTkgtR3NzdXZ4SlJMblhKeTZHT2pYOEZjMkJXNUpINUoxYk91ODhzeXZHbWJfVGVJR1ZlUnp6NWZpcGhhYnREZ3JEZjdGYWFWdXpFcER1a1VqOXR5cjFIdWhMdms5YUl2djkxemFIX21sYV9scnRvajljZHpNaGo0?oc=5",
+      "source": "CoinCodex",
+      "published_at_utc": "2026-12-29T09:56:00+00:00"
     },
     {
-      "title": "Stock Market Today: Dow Jones, S&P 500, Nasdaq 100 Futures Fall After Trump Announces US Strike on Cuba - Benzinga",
-      "url": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxNaHo2NmxYdzdobjJXZDduLUhzS0RoMW9YYTltTXpfa2cxRlV4b0tBNWVraFY3Rm5VZXdfTHh0ZWRaWkU1STZ4SVlxTEM5M1NOeWgyWDNPMFZjeklKdm96cVBUYWdmMWd2aXdYQmxIYnpoT0lqcFdtZHVCeEprZ2pkdmI5SEc5RVhjbUlEcVBXS09VeC1mUDFqZWo4aWNBbkQwU0dQdHpXSzdrY2VfN19uUDFONlVKVThuUlRsQi1hUXFyOVctemRXX2lkbWNvOF9CVkFFT3FqMXVMMHRsWF9XLTJDdW02NUhqRUNWSFprLUJhZmtYeEVQNVpteGhGQQ?oc=5",
-      "source": "Benzinga",
-      "published_at_utc": "2026-12-28T13:37:00+00:00"
+      "title": "Best AI Stocks to Buy in 2026: 10 Top Picks & How to Invest - The Motley Fool",
+      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQcTN4SWRQbVZpY1lwSnJjN3YxWmY5LU5Qck5ia2psWWRwcWplZ0RGTFo3ZmJrZDZ1S1RQZFF2NUcwOTh0NXA3NlM0a25ieHhPWHprdTBmbWxzY2FtdHRIMlpSY1pzcTU5ZkhfN0wtcF9UeDg4WnZVYTZPSkRtcDNZaUJ1djdPQ1RVRkVQeVFUTnJrMFJ5VXdj?oc=5",
+      "source": "The Motley Fool",
+      "published_at_utc": "2026-12-29T21:42:00+00:00"
     },
     {
-      "title": "S&P 500, Nasdaq end lower as China tensions weigh; KOSPI recovers after 2% slide - The Financial Express",
-      "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxOOXptY2d5UW8wNGVJZzVXdGtCci1kV2ozZVBkbXVERlJiRjR6WFZkSXMyTWt5UkxIUUZ1Sm5Sei1QcEpCWUlTZU9ub0tIdTdkek9zYWwyVXJ0RUF6dFhtZy1RT3RlQTg4R3BIR280WktSQlhyOG50OUd3SURIcW1qUENRV2RYa0ZlMnU4a1U4R19yODFrc1hBTFRXbWVMcExIMXFlRXZDeU5lbGxRSjF5UHo4SndITXhKM1ZibTdUQlZfMU9XbUNYVjJjWkdvaEdyYlI2elZnT0tzSzDSAeIBQVVfeXFMT2dxMWJaOVByZW5FanlvTW4xRTRnNGFFU25oekYxRnRDcVo0ZGhmNkxwM3ZKbWNWN1dUVGYtY2YyRkJUbVEtYUZyYlBoSDZGNC1SRmNfRWpYNzZTREtyWmhiUUpNRkEzSkd6ak9YSUxHZlliSzRENUJpdWNKbFZUNXBqUlNXbm5FNHBDMHctVWxpSTlrODlVSmJmd2VSMURCLTBDTG1yMGFHWnhjNDNEZUsyd2g4cmNTTG9jQUdKVzNvUVZSNkd1N3NvM1UwU3BTRnA0QUVXYl8zZi12bE9TLVJzQQ?oc=5",
-      "source": "The Financial Express",
-      "published_at_utc": "2026-12-29T01:23:03+00:00"
+      "title": "Nvidia's Moat Is Under Assault. But No Matter Who Wins AI, These 3 Cash-Cow Semiconductor Stocks Are Poised to Benefit - Yahoo Finance",
+      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQU0hoUmtIeWxqZXBhcldBdHpnYXIzLUU2R29OeUt0NXlZWnJVeVR0OXlIZ2RXQ3BRb3k1ZWFoWU5mcHBpUmtfQzlWYWhxNVU1cWxkeWpjejRYMWxxUEdvTm9YWXhfczlpa24zZjFIVl9QM1dFNE9iZ0p4UHRocGoya1Q4TGVya0VjTEQtQ0FaWFNma2EyWGdxSw?oc=5",
+      "source": "Yahoo Finance",
+      "published_at_utc": "2026-12-29T09:50:02+00:00"
     },
     {
-      "title": "US stocks slip following US strikes on Cuba, pullback in Big Tech stocks - KFOR",
-      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOZ1NhVU9haS1jV2RIaDB0dHNqRnpRRUc5cHFvSm9Kbmg1MXpXNVJvS3M5TlpndmFzMlp3WVZwWkhxRHNZc3dJMWw5QUxOVlYyVndJMmxtTjQ4aWJVd2FGQWFyaWwyV0FPWWFybGFoakphMXByRHh3a1N3RTlIZzYzRU5WSzM1dl9wTzducVJWdDdrd01odmZwXzZqb0U3dWo5TlVLQ1B0TVNycUFOMEw1WGx30gG3AUFVX3lxTE1TRjJXZ19hYUZWdXlJOFk0M0Q4QnpQMnZrNU1ZRzFBcGxORjlLeTNJekNnTmhGM3FSUmNQREM4QTR1VUF2UUgxT2VjaU9ORlRKckdCTkJjMHRxSzNEY2g4Z1F0bTVFSGdSTlo4bmlRT01NSGc3X2U5a2tvVTVZVm1jQ253bHl1bGRFLS1hd0tmSE45bl9RZWMwYmY4MWRfcGoyd2JURlExQUpEQmRrY1l4aEdJOWdnOA?oc=5",
-      "source": "KFOR",
-      "published_at_utc": "2026-12-28T19:29:34+00:00"
-    },
-    {
-      "title": "US stocks lower following US strikes on Cuba, pullback in big tech stocks - Idaho State Journal",
-      "url": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxPVkp0RnVRamczQmNGN0czYXdNRDBnVWtaU2w5U0poRlVyTGtzVVlaR043SS1EZ3U0Z3AxNnlMZF9Cdi1NZURKb1J2WS12TXplYjhlRVROZTUzMTlpaE4wR3NPMFA4R2poTUVOa3h2QzZWeDVqZjZNZE40SWRHZ1VHc1RKVWMtdm9aY2JSdEtrNmU5cFlMNjNwWjJCbmtNYkc0SzEtdTFGd1B0NTJ5eUh5c2FFMGdyYTRtN3pod21jcmFwUmNKUTBwUjFHTzFxRTRUcUpaYmFrMG93OFpOQTVqSkRra3paS3VrQmdCVnZTWVFVLUY0ZWlSM242R3cxaDA?oc=5",
-      "source": "Idaho State Journal",
-      "published_at_utc": "2026-12-28T19:29:34+00:00"
-    },
-    {
-      "title": "US stocks slip following US strikes on Cuba, pullback in Big Tech stocks - Post Register",
-      "url": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxOdEZUNHFDZkt4NHh1WkVmTWJrVVczN0ZxWHQ1ekdpMG1oQk55aEh4ZnpjT0plSVNXdEhTOHozTTRPVUFVNmdLUWgwY3ZreDVZdGZtZjBpUjlqc1U0ZkdCbjRsWlQ3NEZaZi1GcWoycmQ2N1ZDSmVQZ3BQWmRmOEZTMjhBb2JxUmVCZXgzaFBhRU5WNnpxbnNyQXQ5VnkydHJmX0FrN0p5QzhOYWVTeXY0OS0xcXlhVURGQ1dXNWV6ZUdQOXhyNXphQ1VwbzVubWpGMTFCU1hybGpXbUsySml0YVI4aXhyMUF3RjdsRk40enM?oc=5",
-      "source": "Post Register",
-      "published_at_utc": "2026-12-28T21:28:41+00:00"
+      "title": "Cathie Wood's Flagship ARK Fund Sold About Half Its NVIDIA Stake in Two Weeks. The Stock Is Down 25% This Year as Chip Export Fears Mount - 24/7 Wall St.",
+      "url": "https://news.google.com/rss/articles/CBMiigJBVV95cUxPOEJTUGliYTMxUk9UblVMVXNnZzBHSmJ0MXY2UjIySGtNZXhGYUlCTUE4eE1FX05JYXZKUkFEX2ZGOFlOUDRiME9NZTVzbmNlX0hNeDgyUWtrelhITnZHamRJWmgwSkNMcFhnQjlNb19iUmFERnJkTkFnRXk0OGlvODR5Q1FocjdPb2dWREtBOEJWcGxUb2s1VkN5Q19wN0xyU1d6OXRIM0pyYTNHRUlKeThGNlctaWQ3ZV9ZZ2JyMHhNOUZKYkJHb2FFY08yUU0taDVhRF91NXNuUVU4Zm9Pc0xra0lDNENGWnAteU11SkhUSXZZVWJWMVR1cnVsTEZSQmZjT1NCenExdw?oc=5",
+      "source": "24/7 Wall St.",
+      "published_at_utc": "2026-12-28T16:03:00+00:00"
     }
   ],
   "news_snapshot_fresh": true,
