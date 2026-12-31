@@ -1,14 +1,14 @@
 {
   "schema_version": 1,
-  "generated_at_kst": "2026-12-31T11:25:20.792172+09:00",
+  "generated_at_kst": "2026-12-31T12:46:55.091378+09:00",
   "analysis_kind": "rule_based_not_ai",
-  "market_snapshot_at": "2026-12-31T11:25:20.665976+09:00",
-  "news_snapshot_at": "2026-12-31T11:21:35.048943+09:00",
-  "market_snapshot_age_hours": 0.0,
+  "market_snapshot_at": "2026-12-31T12:06:14.378529+09:00",
+  "news_snapshot_at": "2026-12-31T11:25:23.879674+09:00",
+  "market_snapshot_age_hours": 0.68,
   "market_snapshot_fresh": true,
   "scheduled_briefing_at_kst": "2026-12-31T06:30:00+09:00",
-  "briefing_delay_minutes": 295.3,
-  "briefing_deadline_delay_minutes": 235.3,
+  "briefing_delay_minutes": 376.9,
+  "briefing_deadline_delay_minutes": 316.9,
   "briefing_late_over_10min": true,
   "briefing_deadline_at_kst": "2026-12-31T07:30:00+09:00",
   "briefing_missed_0730_deadline": true,
@@ -27,9 +27,9 @@
     },
     {
       "name": "원/달러",
-      "change_percent": 0.023,
+      "change_percent": -0.058,
       "market_date": "2026-12-31",
-      "meaning": "원화 약세 방향"
+      "meaning": "원화 강세 방향"
     }
   ],
   "sectors": [
@@ -51,7 +51,7 @@
     {
       "name": "환율 민감 업종",
       "related_stocks": [],
-      "view": "환율 변동 확인",
+      "view": "원화 강세 참고",
       "basis": "원/달러 환율 변화"
     }
   ],
