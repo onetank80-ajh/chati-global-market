@@ -1,35 +1,35 @@
 {
   "schema_version": 1,
-  "generated_at_kst": "2026-12-30T12:36:21.253394+09:00",
+  "generated_at_kst": "2026-12-31T10:50:35.973416+09:00",
   "analysis_kind": "rule_based_not_ai",
-  "market_snapshot_at": "2026-12-30T12:01:42.707288+09:00",
+  "market_snapshot_at": "2026-12-31T10:50:35.851389+09:00",
   "news_snapshot_at": "2026-12-30T11:35:16.383128+09:00",
-  "market_snapshot_age_hours": 0.58,
+  "market_snapshot_age_hours": 0.0,
   "market_snapshot_fresh": true,
-  "scheduled_briefing_at_kst": "2026-12-30T06:30:00+09:00",
-  "briefing_delay_minutes": 366.4,
-  "briefing_deadline_delay_minutes": 306.4,
+  "scheduled_briefing_at_kst": "2026-12-31T06:30:00+09:00",
+  "briefing_delay_minutes": 260.6,
+  "briefing_deadline_delay_minutes": 200.6,
   "briefing_late_over_10min": true,
-  "briefing_deadline_at_kst": "2026-12-30T07:30:00+09:00",
+  "briefing_deadline_at_kst": "2026-12-31T07:30:00+09:00",
   "briefing_missed_0730_deadline": true,
   "indicators": [
     {
       "name": "미국 대형주",
-      "change_percent": -0.345,
-      "market_date": "2026-12-29",
+      "change_percent": -0.838,
+      "market_date": "2026-12-30",
       "meaning": "하락"
     },
     {
       "name": "반도체",
-      "change_percent": -1.937,
-      "market_date": "2026-12-29",
+      "change_percent": -1.489,
+      "market_date": "2026-12-30",
       "meaning": "하락"
     },
     {
       "name": "원/달러",
-      "change_percent": -0.057,
-      "market_date": "2026-12-30",
-      "meaning": "원화 강세 방향"
+      "change_percent": 0.157,
+      "market_date": "2026-12-31",
+      "meaning": "원화 약세 방향"
     }
   ],
   "sectors": [
@@ -51,7 +51,7 @@
     {
       "name": "환율 민감 업종",
       "related_stocks": [],
-      "view": "원화 강세 참고",
+      "view": "환율 변동 확인",
       "basis": "원/달러 환율 변화"
     }
   ],
@@ -99,10 +99,10 @@
       "published_at_utc": "2026-12-29T09:50:02+00:00"
     },
     {
-      "title": "Cathie Wood's Flagship ARK Fund Sold About Half Its NVIDIA Stake in Two Weeks. The Stock Is Down 25% This Year as Chip Export Fears Mount - 24/7 Wall St.",
-      "url": "https://news.google.com/rss/articles/CBMiigJBVV95cUxPOEJTUGliYTMxUk9UblVMVXNnZzBHSmJ0MXY2UjIySGtNZXhGYUlCTUE4eE1FX05JYXZKUkFEX2ZGOFlOUDRiME9NZTVzbmNlX0hNeDgyUWtrelhITnZHamRJWmgwSkNMcFhnQjlNb19iUmFERnJkTkFnRXk0OGlvODR5Q1FocjdPb2dWREtBOEJWcGxUb2s1VkN5Q19wN0xyU1d6OXRIM0pyYTNHRUlKeThGNlctaWQ3ZV9ZZ2JyMHhNOUZKYkJHb2FFY08yUU0taDVhRF91NXNuUVU4Zm9Pc0xra0lDNENGWnAteU11SkhUSXZZVWJWMVR1cnVsTEZSQmZjT1NCenExdw?oc=5",
-      "source": "24/7 Wall St.",
-      "published_at_utc": "2026-12-28T16:03:00+00:00"
+      "title": "AI Stocks Recover From Early Selling Pressure: How Nvidia, Broadcom, AMD and Intel Stocks Progressed on Wall Street - Kotak Neo",
+      "url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxOWWZhWHdXLXl3aTY0bXhfdTg4TmhvV0VRYUFjSFgyb3h3T3V2dHVySWFjNEYtNGRrM3I1S0tmb08zWGF2S0lWRlgxSktCSmNvTmI1MHc2ME5vTXZxbFpHTzBtVkhFdDQ2ZzJycnBQNGl0ck11SVZyMHpudlkzQktfYTdhZjNjc3ZQemdjSVdHRnFvaXhLdzhIWTJmRC1uNU8tenIzaFp3dEpsUDNfRVRZSlVsYnQ3SWRXdEFvQUFXdUdDZHdoQ080ZV8yZU5iSXNuMERtTW40UHdsUTF2enMxNXdVcC1EN3RlMnVoRlpRQQ?oc=5",
+      "source": "Kotak Neo",
+      "published_at_utc": "2026-12-29T05:18:48+00:00"
     }
   ],
   "news_snapshot_fresh": true,
