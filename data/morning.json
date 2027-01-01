@@ -1,14 +1,14 @@
 {
   "schema_version": 1,
-  "generated_at_kst": "2027-01-01T10:59:27.085549+09:00",
+  "generated_at_kst": "2027-01-01T11:13:03.197571+09:00",
   "analysis_kind": "rule_based_not_ai",
-  "market_snapshot_at": "2027-01-01T10:59:26.929405+09:00",
-  "news_snapshot_at": "2026-12-31T11:25:23.879674+09:00",
+  "market_snapshot_at": "2027-01-01T11:13:03.069608+09:00",
+  "news_snapshot_at": "2027-01-01T10:59:30.533869+09:00",
   "market_snapshot_age_hours": 0.0,
   "market_snapshot_fresh": true,
   "scheduled_briefing_at_kst": "2027-01-01T06:30:00+09:00",
-  "briefing_delay_minutes": 269.5,
-  "briefing_deadline_delay_minutes": 209.5,
+  "briefing_delay_minutes": 283.1,
+  "briefing_deadline_delay_minutes": 223.1,
   "briefing_late_over_10min": true,
   "briefing_deadline_at_kst": "2027-01-01T07:30:00+09:00",
   "briefing_missed_0730_deadline": true,
@@ -57,10 +57,28 @@
   ],
   "headlines": [
     {
-      "title": "Stocks drop as AI uncertainty mounts - Reuters",
-      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOTWZ0LUpLNE11bGl0Qm1kLUktMUhORGNkUERseUJkdTJHc0ZmZERaOHQzMThScE9ZeFZRbXdEWnQtU0l0a2N1NnlkU0w4aENmX0ZVN0FsZjNIaDJNNFlYTzAwUDlZUTYtY1puSHdZWWVUOE9Ic19Qb0VGZnByVTl1WEhmNHEzUTNWRF9QWklkU3VwRVVLenVuaVJ2M0hlS09fVjI5SGZGQXIzLVNrYTlURQ?oc=5",
+      "title": "US stocks stumble to end 2026, down for fourth straight day - Reuters",
+      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPRmtUc0VsQ25MdGJUTkFKSGVWWTVZUS1lVkFDWjVFMF95ekFhSV90cGJKZUtrcmZsSDlzLVF5V2h3ZHF1STRCeEU0WS1teU9WR0I2cTd1RUNnS2NkUUdWS09BazdMTjdxUnRhWWZiTVhNTnlIcjE0azBrdW1xNDRINDE4TzVwbUkzUjNWTGZXci1OdU1ERHBJdTNiUDE4ZVlMcEJNMUtqYXJEZ3A5UXYzRi1fd2tLdTg?oc=5",
       "source": "Reuters",
-      "published_at_utc": "2026-12-31T00:03:00+00:00"
+      "published_at_utc": "2027-01-01T00:46:57+00:00"
+    },
+    {
+      "title": "2027 Stock Market Outlook: It Rests Largely On AI, Earnings, Inflation — And Of Course, The Fed - Investor's Business Daily",
+      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNVVpuOGR6V3BsUmlOOUFVaVpjMGFtd0V6aE1lbVFRN213WVBRUFpjUDYzdUkyeDMzcEFmczdqLUE5QU1VUnVlZDZKeHF6MGM4R05DVEhwZnk2aGZpck9BNzltZzJXcWYxcGF4SlU2NWF1Nkg5NWE0X3ZnTVlEX0lSNWZEMXBPUTVGcWQySll0Sk45UzRVVjB5clJ0bw?oc=5",
+      "source": "Investor's Business Daily",
+      "published_at_utc": "2026-12-31T21:22:00+00:00"
+    },
+    {
+      "title": "Wall Street closes 2026 with weakest gains in four years as S&P 500 logs rare losing streak - CEO Economy",
+      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOeDc3SUxRZFVJaWFPa3UwUkQ1UlQzRkJieHRvQlNtQWwwR0MwbmFkLTRnekFGdTh1TElPT1dwR2FIV1lZbWNGS2xRRDRIUnFvRjBhZTJIZ0VJRnRvRmdSM1Q3Q28wMm9Yd0w1RTdTZUFDU0Y3b2JOOGsyWXhaNF8tbWlEZjZsQjFXSzB6NEtrTG9QRkszVk5STks0d2JtVGNXd2ZV?oc=5",
+      "source": "CEO Economy",
+      "published_at_utc": "2026-12-31T22:34:46+00:00"
+    },
+    {
+      "title": "Wall Street ends 2026 on edge: Oil surge, rate fears threaten New Year’s market rally - The American Bazaar",
+      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPQ0pYUk4ya1hhRkdYblczd3c5WHdlbTdCVlhtcTdGUVlLRU5aaVZKcXloaWZSWlB4ajM4VXRQM2RwNWRtSzdZRTE1MzkwSmFQSEFpZVlJQXJTX0M0dUtHOWtXZ1Nkdk85MzV2YlhoZjZ2LTB0OGJUenN3OHVVR1dnRHE5U19tRlRK?oc=5",
+      "source": "The American Bazaar",
+      "published_at_utc": "2026-12-31T19:28:34+00:00"
     },
     {
       "title": "US stock market today: Dow Jones and S&P 500 declined as Fed signals more rate hikes in 2027 - Beinsure",
@@ -69,40 +87,22 @@
       "published_at_utc": "2026-12-30T21:23:57+00:00"
     },
     {
-      "title": "S&P 500, Nasdaq open higher as AI stocks recover before Fed minutes - Tri-City Herald",
-      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPT1puMXRJNEJQY3NuMVhNUXBIbnhqV3JjN2hoM05GVHVpR2FlSnUxWnJZY2xVS0NTQUxoVllUemZQVi1IZlZBcnZmWThobUI0Q0pYaFhlbWFrY1ZpbGJtSklTRk9lVFJ5N1I1RV9aLVF5RHVqbk5XU1g0NXNUbzNqNzlOZi0wdw?oc=5",
-      "source": "Tri-City Herald",
-      "published_at_utc": "2026-12-30T14:42:06+00:00"
+      "title": "Stock Market Today, Dec. 31: Nvidia Ends 2026 Down Amid AI Chip Probe Fallout - The Motley Fool",
+      "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPcTUzd2t4QXl5NnU3aVlxSEY0Qzg0NVBjb25Jel9ZVWJvV01NdVF5UHdIN3dGYWg4VEhQdFVsaFVsbVhfenh2M1R0MFhmcGRMSFN3Z3l5Mk1PME9sZjc5R3lJUlRNdVFTU1RtUzNmREJpTlIyMVZ4ZnhsenRaRXduRWhSQVdrNjhmUVM3b0RQUG1iVWZfZ2xjSFlNN1ljSnZGbGNYTmlDRnRtTDNSV3p5UWRLVFBEcG04UWlfUHVxUlRmOWJxMlRiUkR1WjBwajhr?oc=5",
+      "source": "The Motley Fool",
+      "published_at_utc": "2026-12-31T22:19:21+00:00"
     },
     {
-      "title": "US Stock Market Today: Dow Drops Nearly 500 Points as Fed Minutes Fuel Fresh Rate Hike Concerns - Stocks Down Under",
-      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9qWC1hTEV6ODI4V1RFdnA2eXFXV2drQXA1NUtrWVR0LS1CeDZoS2twaXhXMm5tTV9XMnE2VmRrZmlUSTNIN002TG91akFhdXFaVkJmOHZoVGhIdVhrREpITE9uNWh5eHNoSGxBTFFXZGd2TWlmQU84?oc=5",
-      "source": "Stocks Down Under",
-      "published_at_utc": "2026-12-30T21:00:10+00:00"
-    },
-    {
-      "title": "Chip Stocks To Watch And Semiconductor Industry News - Investor's Business Daily",
-      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOOE90WGMyV2RoaVE5dU0tX2NTMFNLejVhRWoxZEZpS3lBVllNSGlZMkNpVkZoRTd2YmI2dXBDM1NEUVlEZU1tcTU5aDZmZXhZUzJ0cHJ5YUVNZkt1aHdPZFFyYUo0X0poc1VQb0hpMlpGbFhodlpmcUZyMHBNcWFfSFloLUVTaXRGcUM5NngxcXJvMUpxUlBfckl2RWpFX2J4a25McE5iWEZERkE?oc=5",
-      "source": "Investor's Business Daily",
-      "published_at_utc": "2026-12-30T17:31:00+00:00"
+      "title": "What's next for chip stocks in 2027? Citi Research weighs in - CNBC",
+      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPZmV2eU1mZXEzY0VLRUVxbE1MZk5qQUlyamJSdnNZM3VBc0NoQUZUd2hmYUhxZWpsaWQ4d3QwMlJBMW1maWpra2R1aWNkbkUzVnl2dGstXzIzbFdmRDlMWC1YYmZIaGdET3RneWJ0WVZ4a2hxTGdZcGE4MjhJLXRreGVzX3dBNXRxRGduendDdUIwbXdCQ2thNnI1V2Z2Y1BIM0g4?oc=5",
+      "source": "CNBC",
+      "published_at_utc": "2026-12-31T02:09:00+00:00"
     },
     {
       "title": "5 Stocks I Like More Than Nvidia for 2027 - Yahoo Finance",
       "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOUms1WHlmMExmWVlNSmpqQ1dNM05Zc2lKY0czVHkxMDItbG80a2lIbXFHeWtJb1pEbUZEMGFISl9IemwzSnF5Q1BxOFZ1RzBHWnp5d0ZZRWN0OVl5dmhQbVVpQ0tRWkh2TEJHenpOck85a1RMNktfM0stWEZqR29DWEFxc0tmTTY2N3lOZFhxdXRHX3Q5?oc=5",
       "source": "Yahoo Finance",
-      "published_at_utc": "2026-12-30T05:26:30+00:00"
-    },
-    {
-      "title": "'We Now Have Over 1.2M Blackwells, of Which 1M Are GB300s, Operational,' Says Elon Musk. NVIDIA Is Down 26% This Year. Here's What It Means for a 62-Year-Old With $200,000 in NVIDIA - 24/7 Wall St.",
-      "url": "https://news.google.com/rss/articles/CBMiugJBVV95cUxOdHl4MHhWUG5UZ2FDY1VaeklYbThDaTBOMXBFb2lYcGJvY2NreU8xaEdLQWpTRHZFZUFWaEp3MzRYcGRVTTlWaHU3VkxmdzF2ZE1mVU5Tb1FSaVVmNUpRcVNXSVlCRnV6dVIzQVN0cGdSYk1JRy1VaHBtTFdSNVJ0YkFCeEpuTUoxdExyTlE2ZFBtY1dqdlgyMU5mNHFTT0NCMFRqV19ia3U3WEhwUGEyWFJ1WnkzZGpieDZXLW5qMVhaWEZJZjNuNFRVSTR6Qm1VRk1IdUMyYlBjYWNObGhOWEl5OUdIdDlwUnVqSWdoUkw2THNSR0ZnRWJIMU15cmtsSmNYcl9OclJqZ1J5YXhOYVl2ekhFNUFpRlZBYjdZakdXZ1J0dVVGOHdGN0ROYnBXcGR0TmNkaldQUQ?oc=5",
-      "source": "24/7 Wall St.",
-      "published_at_utc": "2026-12-30T17:52:00+00:00"
-    },
-    {
-      "title": "US markets today: Why Nvidia, AMD, Broadcom and other AI-chip stocks fell amid broader tech pullback? Explained - Livemint",
-      "url": "https://news.google.com/rss/articles/CBMiiAJBVV95cUxNV1BFV0h2azNxNWhfTVlqaEtja3p3V3NVT0hBTzdkMUprQlM5ZDkycXM3NDVrOWliZ3h1WDB6TDU0MWpZTlNNY0Q3X1FfVi1aNnRuZGJHZEk5YWd3WS0xdG1JNnBpeHJPZTlSclFVeDlVZ3NnR3phMXVoQ0Q4UnhjdVRiS3plSjl6V2ptWTU1UEh1NVk1UVZiMXQwTENhX0oxWENDNVlOSW5GYkRVMERYUkFqYk1EZ0JWd2FUOFVQRHNBR2FybkI5amNpd3BaUk01Q0V4Nk5QY01aOWFzcUYzMi1Xa2R3M1RGWlNwZ0Z1d1J5XzlXRGNVRU0zdzJka01BMXBiak8xbkXSAY4CQVVfeXFMUEU0U0x6di1ScXRKeHRSTVhuQmtWbi1Mbkd5aWV4akl1V1FYWXNxZ25aYTVuTTQ0ajg5R2czdHpDVWwzU2oySjZXWk1yNjFDeHA1bG5ObWZ6OG9GTGRReldUd2xObWtlSDZPbi1RanZYV2F2Z01PT2hBOEFpTXVBd2huOURHTlNNWWRpbGtXbzNoVERTQlVmOThXM2VjTHhfZlAtTVhFSjh4ellTT3ZkbGR3Z1IzdlNjc0I1TVlENVpFdzNGOTBPeWFPUVU0dFl0U19JakdSUEZXYnRWZzV0TGZEVDNtMGhOaVRldVpTbll1VDc1Y2NDSFphX2E0YUJmRl9HTUFrS2RxTU8tNmVR?oc=5",
-      "source": "Livemint",
-      "published_at_utc": "2026-12-30T03:13:02+00:00"
+      "published_at_utc": "2026-12-30T05:20:00+00:00"
     }
   ],
   "news_snapshot_fresh": true,
