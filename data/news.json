@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "generated_at_utc": "2027-01-01T02:13:06.888824+00:00",
-  "generated_at_kst": "2027-01-01T11:13:06.888824+09:00",
+  "generated_at_utc": "2027-01-01T02:33:44.084878+00:00",
+  "generated_at_kst": "2027-01-01T11:33:44.084878+09:00",
   "source": "Google News public RSS (headlines/links; not verified article contents)",
   "news_kind": "headline_links_not_ai_analysis",
   "items": [
@@ -74,9 +74,42 @@
       "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPWnpIS3JtRDV6amlnWENPZ3RsbDRTbk9PMVNxcjNOaUFKWklPVzlRVFpqNElYb2pZekFoX20waDdVaWhRMk80VkdPX0xTZU5xWEpKVENhd0N6UWsyTkJ4STdwUlF5WFJVWUNVVkVhWHAtOVlOTEJFT1JNcGE0NUwxbUgwVm10VDRpMFZ1ZU9xU2ZWOWF6Wkh5S3VTTGxqVWs?oc=5",
       "source": "Invezz",
       "published_at_utc": "2026-12-31T12:50:59+00:00"
+    },
+    {
+      "category": "korea",
+      "title": "What Will Shape South Korea's Stock Market This Year? Hold Semiconductors, Look to KOSDAQ [Weekend Money] - 아시아경제",
+      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5IeFFGWkZVYzVFUVFkS0dVRUhPeHlkRktydXlaRzlUU1J0OHZVQVlpMFBiVE9SNUlNOFdZRVJ3YXlKV1hOT2ZZYkNOY051UkJOYndmcUUyQ0V4ejEzSUdQbVVKVFc?oc=5",
+      "source": "아시아경제",
+      "published_at_utc": "2026-12-31T22:45:00+00:00"
+    },
+    {
+      "category": "korea",
+      "title": "[2006 Market Analysis] Foreign Exodus of $175 Billion Masks KOSPI’s Fragile 22.9% Gain - Businesskorea",
+      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1oZUc4OXJQb2tRS0xVUEpUOVlhNlMycW5VcDF1ZFJLcGJfa0ZpOEdheTVrSENMLUVnUEZlV1BFaFBPU0w0VnFQV1pBTHlETmxjU0lpVjFiOERRLVFsYjFPaHQ2cEpMeE42b2JYRzhteS1Zb3ln?oc=5",
+      "source": "Businesskorea",
+      "published_at_utc": "2026-12-31T08:06:39+00:00"
+    },
+    {
+      "category": "korea",
+      "title": "Stock Market: KOSPI Rises While KOSDAQ Falls in 2026 - 재경일보",
+      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBETVhVa3dMNWRoSldxZDdjN19yTDNFWG9WYW5EZWdEcDlQWG04cVhKdGRxOWpmQU9oMlNFSTctSms2eldLNThSQi1qZ19waWQtZ05tUFI1RXk3dlJrT2NsUDhn?oc=5",
+      "source": "재경일보",
+      "published_at_utc": "2027-01-01T00:05:03+00:00"
+    },
+    {
+      "category": "korea",
+      "title": "Asian shares fall as U.S. chip curbs weigh on AI stocks - 朝日新聞",
+      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1naml6dDdwWmFsRUFXbGdlN0o0dEVyMzZYYnA4OXlPbGxKaGZZODkxc1JoTFBISldQQjdqNloxbHo1aVVxdXFrc0F5elZ0bVM5UXUwZ3ZrbjU2YjZ4OUE?oc=5",
+      "source": "朝日新聞",
+      "published_at_utc": "2026-12-31T07:08:57+00:00"
+    },
+    {
+      "category": "korea",
+      "title": "South Korea’s KOSPI Retreats From 9,000 as Foreign Investors Dump 232 Trillion Won - 매일경제",
+      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE9kekZ5NTVTQndXUUFENjBRYy1DdEZHZHUxTkc1cjBXVnY1eER5d3VxRzJVaHdRVmRmT0o5d01GaUd3Nk5TVnJsc1pJZDNEZUE?oc=5",
+      "source": "매일경제",
+      "published_at_utc": "2026-12-30T08:42:38+00:00"
     }
   ],
-  "warnings": [
-    "korea: HTTPError: HTTP Error 429: Too Many Requests"
-  ]
+  "warnings": []
 }
