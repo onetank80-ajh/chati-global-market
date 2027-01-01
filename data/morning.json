@@ -1,35 +1,35 @@
 {
   "schema_version": 1,
-  "generated_at_kst": "2026-12-31T12:46:55.091378+09:00",
+  "generated_at_kst": "2027-01-01T10:59:27.085549+09:00",
   "analysis_kind": "rule_based_not_ai",
-  "market_snapshot_at": "2026-12-31T12:06:14.378529+09:00",
+  "market_snapshot_at": "2027-01-01T10:59:26.929405+09:00",
   "news_snapshot_at": "2026-12-31T11:25:23.879674+09:00",
-  "market_snapshot_age_hours": 0.68,
+  "market_snapshot_age_hours": 0.0,
   "market_snapshot_fresh": true,
-  "scheduled_briefing_at_kst": "2026-12-31T06:30:00+09:00",
-  "briefing_delay_minutes": 376.9,
-  "briefing_deadline_delay_minutes": 316.9,
+  "scheduled_briefing_at_kst": "2027-01-01T06:30:00+09:00",
+  "briefing_delay_minutes": 269.5,
+  "briefing_deadline_delay_minutes": 209.5,
   "briefing_late_over_10min": true,
-  "briefing_deadline_at_kst": "2026-12-31T07:30:00+09:00",
+  "briefing_deadline_at_kst": "2027-01-01T07:30:00+09:00",
   "briefing_missed_0730_deadline": true,
   "indicators": [
     {
       "name": "미국 대형주",
-      "change_percent": -0.838,
-      "market_date": "2026-12-30",
+      "change_percent": -0.898,
+      "market_date": "2026-12-31",
       "meaning": "하락"
     },
     {
       "name": "반도체",
-      "change_percent": -1.489,
-      "market_date": "2026-12-30",
+      "change_percent": -1.595,
+      "market_date": "2026-12-31",
       "meaning": "하락"
     },
     {
       "name": "원/달러",
-      "change_percent": -0.058,
+      "change_percent": 0.23,
       "market_date": "2026-12-31",
-      "meaning": "원화 강세 방향"
+      "meaning": "원화 약세 방향"
     }
   ],
   "sectors": [
@@ -51,7 +51,7 @@
     {
       "name": "환율 민감 업종",
       "related_stocks": [],
-      "view": "원화 강세 참고",
+      "view": "환율 변동 확인",
       "basis": "원/달러 환율 변화"
     }
   ],
@@ -67,12 +67,6 @@
       "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNU0hfcXpmYkt4TjNBTXNycFlMQjJZamJ5bHFydWpvOW9MMHUzTlp0Yk4wdGtCNHFyQTFCZlhWUWItQ29XeTFUNW9DSy1oSUxRYlNUb09VdGVxb1h5Y1FTRzJkc0ZJV1JxcGhYVXVaem0tLWx1ZnBJWkJQeDBNNXRoTmN0QjRkY2FRMjlRa0pLRloyWTVmLTZjbmpGdnRiNlE?oc=5",
       "source": "Beinsure",
       "published_at_utc": "2026-12-30T21:23:57+00:00"
-    },
-    {
-      "title": "Wednesday’s Fed Minutes Could Set the Tone for the Stock Market Heading Into 2027 - Nasdaq",
-      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOb0hiSzVhOWNoUTIxU2xFekN1VFYybHBZTnVFQ2Q3dEpLSkFBZDA1dHM2SUs0LTgzaXZJdy02c0NQU2VZbHZ1YklDTWhKNzNaeUhpUXd2REVKbExIV2NwVTl5RE12aEcyaERQODkzdjUyRUw5ZXkxdUxuNFRwS3pEVW04Tm1TY01QU29udUJyMTZBNU1rQW9LZGxfZw?oc=5",
-      "source": "Nasdaq",
-      "published_at_utc": "2026-12-30T01:20:00+00:00"
     },
     {
       "title": "S&P 500, Nasdaq open higher as AI stocks recover before Fed minutes - Tri-City Herald",
@@ -103,6 +97,12 @@
       "url": "https://news.google.com/rss/articles/CBMiugJBVV95cUxOdHl4MHhWUG5UZ2FDY1VaeklYbThDaTBOMXBFb2lYcGJvY2NreU8xaEdLQWpTRHZFZUFWaEp3MzRYcGRVTTlWaHU3VkxmdzF2ZE1mVU5Tb1FSaVVmNUpRcVNXSVlCRnV6dVIzQVN0cGdSYk1JRy1VaHBtTFdSNVJ0YkFCeEpuTUoxdExyTlE2ZFBtY1dqdlgyMU5mNHFTT0NCMFRqV19ia3U3WEhwUGEyWFJ1WnkzZGpieDZXLW5qMVhaWEZJZjNuNFRVSTR6Qm1VRk1IdUMyYlBjYWNObGhOWEl5OUdIdDlwUnVqSWdoUkw2THNSR0ZnRWJIMU15cmtsSmNYcl9OclJqZ1J5YXhOYVl2ekhFNUFpRlZBYjdZakdXZ1J0dVVGOHdGN0ROYnBXcGR0TmNkaldQUQ?oc=5",
       "source": "24/7 Wall St.",
       "published_at_utc": "2026-12-30T17:52:00+00:00"
+    },
+    {
+      "title": "US markets today: Why Nvidia, AMD, Broadcom and other AI-chip stocks fell amid broader tech pullback? Explained - Livemint",
+      "url": "https://news.google.com/rss/articles/CBMiiAJBVV95cUxNV1BFV0h2azNxNWhfTVlqaEtja3p3V3NVT0hBTzdkMUprQlM5ZDkycXM3NDVrOWliZ3h1WDB6TDU0MWpZTlNNY0Q3X1FfVi1aNnRuZGJHZEk5YWd3WS0xdG1JNnBpeHJPZTlSclFVeDlVZ3NnR3phMXVoQ0Q4UnhjdVRiS3plSjl6V2ptWTU1UEh1NVk1UVZiMXQwTENhX0oxWENDNVlOSW5GYkRVMERYUkFqYk1EZ0JWd2FUOFVQRHNBR2FybkI5amNpd3BaUk01Q0V4Nk5QY01aOWFzcUYzMi1Xa2R3M1RGWlNwZ0Z1d1J5XzlXRGNVRU0zdzJka01BMXBiak8xbkXSAY4CQVVfeXFMUEU0U0x6di1ScXRKeHRSTVhuQmtWbi1Mbkd5aWV4akl1V1FYWXNxZ25aYTVuTTQ0ajg5R2czdHpDVWwzU2oySjZXWk1yNjFDeHA1bG5ObWZ6OG9GTGRReldUd2xObWtlSDZPbi1RanZYV2F2Z01PT2hBOEFpTXVBd2huOURHTlNNWWRpbGtXbzNoVERTQlVmOThXM2VjTHhfZlAtTVhFSjh4ellTT3ZkbGR3Z1IzdlNjc0I1TVlENVpFdzNGOTBPeWFPUVU0dFl0U19JakdSUEZXYnRWZzV0TGZEVDNtMGhOaVRldVpTbll1VDc1Y2NDSFphX2E0YUJmRl9HTUFrS2RxTU8tNmVR?oc=5",
+      "source": "Livemint",
+      "published_at_utc": "2026-12-30T03:13:02+00:00"
     }
   ],
   "news_snapshot_fresh": true,
