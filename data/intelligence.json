@@ -1,11 +1,11 @@
 {
   "schema_version": 1,
-  "generated_at_utc": "2027-01-01T02:13:03.165754+00:00",
+  "generated_at_utc": "2027-01-01T02:36:48.269719+00:00",
   "analysis_kind": "rule_based_headlines_only_no_translation_no_ai_no_prediction",
   "headline_count_before": 15,
   "headline_count_after": 15,
   "news_snapshot_fresh": true,
-  "market_snapshot_at": "2027-01-01T11:13:03.069608+09:00",
+  "market_snapshot_at": "2027-01-01T11:36:48.167619+09:00",
   "market_signals": {
     "sp500": {
       "change_percent": -0.898,
@@ -57,7 +57,7 @@
       "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5IeFFGWkZVYzVFUVFkS0dVRUhPeHlkRktydXlaRzlUU1J0OHZVQVlpMFBiVE9SNUlNOFdZRVJ3YXlKV1hOT2ZZYkNOY051UkJOYndmcUUyQ0V4ejEzSUdQbVVKVFc?oc=5",
       "source": "아시아경제",
       "published_at_utc": "2026-12-31T22:45:00+00:00",
-      "age_hours": 3.5,
+      "age_hours": 3.9,
       "relevance_score": 79,
       "tags": [
         "한국시장 직접언급",
@@ -71,7 +71,7 @@
       "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBETVhVa3dMNWRoSldxZDdjN19yTDNFWG9WYW5EZWdEcDlQWG04cVhKdGRxOWpmQU9oMlNFSTctSms2eldLNThSQi1qZ19waWQtZ05tUFI1RXk3dlJrT2NsUDhn?oc=5",
       "source": "재경일보",
       "published_at_utc": "2027-01-01T00:05:03+00:00",
-      "age_hours": 2.1,
+      "age_hours": 2.5,
       "relevance_score": 55,
       "tags": [
         "한국시장 직접언급"
@@ -84,7 +84,7 @@
       "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNVVpuOGR6V3BsUmlOOUFVaVpjMGFtd0V6aE1lbVFRN213WVBRUFpjUDYzdUkyeDMzcEFmczdqLUE5QU1VUnVlZDZKeHF6MGM4R05DVEhwZnk2aGZpck9BNzltZzJXcWYxcGF4SlU2NWF1Nkg5NWE0X3ZnTVlEX0lSNWZEMXBPUTVGcWQySll0Sk45UzRVVjB5clJ0bw?oc=5",
       "source": "Investor's Business Daily",
       "published_at_utc": "2026-12-31T21:22:00+00:00",
-      "age_hours": 4.9,
+      "age_hours": 5.2,
       "relevance_score": 49,
       "tags": [
         "거시경제"
@@ -97,7 +97,7 @@
       "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1oZUc4OXJQb2tRS0xVUEpUOVlhNlMycW5VcDF1ZFJLcGJfa0ZpOEdheTVrSENMLUVnUEZlV1BFaFBPU0w0VnFQV1pBTHlETmxjU0lpVjFiOERRLVFsYjFPaHQ2cEpMeE42b2JYRzhteS1Zb3ln?oc=5",
       "source": "Businesskorea",
       "published_at_utc": "2026-12-31T08:06:39+00:00",
-      "age_hours": 18.1,
+      "age_hours": 18.5,
       "relevance_score": 49,
       "tags": [
         "한국시장 직접언급"
@@ -110,7 +110,7 @@
       "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPcTUzd2t4QXl5NnU3aVlxSEY0Qzg0NVBjb25Jel9ZVWJvV01NdVF5UHdIN3dGYWg4VEhQdFVsaFVsbVhfenh2M1R0MFhmcGRMSFN3Z3l5Mk1PME9sZjc5R3lJUlRNdVFTU1RtUzNmREJpTlIyMVZ4ZnhsenRaRXduRWhSQVdrNjhmUVM3b0RQUG1iVWZfZ2xjSFlNN1ljSnZGbGNYTmlDRnRtTDNSV3p5UWRLVFBEcG04UWlfUHVxUlRmOWJxMlRiUkR1WjBwajhr?oc=5",
       "source": "The Motley Fool",
       "published_at_utc": "2026-12-31T22:19:21+00:00",
-      "age_hours": 3.9,
+      "age_hours": 4.3,
       "relevance_score": 44,
       "tags": [
         "반도체/AI"
@@ -119,11 +119,37 @@
       "needs_verification": true
     },
     {
+      "title": "Chip Stocks To Watch And Semiconductor Industry News - Investor's Business Daily",
+      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOOE90WGMyV2RoaVE5dU0tX2NTMFNLejVhRWoxZEZpS3lBVllNSGlZMkNpVkZoRTd2YmI2dXBDM1NEUVlEZU1tcTU5aDZmZXhZUzJ0cHJ5YUVNZkt1aHdPZFFyYUo0X0poc1VQb0hpMlpGbFhodlpmcUZyMHBNcWFfSFloLUVTaXRGcUM5NngxcXJvMUpxUlBfckl2RWpFX2J4a25McE5iWEZERkE?oc=5",
+      "source": "Investor's Business Daily",
+      "published_at_utc": "2026-12-31T16:13:00+00:00",
+      "age_hours": 10.4,
+      "relevance_score": 42,
+      "tags": [
+        "반도체/AI"
+      ],
+      "category": "semiconductor",
+      "needs_verification": true
+    },
+    {
+      "title": "South Korea’s KOSPI Retreats From 9,000 as Foreign Investors Dump 232 Trillion Won - 매일경제",
+      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE9kekZ5NTVTQndXUUFENjBRYy1DdEZHZHUxTkc1cjBXVnY1eER5d3VxRzJVaHdRVmRmT0o5d01GaUd3Nk5TVnJsc1pJZDNEZUE?oc=5",
+      "source": "매일경제",
+      "published_at_utc": "2026-12-30T08:42:38+00:00",
+      "age_hours": 41.9,
+      "relevance_score": 42,
+      "tags": [
+        "한국시장 직접언급"
+      ],
+      "category": "korea",
+      "needs_verification": true
+    },
+    {
       "title": "Why Nvidia, AMD and Intel stocks are falling in premarket today - Invezz",
       "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPWnpIS3JtRDV6amlnWENPZ3RsbDRTbk9PMVNxcjNOaUFKWklPVzlRVFpqNElYb2pZekFoX20waDdVaWhRMk80VkdPX0xTZU5xWEpKVENhd0N6UWsyTkJ4STdwUlF5WFJVWUNVVkVhWHAtOVlOTEJFT1JNcGE0NUwxbUgwVm10VDRpMFZ1ZU9xU2ZWOWF6Wkh5S3VTTGxqVWs?oc=5",
       "source": "Invezz",
       "published_at_utc": "2026-12-31T12:50:59+00:00",
-      "age_hours": 13.4,
+      "age_hours": 13.8,
       "relevance_score": 41,
       "tags": [
         "반도체/AI"
@@ -136,7 +162,7 @@
       "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNU0hfcXpmYkt4TjNBTXNycFlMQjJZamJ5bHFydWpvOW9MMHUzTlp0Yk4wdGtCNHFyQTFCZlhWUWItQ29XeTFUNW9DSy1oSUxRYlNUb09VdGVxb1h5Y1FTRzJkc0ZJV1JxcGhYVXVaem0tLWx1ZnBJWkJQeDBNNXRoTmN0QjRkY2FRMjlRa0pLRloyWTVmLTZjbmpGdnRiNlE?oc=5",
       "source": "Beinsure",
       "published_at_utc": "2026-12-30T21:23:57+00:00",
-      "age_hours": 28.8,
+      "age_hours": 29.2,
       "relevance_score": 41,
       "tags": [
         "거시경제"
@@ -145,38 +171,25 @@
       "needs_verification": true
     },
     {
+      "title": "Asian shares fall as U.S. chip curbs weigh on AI stocks - 朝日新聞",
+      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1naml6dDdwWmFsRUFXbGdlN0o0dEVyMzZYYnA4OXlPbGxKaGZZODkxc1JoTFBISldQQjdqNloxbHo1aVVxdXFrc0F5elZ0bVM5UXUwZ3ZrbjU2YjZ4OUE?oc=5",
+      "source": "朝日新聞",
+      "published_at_utc": "2026-12-31T07:08:57+00:00",
+      "age_hours": 19.5,
+      "relevance_score": 39,
+      "tags": [
+        "반도체/AI"
+      ],
+      "category": "korea",
+      "needs_verification": true
+    },
+    {
       "title": "What's next for chip stocks in 2027? Citi Research weighs in - CNBC",
       "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPZmV2eU1mZXEzY0VLRUVxbE1MZk5qQUlyamJSdnNZM3VBc0NoQUZUd2hmYUhxZWpsaWQ4d3QwMlJBMW1maWpra2R1aWNkbkUzVnl2dGstXzIzbFdmRDlMWC1YYmZIaGdET3RneWJ0WVZ4a2hxTGdZcGE4MjhJLXRreGVzX3dBNXRxRGduendDdUIwbXdCQ2thNnI1V2Z2Y1BIM0g4?oc=5",
       "source": "CNBC",
       "published_at_utc": "2026-12-31T02:09:00+00:00",
-      "age_hours": 24.1,
+      "age_hours": 24.5,
       "relevance_score": 37,
-      "tags": [
-        "반도체/AI"
-      ],
-      "category": "semiconductor",
-      "needs_verification": true
-    },
-    {
-      "title": "'We Now Have Over 1.2M Blackwells, of Which 1M Are GB300s, Operational,' Says Elon Musk. NVIDIA Is Down 26% This Year. Here's What It Means for a 62-Year-Old With $200,000 in NVIDIA - 24/7 Wall St.",
-      "url": "https://news.google.com/rss/articles/CBMiugJBVV95cUxOdHl4MHhWUG5UZ2FDY1VaeklYbThDaTBOMXBFb2lYcGJvY2NreU8xaEdLQWpTRHZFZUFWaEp3MzRYcGRVTTlWaHU3VkxmdzF2ZE1mVU5Tb1FSaVVmNUpRcVNXSVlCRnV6dVIzQVN0cGdSYk1JRy1VaHBtTFdSNVJ0YkFCeEpuTUoxdExyTlE2ZFBtY1dqdlgyMU5mNHFTT0NCMFRqV19ia3U3WEhwUGEyWFJ1WnkzZGpieDZXLW5qMVhaWEZJZjNuNFRVSTR6Qm1VRk1IdUMyYlBjYWNObGhOWEl5OUdIdDlwUnVqSWdoUkw2THNSR0ZnRWJIMU15cmtsSmNYcl9OclJqZ1J5YXhOYVl2ekhFNUFpRlZBYjdZakdXZ1J0dVVGOHdGN0ROYnBXcGR0TmNkaldQUQ?oc=5",
-      "source": "24/7 Wall St.",
-      "published_at_utc": "2026-12-30T17:52:00+00:00",
-      "age_hours": 32.4,
-      "relevance_score": 35,
-      "tags": [
-        "반도체/AI"
-      ],
-      "category": "semiconductor",
-      "needs_verification": true
-    },
-    {
-      "title": "5 Stocks I Like More Than Nvidia for 2027 - Yahoo Finance",
-      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOUms1WHlmMExmWVlNSmpqQ1dNM05Zc2lKY0czVHkxMDItbG80a2lIbXFHeWtJb1pEbUZEMGFISl9IemwzSnF5Q1BxOFZ1RzBHWnp5d0ZZRWN0OVl5dmhQbVVpQ0tRWkh2TEJHenpOck85a1RMNktfM0stWEZqR29DWEFxc0tmTTY2N3lOZFhxdXRHX3Q5?oc=5",
-      "source": "Yahoo Finance",
-      "published_at_utc": "2026-12-30T05:20:00+00:00",
-      "age_hours": 44.9,
-      "relevance_score": 31,
       "tags": [
         "반도체/AI"
       ],
@@ -188,19 +201,8 @@
       "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPRmtUc0VsQ25MdGJUTkFKSGVWWTVZUS1lVkFDWjVFMF95ekFhSV90cGJKZUtrcmZsSDlzLVF5V2h3ZHF1STRCeEU0WS1teU9WR0I2cTd1RUNnS2NkUUdWS09BazdMTjdxUnRhWWZiTVhNTnlIcjE0azBrdW1xNDRINDE4TzVwbUkzUjNWTGZXci1OdU1ERHBJdTNiUDE4ZVlMcEJNMUtqYXJEZ3A5UXYzRi1fd2tLdTg?oc=5",
       "source": "Reuters",
       "published_at_utc": "2027-01-01T00:46:57+00:00",
-      "age_hours": 1.4,
+      "age_hours": 1.8,
       "relevance_score": 30,
-      "tags": [],
-      "category": "us_market",
-      "needs_verification": true
-    },
-    {
-      "title": "Wall Street closes 2026 with weakest gains in four years as S&P 500 logs rare losing streak - CEO Economy",
-      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOeDc3SUxRZFVJaWFPa3UwUkQ1UlQzRkJieHRvQlNtQWwwR0MwbmFkLTRnekFGdTh1TElPT1dwR2FIV1lZbWNGS2xRRDRIUnFvRjBhZTJIZ0VJRnRvRmdSM1Q3Q28wMm9Yd0w1RTdTZUFDU0Y3b2JOOGsyWXhaNF8tbWlEZjZsQjFXSzB6NEtrTG9QRkszVk5STks0d2JtVGNXd2ZV?oc=5",
-      "source": "CEO Economy",
-      "published_at_utc": "2026-12-31T22:34:46+00:00",
-      "age_hours": 3.6,
-      "relevance_score": 29,
       "tags": [],
       "category": "us_market",
       "needs_verification": true
